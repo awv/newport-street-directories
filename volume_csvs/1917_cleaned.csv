@@ -508,7 +508,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Alexandra Road,E 5,4,Maddock,R. W.,,vision_ocr
 1917,Alexandra Road,E 5,6,Thomas,Chas.,,vision_ocr
 1917,Alexandra Road,E 5,8,H. & Co.,,Woodley,vision_ocr
-1917,Alexandra Road,E 5,,Thos. dk.,,Casey,vision_ocr
+1917,Alexandra Road,E 5,,Casey,Thos. dk.,,vision_ocr
 1917,Alexandra Road,E 5,10,,,Void,vision_ocr
 1917,Alexandra Road,E 5,12,Marks,Mrs. A.,,vision_ocr
 1917,Alexandra Road,E 5,14,Baldock,W.,,vision_ocr
@@ -536,14 +536,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Alexandra Road,E 5,52,Sam. H.,,Dunn,vision_ocr
 1917,Alexandra Road,E 5,54,Purnell,John,,vision_ocr
 1917,Alexandra Road,E 5,56,,,Holzapfels Compo.Co.Ltd.,vision_ocr
-1917,Alexandra Road,E 5,58,Jos. J.,,Parfitt,vision_ocr
+1917,Alexandra Road,E 5,58,Parfitt,Jos. J.,,vision_ocr
 1917,Alexandra Road,E 5,60,Abraham,H.,,vision_ocr
 1917,Alexandra Road,E 5,62,Gregory,H. J.,,vision_ocr
 1917,Alexandra Road,E 5,64,Ll.,,Lloyd,vision_ocr
 1917,Alexandra Road,E 5,66,Gapper,Mrs. Fanny,,vision_ocr
 1917,Alexandra Road,E 5,68,Burlington,Mrs. Annie,,vision_ocr
 1917,Alexandra Road,E 5,70,Robertson,William,,vision_ocr
-1917,Alexandra Road,E 5,72,Fredk.,,Sheffers,vision_ocr
+1917,Alexandra Road,E 5,72,Sheffers,Fredk.,,vision_ocr
 1917,Alexandra Road,E 5,74,J. Ernest,,Elliott,vision_ocr
 1917,Alexandra Road,E 5,76,D. & Co.,,Jenkins,vision_ocr
 1917,Alexandra Road,E 5,78,Eug.,,Ostolozaga,vision_ocr
@@ -576,7 +576,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Alexandra Road,E 5,95,Morgan,Thomas,,vision_ocr
 1917,Alexandra Road,E 5,93,Symonds,W. V.,,vision_ocr
 1917,Alexandra Road,E 5,91,Cousins,Geo.,,vision_ocr
-1917,Alexandra Road,E 5,89,Thos. H.,,Punchard,vision_ocr
+1917,Alexandra Road,E 5,89,Punchard,Thos. H.,,vision_ocr
 1917,Alexandra Road,E 5,87,Whatley,J. A.,,vision_ocr
 1917,Alexandra Road,E 5,85,Jenkins,W. H.,,vision_ocr
 1917,Alexandra Road,E 5,83,Alfd.,,Tyldesley,vision_ocr
@@ -589,7 +589,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Alexandra Road,E 5,67,Knowles,T. C.,,vision_ocr
 1917,Alexandra Road,E 5,65,Elliott,George W.,,vision_ocr
 1917,Alexandra Road,E 5,63,Clarke,W. H.,,vision_ocr
-1917,Alexandra Road,E 5,61,Thos. A.,,Sundy,vision_ocr
+1917,Alexandra Road,E 5,61,Sundy,Thos. A.,,vision_ocr
 1917,Alexandra Road,E 5,59,Lionel Aug.,,Sturley,vision_ocr
 1917,Alexandra Road,E 5,57,Etheridge,David,,vision_ocr
 1917,Alexandra Road,E 5,55,Clark,Mark,,vision_ocr
@@ -1139,7 +1139,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Arthur Street,27,,Mandry,Thos.,eng driver,vision_ocr
 1917,Arthur Street,28,,Carney,Bertie C.,,vision_ocr
 1917,Arthur Street,29,,Shellard,Henry,labourer,vision_ocr
-1917,Arthur Street,30,,Daniel,Jabez,guard,vision_ocr
+1917,Arthur Street,30,,Jabez,Daniel,guard,vision_ocr
 1917,Arthur Street,31,,Stratton,John,guard,vision_ocr
 1917,Arthur Street,32,,Wyatt,George,guard,vision_ocr
 1917,Arthur Street,33,,Rees,George William,,vision_ocr
@@ -1834,7 +1834,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bishopsgate Street,54,,Wm.,,Cooper,vision_ocr
 1917,Bishopsgate Street,52,,Richards,Mrs. F. O.,,vision_ocr
 1917,Bishopsgate Street,50,,Williams,Thos.,,vision_ocr
-1917,Bishopsgate Street,48,,Geo. H.,,Whittle,vision_ocr
+1917,Bishopsgate Street,48,,Whittle,Geo. H.,,vision_ocr
 1917,Bishopsgate Street,46,,Dyke,Edwin,,vision_ocr
 1917,Bishopsgate Street,44,,Humphries,Mrs. M.,,vision_ocr
 1917,Bishopsgate Street,42,,Scotton,John,,vision_ocr
@@ -1856,7 +1856,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bishopsgate Street,10,,Barnfield,Jno.,,vision_ocr
 1917,Bishopsgate Street,8,,Harris,S.,,vision_ocr
 1917,Bishopsgate Street,6,,Robert,James,Mason,vision_ocr
-1917,Bishopsgate Street,4,,Geo. Edward,,Pugh,vision_ocr
+1917,Bishopsgate Street,4,,Pugh,Geo. Edward,,vision_ocr
 1917,Bishopsgate Street,2,,Banwell,W. J.,,vision_ocr
 1917,Blake Street,,,,,,vision_ocr
 1917,Blenheim Road,,,,,,vision_ocr
@@ -1900,8 +1900,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Blewitt Street,11,,Morgan,Mrs. S.,,vision_ocr
 1917,Blewitt Street,12,,Williams,Arthur,,vision_ocr
 1917,Blewitt Street,12A,,Radford,A. J.,,vision_ocr
-1917,Blewitt Street,13,,Hy. Geo.,,Price,vision_ocr
-1917,Blewitt Street,14,,Wm. Hy.,,Tripp,vision_ocr
+1917,Blewitt Street,13,,Price,Hy. Geo.,,vision_ocr
+1917,Blewitt Street,14,,Tripp,Wm. Hy.,,vision_ocr
 1917,Blewitt Street,15,,Rowsell,James,,vision_ocr
 1917,Blewitt Street,16,,Parr,Ernest,,vision_ocr
 1917,Blewitt Street,17,,Ware,Joseph,,vision_ocr
@@ -1910,11 +1910,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Blewitt Street,20,,Wilcox,Sidney,,vision_ocr
 1917,Blewitt Street,21,,Davies,Mrs. H. M.,,vision_ocr
 1917,Blewitt Street,22,,Lewis,John,,vision_ocr
-1917,Blewitt Street,23,,Chas. W.,,Coakham,vision_ocr
+1917,Blewitt Street,23,,Coakham,Chas. W.,,vision_ocr
 1917,Blewitt Street,24,,Booth,Mrs. E.,,vision_ocr
 1917,Blewitt Street,25,,Musty,Algie,,vision_ocr
 1917,Blewitt Street,26,,Lyons,W. H.,,vision_ocr
-1917,Blewitt Street,27,,Wm. J.,,Hooper,vision_ocr
+1917,Blewitt Street,27,,Hooper,Wm. J.,,vision_ocr
 1917,Blewitt Street,28,,Read,W. M.,,vision_ocr
 1917,Blewitt Street,29,,Powell,Edwin,,vision_ocr
 1917,Blewitt Street,30,,Belgian Refugees,,,vision_ocr
@@ -1932,7 +1932,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Blewitt Street,41,,Lewis,Lewis,,vision_ocr
 1917,Blewitt Street,42,,Haines,Tom,,vision_ocr
 1917,Blewitt Street,43,,Charles,,Wright,vision_ocr
-1917,Blewitt Street,44,,Wm. Henry,,Jones,vision_ocr
+1917,Blewitt Street,44,,Jones,Wm. Henry,,vision_ocr
 1917,Blewitt Street,45,,Oakley,Paul,,vision_ocr
 1917,Blewitt Street,46,,Way,Henry,,vision_ocr
 1917,Blewitt Street,47,,Hoskins,Stanley,,vision_ocr
@@ -2632,7 +2632,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Caerau Road,3,,Lester,G. A.,,vision_ocr
 1917,Caerau Road,3,,Lester,G. P.,,vision_ocr
 1917,Caerau Road,4,,Keyse,Wm.,,vision_ocr
-1917,Caerau Road,5,,Wm. Chas.,,Purnall,vision_ocr
+1917,Caerau Road,5,,Purnall,Wm. Chas.,,vision_ocr
 1917,Caerau Road,6,,Tout,Robert,,vision_ocr
 1917,Caerau Road,7,,Jones,Mrs. Mary,,vision_ocr
 1917,Caerau Road,8,,Wilson,Mrs. Sarah,,vision_ocr
@@ -2717,7 +2717,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Caerau Road,,Park house,Williams,Miss L. M.,,vision_ocr
 1917,Caerleon Road,,,,,,vision_ocr
 1917,Caerleon Road,,,,,,vision_ocr
-1917,Caerleon Road,1,,Hy. James,,White,vision_ocr
+1917,Caerleon Road,1,,White,Hy. James,,vision_ocr
 1917,Caerleon Road,3,,Phillips,W. H.,,vision_ocr
 1917,Caerleon Road,5,,Ross,H. E.,,vision_ocr
 1917,Caerleon Road,7,,Bros.,,Houghton,vision_ocr
@@ -2726,7 +2726,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Caerleon Road,11,,Barrett,Mrs. Elizabeth,,vision_ocr
 1917,Caerleon Road,13,,Henry,,Nurse,vision_ocr
 1917,Caerleon Road,15,,Gwatkin,Mrs. J. W.,,vision_ocr
-1917,Caerleon Road,17,,Wm. Jas.,,Richards,vision_ocr
+1917,Caerleon Road,17,,Richards,Wm. Jas.,,vision_ocr
 1917,Caerleon Road,19,,F. J.,,Carver,vision_ocr
 1917,Caerleon Road,19,,Mrs.,,Carver,vision_ocr
 1917,Caerleon Road,21,,Jones,E.,,vision_ocr
@@ -3454,8 +3454,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Capel Crescent,4,,Betts,Mrs. Richard,,vision_ocr
 1917,Capel Crescent,,,Sparks,Bert,,vision_ocr
 1917,Capel Crescent,5,,Parfitt,Geo.,railway guard,vision_ocr
-1917,Capel Crescent,6,,Henry,Scott,carman,vision_ocr
-1917,Capel Crescent,,,William,,Waters,vision_ocr
+1917,Capel Crescent,6,,Scott,Henry,carman,vision_ocr
+1917,Capel Crescent,,,Waters,William,,vision_ocr
 1917,Capel Crescent,7,,Panting,Alfred Henry,,vision_ocr
 1917,Capel Crescent,8,,Waters,John,guard,vision_ocr
 1917,Capel Crescent,9,,Wyatt,Richard,pointsman,vision_ocr
@@ -3639,7 +3639,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Cardiff Road,,Westminster,Thevenot,Louis,,vision_ocr
 1917,Cardiff Road,,Ardington,Ray,J. M.,Mrs.,vision_ocr
 1917,Cardiff Road,,Risca House,George,E.,Mrs.,vision_ocr
-1917,Cardiff Road,,,F. W. J.,Angus,,vision_ocr
+1917,Cardiff Road,,,Angus,F. W. J.,,vision_ocr
 1917,Cardiff Road,,Gwynne,Maddock,T.,,vision_ocr
 1917,Cardiff Road,,Wearside,Elliot,Ern.,Jas.,vision_ocr
 1917,Cardiff Road,,,,,,vision_ocr
@@ -4201,7 +4201,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Chepstow Road,,,F. E.,Beechwood House,Farley,vision_ocr
 1917,Chepstow Road,,,,,Farley Stores Ltd.,vision_ocr
 1917,Chepstow Road,,,M.O.,CROSS HANDS POST OFFICE,S.B. & A. & I. OFFICE,vision_ocr
-1917,Chepstow Road,,,A. W.,Hilton,Jones,vision_ocr
+1917,Chepstow Road,,,Hilton,A. W.,Jones,vision_ocr
 1917,Chepstow Road,,,Joseph,Belmont,Bowles,vision_ocr
 1917,Chepstow Road,,,Chas. P.,Wistow,Hollingdale,vision_ocr
 1917,Chepstow Road,,,E. J.,The Laurels,Powell,vision_ocr
@@ -4681,11 +4681,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Church Street,19,,Duggan,James,,vision_ocr
 1917,Church Street,,,,,,vision_ocr
 1917,Church Street,21,,Sidney P.,,Banfill,vision_ocr
-1917,Church Street,22,,Saml. F. W.,,Hooper,vision_ocr
+1917,Church Street,22,,Hooper,Saml. F. W.,,vision_ocr
 1917,Church Street,23,,Manship,Eliza,,vision_ocr
 1917,Church Street,24,Hope Inn,Ashton,C.,,vision_ocr
 1917,Church Street,25,,Pring,George,,vision_ocr
-1917,Church Street,26,,Jas. Arthur,,Dobson,vision_ocr
+1917,Church Street,26,,Dobson,Jas. Arthur,,vision_ocr
 1917,Church Street,,,Uskside National Works,,,vision_ocr
 1917,Church Street,,,Uskside Engineering Co.,,Ltd.,vision_ocr
 1917,Church Street,,,,,,vision_ocr
@@ -4804,7 +4804,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Clarence Street,31,,Dermody,Chas.,,vision_ocr
 1917,Clarence Street,32,,Soffe,Mrs. Mary Margaret,,vision_ocr
 1917,Clarence Street,,,Dwyer,Edward,,vision_ocr
-1917,Clarence Street,33,,Hy. Wm.,,Hughes,vision_ocr
+1917,Clarence Street,33,,Hughes,Hy. Wm.,,vision_ocr
 1917,Clarence Street,34,,Jacobsen,Thos.,,vision_ocr
 1917,Clarence Street,35,,Lewis,John,,vision_ocr
 1917,Clarence Street,36,,Denn,Mrs. Alice,,vision_ocr
@@ -5587,7 +5587,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Street,69,,Evans,Thos.,,vision_ocr
 1917,Commercial Street,70,Mechanics' Arms,Coles,Wm.,,vision_ocr
 1917,Commercial Street,71,,Ahamos,,Gasion,vision_ocr
-1917,Commercial Street,72,,Wm. J.,,George,vision_ocr
+1917,Commercial Street,72,,George,Wm. J.,,vision_ocr
 1917,Commercial Street,73,Wyndham [Arms],Gray,H. C.,,vision_ocr
 1917,Commercial Street,74,,County Garage,,,vision_ocr
 1917,Commercial Street,75,,The Fama Lamp Co.,,,vision_ocr
@@ -5743,7 +5743,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Wharf,11,,Howlett,James,,vision_ocr
 1917,Commercial Wharf,12,,Powell,Wm.,,vision_ocr
 1917,Commercial Wharf,13,,Kelland,Geo.,,vision_ocr
-1917,Commercial Wharf,27,,Geo. Hy.,,Davies,vision_ocr
+1917,Commercial Wharf,27,,Davies,Geo. Hy.,,vision_ocr
 1917,Commercial Wharf,28,,Holton,Chas.,,vision_ocr
 1917,Commercial Wharf,,,,See also The Dock,,vision_ocr
 1917,Constable's Lane,,,,,,vision_ocr
@@ -7800,7 +7800,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Duckpool Road,62,,Thomas,Fk. J.,tel. linesmn,vision_ocr
 1917,Duckpool Road,63,,Robson,Wm. J.,stoker,vision_ocr
 1917,Duckpool Road,64,,Harris,Edwin,painter,vision_ocr
-1917,Duckpool Road,65,,Thomas,Osborne,plast'r,vision_ocr
+1917,Duckpool Road,65,,Osborne,Thomas,plast'r,vision_ocr
 1917,Duckpool Road,66,,Nancekievill,C. H.,painter,vision_ocr
 1917,Duckpool Road,67,,Coles,Wm. H.,carpenter,vision_ocr
 1917,Duckpool Road,68,,Bate,John,carpenter,vision_ocr
@@ -8263,9 +8263,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Ebenezer Terrace,5B,,Bonelly,Peter,,vision_ocr
 1917,Ebenezer Terrace,6,,Kelly,Patrick,,vision_ocr
 1917,Ebenezer Terrace,7,,Francis G.,,Nethercott,vision_ocr
-1917,Ebenezer Terrace,8,,Wm. A.,,Kenny,vision_ocr
+1917,Ebenezer Terrace,8,,Kenny,Wm. A.,,vision_ocr
 1917,Ebenezer Terrace,9,,Morgan,Thos.,,vision_ocr
-1917,Ebenezer Terrace,10,,Jas. Charles,,Morgan,vision_ocr
+1917,Ebenezer Terrace,10,,Morgan,Jas. Charles,,vision_ocr
 1917,Ebenezer Terrace,11,,Redford,George,,vision_ocr
 1917,Ebenezer Terrace,12,,Meredith,Geo.,,vision_ocr
 1917,Ebenezer Terrace,13,,Avery,J. H.,,vision_ocr
@@ -8290,7 +8290,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Ebenezer Terrace,32,,Trigg,John O.,,vision_ocr
 1917,Ebenezer Terrace,33,,,,,vision_ocr
 1917,Ebenezer Terrace,,,,Welsh Calvinistic Methodist (Ebenezer) Chapel,,vision_ocr
-1917,Ebenezer Terrace,,,Wm. J.,,Pritchard,vision_ocr
+1917,Ebenezer Terrace,,,Pritchard,Wm. J.,,vision_ocr
 1917,Ebenezer Terrace,,,Greenslade,George,,vision_ocr
 1917,Edward Street,,,,,,vision_ocr
 1917,Edward Street,,,,,,vision_ocr
@@ -8350,7 +8350,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Edwin Street,6,,Reardon,John,,vision_ocr
 1917,Edwin Street,7,,Durbin,William,,vision_ocr
 1917,Edwin Street,8,,,,Piddescombe,vision_ocr
-1917,Edwin Street,9,,Thos. J.,,Hurn,vision_ocr
+1917,Edwin Street,9,,Hurn,Thos. J.,,vision_ocr
 1917,Edwin Street,10,,Taylor,William,,vision_ocr
 1917,Edwin Street,11,,Foote,William,,vision_ocr
 1917,Edwin Street,12,,Ed.,,Davies,vision_ocr
@@ -9584,7 +9584,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Gold Tops,21,,A.,Greencourt v,Mawson,vision_ocr
 1917,Gold Tops,22,,Mrs.,Rhoswen,Railton,vision_ocr
 1917,Gold Tops,23,,E. G.,Brynawr villa,Taylor,vision_ocr
-1917,Gold Tops,24,,W. A.,Rosehill,White,vision_ocr
+1917,Gold Tops,24,,Rosehill,W. A.,White,vision_ocr
 1917,Gold Tops,,,,,Tredegar Estate Offices—,vision_ocr
 1917,Gold Tops,,,Innes,G. P. Mitchell,agent,vision_ocr
 1917,Gold Tops,,,Groves,J. F.,architect,vision_ocr
@@ -11693,7 +11693,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lewis Street,68,,Roberts,Ed.,engine driver,vision_ocr
 1917,Lewis Street,69,,Westwood,T. E.,,vision_ocr
 1917,Lewis Street,70,,James,Benjamin,tipper,vision_ocr
-1917,Lewis Street,71,,Thomas,Edmund,tailor,vision_ocr
+1917,Lewis Street,71,,Edmund,Thomas,tailor,vision_ocr
 1917,Lewis Street,72,,Jones,Austin,,vision_ocr
 1917,Lewis Street,,,Taylor,Thomas,guard,vision_ocr
 1917,Lewis Street,73,,Tidman,Thos.,foundryman,vision_ocr
@@ -11857,7 +11857,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lime Street,59,,Price,Mrs. Ann,,vision_ocr
 1917,Lime Street,61,,Marks,William,,vision_ocr
 1917,Lime Street,63,,Pippin,Jas.,,vision_ocr
-1917,Lime Street,65,,Wm. H.,,Powell,vision_ocr
+1917,Lime Street,65,,Powell,Wm. H.,,vision_ocr
 1917,Lime Street,67,,Mrs. Julia,,Hall,vision_ocr
 1917,Lime Street,69,,Flynn,Mich,,vision_ocr
 1917,Lime Street,71,,Travers,Matthew,,vision_ocr
@@ -11867,13 +11867,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lime Street,79,,Cadogan,John,,vision_ocr
 1917,Lime Street,81,,Brown,Edwin,,vision_ocr
 1917,Lime Street,83,,Allison,William,,vision_ocr
-1917,Lime Street,85,,Wm. R.,,Buxton,vision_ocr
+1917,Lime Street,85,,Buxton,Wm. R.,,vision_ocr
 1917,Lime Street,87,,Price,Miss,,vision_ocr
 1917,Lime Street,89,,Bale,William,,vision_ocr
 1917,Lime Street,,,,,,vision_ocr
 1917,Lime Street,92,,Harvey,Mrs. Elizabeth,,vision_ocr
 1917,Lime Street,90,,Leahy,Michael,,vision_ocr
-1917,Lime Street,88,,Jos. C.,,Rondel,vision_ocr
+1917,Lime Street,88,,Rondel,Jos. C.,,vision_ocr
 1917,Lime Street,86,,Biddiscombe,Jas.,,vision_ocr
 1917,Lime Street,84,,Jones,James,,vision_ocr
 1917,Lime Street,82,,Westacott,Henry,,vision_ocr
@@ -11895,11 +11895,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lime Street,50,,Daley,Daniel,,vision_ocr
 1917,Lime Street,48,,Rich,Thomas,,vision_ocr
 1917,Lime Street,46,,Staunton,E. G.,,vision_ocr
-1917,Lime Street,44,,Thos. A.,,Bevan,vision_ocr
+1917,Lime Street,44,,Bevan,Thos. A.,,vision_ocr
 1917,Lime Street,42,,John,Herbert,Rees,vision_ocr
 1917,Lime Street,40,,Pantall,Wm.,,vision_ocr
 1917,Lime Street,38,,Thomas,Edward J.,,vision_ocr
-1917,Lime Street,36,,Wm. John,,Harper,vision_ocr
+1917,Lime Street,36,,Harper,Wm. John,,vision_ocr
 1917,Lime Street,34,,Glynn,Wm.,,vision_ocr
 1917,Lime Street,32,,Albt. J.,,Ralph,vision_ocr
 1917,Lime Street,30,,Monk,Wm.,,vision_ocr
@@ -11947,7 +11947,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Liscombe Street,32,,Perry,Job,,vision_ocr
 1917,Liscombe Street,34,,Roads,James,,vision_ocr
 1917,Liscombe Street,36,,Edwards,Arthur,,vision_ocr
-1917,Liscombe Street,38,,Jos. T.,,Harley,vision_ocr
+1917,Liscombe Street,38,,Harley,Jos. T.,,vision_ocr
 1917,Liscombe Street,40,,Walker,Absalom,,vision_ocr
 1917,Liscombe Street,42,,Yoxall,William,,vision_ocr
 1917,Liscombe Street,44,,Faulkner,Harry,,vision_ocr
@@ -11961,7 +11961,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Liscombe Street,53,,Williams,Enoch,,vision_ocr
 1917,Liscombe Street,51,,Edwards,Geo.,,vision_ocr
 1917,Liscombe Street,49,,North,Joseph,,vision_ocr
-1917,Liscombe Street,47,,Chas. T.,,Edwards,vision_ocr
+1917,Liscombe Street,47,,Edwards,Chas. T.,,vision_ocr
 1917,Liscombe Street,45,,Dovey,Frank,,vision_ocr
 1917,Liscombe Street,43,,Peplow,Joseph,,vision_ocr
 1917,Liscombe Street,41,,Arnold,David,,vision_ocr
@@ -11978,9 +11978,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Liscombe Street,19,,,,,vision_ocr
 1917,Liscombe Street,17,,Kitson,Robert,,vision_ocr
 1917,Liscombe Street,15,,Green,James,,vision_ocr
-1917,Liscombe Street,13,,Wm. Thos.,,Bennett,vision_ocr
+1917,Liscombe Street,13,,Bennett,Wm. Thos.,,vision_ocr
 1917,Liscombe Street,11,,Heath,Ernest,,vision_ocr
-1917,Liscombe Street,9,,Geo. H.,,Cartwright,vision_ocr
+1917,Liscombe Street,9,,Cartwright,Geo. H.,,vision_ocr
 1917,Liscombe Street,7,,John,,Painter,vision_ocr
 1917,Liscombe Street,5,,Clarke,William,,vision_ocr
 1917,Liscombe Street,3,,Davis,Thomas,,vision_ocr
@@ -12329,99 +12329,99 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lliswerry Road,,The Ferns,Burch,Thos. C.,,vision_ocr
 1917,Lliswerry Road,,,Johns,Alfred,milkman,vision_ocr
 1917,Lliswerry Road,,,Wilkins,C. Jas.,ironworker,vision_ocr
-1917,Lliswerry Road,,,Harry,Price,,vision_ocr
-1917,Lliswerry Road,,,Thomas,Phillips,,vision_ocr
-1917,Lliswerry Road,,,William,Schofield,,vision_ocr
+1917,Lliswerry Road,,,Price,Harry,,vision_ocr
+1917,Lliswerry Road,,,Phillips,Thomas,,vision_ocr
+1917,Lliswerry Road,,,Schofield,William,,vision_ocr
 1917,Lliswerry Road,,,Pratt,,Arthur S.,vision_ocr
 1917,Lliswerry Road,,,Miller,,Mrs. M.,vision_ocr
-1917,Lliswerry Road,,,Robert,Dent,,vision_ocr
-1917,Lliswerry Road,,1 Vine place,Miss A.,Wilde,,vision_ocr
-1917,Lliswerry Road,,,Henry,Price,,vision_ocr
-1917,Lliswerry Road,,Orchard dairy,Wm.,Brown,,vision_ocr
+1917,Lliswerry Road,,,Dent,Robert,,vision_ocr
+1917,Lliswerry Road,,1 Vine place,Wilde,Miss A.,,vision_ocr
+1917,Lliswerry Road,,,Price,Henry,,vision_ocr
+1917,Lliswerry Road,,Orchard dairy,Brown,Wm.,,vision_ocr
 1917,Lliswerry Road,,,Lewis,,A. M.,vision_ocr
 1917,Lliswerry Road,,,James,Blackmore,,vision_ocr
-1917,Lliswerry Road,,,Albert,Norris,,vision_ocr
+1917,Lliswerry Road,,,Norris,Albert,,vision_ocr
 1917,Lliswerry Road,,,Heath,,Thos. W.,vision_ocr
 1917,Lliswerry Road,,,John,Price,,vision_ocr
-1917,Lliswerry Road,,,Joseph,Wallace,,vision_ocr
-1917,Lliswerry Road,,,Robert,Bennett,,vision_ocr
+1917,Lliswerry Road,,,Wallace,Joseph,,vision_ocr
+1917,Lliswerry Road,,,Bennett,Robert,,vision_ocr
 1917,Lliswerry Road,,,Gough,,Mrs. Ruth,vision_ocr
-1917,Lliswerry Road,,,Edward,Hodges,,vision_ocr
+1917,Lliswerry Road,,,Hodges,Edward,,vision_ocr
 1917,Lliswerry Road,,Springfield,Frank,Thomas,,vision_ocr
-1917,Lliswerry Road,,G.W.R. cot,Stephen,Hibberd,,vision_ocr
-1917,Lliswerry Road,,,William,Fife,,vision_ocr
-1917,Lliswerry Road,,,Edwin,Poole,,vision_ocr
+1917,Lliswerry Road,,G.W.R. cot,Hibberd,Stephen,,vision_ocr
+1917,Lliswerry Road,,,Fife,William,,vision_ocr
+1917,Lliswerry Road,,,Poole,Edwin,,vision_ocr
 1917,Lliswerry Road,,,Gough,,Thos. lmeworker,vision_ocr
 1917,Lliswerry Road,,,Alfred,Evans,,vision_ocr
 1917,Lliswerry Road,,,Fred,Bowen,,vision_ocr
-1917,Lliswerry Road,,,Edward,Gardner,,vision_ocr
+1917,Lliswerry Road,,,Gardner,Edward,,vision_ocr
 1917,Lliswerry Road,,,Job,Phillips,,vision_ocr
-1917,Lliswerry Road,,,Ernest,Homfray,,vision_ocr
+1917,Lliswerry Road,,,Homfray,Ernest,,vision_ocr
 1917,Lliswerry Road,,,Pearce,,Thos.,vision_ocr
 1917,Lliswerry Road,,,John,Harris,,vision_ocr
 1917,Lliswerry Road,,,,,,vision_ocr
 1917,Lliswerry Road,,Jessamine house,Mrs. Susan,Thomas,,vision_ocr
-1917,Lliswerry Road,,Crown Inu,H.,Dumayne,,vision_ocr
+1917,Lliswerry Road,,Crown Inu,Dumayne,H.,,vision_ocr
 1917,Lliswerry Road,,Lliswerry cot,Jos.,Wallace,,vision_ocr
-1917,Lliswerry Road,,Lliswerry Hotel,W.,Mogford,,vision_ocr
+1917,Lliswerry Road,,Lliswerry Hotel,Mogford,W.,,vision_ocr
 1917,Lliswerry Road,,Rockfield,John Hy.,Watkins,,vision_ocr
-1917,Lliswerry Road,,Lliswerry house,Mrs. W.,Evans,,vision_ocr
+1917,Lliswerry Road,,Lliswerry house,Evans,Mrs. W.,,vision_ocr
 1917,Lliswerry Road,,The Cottage,Samnel,Wall,,vision_ocr
-1917,Lliswerry Road,,Bro Deg,W. A.,Nash,,vision_ocr
-1917,Lliswerry Road,,The Cottage,T.,Wall,,vision_ocr
+1917,Lliswerry Road,,Bro Deg,Nash,W. A.,,vision_ocr
+1917,Lliswerry Road,,The Cottage,Wall,T.,,vision_ocr
 1917,Lliswerry Road,,Elms farm,Henry M.,Lewis,,vision_ocr
 1917,Lliswerry Road,,Belle Vue farm,Ben.,Stanley,steam roller proprietor,vision_ocr
-1917,Lliswerry Road,,Olway farm,Mrs. Helen,Dent,,vision_ocr
-1917,Lliswerry Road,,Lliswerry farm,T.,Thompson,,vision_ocr
-1917,Lliswerry Road,,Golf House,Robt. W.,Williams,,vision_ocr
+1917,Lliswerry Road,,Olway farm,Dent,Mrs. Helen,,vision_ocr
+1917,Lliswerry Road,,Lliswerry farm,Thompson,T.,,vision_ocr
+1917,Lliswerry Road,,Golf House,Williams,Robt. W.,,vision_ocr
 1917,Lliswerry Road,,,,,,vision_ocr
 1917,Llwynderi Road,,,,,,vision_ocr
 1917,Llwynderi Road,,,,,,vision_ocr
 1917,Llwynderi Road,,,,,,vision_ocr
 1917,Llwynderi Road,1,,Vaughan,,Malcolm,vision_ocr
-1917,Llwynderi Road,3,,Robert,Hudson,,vision_ocr
+1917,Llwynderi Road,3,,Hudson,Robert,,vision_ocr
 1917,Llwynderi Road,5,,Pritchard,,C. M.,vision_ocr
 1917,Llwynderi Road,7,,Bath,,William James,vision_ocr
 1917,Llwynderi Road,,,,,,vision_ocr
 1917,Llwynderi Road,,,,,,vision_ocr
 1917,Llwynderi Road,14,,Carter,,Frank A.,vision_ocr
-1917,Llwynderi Road,12,,Walter,Russell,,vision_ocr
+1917,Llwynderi Road,12,,Russell,Walter,,vision_ocr
 1917,Llwynderi Road,10,,Deacon,Fairoak,Frank F.,vision_ocr
 1917,Llwynderi Road,,,,,,vision_ocr
 1917,Locke Street,,,,,,vision_ocr
 1917,Locke Street,,,,,,vision_ocr
 1917,Locke Street,,,,,,vision_ocr
-1917,Locke Street,1,,Samuel,Evans,,vision_ocr
-1917,Locke Street,2,,Albert,Jones,,vision_ocr
+1917,Locke Street,1,,Evans,Samuel,,vision_ocr
+1917,Locke Street,2,,Jones,Albert,,vision_ocr
 1917,Locke Street,3,,Cuthbert,Thomas,,vision_ocr
-1917,Locke Street,4,,Thomas,Wren,,vision_ocr
+1917,Locke Street,4,,Wren,Thomas,,vision_ocr
 1917,Locke Street,5,,Fletcher,,Thos.,vision_ocr
 1917,Locke Street,6,,White,,Mrs. Lucy,vision_ocr
 1917,Locke Street,7,,Donovan,,Thos.,vision_ocr
 1917,Locke Street,8,,Lee,,Mrs. Edith,vision_ocr
 1917,Locke Street,,,,,,vision_ocr
-1917,Locke Street,9,,Charles,Deakin,,vision_ocr
+1917,Locke Street,9,,Deakin,Charles,,vision_ocr
 1917,Locke Street,10,,Kirk,,J. H.,vision_ocr
 1917,Locke Street,11,,Orlidge,,E.,vision_ocr
 1917,Locke Street,12,,Day,,Albert V.,vision_ocr
 1917,Locke Street,13,,Dunbar,,Mrs. Mary A.,vision_ocr
 1917,Locke Street,14,,Smith,,Mrs. Margaret,vision_ocr
 1917,Locke Street,15,,Giddings,,Fredk.,vision_ocr
-1917,Locke Street,15A,,Thomas,Makepeace,,vision_ocr
-1917,Locke Street,16,,Henry,Lane,,vision_ocr
-1917,Locke Street,17,,Albert,Hail,,vision_ocr
+1917,Locke Street,15A,,Makepeace,Thomas,,vision_ocr
+1917,Locke Street,16,,Lane,Henry,,vision_ocr
+1917,Locke Street,17,,Hail,Albert,,vision_ocr
 1917,Locke Street,18,,James,Kite,,vision_ocr
 1917,Locke Street,19,,Hufnell,,Mrs. Hannah E.,vision_ocr
 1917,Locke Street,20,,Churches,,Mrs. Lucy,vision_ocr
 1917,Locke Street,21,,Evans,,Thos.,vision_ocr
 1917,Locke Street,22,,John,Raikes,,vision_ocr
 1917,Locke Street,23,,Soffe,,George W.,vision_ocr
-1917,Locke Street,24,,George,Needs,,vision_ocr
+1917,Locke Street,24,,Needs,George,,vision_ocr
 1917,Locke Street,25,,John,Thomas,,vision_ocr
 1917,London Street,,,,,,vision_ocr
 1917,London Street,,,,,,vision_ocr
 1917,London Street,,,,,,vision_ocr
-1917,London Street,7,,Frederick,Mole,,vision_ocr
+1917,London Street,7,,Mole,Frederick,,vision_ocr
 1917,London Street,9,,Alexander,Jenkins,,vision_ocr
 1917,London Street,11,,Rennolds,,Geo.,vision_ocr
 1917,London Street,13,,David,James,,vision_ocr
@@ -12440,7 +12440,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,London Street,37,,Nutt,,William James,vision_ocr
 1917,London Street,39,,Heath,,Francis H.,vision_ocr
 1917,London Street,41,,Abel,,Mrs. Julia M.,vision_ocr
-1917,London Street,43,,Alfred,Day,,vision_ocr
+1917,London Street,43,,Day,Alfred,,vision_ocr
 1917,London Street,,,,,,vision_ocr
 1917,London Street,,,,,,vision_ocr
 1917,London Street,70,,Taylor,,William George,vision_ocr
@@ -12456,15 +12456,15 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,London Street,50A,,Merrick,,Henry James,vision_ocr
 1917,London Street,50,,Annie,Dymond,,vision_ocr
 1917,London Street,48,,Jacob,Buter,,vision_ocr
-1917,London Street,46,,Frank,Luffman,,vision_ocr
+1917,London Street,46,,Luffman,Frank,,vision_ocr
 1917,London Street,44,,Thorogood,,A. R.,vision_ocr
 1917,London Street,42,,Isaac,Moss,,vision_ocr
-1917,London Street,40,,Richard,Scrivens,,vision_ocr
+1917,London Street,40,,Scrivens,Richard,,vision_ocr
 1917,London Street,38,,Saunders,,Mrs. F.,vision_ocr
 1917,London Street,36,,Watkins,,Geo. Ed.,vision_ocr
 1917,London Street,34,,Davies,,J. M.,vision_ocr
 1917,London Street,32,,James,Whitehead,,vision_ocr
-1917,London Street,30,,Robert,Rogers,,vision_ocr
+1917,London Street,30,,Rogers,Robert,,vision_ocr
 1917,London Street,28,,Harris,Yardley House,Wm.,vision_ocr
 1917,London Street,26,,Carey,Dyer,,vision_ocr
 1917,London Street,24,,Pellow,,Wm.,vision_ocr
@@ -12472,9 +12472,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,London Street,20,,Mogan,,Edgar A.,vision_ocr
 1917,London Street,18,,Roberts,,Mrs. Annie,vision_ocr
 1917,London Street,16,,Robert,Warry,,vision_ocr
-1917,London Street,14,,Thomas,Jones,,vision_ocr
+1917,London Street,14,,Jones,Thomas,,vision_ocr
 1917,London Street,12,,Pope,,Mrs. Matilda,vision_ocr
-1917,London Street,10,,Arthur,Dowle,,vision_ocr
+1917,London Street,10,,Dowle,Arthur,,vision_ocr
 1917,London Street,8,,Pugsley,Ty Gwaliod,Mrs. Catherine,vision_ocr
 1917,London Street,,,,,,vision_ocr
 1917,London Street,,,,CONGREGATIONAL CHAPEL,,vision_ocr
@@ -12488,9 +12488,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lord Street,5,,Cummings,,John William,vision_ocr
 1917,Lord Street,,,,,,vision_ocr
 1917,Lord Street,10,,Richards,,Mrs. Annie,vision_ocr
-1917,Lord Street,11,,Henry,Brown,,vision_ocr
+1917,Lord Street,11,,Brown,Henry,,vision_ocr
 1917,Lord Street,12,,John,Neagle,,vision_ocr
-1917,Lord Street,13,,Thomas,Doble,,vision_ocr
+1917,Lord Street,13,,Doble,Thomas,,vision_ocr
 1917,Lord Street,14,,Murphy,,Mrs. Mary Ann,vision_ocr
 1917,Lucas Street,,,,,,vision_ocr
 1917,Lucas Street,,,,,,vision_ocr
@@ -12498,8 +12498,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lucas Street,1,,Lewis,,W. J.,vision_ocr
 1917,Lucas Street,2,,Gibbon,,S. George,vision_ocr
 1917,Lucas Street,3,,Pendleton,,Mrs. Ann,vision_ocr
-1917,Lucas Street,4,,George,Taylor,,vision_ocr
-1917,Lucas Street,5,,William,Dowdall,,vision_ocr
+1917,Lucas Street,4,,Taylor,George,,vision_ocr
+1917,Lucas Street,5,,Dowdall,William,,vision_ocr
 1917,Lucas Street,6,,Tom,Coward,,vision_ocr
 1917,Lucas Street,7,,Stockwell,,Jas.,vision_ocr
 1917,Lucas Street,8,,Parkin,,Mrs. Susan,vision_ocr
@@ -12575,7 +12575,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lyne Road,44,,Amos,Geo.,moulder,vision_ocr
 1917,Lyne Road,45,,O'Brien,Patrick,labourer,vision_ocr
 1917,Lyne Road,46,,Wilkins,Ralph,slaughterman,vision_ocr
-1917,Lyne Road,47,,Herbert,Arnold,labourer,vision_ocr
+1917,Lyne Road,47,,Arnold,Herbert,labourer,vision_ocr
 1917,Lyne Road,48,,Bell,Robert,gas stoker,vision_ocr
 1917,Lyne Road,49,,Basham,Mrs. E.,,vision_ocr
 1917,Lyne Road,50,,Howells,Charles,platelayr,vision_ocr
@@ -14101,7 +14101,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Oakfield Road,,,Davies,John,,vision_ocr
 1917,Oakfield Road,20,,Phillips,A. J.,,vision_ocr
 1917,Oakfield Road,22,,Davies,T.,Greenland,vision_ocr
-1917,Oakfield Road,24,,Thomas,Oswald,,vision_ocr
+1917,Oakfield Road,24,,Oswald,Thomas,,vision_ocr
 1917,Oakfield Road,26,,Gwatkin,John J.,,vision_ocr
 1917,Oakfield Road,28,,Dawson,Fred. J.,,vision_ocr
 1917,Oakfield Road,30,,Wheat,T. S.,,vision_ocr
@@ -14215,7 +14215,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Ombersley Road,2,,,Void,,vision_ocr
 1917,Ombersley Road,4,,Dunn,Miss F.,,vision_ocr
 1917,Ombersley Road,6,Carningli,Adey,J. D.,,vision_ocr
-1917,Ombersley Road,8,Highfield,Thomas,Misses,,vision_ocr
+1917,Ombersley Road,8,Highfield,Misses,Thomas,,vision_ocr
 1917,Ombersley Road,10,,Cullum,The Misses K. & N.,,vision_ocr
 1917,Ombersley Road,12,,Miles,Charles Albert,,vision_ocr
 1917,Ombersley Road,14,Rosedale,Newman,Mrs. C. M.,,vision_ocr
@@ -14740,7 +14740,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Power Street,73,,Smith,John,labourer,vision_ocr
 1917,Power Street,75,,Saunders,Mark,,vision_ocr
 1917,Power Street,,,,,(return upper-side),vision_ocr
-1917,Power Street,72,,Henry,Francis,labourer,vision_ocr
+1917,Power Street,72,,Francis,Henry,labourer,vision_ocr
 1917,Power Street,70,,Albt. L.,Owen,shoemaker,vision_ocr
 1917,Power Street,68,,Matthew,Maloney,,vision_ocr
 1917,Power Street,66,,John,Allen,labourer,vision_ocr
@@ -14749,33 +14749,33 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Power Street,60,,Alfred,Thomas,labourer,vision_ocr
 1917,Power Street,58,,Alex.,Watts,labourer,vision_ocr
 1917,Power Street,56,,Chas.,Pitman,platelayer,vision_ocr
-1917,Power Street,54,,Henry,Stobbs,,vision_ocr
-1917,Power Street,52,,Frank,Vella,stoker,vision_ocr
-1917,Power Street,50,,Mrs. Agnes,Thain,,vision_ocr
-1917,Power Street,48,,Frank,Cork,bricksetter,vision_ocr
-1917,Power Street,46,,Charles Wm.,Simmonds,,vision_ocr
-1917,Power Street,44,,Wm. Jos.,Brooks,labourer,vision_ocr
-1917,Power Street,42,,Walter,Smart,,vision_ocr
+1917,Power Street,54,,Stobbs,Henry,,vision_ocr
+1917,Power Street,52,,Vella,Frank,stoker,vision_ocr
+1917,Power Street,50,,Thain,Mrs. Agnes,,vision_ocr
+1917,Power Street,48,,Cork,Frank,bricksetter,vision_ocr
+1917,Power Street,46,,Simmonds,Charles Wm.,,vision_ocr
+1917,Power Street,44,,Brooks,Wm. Jos.,labourer,vision_ocr
+1917,Power Street,42,,Smart,Walter,,vision_ocr
 1917,Power Street,40,,James,Mills,labourer,vision_ocr
-1917,Power Street,38,,George,Hendy,labourer,vision_ocr
+1917,Power Street,38,,Hendy,George,labourer,vision_ocr
 1917,Power Street,36,,Eleazer,Parry,fireman,vision_ocr
-1917,Power Street,34,,Richd.,Green,labourer,vision_ocr
+1917,Power Street,34,,Green,Richd.,labourer,vision_ocr
 1917,Power Street,32,,Sidney,Ingram,butcher,vision_ocr
-1917,Power Street,30,,Geo. Arthur,Silcox,,vision_ocr
-1917,Power Street,28,,Wm. R.,Minns,dock police,vision_ocr
+1917,Power Street,30,,Silcox,Geo. Arthur,,vision_ocr
+1917,Power Street,28,,Minns,Wm. R.,dock police,vision_ocr
 1917,Power Street,26,,Walter,Gripton,ironwkr,vision_ocr
 1917,Power Street,24,,William,Smith,,vision_ocr
 1917,Power Street,22,,Michael,Ryan,labourer,vision_ocr
-1917,Power Street,20,,Mrs.,Wilcox,,vision_ocr
-1917,Power Street,18,,Charles,Pritchard,,vision_ocr
-1917,Power Street,16,,Mrs.,Hopton,,vision_ocr
-1917,Power Street,14,,Ernest,Curtis,,vision_ocr
+1917,Power Street,20,,Wilcox,Mrs.,,vision_ocr
+1917,Power Street,18,,Pritchard,Charles,,vision_ocr
+1917,Power Street,16,,Hopton,Mrs.,,vision_ocr
+1917,Power Street,14,,Curtis,Ernest,,vision_ocr
 1917,Power Street,12,,John,Baker,G.W.R.,vision_ocr
 1917,Power Street,10,,Rd. Jas.,Mogford,butcher,vision_ocr
-1917,Power Street,8,,Thomas,Dobbs,cellarman,vision_ocr
-1917,Power Street,6,,Wm.,Davey,guard G.W.R,vision_ocr
-1917,Power Street,4,,Fredk. Edwd.,Fisher,,vision_ocr
-1917,Power Street,2,,Frank,Pope,platelayer,vision_ocr
+1917,Power Street,8,,Dobbs,Thomas,cellarman,vision_ocr
+1917,Power Street,6,,Davey,Wm.,guard G.W.R,vision_ocr
+1917,Power Street,4,,Fisher,Fredk. Edwd.,,vision_ocr
+1917,Power Street,2,,Pope,Frank,platelayer,vision_ocr
 1917,Preston Avenue,,,,,,vision_ocr
 1917,Preston Avenue,,,,,From Tramway Terminus Risca-road,vision_ocr
 1917,Preston Avenue,,,,,(LEFT HAND SIDE.),vision_ocr
@@ -14786,28 +14786,28 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Preston Avenue,9,Erwood,Mills,Miss E. A.,,vision_ocr
 1917,Preston Avenue,11,Melrose,Dodd,Mrs. Eliz.,,vision_ocr
 1917,Preston Avenue,13,,Miss S. A.,John,,vision_ocr
-1917,Preston Avenue,15,,Fredk. Robert,Taylor,,vision_ocr
+1917,Preston Avenue,15,,Taylor,Fredk. Robert,,vision_ocr
 1917,Preston Avenue,17,,David,Jenkins,,vision_ocr
-1917,Preston Avenue,19,,Walter,Greenhouse,,vision_ocr
+1917,Preston Avenue,19,,Greenhouse,Walter,,vision_ocr
 1917,Preston Avenue,21,,James P.,Whitehead,,vision_ocr
 1917,Preston Avenue,23,The Woodlands,Whiffen,John Wm.,,vision_ocr
 1917,Preston Avenue,25,,John L.,Edwards,,vision_ocr
 1917,Preston Avenue,27,,Thornley,Saml.,traveller,vision_ocr
-1917,Preston Avenue,29,,William,Stanford,,vision_ocr
-1917,Preston Avenue,31,,Arthur J.,Lucas,journalist,vision_ocr
-1917,Preston Avenue,33,,Mrs. Mary,Davies,,vision_ocr
-1917,Preston Avenue,35,,Henry Charles,Mayo,,vision_ocr
+1917,Preston Avenue,29,,Stanford,William,,vision_ocr
+1917,Preston Avenue,31,,Lucas,Arthur J.,journalist,vision_ocr
+1917,Preston Avenue,33,,Davies,Mrs. Mary,,vision_ocr
+1917,Preston Avenue,35,,Mayo,Henry Charles,,vision_ocr
 1917,Preston Avenue,37,St. Pierre,Plaisted,Mrs. J. W.,,vision_ocr
 1917,Preston Avenue,39,Ty-Cleddau,Jenkins,Mrs. M. S.,,vision_ocr
 1917,Preston Avenue,41,,Mrs. Emily,Ostler,,vision_ocr
 1917,Preston Avenue,43,,Charles,Graham,,vision_ocr
 1917,Preston Avenue,45,Danesmere,Fothergill,J. C.,,vision_ocr
-1917,Preston Avenue,47,,Mrs. Jane,Harrison,,vision_ocr
+1917,Preston Avenue,47,,Harrison,Mrs. Jane,,vision_ocr
 1917,Preston Avenue,49,,Misses S. & A.,Morgan,,vision_ocr
-1917,Preston Avenue,51,,Henry Parry,Jones,,vision_ocr
+1917,Preston Avenue,51,,Jones,Henry Parry,,vision_ocr
 1917,Preston Avenue,53,,Godfrey,Stemp,,vision_ocr
-1917,Preston Avenue,55,,Miss M. A.,Taylor,,vision_ocr
-1917,Preston Avenue,57,,Mrs. R. H.,Haynes,,vision_ocr
+1917,Preston Avenue,55,,Taylor,Miss M. A.,,vision_ocr
+1917,Preston Avenue,57,,Haynes,Mrs. R. H.,,vision_ocr
 1917,Preston Avenue,59,,John Francis,Saunders,,vision_ocr
 1917,Preston Avenue,61,Breithorn,Richards,C. H.,,vision_ocr
 1917,Preston Avenue,63,Sunbury,Evans Rev.,Robert Mon. A.T.S.,,vision_ocr
@@ -14823,7 +14823,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Preston Avenue,68,Englemere,Tremelling,Hubert,,vision_ocr
 1917,Preston Avenue,66,,Edelin de la,Praudiere,,vision_ocr
 1917,Preston Avenue,64,Denver,Whittaker,Alfred,,vision_ocr
-1917,Preston Avenue,62,,Mrs.,Shenton,,vision_ocr
+1917,Preston Avenue,62,,Shenton,Mrs.,,vision_ocr
 1917,Preston Avenue,60,St. Brunnock,Jones,Fred A.,,vision_ocr
 1917,Preston Avenue,58,Westonia,Bowden,F.,,vision_ocr
 1917,Preston Avenue,56,Shebbear,Moore,Reginald B.,,vision_ocr
@@ -14831,91 +14831,91 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Preston Avenue,52,,John,Davison,,vision_ocr
 1917,Preston Avenue,50,Fir view,,,,vision_ocr
 1917,Preston Avenue,48,,Ralph,Coombs,,vision_ocr
-1917,Preston Avenue,46,,Mrs. Mary E.,Basden,,vision_ocr
+1917,Preston Avenue,46,,Basden,Mrs. Mary E.,,vision_ocr
 1917,Preston Avenue,44,,William,Lewis,,vision_ocr
 1917,Preston Avenue,42,Ferryholm,Boyns,Alfred,,vision_ocr
-1917,Preston Avenue,40,,Arthur S.,Jenkins,,vision_ocr
-1917,Preston Avenue,38,,Mrs. H. J.,Yeomans,,vision_ocr
-1917,Preston Avenue,36,,Harry F.,Langmaid,,vision_ocr
-1917,Preston Avenue,34,,Benj. Harold,Kathrens,,vision_ocr
-1917,Preston Avenue,32,,Mrs. Elizabeth,Prosser,,vision_ocr
+1917,Preston Avenue,40,,Jenkins,Arthur S.,,vision_ocr
+1917,Preston Avenue,38,,Yeomans,Mrs. H. J.,,vision_ocr
+1917,Preston Avenue,36,,Langmaid,Harry F.,,vision_ocr
+1917,Preston Avenue,34,,Kathrens,Benj. Harold,,vision_ocr
+1917,Preston Avenue,32,,Prosser,Mrs. Elizabeth,,vision_ocr
 1917,Preston Avenue,30,,Mrs. Ann,Rees,,vision_ocr
-1917,Preston Avenue,28,,Edward,Jenkins,,vision_ocr
+1917,Preston Avenue,28,,Jenkins,Edward,,vision_ocr
 1917,Preston Avenue,26,,Percy Frederick,Gales,,vision_ocr
 1917,Preston Avenue,24,Westacott,Greenland,A.,,vision_ocr
-1917,Preston Avenue,22,,Walter B.,Edwards,,vision_ocr
+1917,Preston Avenue,22,,Edwards,Walter B.,,vision_ocr
 1917,Preston Avenue,20,,Albert William,Mason,,vision_ocr
-1917,Preston Avenue,18,,Henry,Dix,,vision_ocr
-1917,Preston Avenue,16,,George,Grant,,vision_ocr
-1917,Preston Avenue,14,,Mrs. Lavinia,Tomlinson,,vision_ocr
+1917,Preston Avenue,18,,Dix,Henry,,vision_ocr
+1917,Preston Avenue,16,,Grant,George,,vision_ocr
+1917,Preston Avenue,14,,Tomlinson,Mrs. Lavinia,,vision_ocr
 1917,Preston Avenue,12,,George,Rosser,,vision_ocr
 1917,Preston Avenue,10,,William,Owen,,vision_ocr
 1917,Preston Avenue,8,,Bert,Cocker,,vision_ocr
 1917,Preston Avenue,6,,Misses,Poole & Thompson,,vision_ocr
-1917,Preston Avenue,4,,Mrs. M. F.,Taylor,,vision_ocr
+1917,Preston Avenue,4,,Taylor,Mrs. M. F.,,vision_ocr
 1917,Preston Avenue,2,,William F.,Meredith,,vision_ocr
 1917,Price Street,,,,,,vision_ocr
 1917,Price Street,,,,,From 35 Courtybella-terrace,vision_ocr
 1917,Price Street,,,,,(LEFT HAND SIDE.),vision_ocr
-1917,Price Street,1,,Robert,Travers,mar. engr,vision_ocr
+1917,Price Street,1,,Travers,Robert,mar. engr,vision_ocr
 1917,Price Street,2,,James,Watson,fitter,vision_ocr
 1917,Price Street,3,,B. C.,Thomas,tug driver,vision_ocr
 1917,Price Street,4,,John,Hall,hoistman,vision_ocr
 1917,Price Street,5,,William Charles,Thomas,,vision_ocr
-1917,Price Street,6,,Daniel,Sims,labourer,vision_ocr
+1917,Price Street,6,,Sims,Daniel,labourer,vision_ocr
 1917,Price Street,,,,,here is Pottery-terrace,vision_ocr
 1917,Price Street,,,,WESLEYAN MISS'N CHAPEL,,vision_ocr
 1917,Price Street,7,,John,Crowley,labourer,vision_ocr
-1917,Price Street,8,,Mrs. Mary A.,Elliott,,vision_ocr
+1917,Price Street,8,,Elliott,Mrs. Mary A.,,vision_ocr
 1917,Price Street,9,,John G.,Martin,,vision_ocr
 1917,Price Street,10,,Rd.,Foulkes,craneman,vision_ocr
-1917,Price Street,11,,Mrs. Alice E.,Kay,,vision_ocr
-1917,Price Street,12,,W.,Williams,eng driver,vision_ocr
+1917,Price Street,11,,Kay,Mrs. Alice E.,,vision_ocr
+1917,Price Street,12,,Williams,W.,eng driver,vision_ocr
 1917,Price Street,13,,John,McGee,labourer,vision_ocr
 1917,Price Street,14,,David B.,Smith,blrmaker,vision_ocr
-1917,Price Street,15,,Wm.,Parry,boilermaker,vision_ocr
-1917,Price Street,16,,M. K.,Duncan,boilermaker,vision_ocr
-1917,Price Street,17,,Albert,Bready,fitter,vision_ocr
+1917,Price Street,15,,Parry,Wm.,boilermaker,vision_ocr
+1917,Price Street,16,,Duncan,M. K.,boilermaker,vision_ocr
+1917,Price Street,17,,Bready,Albert,fitter,vision_ocr
 1917,Price Street,18,,Henry,Thomas,eng dvr,vision_ocr
-1917,Price Street,19,,Henry,Bragg,engine dvr,vision_ocr
+1917,Price Street,19,,Bragg,Henry,engine dvr,vision_ocr
 1917,Price Street,20,,Benj.,Thomas,coal trim'r,vision_ocr
-1917,Price Street,21,,Robert,Scott,fitter,vision_ocr
-1917,Price Street,22,,Mrs. E.,Bartlett,,vision_ocr
-1917,Price Street,23,,Frank,Berry,labourer,vision_ocr
-1917,Price Street,24,,Charles,Chapman,,vision_ocr
+1917,Price Street,21,,Scott,Robert,fitter,vision_ocr
+1917,Price Street,22,,Bartlett,Mrs. E.,,vision_ocr
+1917,Price Street,23,,Berry,Frank,labourer,vision_ocr
+1917,Price Street,24,,Chapman,Charles,,vision_ocr
 1917,Price Street,25,,James,Ray,labourer,vision_ocr
-1917,Price Street,26,,Samuel,Sully,labourer,vision_ocr
-1917,Price Street,27,,George,Dummer,,vision_ocr
-1917,Price Street,28,,Wm. Jas.,Earles,pilotman,vision_ocr
-1917,Price Street,29,,Mrs. Sarah J.,Brian,,vision_ocr
+1917,Price Street,26,,Sully,Samuel,labourer,vision_ocr
+1917,Price Street,27,,Dummer,George,,vision_ocr
+1917,Price Street,28,,Earles,Wm. Jas.,pilotman,vision_ocr
+1917,Price Street,29,,Brian,Mrs. Sarah J.,,vision_ocr
 1917,Price Street,30,,Thos. H.,Lewis,weighman,vision_ocr
 1917,Price Street,31,,David,Bale,trimmer,vision_ocr
-1917,Price Street,32,,Samuel,Rice,boatman,vision_ocr
-1917,Price Street,33,,Geo.,Jackson,dock police,vision_ocr
-1917,Price Street,34,,Thomas,Witt,guard,vision_ocr
+1917,Price Street,32,,Rice,Samuel,boatman,vision_ocr
+1917,Price Street,33,,Jackson,Geo.,dock police,vision_ocr
+1917,Price Street,34,,Witt,Thomas,guard,vision_ocr
 1917,Price Street,35,,Cornelius,Coughlin,,vision_ocr
-1917,Price Street,36,,Mrs. Elizabeth,Noad,,vision_ocr
+1917,Price Street,36,,Noad,Mrs. Elizabeth,,vision_ocr
 1917,Price Street,37,,Wm.,Ahearn,master mar.,vision_ocr
 1917,Price Street,38,,Daniel,Thomas,trimmer,vision_ocr
-1917,Price Street,39,,George,Brain,labourer,vision_ocr
-1917,Price Street,40,,Geo.,Manley,berthing mas,vision_ocr
-1917,Price Street,41,,Robert,Mears,smith,vision_ocr
+1917,Price Street,39,,Brain,George,labourer,vision_ocr
+1917,Price Street,40,,Manley,Geo.,berthing mas,vision_ocr
+1917,Price Street,41,,Mears,Robert,smith,vision_ocr
 1917,Price Street,42,,Gerhard,Fehners,,vision_ocr
 1917,Price Street,,,,,(return),vision_ocr
-1917,Price Street,51,,George,Tasker,rigger,vision_ocr
-1917,Price Street,52,,Albert G.,Manley,boatman,vision_ocr
+1917,Price Street,51,,Tasker,George,rigger,vision_ocr
+1917,Price Street,52,,Manley,Albert G.,boatman,vision_ocr
 1917,Price Street,53,,William,Vodden,shop,vision_ocr
-1917,Price Street,54,,Wm. Thomas,Higgins,crane driver,vision_ocr
-1917,Price Street,55,,William,Ward,milkman,vision_ocr
-1917,Price Street,56,,P.,Youngson,labourer,vision_ocr
+1917,Price Street,54,,Higgins,Wm. Thomas,crane driver,vision_ocr
+1917,Price Street,55,,Ward,William,milkman,vision_ocr
+1917,Price Street,56,,Youngson,P.,labourer,vision_ocr
 1917,Price Street,57,,James,Summerfield,carter,vision_ocr
 1917,Price Street,58,,John,Cashman,moulder,vision_ocr
 1917,Price Street,59,,Albert James,Smith,,vision_ocr
 1917,Price Street,60,,James,Gough,shipwright,vision_ocr
 1917,Price Street,61,,John,Thomas,hoistman,vision_ocr
-1917,Price Street,62,,Geo.,Marsh,coal shipper,vision_ocr
+1917,Price Street,62,,Marsh,Geo.,coal shipper,vision_ocr
 1917,Price Street,63,,Arthur,Morgan,shipper,vision_ocr
-1917,Price Street,64,,Albert,Counsell,eng dvr,vision_ocr
+1917,Price Street,64,,Counsell,Albert,eng dvr,vision_ocr
 1917,Price Street,65,,Durant,Chas.,fireman,vision_ocr
 1917,Price Street,66,,Hicks,Wm.,holder-up,vision_ocr
 1917,Price Street,67,,Burns,John C.,shipper,vision_ocr
@@ -16132,7 +16132,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,St. Edward Street,12,,Wynn,Cadwallader,paintr,vision_ocr
 1917,St. Edward Street,13,,Smith,Jos.,ticket collector,vision_ocr
 1917,St. Edward Street,14,,Bale,Walter,,vision_ocr
-1917,St. Edward Street,15,,Daniel,Montague,caretkr,vision_ocr
+1917,St. Edward Street,15,,Montague,Daniel,caretkr,vision_ocr
 1917,St. Edward Street,16,,Jones,Albert E.,gen shop,vision_ocr
 1917,St. Edward Street,17,,Matthews,Ernest,,vision_ocr
 1917,St. Edward Street,18,,Evans,Saml. Jas.,haulier,vision_ocr
@@ -16333,7 +16333,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,St. Mark's Crescent,43,Heatherwood,Matthews,J.,,vision_ocr
 1917,St. Mark's Crescent,45,Westbury,Hill,George,,vision_ocr
 1917,St. Mark's Crescent,47,,Webb,Lewis,,vision_ocr
-1917,St. Mark's Crescent,49,,Jos. Anthony,,Roe,vision_ocr
+1917,St. Mark's Crescent,49,,Roe,Jos. Anthony,,vision_ocr
 1917,St. Mark's Crescent,51,,William,Charles,Major,vision_ocr
 1917,St. Mark's Crescent,53,Coniston,Broughton,C. W.,,vision_ocr
 1917,St. Mark's Crescent,,,,,here is Alteryn-road,vision_ocr
@@ -16357,12 +16357,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,St. Mary Street,2A,,Roberts,John,,vision_ocr
 1917,St. Mary Street,3,,Mrs. Florence,,Levine,vision_ocr
 1917,St. Mary Street,3A,,Roberts,Jack,,vision_ocr
-1917,St. Mary Street,4,,Wm. D.,,Flage,vision_ocr
+1917,St. Mary Street,4,,Flage,Wm. D.,,vision_ocr
 1917,St. Mary Street,4A,,Wildy,John,,vision_ocr
 1917,St. Mary Street,5,,Bennett,George,,vision_ocr
 1917,St. Mary Street,5A,,Swinbourne,Frank,,vision_ocr
 1917,St. Mary Street,6,,Webb,Frank E.,,vision_ocr
-1917,St. Mary Street,6A,,Fredk. George,,Williams,vision_ocr
+1917,St. Mary Street,6A,,Williams,Fredk. George,,vision_ocr
 1917,St. Mary Street,7,,Jones,Fred,,vision_ocr
 1917,St. Mary Street,7A,,Lane,Martha,,vision_ocr
 1917,St. Mary Street,8,,Harding,Joseph,,vision_ocr
@@ -16371,26 +16371,26 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,St. Mary Street,9A,,Kiely,John,,vision_ocr
 1917,St. Mary Street,10,,Rees,John R.,,vision_ocr
 1917,St. Mary Street,10A,,Wall,Mrs. Rose,,vision_ocr
-1917,St. Mary Street,11,,Wm. J.,,Hopkins,vision_ocr
+1917,St. Mary Street,11,,Hopkins,Wm. J.,,vision_ocr
 1917,St. Mary Street,12,,Gay,William,,vision_ocr
 1917,St. Mary Street,13,,Fisher,Mrs. Elizabeth,,vision_ocr
-1917,St. Mary Street,14,,Thos. John,,Rees,vision_ocr
+1917,St. Mary Street,14,,Rees,Thos. John,,vision_ocr
 1917,St. Mary Street,15,,Davies,Charles,,vision_ocr
 1917,St. Mary Street,16,,Jones,Hugh,,vision_ocr
 1917,St. Mary Street,17,,Clampden,E.,,vision_ocr
 1917,St. Mary Street,18,,Hopkins,Wm.,,vision_ocr
 1917,St. Mary Street,19,,Knight,Mrs. B.,,vision_ocr
 1917,St. Mary Street,20,,Pearson,William,,vision_ocr
-1917,St. Mary Street,21,,Jos. William,,Clifford,vision_ocr
+1917,St. Mary Street,21,,Clifford,Jos. William,,vision_ocr
 1917,St. Mary Street,22,,J. William,,Jones,vision_ocr
 1917,St. Mary Street,23,,Atkinson,William,,vision_ocr
 1917,St. Mary Street,24,,Storey,George,,vision_ocr
 1917,St. Mary Street,25,,Lane,George,,vision_ocr
 1917,St. Mary Street,26,,Williams,W.,,vision_ocr
 1917,St. Mary Street,27,,Rees,Herbert W.,,vision_ocr
-1917,St. Mary Street,28,,Wm. L.,,Woolacott,vision_ocr
+1917,St. Mary Street,28,,Woolacott,Wm. L.,,vision_ocr
 1917,St. Mary Street,29,,Jenkins,Lewis,,vision_ocr
-1917,St. Mary Street,30,,Wm. Hy.,,Squires,vision_ocr
+1917,St. Mary Street,30,,Squires,Wm. Hy.,,vision_ocr
 1917,St. Mary Street,31,,Lewis,John,,vision_ocr
 1917,St. Mary Street,32,,Dumayne,H. C.,,vision_ocr
 1917,St. Mary Street,33,,Crimp,John,,vision_ocr
@@ -16420,14 +16420,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,St. Mary Street,53,,Harris,John,,vision_ocr
 1917,St. Mary Street,54,,Abbott,George,,vision_ocr
 1917,St. Mary Street,,,,,here is West-street,vision_ocr
-1917,St. Mary Street,55,,Hy. E.,,Simmonds,vision_ocr
+1917,St. Mary Street,55,,Simmonds,Hy. E.,,vision_ocr
 1917,St. Mary Street,56,,Chalker,Mrs. Mary,,vision_ocr
 1917,St. Mary Street,57,,Wilson,Mrs.,,vision_ocr
 1917,St. Mary Street,58,,Ed. E.,,Lockyer,vision_ocr
 1917,St. Mary Street,,ST. WOOLOS SUNDAY SCH.,,,,vision_ocr
 1917,St. Mary Street,,ST. WOOLOS INSTITUTE,,,,vision_ocr
 1917,St. Mary Street,59,,Stroud,George,,vision_ocr
-1917,St. Mary Street,60,,Wm. Jas.,,Morris,vision_ocr
+1917,St. Mary Street,60,,Morris,Wm. Jas.,,vision_ocr
 1917,St. Mary Street,61,,Marley,Chas.,,vision_ocr
 1917,St. Mary Street,62,,Manship,Mrs Annie,,vision_ocr
 1917,St. Mary Street,63,,Cole,Robert,,vision_ocr
@@ -16615,13 +16615,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Scard Street,,,,,,vision_ocr
 1917,Scard Street,,,builders,Phillips W. & Co.,,vision_ocr
 1917,Scard Street,3,,Mark,Michaels,,vision_ocr
-1917,Scard Street,4,,J.,Swallow,guard B.&.M.R.,vision_ocr
-1917,Scard Street,5,,George T.,North,,vision_ocr
+1917,Scard Street,4,,Swallow,J.,guard B.&.M.R.,vision_ocr
+1917,Scard Street,5,,North,George T.,,vision_ocr
 1917,Scard Street,,,,,,vision_ocr
 1917,Scard Street,6,,Clifford,Bader,,vision_ocr
-1917,Scard Street,7,,Edward,Elworthy,carptr,vision_ocr
+1917,Scard Street,7,,Elworthy,Edward,carptr,vision_ocr
 1917,Scard Street,8,,Rd.,Cook,railwayman,vision_ocr
-1917,Scard Street,9,,Mrs. Jane,Watkins,,vision_ocr
+1917,Scard Street,9,,Watkins,Mrs. Jane,,vision_ocr
 1917,Scard Street,,,John,Deer,bakery,vision_ocr
 1917,Screw Packet Road,,,,,,vision_ocr
 1917,Screw Packet Road,,,,Newport Builders' Supply Limited,,vision_ocr
@@ -17438,12 +17438,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Stockton Road,7,,Kyles,J. H.,,vision_ocr
 1917,Stockton Road,5,,Bartlett,Arthur,,vision_ocr
 1917,Stockton Road,3,,Herbt.,,Martin,vision_ocr
-1917,Stockton Road,1,,Wm. P.,,Rough,vision_ocr
+1917,Stockton Road,1,,Rough,Wm. P.,,vision_ocr
 1917,Stow Chambers,,,,,,vision_ocr
 1917,Stow Hill,,,,,,vision_ocr
 1917,Stow Hill,2,London City and Midland Bank,Mitchell,,manager,vision_ocr
 1917,Stow Hill,4,Central Chambers,Hunter,Walter & Co.,incorporated accountants land and estate agents,vision_ocr
-1917,Stow Hill,,Central Chambers,Thomas,Latimer,insurance broker,vision_ocr
+1917,Stow Hill,,Central Chambers,Latimer,Thomas,insurance broker,vision_ocr
 1917,Stow Hill,,Central Chambers,Miles,Chas.,surveyor &c.,vision_ocr
 1917,Stow Hill,,Central Chambers,,,Stuart's Granolithic Paving Co. Ltd.,vision_ocr
 1917,Stow Hill,,Central Chambers,Batchelor,A. G. S.,solicitor,vision_ocr
@@ -17494,7 +17494,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Stow Hill,,,,,,vision_ocr
 1917,Stow Hill,60,,Bassett,W.,,vision_ocr
 1917,Stow Hill,62,,Beer,Albert J.,,vision_ocr
-1917,Stow Hill,64,,Thomas,Idris,,vision_ocr
+1917,Stow Hill,64,,Idris,Thomas,,vision_ocr
 1917,Stow Hill,66,,Mills,W. J.,,vision_ocr
 1917,Stow Hill,68,,Parker,Albert J.,,vision_ocr
 1917,Stow Hill,70,,Cousins,William E.,,vision_ocr
@@ -17543,7 +17543,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Stow Hill,,,Vaughan,Miss,,vision_ocr
 1917,Stow Hill,148,,W. N.,,Carnegia,vision_ocr
 1917,Stow Hill,150,,Hector B.,,Rickards,vision_ocr
-1917,Stow Hill,152,,William,,Rogers,vision_ocr
+1917,Stow Hill,152,,Rogers,William,,vision_ocr
 1917,Stow Hill,154,,Mart,Alfred,,vision_ocr
 1917,Stow Hill,156,,Arthur,Charles,Jenkins,vision_ocr
 1917,Stow Hill,158,,Harries,Mrs. A. E.,,vision_ocr
@@ -18544,7 +18544,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Walford Street,6,,Dunning,F. J.,ironworker,vision_ocr
 1917,Walford Street,8,,Richards,Benj.,brickmkr,vision_ocr
 1917,Walford Street,10,,Panting,Ern.,goods grd,vision_ocr
-1917,Walford Street,12,,George,Illtyd,labourer,vision_ocr
+1917,Walford Street,12,,Illtyd,George,labourer,vision_ocr
 1917,Walford Street,14,,Vincent,John J.,engineer,vision_ocr
 1917,Walford Street,16,,Ricketts,Fred,fireman,vision_ocr
 1917,Walford Street,18,,Knight,John,seaman,vision_ocr
@@ -19012,28 +19012,28 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Wharf Road,57,,Brend,W. R.,coal mercht,vision_ocr
 1917,Wharf Road,,,,,,vision_ocr
 1917,Wharf Road,,,,,(return),vision_ocr
-1917,Wharf Road,112,,George,Roberts,,vision_ocr
+1917,Wharf Road,112,,Roberts,George,,vision_ocr
 1917,Wharf Road,110,,John,Daley,,vision_ocr
 1917,Wharf Road,108,,Lloyd,,Thos. Hy.,vision_ocr
 1917,Wharf Road,106,,Siviter,,John Thos.,vision_ocr
 1917,Wharf Road,104,,John,Cowell,,vision_ocr
 1917,Wharf Road,102,,Gill,,John William,vision_ocr
-1917,Wharf Road,100,,George,Bull,,vision_ocr
+1917,Wharf Road,100,,Bull,George,,vision_ocr
 1917,Wharf Road,98,,Bowen,,Wm. G.,vision_ocr
-1917,Wharf Road,96,,William,Taylor,,vision_ocr
+1917,Wharf Road,96,,Taylor,William,,vision_ocr
 1917,Wharf Road,94,,John,Griffiths,,vision_ocr
-1917,Wharf Road,92,,Charles,Green,,vision_ocr
+1917,Wharf Road,92,,Green,Charles,,vision_ocr
 1917,Wharf Road,90,,Eaton,,James Henry,vision_ocr
 1917,Wharf Road,,,Rogers,,George H.,vision_ocr
 1917,Wharf Road,88,,Williams,,Geo.,vision_ocr
 1917,Wharf Road,86,,Hopkins,,A. G.,vision_ocr
 1917,Wharf Road,84,,Webster,,Reg.,vision_ocr
-1917,Wharf Road,82,,Thomas,Lowe,,vision_ocr
+1917,Wharf Road,82,,Lowe,Thomas,,vision_ocr
 1917,Wharf Road,80,,John,Lowe,,vision_ocr
 1917,Wharf Road,78,,Foster,,C. Edwd.,vision_ocr
 1917,Wharf Road,76,,Collard,,Chas.,vision_ocr
-1917,Wharf Road,74,,William,Norman,,vision_ocr
-1917,Wharf Road,72,,Alfred,Hurford,,vision_ocr
+1917,Wharf Road,74,,Norman,William,,vision_ocr
+1917,Wharf Road,72,,Hurford,Alfred,,vision_ocr
 1917,Wharf Road,70,,Bertram,Chapman,,vision_ocr
 1917,Wharf Road,68,,Oswald,Richards,,vision_ocr
 1917,Wharf Road,66,,Charles,Moore,,vision_ocr
@@ -19049,13 +19049,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Wharf Road,46,,Dunleavie,,Jas.,vision_ocr
 1917,Wharf Road,44,,James,Russell,,vision_ocr
 1917,Wharf Road,42,,James,Hourahane,,vision_ocr
-1917,Wharf Road,40,,Thomas,Perkins,,vision_ocr
-1917,Wharf Road,38,,Henry,Hobbs,,vision_ocr
-1917,Wharf Road,36,,Albert,Watkins,,vision_ocr
+1917,Wharf Road,40,,Perkins,Thomas,,vision_ocr
+1917,Wharf Road,38,,Hobbs,Henry,,vision_ocr
+1917,Wharf Road,36,,Watkins,Albert,,vision_ocr
 1917,Wharf Road,34,,Tripp,,Adam S.,vision_ocr
 1917,Wharf Road,,,,,,vision_ocr
 1917,Wharf Road,,,,,,vision_ocr
-1917,Wharf Road,28,,Edward,Burrows,,vision_ocr
+1917,Wharf Road,28,,Burrows,Edward,,vision_ocr
 1917,Wharf Road,26,,Morgan,Nicholas,,vision_ocr
 1917,Wharf Road,24,,Francis,East,,vision_ocr
 1917,Wharf Road,22,,Powell,,Edwin John,vision_ocr
@@ -19064,8 +19064,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Wharf Road,,MAINDEE AND EAST WARD LIBERAL CLUB,,,,vision_ocr
 1917,Wharf Road,20A,,John,Stokes,,vision_ocr
 1917,Wharf Road,20,,Mayne,,Mrs. E.,vision_ocr
-1917,Wharf Road,18,,George,Hill,,vision_ocr
-1917,Wharf Road,16,,Thomas,West,,vision_ocr
+1917,Wharf Road,18,,Hill,George,,vision_ocr
+1917,Wharf Road,16,,West,Thomas,,vision_ocr
 1917,Wharf Road,14,,Orders,,Chas.,vision_ocr
 1917,Wharf Road,12,,Ernest,Baylis,,vision_ocr
 1917,Wharf Road,10,,Ford,,Alfred Geo.,vision_ocr
@@ -19192,12 +19192,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Wheeler Street,23,,Monks,Stephen,,vision_ocr
 1917,Wheeler Street,24,,James,Frank P.,,vision_ocr
 1917,Wheeler Street,25,,Williams,John,,vision_ocr
-1917,Wheeler Street,26,,Thos. Hy.,,Davies,vision_ocr
+1917,Wheeler Street,26,,Davies,Thos. Hy.,,vision_ocr
 1917,Wheeler Street,27,,Jessop,Mrs. A. M.,,vision_ocr
 1917,Wheeler Street,,,,,,vision_ocr
-1917,Wheeler Street,,Shaftesbury Park Lodge,Charles,Jenkins,,vision_ocr
+1917,Wheeler Street,,Shaftesbury Park Lodge,Jenkins,Charles,,vision_ocr
 1917,Wheeler Street,,,,,,vision_ocr
-1917,Wheeler Street,28,,Saml. E.,,Hole,vision_ocr
+1917,Wheeler Street,28,,Hole,Saml. E.,,vision_ocr
 1917,Wheeler Street,29,,Collins,Mrs.,,vision_ocr
 1917,Wheeler Street,30,,Harding,Mrs. Rosina,,vision_ocr
 1917,Wheeler Street,31,,Phillips,Mrs. E.,,vision_ocr
@@ -19277,8 +19277,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Williams Street,15,,Berry,Thomas,,vision_ocr
 1917,Williams Street,16,,Sonnett,Andrew,,vision_ocr
 1917,Williams Street,17,,Williams,Mrs. E. S.,,vision_ocr
-1917,Williams Street,,,Wm. J.,,Clements,vision_ocr
-1917,Williams Street,18,,Wm. C.,,Harvey,vision_ocr
+1917,Williams Street,,,Clements,Wm. J.,,vision_ocr
+1917,Williams Street,18,,Harvey,Wm. C.,,vision_ocr
 1917,Williams Street,19,,Roberts,Robt.,,vision_ocr
 1917,Williams Street,20,,Coleman,John,,vision_ocr
 1917,Williams Street,21,,Evans,Mrs. Mary,,vision_ocr

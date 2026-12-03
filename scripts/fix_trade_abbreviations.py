@@ -3,7 +3,7 @@
 
 import csv
 import re
-from collections import Counter
+from collections import Counter, defaultdict
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -223,6 +223,25 @@ EXTRA_NON_SURNAME = {
 }
 
 
+COMMON_FORE_CLEAN = {x.rstrip(".") for x in COMMON_FORE}
+UNAMBIGUOUS_FORE_SET = {
+    "william", "wm", "thomas", "thos", "george", "geo", "henry", "hy",
+    "charles", "chas", "edward", "edwd", "samuel", "saml", "richard", "richd",
+    "robert", "robt", "joseph", "jos", "daniel", "alfred", "arthur", "albert",
+    "frederick", "fredk", "walter", "ernest", "frank", "harry", "edwin",
+    "herbert", "benjamin", "benj", "stephen", "elizabeth", "elizth", "mary",
+    "ann", "sarah", "jane", "margaret", "ellen", "hannah", "harriet", "alice",
+    "emma", "louisa", "eliza", "emily", "clara", "charlotte", "catherine",
+    "mrs", "miss", "mr", "rev", "dr", "capt", "col", "maj", "sgt",
+}
+ALL_FORE_SET = UNAMBIGUOUS_FORE_SET | {
+    "john", "jno", "james", "jas", "david", "evan", "morgan", "thomas",
+    "owen", "lewis", "griffith", "howell", "rees", "hughes", "henry",
+}
+TITLE_REV_RE = re.compile(r"^(?:Mrs?\.?|Miss|Rev\.?|Dr\.?|Capt\.?|Col\.?|Maj\.?)(?:\s+.*)?$", re.I)
+INITIALS_REV_RE = re.compile(r"^[A-Z]\.?(?:\s*[A-Z]\.?){0,3}$")
+
+
 def build_known_surnames(path: Path) -> set[str]:
     counts: Counter[str] = Counter()
     with open(path, encoding="utf-8", newline="") as f:
@@ -233,22 +252,38 @@ def build_known_surnames(path: Path) -> set[str]:
     return {k for k, v in counts.items() if v >= 3} - NON_SURNAME_WORDS - EXTRA_NON_SURNAME
 
 
+def build_street_name_pairs(path: Path) -> dict[str, set[tuple[str, str]]]:
+    pairs: dict[str, set[tuple[str, str]]] = defaultdict(set)
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            st = (r.get("street") or "").strip()
+            s = (r.get("surname") or "").strip()
+            fo = (r.get("forename") or "").strip()
+            if st and s and fo:
+                pairs[st].add((s.lower(), fo.split()[0].lower().rstrip(".")))
+    return pairs
+
+
 def looks_like_fore(other: str) -> bool:
     if PACKED_FIRM_RE.search(other):
         return False
-    if re.match(r"^(?:Mrs?\.?|Miss|Rev\.?|Dr\.?|Capt\.?|Col\.?|Maj\.?)(\s+.*)?$", other, re.I):
+    if TITLE_REV_RE.match(other):
         return True
-    if re.match(r"^[A-Z]\.?(?:\s*[A-Z]\.?){0,3}$", other):
+    if INITIALS_REV_RE.match(other):
         return True
     parts = other.split()
     if len(parts) == 1 and re.match(r"^[A-Z][a-z'\-]+$", other):
         return True
-    if parts and parts[0].lower().rstrip(".") in COMMON_FORE:
+    if parts and parts[0].lower().rstrip(".") in COMMON_FORE_CLEAN:
         return True
     return False
 
 
-def process_csv(path: Path, known_surnames: set[str] | None = None) -> int:
+def process_csv(
+    path: Path,
+    known_surnames: set[str] | None = None,
+    street_name_pairs: dict[str, set[tuple[str, str]]] | None = None,
+) -> int:
     with open(path, encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
         fieldnames = list(reader.fieldnames or [])
@@ -346,6 +381,55 @@ def process_csv(path: Path, known_surnames: set[str] | None = None) -> int:
                 fore = r["forename"]
                 tr = ""
                 row_changed = True
+
+        # Swap unambiguous Tier-1 & cross-year-verified Tier-2 surname/forename reversals
+        if known_surnames and sur and fore and "," not in sur and "," not in fore and not PACKED_FIRM_RE.search(sur + " " + fore):
+            sur_first = sur.split()[0].lower().rstrip(".")
+            fore_low = fore.lower()
+            st_cur = (r.get("street") or "").strip()
+            swapped_ok = bool(street_name_pairs and (fore_low, sur_first) in street_name_pairs.get(st_cur, set()))
+            if (
+                re.match(r"^[A-Z][a-z'\-]+$", fore)
+                and fore_low in known_surnames
+                and fore_low not in ALL_FORE_SET
+                and (
+                    TITLE_REV_RE.match(sur)
+                    or INITIALS_REV_RE.match(sur)
+                    or (sur_first in UNAMBIGUOUS_FORE_SET and (sur_first not in known_surnames or swapped_ok))
+                )
+            ):
+                r["surname"], r["forename"] = fore, sur
+                sur, fore = r["surname"], r["forename"]
+                row_changed = True
+
+        # Fix 1915 Caine Street -> Caerleon Road, 1903 Chesterfield Street -> Chepstow Road,
+        # 1927 Barrack Road -> Barrack Hill, 1914 Victoria Road stray grid ref, and 4+ digit non-house numbers
+        yr_cur = (r.get("year") or "").strip()
+        if yr_cur == "1915" and r.get("street") == "Caine Street":
+            r["street"] = "Caerleon Road"
+            row_changed = True
+        elif yr_cur == "1903" and r.get("street") == "Chesterfield Street":
+            r["street"] = "Chepstow Road"
+            row_changed = True
+        elif yr_cur == "1927" and r.get("street") == "Barrack Road":
+            r["street"] = "Barrack Hill"
+            row_changed = True
+        elif yr_cur == "1914" and r.get("street") == "Victoria Road" and tr == "D 5":
+            r["trade"] = ""
+            tr = ""
+            row_changed = True
+        elif yr_cur == "1893" and r.get("street") == "Duke Street" and hn == "1878":
+            r["house_number"] = ""
+            row_changed = True
+        elif yr_cur == "1933" and r.get("street") == "High Street" and hn == "41609":
+            r["house_number"] = ""
+            if sur == "WE & Co Ltd Evans":
+                r["surname"] = "Evans WE & Co Ltd"
+                sur = r["surname"]
+            row_changed = True
+        elif yr_cur == "1950" and r.get("street") == "Melfort Road" and hn == "1032":
+            r["house_number"] = ""
+            row_changed = True
         elif known_surnames and ((sur and not fore) or (fore and not sur)) and tr:
             if tr.lower() in known_surnames and looks_like_fore(sur or fore):
                 r["forename"] = fore or sur
@@ -355,6 +439,55 @@ def process_csv(path: Path, known_surnames: set[str] | None = None) -> int:
                 fore = r["forename"]
                 tr = ""
                 row_changed = True
+
+        # Swap unambiguous Tier-1 & cross-year-verified Tier-2 surname/forename reversals
+        if known_surnames and sur and fore and "," not in sur and "," not in fore and not PACKED_FIRM_RE.search(sur + " " + fore):
+            sur_first = sur.split()[0].lower().rstrip(".")
+            fore_low = fore.lower()
+            st_cur = (r.get("street") or "").strip()
+            swapped_ok = bool(street_name_pairs and (fore_low, sur_first) in street_name_pairs.get(st_cur, set()))
+            if (
+                re.match(r"^[A-Z][a-z'\-]+$", fore)
+                and fore_low in known_surnames
+                and fore_low not in ALL_FORE_SET
+                and (
+                    TITLE_REV_RE.match(sur)
+                    or INITIALS_REV_RE.match(sur)
+                    or (sur_first in UNAMBIGUOUS_FORE_SET and (sur_first not in known_surnames or swapped_ok))
+                )
+            ):
+                r["surname"], r["forename"] = fore, sur
+                sur, fore = r["surname"], r["forename"]
+                row_changed = True
+
+        # Fix 1915 Caine Street -> Caerleon Road, 1903 Chesterfield Street -> Chepstow Road,
+        # 1927 Barrack Road -> Barrack Hill, 1914 Victoria Road stray grid ref, and 4+ digit non-house numbers
+        yr_cur = (r.get("year") or "").strip()
+        if yr_cur == "1915" and r.get("street") == "Caine Street":
+            r["street"] = "Caerleon Road"
+            row_changed = True
+        elif yr_cur == "1903" and r.get("street") == "Chesterfield Street":
+            r["street"] = "Chepstow Road"
+            row_changed = True
+        elif yr_cur == "1927" and r.get("street") == "Barrack Road":
+            r["street"] = "Barrack Hill"
+            row_changed = True
+        elif yr_cur == "1914" and r.get("street") == "Victoria Road" and tr == "D 5":
+            r["trade"] = ""
+            tr = ""
+            row_changed = True
+        elif yr_cur == "1893" and r.get("street") == "Duke Street" and hn == "1878":
+            r["house_number"] = ""
+            row_changed = True
+        elif yr_cur == "1933" and r.get("street") == "High Street" and hn == "41609":
+            r["house_number"] = ""
+            if sur == "WE & Co Ltd Evans":
+                r["surname"] = "Evans WE & Co Ltd"
+                sur = r["surname"]
+            row_changed = True
+        elif yr_cur == "1950" and r.get("street") == "Melfort Road" and hn == "1032":
+            r["house_number"] = ""
+            row_changed = True
 
         # Fix Albert Terrace No. 3 (Engineers' Arms), No. 19 (1910), and No. 24 (Camelly Cottage / Camley House)
         if r.get("street") == "Albert Terrace":
@@ -508,11 +641,12 @@ def process_csv(path: Path, known_surnames: set[str] | None = None) -> int:
 
 def main() -> None:
     known_surnames = build_known_surnames(DATA_CSV)
-    total = process_csv(DATA_CSV, known_surnames)
+    street_name_pairs = build_street_name_pairs(DATA_CSV)
+    total = process_csv(DATA_CSV, known_surnames, street_name_pairs)
     print(f"Updated {total} rows in {DATA_CSV.name}.")
 
     for vol_csv in sorted(VOL_DIR.glob("*_cleaned.csv")):
-        vc = process_csv(vol_csv, known_surnames)
+        vc = process_csv(vol_csv, known_surnames, street_name_pairs)
         if vc:
             print(f"Updated {vc} rows in {vol_csv.name}.")
 

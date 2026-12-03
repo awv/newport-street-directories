@@ -3353,7 +3353,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Caerleon Road,365,Carlisle Place,Salcombe,Robt A,,newportpast_html
 1933,Caerleon Road,367,Carlisle Place,Hughes,Wm E,brick burner,newportpast_html
 1933,Caerleon Road,369,Carlisle Place,Westwood,Mrs Elizth,,newportpast_html
-1933,Caerleon Road,371,Carlisle Place,Herbert,Tom,,newportpast_html
+1933,Caerleon Road,371,Carlisle Place,Tom,Herbert,,newportpast_html
 1933,Caerleon Road,373,Carlisle Place,Roberts,Thos W,shop,newportpast_html
 1933,Caerleon Road,389,,Huntley,,,newportpast_html
 1933,Caerleon Road,391,,Haggett,Jas Geo,,newportpast_html
@@ -5369,7 +5369,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Christchurch Road,,Kenmair,Spencer-Jones,OM,,newportpast_html
 1933,Christchurch Road,,Hill Top,Davis,Wm E,stone merchant,newportpast_html
 1933,Christchurch Road,,Cherry Croft,Birch,JH,,newportpast_html
-1933,Christchurch Road,,Daintry,Herbert,Stanley,sculptor,newportpast_html
+1933,Christchurch Road,,Daintry,Stanley,Herbert,sculptor,newportpast_html
 1933,Christchurch Road,,Cemetery Lodge,Griffiths,Jas O,Christchurch Cemetery,newportpast_html
 1933,Christchurch Road,,,Williams,S,dairy man,newportpast_html
 1933,Christchurch Road,,Beau Site,Kilmister,FWR,,newportpast_html
@@ -8894,7 +8894,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Duckpool Road,62,,Cresswell,GH,Great Western Railway,newportpast_html
 1933,Duckpool Road,63,,Robson,Wm J,stoker,newportpast_html
 1933,Duckpool Road,64,,Harris,Edwin,painter,newportpast_html
-1933,Duckpool Road,65,,Thomas,Osborne,plasterer,newportpast_html
+1933,Duckpool Road,65,,Osborne,Thomas,plasterer,newportpast_html
 1933,Duckpool Road,66,,Nancekievill,CH,painter,newportpast_html
 1933,Duckpool Road,67,,Warren,Albert,labr,newportpast_html
 1933,Duckpool Road,68,,Bate,John,carpenter,newportpast_html
@@ -9418,7 +9418,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Edward VII Avenue,42,Lillesdon,Handford,IP,,newportpast_html
 1933,Edward VII Avenue,,40. Ingomar,Plumley,E,,newportpast_html
 1933,Edward VII Avenue,38,Glan Menai,Huntley,AR,,newportpast_html
-1933,Edward VII Avenue,,36.,Hillside,"Allen, Sir TW",,newportpast_html
+1933,Edward VII Avenue,,"36., Hillside",Allen,Sir TW,,newportpast_html
 1933,Edward VII Avenue,34,Rathmore,Bowen,Arthur C,,newportpast_html
 1933,Edward VII Avenue,32,,Collins,WJ Townsend,,newportpast_html
 1933,Edward VII Avenue,30,,Smith,Captain Lyon,,newportpast_html
@@ -10101,9 +10101,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Fields Road,43,Greylands,Milne,David R,chemist,newportpast_html
 1933,Fields Road,44,Argentina,McCarthy,TJ,,newportpast_html
 1933,Fields Road,45,Mossbank,Morgan,Reginald,,newportpast_html
-1933,Fields Road,,46.,Elmhurst,"Wilshire, Henry Jas",,newportpast_html
+1933,Fields Road,,"46., Elmhurst",Wilshire,Henry Jas,,newportpast_html
 1933,Fields Road,47,Charleville,Ayliffe,CM,,newportpast_html
-1933,Fields Road,,48.,Kendal,"Burge, Ralph",,newportpast_html
+1933,Fields Road,,"48., Kendal",Burge,Ralph,,newportpast_html
 1933,Fields Road,49,Athelney,Ware,Walter W,,newportpast_html
 1933,Fields Road,50,,Chapman,Jas A,,newportpast_html
 1933,Fields Road,51,Henlade,Gush,John P,,newportpast_html
@@ -12293,7 +12293,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,High Street,,Arcade Chambers,Burgess,Florence,hairdresser,newportpast_html
 1933,High Street,,Arcade Chambers,Riley,J,commission agent,newportpast_html
 1933,High Street,,Arcade Chambers,Sheehy,Jack,turf commission agent,newportpast_html
-1933,High Street,41609,,WE & Co Ltd Evans,,bootmakers,newportpast_html
+1933,High Street,,,Evans WE & Co Ltd,,bootmakers,newportpast_html
 1933,High Street,16,,Dean,John H,tailor,newportpast_html
 1933,High Street,20,,Montague Ltd Burton,,tailors,newportpast_html
 1933,High Street,22,,Nyblad,CA,"proprietor, The Central Pharmacy",newportpast_html
@@ -14404,7 +14404,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,London Street,18,,Roberts,Mrs Annie,,newportpast_html
 1933,London Street,16,,Crompton,Mrs Elizth,,newportpast_html
 1933,London Street,14,,Chapman,Wm,goods inspector,newportpast_html
-1933,London Street,12,,Daniel,Montague,caretaker,newportpast_html
+1933,London Street,12,,Montague,Daniel,caretaker,newportpast_html
 1933,London Street,10,,Dowle,Arthur,clerk,newportpast_html
 1933,London Street,8,,Westacott,John,baker,newportpast_html
 1933,Lord Street,1,,Davies,Mrs Clara,,newportpast_html
@@ -14490,7 +14490,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Lyne Road,44,,Amos,Mrs Margt,,newportpast_html
 1933,Lyne Road,45,,O'Brien,Patrick,labr,newportpast_html
 1933,Lyne Road,46,,Wilkins,Ralph,butcher,newportpast_html
-1933,Lyne Road,47,,Herbert,Arnold,labr,newportpast_html
+1933,Lyne Road,47,,Arnold,Herbert,labr,newportpast_html
 1933,Lyne Road,48,,Bell,Robt,gas stoker,newportpast_html
 1933,Lyne Road,49,,Giles,David H,iron worker,newportpast_html
 1933,Lyne Road,50,,Howells,Chas,platelayer,newportpast_html
@@ -19989,7 +19989,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Somerset Road,46,,Turner,Fredk Wm,,newportpast_html
 1933,Somerset Road,44,,Nock,Herbert R,insurance superintendent,newportpast_html
 1933,Somerset Road,42,,Baulch,Stanley W,engineer,newportpast_html
-1933,Somerset Road,40,,Thomas,Enoch,teacher,newportpast_html
+1933,Somerset Road,40,,Enoch,Thomas,teacher,newportpast_html
 1933,Somerset Road,38,,Owen,E Chas,traveller,newportpast_html
 1933,Somerset Road,36,,Espeland,Andrew,,newportpast_html
 1933,Somerset Road,34,Ferryside,Williams,Miss Gladys L,,newportpast_html
@@ -20445,7 +20445,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,St. Julian's Avenue,21,Morva,Wilkinson,CK,,newportpast_html
 1933,St. Julian's Avenue,19,Montano,Vivian,Miss,,newportpast_html
 1933,St. Julian's Avenue,17,,Gamson,Geo Cecil,,newportpast_html
-1933,St. Julian's Avenue,,15.,Llyswen,"Rogers, Llewellyn",,newportpast_html
+1933,St. Julian's Avenue,,"15., Llyswen",Rogers,Llewellyn,,newportpast_html
 1933,St. Julian's Avenue,13,Tremelyn,Venn,Wm C,,newportpast_html
 1933,St. Julian's Avenue,11,Llwyn Eryr,Jenkins,David,,newportpast_html
 1933,St. Julian's Avenue,9,Gwyon,Kneeshaw,Alfred,,newportpast_html
@@ -20862,7 +20862,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,St. Woolos Road,31,,Lyons,John,painter,newportpast_html
 1933,St. Woolos Road,32,,James,Stanley,baker,newportpast_html
 1933,St. Woolos Road,33,,Hayward,Alfred,storekeeper,newportpast_html
-1933,St. Woolos Road,,,James,,bakehouse,newportpast_html
+1933,St. Woolos Road,,,bakehouse,James,,newportpast_html
 1933,St. Woolos Road,34,,Dolling,HR,greengrocer,newportpast_html
 1933,Stafford Road,,,Deacon,Harold B,boot repairer,newportpast_html
 1933,Stafford Road,1,,Cain,Mrs MJ,,newportpast_html
@@ -22245,7 +22245,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Walford Street,6,,Dunning,FJ,iron worker,newportpast_html
 1933,Walford Street,8,,Richards,Mrs Lucy,,newportpast_html
 1933,Walford Street,10,,Gurney,Jas,Great Western Railway,newportpast_html
-1933,Walford Street,12,,George,Illtyd,labr,newportpast_html
+1933,Walford Street,12,,Illtyd,George,labr,newportpast_html
 1933,Walford Street,14,,Eastman,Walter R,,newportpast_html
 1933,Walford Street,16,,Ricketts,Fred,driver,newportpast_html
 1933,Walford Street,18,,Knight,John,seaman,newportpast_html
