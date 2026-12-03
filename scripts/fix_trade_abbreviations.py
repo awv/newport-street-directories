@@ -382,6 +382,21 @@ def process_csv(
                 tr = ""
                 row_changed = True
 
+        # Fix Esq. (and trailing M.D./J.P./C.E.) stranded in forename so it renders after surname
+        if sur == "Knowles, William" and fore.startswith("Esq., 3 Clarence"):
+            r["surname"] = "Knowles, Esq."
+            r["forename"] = "William"
+            sur, fore = r["surname"], r["forename"]
+            row_changed = True
+        elif sur and fore:
+            m_esq = re.match(r"^(.+?)[,\s]+(Esq\.?(?:,\s*(?:M\.D\.|J\.P\.|C\.E\.))?)$", fore, re.I)
+            if m_esq and ", Esq" not in sur:
+                suffix = re.sub(r"\bEsq\b\.?", "Esq.", m_esq.group(2).strip(), flags=re.I)
+                r["forename"] = m_esq.group(1).strip()
+                r["surname"] = f"{sur}, {suffix}"
+                sur, fore = r["surname"], r["forename"]
+                row_changed = True
+
         # Swap unambiguous Tier-1 & cross-year-verified Tier-2 surname/forename reversals
         if known_surnames and sur and fore and "," not in sur and "," not in fore and not PACKED_FIRM_RE.search(sur + " " + fore):
             sur_first = sur.split()[0].lower().rstrip(".")
@@ -438,6 +453,21 @@ def process_csv(
                 sur = r["surname"]
                 fore = r["forename"]
                 tr = ""
+                row_changed = True
+
+        # Fix Esq. (and trailing M.D./J.P./C.E.) stranded in forename so it renders after surname
+        if sur == "Knowles, William" and fore.startswith("Esq., 3 Clarence"):
+            r["surname"] = "Knowles, Esq."
+            r["forename"] = "William"
+            sur, fore = r["surname"], r["forename"]
+            row_changed = True
+        elif sur and fore:
+            m_esq = re.match(r"^(.+?)[,\s]+(Esq\.?(?:,\s*(?:M\.D\.|J\.P\.|C\.E\.))?)$", fore, re.I)
+            if m_esq and ", Esq" not in sur:
+                suffix = re.sub(r"\bEsq\b\.?", "Esq.", m_esq.group(2).strip(), flags=re.I)
+                r["forename"] = m_esq.group(1).strip()
+                r["surname"] = f"{sur}, {suffix}"
+                sur, fore = r["surname"], r["forename"]
                 row_changed = True
 
         # Swap unambiguous Tier-1 & cross-year-verified Tier-2 surname/forename reversals

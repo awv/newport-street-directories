@@ -11,7 +11,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,,,,Edwards,"David, Cambrian place","Nobility, Gentry And",commercial_directory
 1850,Cambria Place,,,Evans,David,"Nobility, Gentry And",commercial_directory
 1850,Stow Hill,,,Fechanm,William,"Nobility, Gentry And",commercial_directory
-1850,Cardiff Road,,,Getling,"George, Esq","Nobility, Gentry And",commercial_directory
+1850,Cardiff Road,,,"Getling, Esq.",George,"Nobility, Gentry And",commercial_directory
 1850,,,,Gillman,"Thomas, Hillst [road","Nobility, Gentry And",commercial_directory
 1850,Commercial,,,Griffiths,Griffith,"Nobility, Gentry And",commercial_directory
 1850,,,,Harman,"Mary, Fair oak","Nobility, Gentry And",commercial_directory
@@ -19,7 +19,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Stow Hill,,,Hawkins,Edward,"Nobility, Gentry And",commercial_directory
 1850,Stow Hill,,,Hopkins,D. H,"Nobility, Gentry And",commercial_directory
 1850,Cambria Place,,,Howard,Thos,"Nobility, Gentry And",commercial_directory
-1850,Stow Hill,,,Hughes,Thomas Esq,"Nobility, Gentry And",commercial_directory
+1850,Stow Hill,,,"Hughes, Esq.",Thomas,"Nobility, Gentry And",commercial_directory
 1850,Stow Hill,,,Gentry,&c,"Nobility, Gentry And",commercial_directory
 1850,Stow Hill,,,Gentry,&c,"Nobility, Gentry And",commercial_directory
 1850,Commercial Road,,,Gentry,&c,"Nobility, Gentry And",commercial_directory
@@ -1177,7 +1177,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Hill Street,,,WELSH WESLEYAN METHODIST,(ministers various,Dissenting Chapels,commercial_directory
 1850,Stow Hill,,,ROMAN CATHOLIC (St. Mary's),"Daniel Cavalli and Rev. D. H. Hopkins, priests",Dissenting Chapels,commercial_directory
 1850,Skinner Street,,,CUSTOM,HOUSE,Dissenting Chapels,commercial_directory
-1850,,,,Collector—Edward Bell,"Collector—Edward Bell, Esq",Dissenting Chapels,commercial_directory
+1850,,,,"Collector—Edward Bell, Esq.",Collector—Edward Bell,Dissenting Chapels,commercial_directory
 1850,,,,Comptroller—Mr,Robert Cullum. Comptroller—Mr. Robert Cullum,Dissenting Chapels,commercial_directory
 1850,,,,Long,Room Clerks—John Latch and James Seward. Long Room Clerks—John Latch and James Seward,Dissenting Chapels,commercial_directory
 1850,,,,Searchers—Thos,Phillips & R.H.Nicholas Searchers—Thos. Phillips & R.H.Nicholas,Dissenting Chapels,commercial_directory
@@ -1186,7 +1186,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,,,,Collector,of Lights and Harbour Dues—John Smith Phillips. Collector of Lights and Harbour Dues—John Smith Phillips,Dissenting Chapels,commercial_directory
 1850,,,,Boatmen—David Davies,"Arthur Williams and Thomas Boyce. Boatmen—David Davies, Arthur Williams and Thomas Boyce",Dissenting Chapels,commercial_directory
 1850,Dock Street,,,COUNTY COURT,"Office, Great",Dissenting Chapels,commercial_directory
-1850,,,,Judge—John Maurice Herbert,"Judge—John Maurice Herbert, Esq",Dissenting Chapels,commercial_directory
+1850,,,,"Judge—John Maurice Herbert, Esq.",Judge—John Maurice Herbert,Dissenting Chapels,commercial_directory
 1850,,,,Clerk—William,Roberts. Clerk—William Roberts,Dissenting Chapels,commercial_directory
 1850,,,,Bailiff—Thomas,Darker. Bailiff—Thomas Darker,Dissenting Chapels,commercial_directory
 1850,,,,POOR,LAW UNION,Poor Law Union,commercial_directory

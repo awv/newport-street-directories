@@ -107,13 +107,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Clarence Place,1,,Elliott,Henry,railway engineer,commercial_directory
 1865,Clarence Place,2,,Speary,Mrs.,,commercial_directory
 1865,Clarence Place,2,,Wrightson,Robert,iron merchant,commercial_directory
-1865,Clarence Place,3,,"Knowles, William","Esq., 3 Clarence place",,commercial_directory
+1865,Clarence Place,3,,"Knowles, Esq.",William,,commercial_directory
 1865,Clarence Place,4,,Firbank,Joseph,,commercial_directory
 1865,Clarence Place,5,,Blake,Alfred,"manager for Messrs. Allfrey and Co., Castle Brewery",commercial_directory
 1865,Clifton Place,1,,Richards,Chas. Watkin,,commercial_directory
 1865,Clifton Place,1,,Richards,Charles Watkin (firm of Watts and Richards),"Richards, Charles Watkin (firm of Watts and Richards)",commercial_directory
 1865,Clifton Place,2,,Lovell,Wm. Gwyer,,commercial_directory
-1865,Clifton Place,3,,Wallis,"Joseph H., Esq.",,commercial_directory
+1865,Clifton Place,3,,"Wallis, Esq.",Joseph H.,,commercial_directory
 1865,Clifton Place,3,,Wallis,Joseph,"Hawthorne, architect and surveyor",commercial_directory
 1865,Clifton Place,4,,Pain,John David,,commercial_directory
 1865,Clifton Place,5,,Skinner,,beer retailer and coal dealer,commercial_directory
@@ -437,7 +437,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Street,147,,Morgan,Jas.,"general draper, silk mercer, &c",commercial_directory
 1865,Commercial Street,148,,Joyner,William,Parrot Family and Commercial Hotel,commercial_directory
 1865,Commercial Street,149,,Greenland,George,stationer and news-agent,commercial_directory
-1865,Commercial Street,150,,Woollett,"Thos., Esq., J.P.",,commercial_directory
+1865,Commercial Street,150,,"Woollett, Esq., J.P.",Thos.,,commercial_directory
 1865,Commercial Street,150,,Woollett,Thomas,"solicitor, notary public, and town clerk, clerk to the local board of health, com. in all the Irish courts, com. in chancery and com. law courts, perpet. com",commercial_directory
 1865,Commercial Street,151,,Middleton,John,furnishing and general ironmonger,commercial_directory
 1865,Commercial Street,153,,Brewer,Jehoiada,"F.R.C.S., surgeon, medical officer to the Newport Union, and consulting surgeon to the Newport Infirmary",commercial_directory
@@ -517,7 +517,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Dock Street,12,,Ridley,R. and Co.,"ship brokers, commission agents, and coal factors, agents for the Safety Blasting Powder Company. Office",commercial_directory
 1865,Dock Street,13,,Llewellin,Thomas Morgan,"solicitor and notary public, commissioner in chancery and all the courts, perpetual commissioner, steward of the manor of Abercarne, clerk to Abercarne turnpike trust",commercial_directory
 1865,Dock Street,14,,Goodere,John Henry,"solicitor, commissioner to administer oaths in chancery and common law courts",commercial_directory
-1865,Dock Street,15,,Watts,"James Grindell, Esq.",,commercial_directory
+1865,Dock Street,15,,"Watts, Esq.",James Grindell,,commercial_directory
 1865,Dock Street,16,,United Kingdom Electric Telegraph Company,Limited. Chief offices,"Branch at $17\frac{1}{2}$ Commercial street. William Henry Gough, clerk in charge. (This company introduced the uniform shilling rate)",commercial_directory
 1865,Dock Street,16,,Williams,William,accountant and insurance agent,commercial_directory
 1865,Dock Street,17,,Handy,Mr. John,,commercial_directory
@@ -866,12 +866,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Stow Hill,8,,Hopkins,William,beer retailer,commercial_directory
 1865,Stow Hill,8,,Phillips,John,"corn, flour, and seed merchant",commercial_directory
 1865,Stow Hill,9,,Rosser,Henry,grocer & baker,commercial_directory
-1865,Stow Hill,10,,Thomas,"Benjamin, Esq.",,commercial_directory
+1865,Stow Hill,10,,"Thomas, Esq.",Benjamin,,commercial_directory
 1865,Stow Hill,14,,Warr,Alfred,funeral furnisher,commercial_directory
 1865,Stow Hill,15,,Whiting,James,shoemaker,commercial_directory
 1865,Stow Hill,16,,Tooze,James,beer retailer,commercial_directory
 1865,Stow Hill,20,,Pritchard,John Alfred,firm of Pritchard Brothers),commercial_directory
-1865,Stow Hill,21,,Warren,"John, Esq., C.E.",,commercial_directory
+1865,Stow Hill,21,,"Warren, Esq., C.E.",John,,commercial_directory
 1865,Stow Hill,21,,Warren,John,"land and mineral surveyor, and civil engineer",commercial_directory
 1865,Stow Hill,22,,Watkins,Watkin,carpenter,commercial_directory
 1865,Stow Hill,23,,Jones,Thomas,"chartering agent to the Ebbw Vale Company, Limited",commercial_directory
@@ -918,7 +918,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Upper Merchant Street,2,,Morris,Lewis L.,solicitor's clerk,commercial_directory
 1865,Upper Merchant Street,3,,Morgan,James,cab proprietor,commercial_directory
 1865,Upper Merchant Street,12,,Baker,William,greengrocer,commercial_directory
-1865,Victoria Place,1,,Scott,"Richard J., Esq.",,commercial_directory
+1865,Victoria Place,1,,"Scott, Esq.",Richard J.,,commercial_directory
 1865,Victoria Place,1,,Scott,Richard J.,surgeon,commercial_directory
 1865,Victoria Place,2,,Brown,James,ironmaster,commercial_directory
 1865,Victoria Place,6,,Morrison,Martin,,commercial_directory

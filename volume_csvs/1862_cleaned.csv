@@ -110,13 +110,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Church Street,24,,Williams,Henry,"beer retailer, Pill",commercial_directory
 1862,Clifton Place,1,,Slade,Mr. R. C.,,commercial_directory
 1862,Clifton Place,3,,Wallis,Joseph Hawthorne,architect and surveyor,commercial_directory
-1862,Clifton Place,4,,Pain,John Esq.,,commercial_directory
+1862,Clifton Place,4,,"Pain, Esq.",John,,commercial_directory
 1862,Clifton Place,4,,Pain,John David,"solicitor, Dock street",commercial_directory
 1862,Clifton Place,5,,Julius,Simonett,prof. of languages,commercial_directory
 1862,Clifton Place,5,,Mrs Ann,Simonett,boarding school,commercial_directory
 1862,Clifton Place,6,,Batchelor,Mrs. Ann,,commercial_directory
 1862,Clifton Place,6,,Batchelor,Miss Mary,,commercial_directory
-1862,Clifton Place,7,,Cullum,"Robert, Esq.",,commercial_directory
+1862,Clifton Place,7,,"Cullum, Esq.",Robert,,commercial_directory
 1862,Clifton Place,8,,Edwards,Mrs. Ann,,commercial_directory
 1862,Clifton Place,9,,Lance,Rev. J. W.,,commercial_directory
 1862,Clifton Place,10,,Pickford,William,"potatoe merchant, Cinder hill wharf",commercial_directory
@@ -416,9 +416,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Street,147,,Morgan,James,general draper,commercial_directory
 1862,Commercial Street,148,,Joyner,Wm.,"""Parrot Commercial Hotel""",commercial_directory
 1862,Commercial Street,149,,Greenland,William G.,""" Rum Puncheon,""",commercial_directory
-1862,Commercial Street,150,,Woollett,Thos. Esq.,,commercial_directory
+1862,Commercial Street,150,,"Woollett, Esq.",Thos.,,commercial_directory
 1862,Commercial Street,151,,Middleton,Jno.,"ironmonger brazier, bell-hanger and gas-fitter",commercial_directory
-1862,Commercial Street,153,,Brewer,"Jehoida, Esq.",,commercial_directory
+1862,Commercial Street,153,,"Brewer, Esq.",Jehoida,,commercial_directory
 1862,Commercial Street,153,,Brewer,Jehorida,surgeon,commercial_directory
 1862,Commercial Street,155,,Morgan,C. E.,draper,commercial_directory
 1862,Commercial Street,157,,Watkins,William,hatter,commercial_directory
@@ -479,7 +479,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Dock Street,8,,Bacon,G. J.,agent,commercial_directory
 1862,Dock Street,8,,Cartwright,William S.,colliery proprietor and coal merchant,commercial_directory
 1862,Dock Street,9,,Beynon,Henry,shipowner,commercial_directory
-1862,Dock Street,10,,Philpotts,"John, Esq.",,commercial_directory
+1862,Dock Street,10,,"Philpotts, Esq.",John,,commercial_directory
 1862,Dock Street,10,,Philpotts,John,"solicitor and notary public, commissioner in all the courts, and for administering oaths in chancery in england ; commissioner for talking acknowledgements of married women, and solicitor to the British and Foreign demurrage association",commercial_directory
 1862,Dock Street,11,,Fredericks,William,"""Frederick's Temperance Hotel,"" , (See advt.)",commercial_directory
 1862,Dock Street,13,,Llewellin,Thomas,"solicitor, perpetual commissioner, commission to administer oaths and for affidavits, notary public, clerk to Abercarn trust, steward to the manors of Abercarn and Parkle Hice, and solicitor to the Monmouth railway and canal company",commercial_directory
@@ -515,7 +515,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Dolphin Street,90,,Kirby,Mr. Conyers,town surveyor,commercial_directory
 1862,Dolphin Street,91,,Skinner,Edward,shopkeeper,commercial_directory
 1862,Dolphin Street,92,,Pugsby,John,master mariner,commercial_directory
-1862,Dorset Place,2,,Davis,"Benjamin, Esq., M.D.",,commercial_directory
+1862,Dorset Place,2,,"Davis, Esq., M.D.",Benjamin,,commercial_directory
 1862,Dorset Place,3,,Griffiths,John,"builder and contractor, Stow hill",commercial_directory
 1862,Dorset Place,3,,Rose,Alfred,,commercial_directory
 1862,Dorset Place,7,,Greening,John,"wharfinger, Cross street wharf",commercial_directory
@@ -709,7 +709,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Palmyra Place,2,,Thomas,Thos.,contractor,commercial_directory
 1862,Palmyra Place,3,,Hughes,Thos.,,commercial_directory
 1862,Palmyra Place,4,,Jennings,Octavius H.,surgeon,commercial_directory
-1862,Palmyra Place,5,,Batchelor,"George, Esq.",,commercial_directory
+1862,Palmyra Place,5,,"Batchelor, Esq.",George,,commercial_directory
 1862,Palmyra Place,5,,Batchelor,George,solicitor,commercial_directory
 1862,Park Place,1,,Jones,Mrs.,,commercial_directory
 1862,Park Place,1,,Stack,Robert,,commercial_directory
