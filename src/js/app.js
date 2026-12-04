@@ -1733,12 +1733,32 @@ function toggleMobileSidebar() {
       // Group records physical linear location / house number
       const locationMap = new Map();
       let seqIdx = 0;
+      let lastPropertyKey = null;
+      let lastYear = null;
 
       cleanRecords.forEach(r => {
+        if (r.year !== lastYear) {
+          lastPropertyKey = null;
+          lastYear = r.year;
+        }
+        const sl = (r.surname || '').toLowerCase();
+        const fl = (r.forename || '').toLowerCase();
+        const dtl = (r.building_name || r.house_number || '').toLowerCase();
+        const isDivider = sl.startsWith('from ') || sl.includes('side]') || sl.includes('return') || dtl.includes('return') || sl.includes('here is') || fl.includes('here is');
+
         let key = '';
         let displayTitle = '';
 
-        if (r.house_number) {
+        if (isDivider) {
+          lastPropertyKey = null;
+          if (sl.includes('here is') || sl.includes('return')) {
+            key = cleanStr(r.surname);
+            displayTitle = r.surname;
+          } else {
+            key = 'unnumbered';
+            displayTitle = 'Unnumbered Residence';
+          }
+        } else if (r.house_number) {
           // Normalize numeric house numbers (e.g. "1", "No. 1", "1.") to standard number key
           const numMatch = r.house_number.match(/^(\d+[a-zA-Z]?)/);
           if (numMatch) {
@@ -1748,19 +1768,16 @@ function toggleMobileSidebar() {
             key = cleanStr(r.house_number);
             displayTitle = `No. ${r.house_number}`;
           }
+          lastPropertyKey = key;
         } else if (r.building_name) {
           key = cleanStr(r.building_name);
           displayTitle = r.building_name;
-        }
-
-        if (!key) {
-          if (r.surname && (r.surname.toLowerCase().includes('here is') || r.surname.toLowerCase().includes('return'))) {
-            key = cleanStr(r.surname);
-            displayTitle = r.surname;
-          } else {
-            key = 'unnumbered';
-            displayTitle = 'Unnumbered Residence';
-          }
+          lastPropertyKey = key;
+        } else if (lastPropertyKey) {
+          key = lastPropertyKey;
+        } else {
+          key = 'unnumbered';
+          displayTitle = 'Unnumbered Residence';
         }
 
         if (!locationMap.has(key)) {
@@ -2106,15 +2123,16 @@ function toggleMobileSidebar() {
               const nextInfo = getGroupInfo(nextRec);
               if (nextInfo.key === info.key) {
                 endIdx++;
-              } else if (isBldgHeader && !nextInfo.isDivider && !nextInfo.key) {
+              } else if (!nextInfo.isDivider && !nextInfo.key) {
                 endIdx++;
               } else {
                 break;
               }
             }
             const sz = endIdx - gIdx + 1;
+            const grpTargetKey = (rec0.house_number || rec0.building_name || 'unnumbered').trim();
             for (let k = gIdx; k <= endIdx; k++) {
-              groupMeta[k] = { size: sz, start: k === gIdx, end: k === endIdx, alt: gAlt, isBuildingGroup: info.isBuildingGroup };
+              groupMeta[k] = { size: sz, start: k === gIdx, end: k === endIdx, alt: gAlt, isBuildingGroup: info.isBuildingGroup, targetKey: grpTargetKey };
             }
             gAlt = !gAlt;
             gIdx = endIdx + 1;
@@ -2187,7 +2205,7 @@ function toggleMobileSidebar() {
             const rawTrade = (r.trade || '').trim();
             const hasRealTrade = rawTrade && rawTrade !== 'Residence / Private' && rawTrade.toLowerCase() !== 'void';
             let residentName = r.cleanFullName || (hasRealTrade ? '—' : 'Residence / Vacant');
-            let targetKey = r.house_number || r.building_name || 'unnumbered';
+            let targetKey = meta.targetKey || r.house_number || r.building_name || 'unnumbered';
 
             const tr = document.createElement('tr');
             const grpClasses = [

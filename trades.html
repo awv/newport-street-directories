@@ -646,6 +646,20 @@
       </div>
     </div>
 
+    <!-- TOP PAGINATION BAR -->
+    <div class="pagination-bar" style="margin-bottom: 1rem; margin-top: 0;">
+      <div id="pagination-info-top" style="color: var(--muted); font-size: 0.88rem;">Showing 0–0 of 0</div>
+      <div class="page-controls">
+        <button class="btn btn-small" id="btn-page-first-top" onclick="goToPage(1)">&laquo; First</button>
+        <button class="btn btn-small" id="btn-page-prev-top" onclick="goToPage(currentPage - 1)">&larr; Prev</button>
+        <span style="font-size: 0.85rem; color: var(--muted); margin: 0 0.5rem;">
+          Page <input type="number" id="page-num-input-top" class="page-input" min="1" value="1" onchange="goToPage(parseInt(this.value))"> of <span id="page-max-num-top">1</span>
+        </span>
+        <button class="btn btn-small" id="btn-page-next-top" onclick="goToPage(currentPage + 1)">Next &rarr;</button>
+        <button class="btn btn-small" id="btn-page-last-top" onclick="goToPage(maxPages)">Last &raquo;</button>
+      </div>
+    </div>
+
     <!-- MAIN DATA TABLE -->
     <div class="table-container">
       <table>
@@ -1032,17 +1046,20 @@
       if (currentPage > maxPages) currentPage = maxPages;
       if (currentPage < 1) currentPage = 1;
 
-      // Update pagination info
+      // Update pagination info (top & bottom)
       const startIdx = (currentPage - 1) * pageSize;
       const endIdx = Math.min(startIdx + pageSize, total);
-      document.getElementById('pagination-info').innerText = total === 0 ? 'Showing 0–0 of 0' : `Showing ${(startIdx + 1).toLocaleString()}–${endIdx.toLocaleString()} of ${total.toLocaleString()} occupations`;
-      document.getElementById('page-num-input').value = currentPage;
-      document.getElementById('page-max-num').innerText = maxPages.toLocaleString();
-
-      document.getElementById('btn-page-first').disabled = currentPage === 1;
-      document.getElementById('btn-page-prev').disabled = currentPage === 1;
-      document.getElementById('btn-page-next').disabled = currentPage === maxPages;
-      document.getElementById('btn-page-last').disabled = currentPage === maxPages;
+      const infoText = total === 0 ? 'Showing 0–0 of 0' : `Showing ${(startIdx + 1).toLocaleString()}–${endIdx.toLocaleString()} of ${total.toLocaleString()} occupations`;
+      const maxText = maxPages.toLocaleString();
+      for (const suffix of ['', '-top']) {
+        document.getElementById('pagination-info' + suffix).innerText = infoText;
+        document.getElementById('page-num-input' + suffix).value = currentPage;
+        document.getElementById('page-max-num' + suffix).innerText = maxText;
+        document.getElementById('btn-page-first' + suffix).disabled = currentPage === 1;
+        document.getElementById('btn-page-prev' + suffix).disabled = currentPage === 1;
+        document.getElementById('btn-page-next' + suffix).disabled = currentPage === maxPages;
+        document.getElementById('btn-page-last' + suffix).disabled = currentPage === maxPages;
+      }
 
       if (total === 0) {
         tbody.innerHTML = '<tr><td colspan="6" style="text-align: center; color: var(--muted); padding: 3rem;">No occupations match your filters.</td></tr>';

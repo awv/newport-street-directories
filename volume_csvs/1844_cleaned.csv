@@ -224,12 +224,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Commercial Street,,,Shepherd,James,Butchers,commercial_directory
 1844,Commercial Street,,,Weishman,Joseph,Butchers,commercial_directory
 1844,Pillgwenlly,,,Whittle,George,Butchers,commercial_directory
-1844,High Street,,,Evans,David,Cabinet Makers And Upholsterers,commercial_directory
-1844,High Street,,,Hindes,Samuel,Cabinet Makers And Upholsterers,commercial_directory
-1844,High Street,,,Jones,David,Cabinet Makers And Upholsterers,commercial_directory
-1844,High Street,,,Jones,Samuel,Cabinet Makers And Upholsterers,commercial_directory
-1844,Old Green,,,Morgan,David,Cabinet Makers And Upholsterers,commercial_directory
-1844,High Street,,,Ross,& Newman,Cabinet Makers And Upholsterers,commercial_directory
+1844,High Street,,,Evans,David,Cabinet Makers and Upholsterers,commercial_directory
+1844,High Street,,,Hindes,Samuel,Cabinet Makers and Upholsterers,commercial_directory
+1844,High Street,,,Jones,David,Cabinet Makers and Upholsterers,commercial_directory
+1844,High Street,,,Jones,Samuel,Cabinet Makers and Upholsterers,commercial_directory
+1844,Old Green,,,Morgan,David,Cabinet Makers and Upholsterers,commercial_directory
+1844,High Street,,,Ross,& Newman,Cabinet Makers and Upholsterers,commercial_directory
 1844,Llanarth Street,,,Palmer,Jno. (& undertaker,Carpenters & Joiners,commercial_directory
 1844,Canal Parade,,,Bolt,Henry Pearce,Carpenters & Joiners,commercial_directory
 1844,Pillgwenlly,,,Chappell,Daniel,Carpenters & Joiners,commercial_directory
@@ -262,7 +262,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,High Street,,,Rees,William,Curriers And Leather Cutters,commercial_directory
 1844,High Street,,,Atlas,Henry Farr,"Fire, &C. Office Agents",commercial_directory
 1844,Commercial Street,,,Clerical,& Medical (life) John,"Fire, &C. Office Agents",commercial_directory
-1844,Commercial Street,,,Williams,,"Fire, &C. Office Agents",commercial_directory
+1844,Commercial Street,,,Williams,Fire,&C. Office Agents,commercial_directory
 1844,High Street,,,Dissenters',Charles Lewis,"Fire, &C. Office Agents",commercial_directory
 1844,Commercial Street,,,Farmers',and General Edward,"Fire, &C. Office Agents",commercial_directory
 1844,Commercial Street,,,Guardian,John Callow Clarke,"Fire, &C. Office Agents",commercial_directory
@@ -307,7 +307,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Cross Street,,,Hopkins,Hopkin,Confectioners,commercial_directory
 1844,High Street,,,Napper,Charles & Hannah,Confectioners,commercial_directory
 1844,,,,Francis,"Russia, Prus- CONSULSVICE. Christ",America,commercial_directory
-1844,Skinner Street,,,Henry,,"Sia, Holland & Sicily",commercial_directory
+1844,Skinner Street,,,Henry,Sia,Holland & Sicily,commercial_directory
 1844,,,,Robert Peningtou CONSULSVICE. Jones,Rodney house,Portugal,commercial_directory
 1844,Corn Street,,,Edwards,& Rogers CONSULSVICE,Spain,commercial_directory
 1844,Commercial Street,,,Aaron,Cross CONSULSVICE,Sweden & Norway,commercial_directory
@@ -331,7 +331,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,High Street,,,Rees,William,Curriers And Leather Cutters,commercial_directory
 1844,High Street,,,Atlas,Henry Farr,"Fire, &C. Office Agents",commercial_directory
 1844,Commercial Street,,,Clerical,& Medical (life) John,"Fire, &C. Office Agents",commercial_directory
-1844,Commercial Street,,,Williams,,"Fire, &C. Office Agents",commercial_directory
+1844,Commercial Street,,,Williams,Fire,&C. Office Agents,commercial_directory
 1844,High Street,,,Dissenters',Charles Lewis,"Fire, &C. Office Agents",commercial_directory
 1844,Commercial Street,,,Farmers',and General Edward,"Fire, &C. Office Agents",commercial_directory
 1844,Commercial Street,,,Guardian,John Callow Clarke,"Fire, &C. Office Agents",commercial_directory
@@ -387,12 +387,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Commercial Street,,,Watkins,William,Hat Manufacturers,commercial_directory
 1844,Canal Parade,,,Young,Adam,Hoop Manufacturers,commercial_directory
 1844,Canal Parade,,,Young,John,Hoop Manufacturers,commercial_directory
-1844,Carpenters' Arms,,,Wm,& Stephen INNS. Iggulden,Carpenters' Arms,commercial_directory
+1844,Carpenters' Arms,,Carpenters' Arms,Wm,& Stephen INNS. Iggulden,,commercial_directory
 1844,High Street,,,Crown,Thomas Purnell,Inns,commercial_directory
 1844,High Street,,,King's,Head Inn (& posting house,Inns,commercial_directory
-1844,High Street,,,John,Lloyd,Inns,commercial_directory
+1844,High Street,,,Lloyd,John,Inns,commercial_directory
 1844,Commercial Street,,,Parrot,John Masters,Inns,commercial_directory
-1844,,,,Tredegar Arms,Wm. Phillips High 1st,Inns,commercial_directory
+1844,,,Tredegar Arms,Inns,Wm. Phillips High 1st,,commercial_directory
 1844,,,,Westgate,Inn (and posting house) 1st,Inns,commercial_directory
 1844,,,,Samuel,Thompson Hallen,Inns,commercial_directory
 1844,,,,Russell,and Co. (& manufacturers of,Iron Forgers,commercial_directory
@@ -615,7 +615,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Commercial Street,,,Phillips,Thomas,Confectioners,commercial_directory
 1844,Commercial Street,,,Phillips,William,Consuls-Vice,commercial_directory
 1844,Commercial Street,,,Rogers,Stephen,"America, France, Russia, Prus",commercial_directory
-1844,High Street,,,Christr,,"Sia, Holland & Sicily",commercial_directory
+1844,High Street,,,Christr,Sia,Holland & Sicily,commercial_directory
 1844,Skinner Street,,,Henry,Stonehouse Straker John,"Sia, Holland & Sicily",commercial_directory
 1844,High Street,,,PORTUGAL,Robert Pemington Jones,"Sia, Holland & Sicily",commercial_directory
 1844,Skinner Street,,,Rodney,house,"Sia, Holland & Sicily",commercial_directory
@@ -1179,56 +1179,56 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,,,,Charles Desmond,distributer,Monmouthshire Canal Company,commercial_directory
 1844,Commercial Street,,,Tucker,Wm. bone setter,Monmouthshire Canal Company,commercial_directory
 1844,George Street,,,Watkins,Richd. harbour master,Monmouthshire Canal Company,commercial_directory
-1844,Skinner Street,,,Collector—Edward Bell,Esq,Custom House,commercial_directory
-1844,,,,Comptroller—Robert,Cullum,Custom House,commercial_directory
-1844,,,,Long,Room Clerk—John Latch,Custom House,commercial_directory
-1844,,,,Searcher,&c.—John Butten,Custom House,commercial_directory
-1844,,,,Tide,Surveyor—Edward Frost,Custom House,commercial_directory
-1844,,,,Tide Waiters—Edward Johns,George,Custom House,commercial_directory
-1844,,,,Rogers,and Henry Reynolds,Custom House,commercial_directory
-1844,,,,Boatmen—Richard,Trew and John Frost,Custom House,commercial_directory
-1844,,,,Collector,of Lights and Harbour Dues—,Custom House,commercial_directory
-1844,,,,John,Smith Phillips,Custom House,commercial_directory
-1844,Downing,,,Clerk,to the Union—Wm. Evans,Union Workhouse,commercial_directory
-1844,,,,Master—William,Flint,Union Workhouse,commercial_directory
-1844,,,,Matron—Mary,Flint,Union Workhouse,commercial_directory
-1844,,,,Relieving,Officers—William Withycombe,Union Workhouse,commercial_directory
-1844,,,,Harris,"Winner Perkins, and Thomas",Union Workhouse,commercial_directory
-1844,,,,Morgan,Venner,Union Workhouse,commercial_directory
-1844,,,,To BIRMINGHAM,"the From (Car-dif) calls at the King's Head Inn,every Monday, Wednesday and Friday morning at eight; goes through Usk, Monmouth, Ross, Ledbury, Malver",Union Workhouse,commercial_directory
-1844,,,,To BRISTOL,"the Cymro (from Swansea) calls alternately at the King's Head Inn and the Westgate Inn, afternoon(Sunday excepted) at one; goes thro' Chepstow",Union Workhouse,commercial_directory
-1844,,,,To CARDIFF,"the Hero (from Birming-ham) calls at the King's Head Inn, every evening at eight—and Omnibuses, from the Tredegar Arms, every morning at eight and aft",Union Workhouse,commercial_directory
-1844,,,,To COWBRIDGE,by Swansea Coaches,Union Workhouse,commercial_directory
-1844,,,,To,GLOUCESTER & CHELTENHAM,Union Workhouse,commercial_directory
-1844,,,,To MILFORD HAVEN,the Royal Mail,Union Workhouse,commercial_directory
-1844,,,,from,Bristol) calls at the King's Head,Union Workhouse,commercial_directory
-1844,,,,Inn,every morning at half-past nine;,Union Workhouse,commercial_directory
-1844,,,,goes through Cardiff,"Swansea, Car",Union Workhouse,commercial_directory
-1844,,,,marthen,and Haverfordwest,Union Workhouse,commercial_directory
-1844,,,,To NEATH,by the Swansea coaches,Union Workhouse,commercial_directory
-1844,Prince,,,To NEWBRIDGE,the  of Wales,Union Workhouse,commercial_directory
-1844,,,,from the Tredegar Arms,every alter,Union Workhouse,commercial_directory
-1844,,,,noon,(Sunday excepted) at four; goes,Union Workhouse,commercial_directory
-1844,,,,through Bassaleg,Risca & Abercarne,Union Workhouse,commercial_directory
-1844,,,,To PONTYPOOL,"a Coach, from the",Union Workhouse,commercial_directory
-1844,,,,Heath Cock Inn,every day (Sunday,Union Workhouse,commercial_directory
-1844,,,,excepted),upon the arrival of the packet,Union Workhouse,commercial_directory
-1844,,,,from,Bristol; goes through Caerlcon,Union Workhouse,commercial_directory
-1844,,,,To SWANSEA,the Cymro (from Bristol,Union Workhouse,commercial_directory
-1844,,,,calls,at the King's Head Inn and the,Union Workhouse,commercial_directory
-1844,,,,Westgate Inn,on alternate afternoons,Union Workhouse,commercial_directory
-1844,,,,Sunday,excepted) at half-past three—,Union Workhouse,commercial_directory
-1844,,,,and an Omnibus,from the Tredegar,Union Workhouse,commercial_directory
-1844,,,,Arms,every morning (Sunday excep-teel,Union Workhouse,commercial_directory
-1844,,,,at,half-past seven and eight—and one,Union Workhouse,commercial_directory
-1844,,,,from the Westgate Inn,every Monday,Union Workhouse,commercial_directory
-1844,,,,Wednesday,and Friday morning at,Union Workhouse,commercial_directory
-1844,,,,eight; goes through Cardiff,Cowbridge,Union Workhouse,commercial_directory
-1844,,,,East,Gend and Neath,Union Workhouse,commercial_directory
-1844,,,,To TREDEGAR,"the Royal Mail, from",Union Workhouse,commercial_directory
-1844,,,,the King's Head Inn,every afternoon,Union Workhouse,commercial_directory
-1844,,,,at,half-past two; goes through Risen,Union Workhouse,commercial_directory
-1844,,,,Newbridge,"Bedwas, and Bedwelly",Union Workhouse,commercial_directory
+1844,Skinner Street,,Custom House,Collector—Edward Bell,Esq,,commercial_directory
+1844,,,Custom House,Comptroller—Robert,Cullum,,commercial_directory
+1844,,,Custom House,Long,Room Clerk—John Latch,,commercial_directory
+1844,,,Custom House,Searcher,&c.—John Butten,,commercial_directory
+1844,,,Custom House,Tide,Surveyor—Edward Frost,,commercial_directory
+1844,,,Custom House,Tide Waiters—Edward Johns,George,,commercial_directory
+1844,,,Custom House,Rogers,and Henry Reynolds,,commercial_directory
+1844,,,Custom House,Boatmen—Richard,Trew and John Frost,,commercial_directory
+1844,,,Custom House,Collector,of Lights and Harbour Dues—,,commercial_directory
+1844,,,Custom House,John,Smith Phillips,,commercial_directory
+1844,Downing,,Union Workhouse,Clerk,to the Union—Wm. Evans,,commercial_directory
+1844,,,Union Workhouse,Master—William,Flint,,commercial_directory
+1844,,,Union Workhouse,Matron—Mary,Flint,,commercial_directory
+1844,,,Union Workhouse,Relieving,Officers—William Withycombe,,commercial_directory
+1844,,,Union Workhouse,Harris,"Winner Perkins, and Thomas",,commercial_directory
+1844,,,Union Workhouse,Morgan,Venner,,commercial_directory
+1844,,,Union Workhouse,To BIRMINGHAM,"the From (Car-dif) calls at the King's Head Inn,every Monday, Wednesday and Friday morning at eight; goes through Usk, Monmouth, Ross, Ledbury, Malver",,commercial_directory
+1844,,,Union Workhouse,To BRISTOL,"the Cymro (from Swansea) calls alternately at the King's Head Inn and the Westgate Inn, afternoon(Sunday excepted) at one; goes thro' Chepstow",,commercial_directory
+1844,,,Union Workhouse,To CARDIFF,"the Hero (from Birming-ham) calls at the King's Head Inn, every evening at eight—and Omnibuses, from the Tredegar Arms, every morning at eight and aft",,commercial_directory
+1844,,,Union Workhouse,To COWBRIDGE,by Swansea Coaches,,commercial_directory
+1844,,,Union Workhouse,To,GLOUCESTER & CHELTENHAM,,commercial_directory
+1844,,,Union Workhouse,To MILFORD HAVEN,the Royal Mail,,commercial_directory
+1844,,,Union Workhouse,from,Bristol) calls at the King's Head,,commercial_directory
+1844,,,Union Workhouse,Inn,every morning at half-past nine;,,commercial_directory
+1844,,,Union Workhouse,goes through Cardiff,"Swansea, Car",,commercial_directory
+1844,,,Union Workhouse,marthen,and Haverfordwest,,commercial_directory
+1844,,,Union Workhouse,To NEATH,by the Swansea coaches,,commercial_directory
+1844,Prince,,Union Workhouse,To NEWBRIDGE,the  of Wales,,commercial_directory
+1844,,,Union Workhouse,from the Tredegar Arms,every alter,,commercial_directory
+1844,,,Union Workhouse,noon,(Sunday excepted) at four; goes,,commercial_directory
+1844,,,Union Workhouse,through Bassaleg,Risca & Abercarne,,commercial_directory
+1844,,,Union Workhouse,To PONTYPOOL,"a Coach, from the",,commercial_directory
+1844,,,Union Workhouse,Heath Cock Inn,every day (Sunday,,commercial_directory
+1844,,,Union Workhouse,excepted),upon the arrival of the packet,,commercial_directory
+1844,,,Union Workhouse,from,Bristol; goes through Caerlcon,,commercial_directory
+1844,,,Union Workhouse,To SWANSEA,the Cymro (from Bristol,,commercial_directory
+1844,,,Union Workhouse,calls,at the King's Head Inn and the,,commercial_directory
+1844,,,Union Workhouse,Westgate Inn,on alternate afternoons,,commercial_directory
+1844,,,Union Workhouse,Sunday,excepted) at half-past three—,,commercial_directory
+1844,,,Union Workhouse,and an Omnibus,from the Tredegar,,commercial_directory
+1844,,,Union Workhouse,Arms,every morning (Sunday excep-teel,,commercial_directory
+1844,,,Union Workhouse,at,half-past seven and eight—and one,,commercial_directory
+1844,,,Union Workhouse,from the Westgate Inn,every Monday,,commercial_directory
+1844,,,Union Workhouse,Wednesday,and Friday morning at,,commercial_directory
+1844,,,Union Workhouse,eight; goes through Cardiff,Cowbridge,,commercial_directory
+1844,,,Union Workhouse,East,Gend and Neath,,commercial_directory
+1844,,,Union Workhouse,To TREDEGAR,"the Royal Mail, from",,commercial_directory
+1844,,,Union Workhouse,the King's Head Inn,every afternoon,,commercial_directory
+1844,,,Union Workhouse,at,half-past two; goes through Risen,,commercial_directory
+1844,,,Union Workhouse,Newbridge,"Bedwas, and Bedwelly",,commercial_directory
 1844,,,,To BLAINA,"NANTGYGLO, WANYLUGAN",Carriers,commercial_directory
 1844,,,,and Brynmmawr,"Charles Jenkins,from",Carriers,commercial_directory
 1844,,,,his house,every Monday,Carriers,commercial_directory

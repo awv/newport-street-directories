@@ -207,6 +207,29 @@ def main() -> None:
     for k, v in comma_kinds.most_common():
         print(f"   {k}: {v}")
 
+    # 4. Structural / trade-bleed anomalies (forename in trade, surname in building_name, nav junk / street headers)
+    struct_counts = Counter()
+    for r in rows:
+        hn = (r.get("house_number") or "").strip()
+        bldg = (r.get("building_name") or "").strip()
+        sur = (r.get("surname") or "").strip()
+        fore = (r.get("forename") or "").strip()
+        tr = (r.get("trade") or "").strip()
+        if not any((hn, bldg, sur, fore, tr)):
+            struct_counts["empty_row"] += 1
+        elif "back to previous page" in (sur + " " + fore + " " + tr).lower() or "back to search" in (sur + " " + fore + " " + tr).lower():
+            struct_counts["nav_junk"] += 1
+        elif bldg and not fore and bldg.lower() in known_surnames and (TITLE_RE.match(sur) or (sur.split()[0].lower().rstrip(".") in ALL_FORE if sur else False)):
+            struct_counts["bldg_is_surname"] += 1
+        elif sur and not fore and tr and re.match(r"^[A-Z][a-z'\-]+$", sur):
+            first_tr = tr.split(",")[0].strip()
+            if TITLE_RE.match(first_tr) or (first_tr.split()[0].lower().rstrip(".") in ALL_FORE if first_tr else False):
+                struct_counts["fore_in_trade"] += 1
+
+    print(f"\n4. Structural / trade-bleed anomalies: {sum(struct_counts.values())}")
+    for k, v in struct_counts.most_common():
+        print(f"   {k}: {v}")
+
 
 if __name__ == "__main__":
     main()

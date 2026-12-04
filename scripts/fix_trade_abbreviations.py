@@ -85,7 +85,684 @@ REPLACEMENTS = [
     (re.compile(r"\bcarpenr\b", re.I), "Carpenter"),
     (re.compile(r"\bnurseryn\b", re.I), "Nurseryman"),
     (re.compile(r"\btobacongt\b", re.I), "Tobacconist"),
+    (re.compile(r"\bfruit['’]?e?r\.?(?=\b|\s|$)", re.I), "Fruiterer"),
+    (re.compile(r"\bship\s+reprirrs\b", re.I), "Ship Repairers"),
+    (re.compile(r"\bshipcarptnr\b", re.I), "Ship Carpenter"),
+    (re.compile(r"\bcarptnr\b", re.I), "Carpenter"),
+    (re.compile(r"\bcab\s+proptrs\b", re.I), "Cab Proprietors"),
+    (re.compile(r"\bassistant\.?\s+schlmstr\b", re.I), "Assistant Schoolmaster"),
+    (re.compile(r"\bschlmstr\b", re.I), "Schoolmaster"),
+    (re.compile(r"\bschoolmr\b", re.I), "Schoolmaster"),
+    (re.compile(r"\b(?:iromvorker|ironwkr)\b", re.I), "Ironworker"),
+    (re.compile(r"\bcaretakr\b", re.I), "Caretaker"),
+    (re.compile(r"\bmers\.?(?=\b|\s|$)", re.I), "Merchants"),
+    (re.compile(r"\bcert,?\s+nurse\b", re.I), "Certified Nurse"),
+    (re.compile(r"\bpaintr\b", re.I), "Painter"),
+    (re.compile(r"\bplumbr\b", re.I), "Plumber"),
+    (re.compile(r"\bcoachbuildr\b", re.I), "Coachbuilder"),
+    (re.compile(r"\bcarriage\s+buildr\b", re.I), "Carriage Builder"),
+    (re.compile(r"\benginr\b", re.I), "Engineer"),
+    (re.compile(r"\bmouldr\b", re.I), "Moulder"),
+    (re.compile(r"\bloco\.?\s+fittr\b", re.I), "Locomotive Fitter"),
+    (re.compile(r"\bgasfitt?r\b", re.I), "Gasfitter"),
+    (re.compile(r"\bpipe\s+fittr\b", re.I), "Pipe Fitter"),
+    (re.compile(r"\bfittr\b", re.I), "Fitter"),
+    (re.compile(r"\bbottlemakr\b", re.I), "Bottlemaker"),
+    (re.compile(r"\bbootmakr\b", re.I), "Bootmaker"),
+    (re.compile(r"\bnailmakr\b", re.I), "Nailmaker"),
+    (re.compile(r"\bbasketmakr\b", re.I), "Basketmaker"),
+    (re.compile(r"\bwatchmakr\b", re.I), "Watchmaker"),
+    (re.compile(r"\bblrmakr\b", re.I), "Boilermaker"),
+    (re.compile(r"\bchairmakr\b", re.I), "Chairmaker"),
+    (re.compile(r"\bropemakr\b", re.I), "Ropemaker"),
+    (re.compile(r"\bcabinetmakr\b", re.I), "Cabinetmaker"),
+    (re.compile(r"\bbookbndr\b", re.I), "Bookbinder"),
+    (re.compile(r"\bprintr\b", re.I), "Printer"),
+    (re.compile(r"\bvarnishr\b", re.I), "Varnisher"),
+    (re.compile(r"\bgrocr\b", re.I), "Grocer"),
+    (re.compile(r"\bbeer\s+retailr\b", re.I), "Beer Retailer"),
+    (re.compile(r"\boutfittr\b", re.I), "Outfitter"),
 ]
+
+EXACT_TRADE_OVERRIDES = {
+    "milkman, &c.": "Milkman, &c.",
+    "warehoman": "Warehouseman",
+    "timekeeper,": "Timekeeper",
+    "photophr": "Photographer",
+    "govt. auditr": "Government Auditor",
+    "confctr.": "Confectioner",
+    "fitters, etc.": "Fitters, Etc.",
+    "gasworkr": "Gasworker",
+    "signwriters, painters, etc.": "Signwriters, Painters, Etc.",
+    "buttermchts": "Buttermerchants",
+    "accountt": "Accountant",
+    "pawn brokers and outfitters": "Pawn Brokers and Outfitters",
+    "laber": "Labourer",
+    "ironwrkr j": "Ironworker",
+    "mgr.": "Manager",
+    "shearr": "Shearer",
+    "director of higher education": "Director of Higher Education",
+    "vice chairman": "Vice Chairman",
+    "ship chandlers, etc.": "Ship Chandlers, Etc.",
+    "iron foundr": "Iron Founder",
+    "blders yard": "Builders Yard",
+    "buildrs yd": "Builders Yard",
+    "coal trimr.": "Coal Trimmer",
+    "greengr.": "Greengrocer",
+    "turner, etc.": "Turner, Etc.",
+    "insptr.": "Inspector",
+    "managr": "Manager",
+    "raily guard": "Railway Guard",
+    "sergeant mjr.": "Sergeant Major",
+    "tailor, clothiers, etc.": "Tailor, Clothiers, Etc.",
+    "civil engineers, &c.": "Civil Engineers, &c.",
+    "bookseller, stationer, printer, etc.": "Bookseller, Stationer, Printer, Etc.",
+    "solicitors (22)": "Solicitors",
+    "architects and surveyors": "Architects and Surveyors",
+    "accountant and auditor (17)": "Accountant And Auditor",
+    "patent agent": "Patent Agent",
+    "photogrphrs": "Photographers",
+    "hatters, hosiers, etc.": "Hatters, Hosiers, Etc.",
+    "hatter, &c.": "Hatter, &c.",
+    "silversmith, etc.": "Silversmith, Etc.",
+    "mining engineers": "Mining Engineers",
+    "chemists": "Chemists",
+    "seaman.": "Seaman",
+    "fish mongers, poulterers, etc": "Fish Mongers, Poulterers, Etc",
+    "corn seed, & flour merchants": "Corn Seed, & Flour Merchants",
+    "laborr": "Labourer",
+    "general grocer": "General Grocer",
+    "shopkeepr": "Shopkeeper",
+    "w. bootmaker": "Bootmaker",
+    "brickworks": "Brickworks",
+    "boilermrkr": "Boilermaker",
+    "wheelwrght": "Wheelwright",
+    "printer, stationer, etc.": "Printer, Stationer, Etc.",
+    "shipbrkr, &c": "Shipbroker, &c",
+    "shipbrokers & coal merchants": "Shipbrokers & Coal Merchants",
+    "shipbrokers, etc,": "Shipbrokers, Etc.",
+    "pit wood, and general merchant": "Pit Wood, and General Merchant",
+    "coal and pit wood merchants, shipbrokers, etc.": "Coal and Pit Wood Merchants, Shipbrokers, Etc.",
+    "builders merchants, also ironmgrs": "Builders Merchants, Also Ironmongers",
+    "coach blders": "Coach Builders",
+    "consulting electrical engnrs.": "Consulting Electrical Engineers",
+    "corn merct.": "Corn Merchant",
+    "shop & office fitters": "Shop & Office Fitters",
+    "boot finishr": "Boot Finisher",
+    "baker,": "Baker",
+    "engineers, &c": "Engineers, &c",
+    "manager (37)": "Manager",
+    "incorporated accountants (24)": "Incorporated Accountants",
+    "house and estate agent (13)": "House And Estate Agent",
+    "architects (23)": "Architects",
+    "printer, and stationer": "Printer and Stationer",
+    "ladies and childrens outfitting& baby linen": "Ladies and Childrens Outfitting & Baby Linen",
+    "piano forte and music whouse": "Piano Forte and Music Warehouse",
+    "contractors, &c.": "Contractors, &c.",
+    "artists and photographers": "Artists and Photographers",
+    "drapers, milliners & dressmakers": "Drapers, Milliners & Dressmakers",
+    "auctioneers, accountants, &c": "Auctioneers, Accountants, &c",
+    "superintendnt": "Superintendent",
+    "tobacconists and hairdressers": "Tobacconists and Hairdressers",
+    "goldsmths": "Goldsmiths",
+    "ironmongers, &c.": "Ironmongers, &c.",
+    "house furnr": "House Furnishers",
+    "coal merchant and ship broker": "Coal Merchant and Ship Broker",
+    "milliners, etc.": "Milliners, Etc.",
+    "fish monger, etc.": "Fish Monger, Etc.",
+    "potato merchant, fruiterer, etc.": "Potato Merchant, Fruiterer, Etc.",
+    "hardware & music warehouse": "Hardware & Music Warehouse",
+    "china dealer, etc.": "China Dealer, Etc.",
+    "tobacnist": "Tobacconist",
+    "photogphrs.": "Photographers",
+    "gilder, &c.": "Gilder, &c.",
+    "milliners, &c.": "Milliners, &c.",
+    "china dealer, &c.": "China Dealer, &c.",
+    "baker, etc.": "Baker, Etc.",
+    "electric engr.": "Electrical Engineer",
+    "fitters turner": "Fitters Turner",
+    "ostler": "Ostler",
+    "milkvendr": "Milk Vendor",
+    "undertakers, etc.": "Undertakers, Etc.",
+    "boiler makers helper": "Boiler Makers Helper",
+    "wheel wgt": "Wheelwright",
+    "vaccination officer": "Vaccination Officer",
+    "pattnmaker": "Patternmaker",
+    "signlman": "Signalman",
+    "wheelwgts": "Wheelwrights",
+    "gen. mrcht": "General Merchant",
+    "linesmen": "Linesmen",
+    "wheelwghts": "Wheelwrights",
+    "butcher, etc.": "Butcher, Etc.",
+    "milliner, etc.": "Milliner, Etc.",
+    "confectnrs.": "Confectioners",
+    "steel worker": "Steel Worker",
+    "docker": "Docker",
+    "p.o.": "P.O.",
+    "steelworker": "Steelworker",
+    "fitter's helper": "Fitter's Helper",
+    "boot repairer": "Boot Repairer",
+    "lorry driver": "Lorry Driver",
+    "ironworkr": "Ironworker",
+    "garage": "Garage",
+    "pilot's man": "Pilot's Man",
+    "blrmaker": "Boilermaker",
+    "master mariner": "Master Mariner",
+    "civil servant": "Civil Servant",
+    "stlwkr": "Steelworker",
+    "bus driver": "Bus Driver",
+    "shipwgt": "Shipwright",
+    "irnwkr": "Ironworker",
+    "carpentr": "Carpenter",
+    "grocer's assistant": "Grocer's Assistant",
+    "platelyr": "Platelayer",
+    "grocer": "Grocer",
+    "j.p.": "J.P.",
+    "engineerdriver": "Engineer Driver",
+    "pilot's assistant": "Pilot's Assistant",
+    "boot maker": "Boot Maker",
+    "pawnbroker and outfitter": "Pawnbroker and Outfitter",
+    "newsagent and tobacconist": "Newsagent and Tobacconist",
+    "wine and spirit merchants": "Wine and Spirit Merchants",
+    "gen shop": "General Shop",
+    "shipcarptr": "Ship Carpenter",
+    "seamn": "Seaman",
+    "bricklyr": "Bricklayer",
+    "shipcarpenter": "Ship Carpenter",
+    "steelwrkr": "Steelworker",
+    "tailor": "Tailor",
+    "p.o. clerk": "P.O. Clerk",
+    "boat man": "Boat Man",
+    "cargo worker": "Cargo Worker",
+    "gwr": "G.W.R.",
+    "confectionr": "Confectioner",
+    "commercial traveller": "Commercial Traveller",
+    "dairy man": "Dairy Man",
+    "hoist man": "Hoist Man",
+    "electrical engineer": "Electrical Engineer",
+    "commission agent": "Commission Agent",
+    "shunter g.w.r.": "Shunter G.W.R.",
+    "clerk": "Clerk",
+    "stock and share brokers": "Stock and Share Brokers",
+    "corn and seed merchants": "Corn and Seed Merchants",
+    "grocer &c": "Grocer &c",
+    "dock man": "Dock Man",
+    "machnst": "Machinist",
+    "prof. music": "Professor of Music",
+    "market gardener": "Market Gardener",
+    "chemist and druggist": "Chemist and Druggist",
+    "police constable": "Police Constable",
+    "gaswkr": "Gasworker",
+    "ironwnkr": "Ironworker",
+    "bd. of trade": "Board of Trade",
+    "ironrwkr": "Ironworker",
+    "engnr": "Engineer",
+    "tube worker": "Tube Worker",
+    "labrer": "Labourer",
+    "fitter's hlp": "Fitter's Helper",
+    "berthing mas": "Berthing Master",
+    "schoolmastr": "Schoolmaster",
+    "glass wks": "Glass Works",
+    "electcn": "Electrician",
+    "confectnr": "Confectioner",
+    "greengrcr": "Greengrocer",
+    "mason's labourer": "Mason's Labourer",
+    "inspectr": "Inspector",
+    "shipwrt": "Shipwright",
+    "railway man": "Railway Man",
+    "coal trimr": "Coal Trimmer",
+    "warehsman": "Warehouseman",
+    "ship's painter": "Ship's Painter",
+    "builder's yard": "Builder's Yard",
+    "engine man": "Engine Man",
+    "police sgt": "Police Sergeant",
+    "goods grd": "Goods Guard",
+    "engine dr": "Engine Driver",
+    "shipwrigt": "Shipwright",
+    "lath render": "Lath Render",
+    "travelling draper": "Travelling Draper",
+    "agent": "Agent",
+    "car man": "Car Man",
+    "greengcr": "Greengrocer",
+    "fitter's helpr": "Fitter's Helper",
+    "carpenter's shop": "Carpenter's Shop",
+    "fancy rep": "Fancy Repository",
+    "shoemaker": "Shoemaker",
+    "motor man": "Motor Man",
+    "painter &c": "Painter &c",
+    "civil serv": "Civil Servant",
+    "dos wks": "Dos Works",
+    "haulr": "Haulier",
+    "boot and shoemaker": "Boot and Shoemaker",
+    "quarry man": "Quarry Man",
+    "supervisor": "Supervisor",
+    "trimr": "Trimmer",
+    "engineer dr": "Engine Driver",
+    "greengrocer": "Greengrocer",
+    "ship and insurance brokers": "Ship and Insurance Brokers",
+    "baker &c": "Baker &c",
+    "tubeworker": "Tubeworker",
+    "confctr": "Confectioner",
+    "clerk g.w.r.": "Clerk G.W.R.",
+    "shipowners and brokers": "Shipowners and Brokers",
+    "builder's yd": "Builder's Yard",
+    "guard, g.w.r.": "Guard G.W.R.",
+    "ladies' sch": "Ladies' School",
+    "bank clerk": "Bank Clerk",
+    "carpenter": "Carpenter",
+    "road man": "Road Man",
+    "tubewkr": "Tubeworker",
+    "holder-up": "Holder-up",
+    "linotype operator": "Linotype Operator",
+    "glass blowr": "Glass Blower",
+    "storekpr": "Storekeeper",
+    "glass blr": "Glass Blower",
+    "ship's steward": "Ship's Steward",
+    "school for girls": "School for Girls",
+    "wire man": "Wire Man",
+    "slinger": "Slinger",
+    "surgeon": "Surgeon",
+    "coaltrmr": "Coaltrimmer",
+    "tally clerk": "Tally Clerk",
+    "glassblwr": "Glassblower",
+    "irondressr": "Irondresser",
+    "sugar boilr": "Sugar Boiler",
+    "carpt": "Carpenter",
+    "machst": "Machinist",
+    "coal merchnt": "Coal Merchant",
+    "cab man": "Cab Man",
+    "cellar man": "Cellar Man",
+    "general stores": "General Stores",
+    "engr": "Engineer",
+    "glasswkr": "Glassworker",
+    "orb wks": "Orb Works",
+    "engineer dr.": "Engine Driver",
+    "refreshmnts": "Refreshments",
+    "rly clerk": "Railway Clerk",
+    "pilot": "Pilot",
+    "mgr": "Manager",
+    "chimney swp": "Chimney Sweep",
+    "rly guard": "Railway Guard",
+    "plasterer's yard": "Plasterer's Yard",
+    "foundry man": "Foundry Man",
+    "blacksmth": "Blacksmith",
+    "shopkpr": "Shopkeeper",
+    "conf": "Confectioner",
+    "tobacconist & confectioner": "Tobacconist & Confectioner",
+    "ship repr": "Ship Repairer",
+    "van man": "Van Man",
+    "stocktkr": "Stocktaker",
+    "cranedvr": "Cranedriver",
+    "shipbrkr": "Shipbroker",
+    "builder": "Builder",
+    "iworker": "Ironworker",
+    "motor dr": "Motor Driver",
+    "fitters' hlp": "Fitters' Helper",
+    "bricklayr": "Bricklayer",
+    "corporation employee": "Corporation Employee",
+    "van driver": "Van Driver",
+    "weigh man": "Weigh Man",
+    "brklyr": "Bricklayer",
+    "rubberwkr": "Rubberworker",
+    "leather dresr": "Leather Dresser",
+    "confectnrs": "Confectioners",
+    "berthing mas.": "Berthing Master",
+    "rly inspector": "Railway Inspector",
+    "shipcarpentr": "Shipcarpenter",
+    "tailor and draper": "Tailor and Draper",
+    "lodgings": "Lodgings",
+    "btchr": "Butcher",
+    "hairdsr": "Hairdresser",
+    "gen. shop": "General Shop",
+    "lamp lighter": "Lamp Lighter",
+    "sanitary inspector": "Sanitary Inspector",
+    "builders merchants": "Builders Merchants",
+    "fuelworker": "Fuelworker",
+    "trvlr": "Traveller",
+    "strkpr": "Storekeeper",
+    "warehsm": "Warehouseman",
+    "cafe": "Cafe",
+    "upholstr": "Upholsterer",
+    "mat and bag merchants": "Mat and Bag Merchants",
+    "prov. merchant": "Provision Merchant",
+    "dyeing and cleaning works": "Dyeing and Cleaning Works",
+    "tobacconist and confectioner": "Tobacconist and Confectioner",
+    "dyers and cleaners": "Dyers and Cleaners",
+    "ship's cook": "Ship's Cook",
+    "steward": "Steward",
+    "draper &c": "Draper &c",
+    "haulage contractor": "Haulage Contractor",
+    "ironwk": "Ironworker",
+    "coal merc": "Coal Merchant",
+    "ladies hairdresser": "Ladies Hairdresser",
+    "mkt gardener": "Market Gardener",
+    "builder & contractor": "Builder & Contractor",
+    "glass wk": "Glass Worker",
+    "wagon rep": "Wagon Repairer",
+    "window clr": "Window Cleaner",
+    "sugar blr": "Sugar Boiler",
+    "tram condctr": "Tram Conductor",
+    "painter g.w.r.": "Painter G.W.R.",
+    "proprietor": "Proprietor",
+    "rubber wks": "Rubber Works",
+    "grocers and provision merchants": "Grocers and Provision Merchants",
+    "haulier and coal merchant": "Haulier and Coal Merchant",
+    "clerk p.o.": "Clerk P.O.",
+    "confectioner and restaurant": "Confectioner and Restaurant",
+    "coal shipping staithes (5)": "Coal Shipping Staithes",
+    "printing wks": "Printing Works",
+    "insuranceagent": "Insurance Agent",
+    "confectioner": "Confectioner",
+    "chemists and druggists": "Chemists and Druggists",
+    "store keeper": "Store Keeper",
+    "(j) carpenter": "Carpenter",
+    "draper": "Draper",
+    "lamplightr": "Lamplighter",
+    "boot and shoe maker": "Boot and Shoe Maker",
+    "cabinet makers and upholsterers": "Cabinet Makers and Upholsterers",
+    "baker &c": "Baker",
+    "school teacher": "School Teacher",
+    "manager": "Manager",
+    "registrar of births and deaths": "Registrar of Births and Deaths",
+    "ships painter": "Ships Painter",
+    "optician and chronometer maker": "Optician and Chronometer Maker",
+    "carpenters and builders": "Carpenters and Builders",
+    "coaltrimmer": "Coal Trimmer",
+    "loco. foreman": "Locomotive Foreman",
+    "auctioneer and accountant": "Auctioneer and Accountant",
+    "bookseller and fancy repository": "Bookseller and Fancy Repository",
+    "orb works": "Orb Works",
+    "beer retailer": "Beer Retailer",
+    "tailor and outfitter": "Tailor and Outfitter",
+    "builders yard": "Builders Yard",
+    "saddler and harness maker": "Saddler and Harness Maker",
+    "grocer and confectioner": "Grocer and Confectioner",
+    "timber and slate merchants": "Timber and Slate Merchants",
+    "watchmaker and jeweller": "Watchmaker and Jeweller",
+    "baker and confectioner": "Baker and Confectioner",
+    "professor of music": "Professor of Music",
+    "butcher": "Butcher",
+    "architect and surveyor": "Architect and Surveyor",
+    "draper and milliner": "Draper and Milliner",
+    "grocer and baker": "Grocer and Baker",
+    "hairdresser and tobacconist": "Hairdresser and Tobacconist",
+    "drapers and milliners": "Drapers and Milliners",
+    "grocer &c.": "Grocer",
+    "irnwk": "Ironworker",
+    "pastry cooks": "Pastry Cooks",
+    "coal agent": "Coal Agent",
+    "grocers": "Grocers",
+    "grocer and tea dealer": "Grocer and Tea Dealer",
+    "dressmaker": "Dressmaker",
+    "laundress": "Laundress",
+    "lodging house keeper": "Lodging House Keeper",
+    "grocer, &c.": "Grocer",
+    "caretaker": "Caretaker",
+    "baker, grocer and confectioner": "Baker, Grocer and Confectioner",
+    "travlr.": "Traveller",
+    "contractor": "Contractor",
+    "dress and mantle maker": "Dress and Mantle Maker",
+    "milliner": "Milliner",
+    "accountant": "Accountant",
+    "day school": "Day School",
+    "grocer & baker": "Grocer & Baker",
+    "superintendent": "Superintendent",
+    "nurseryman": "Nurseryman",
+    "watchmakers": "Watchmakers",
+    "milliner and dressmaker": "Milliner and Dressmaker",
+    "mason": "Mason",
+    "ironmonger": "Ironmonger",
+    "baker and grocer": "Baker and Grocer",
+    "green grocer": "Green Grocer",
+    "blacksmith": "Blacksmith",
+    "straw bonnet maker": "Straw Bonnet Maker",
+    "collector of taxes": "Collector of Taxes",
+    "n.s.p.c.c.": "N.S.P.C.C.",
+    "boarding and day school": "Boarding and Day School",
+    "fancy drapery and millinery": "Fancy Drapery and Millinery",
+    "printer and stationer": "Printer and Stationer",
+    "hairdresser": "Hairdresser",
+    "watch and clock maker": "Watch and Clock Maker",
+    "tram conductor": "Tram Conductor",
+    "acetylene burner": "Acetylene Burner",
+    "bailiff": "Bailiff",
+    "solicitor": "Solicitor",
+    "cabinet maker": "Cabinet Maker",
+    "baker": "Baker",
+    "fishmonger and fruiterer": "Fishmonger and Fruiterer",
+    "surgeon dentist": "Surgeon Dentist",
+    "hay dealer": "Hay Dealer",
+    "seedsman": "Seedsman",
+    "widow": "Widow",
+    "basket maker": "Basket Maker",
+    "linen and woollen draper": "Linen and Woollen Draper",
+    "farmer": "Farmer",
+    "harbour master": "Harbour Master",
+    "pawnbroker": "Pawnbroker",
+    "painter and glazier": "Painter and Glazier",
+    "shipping agent": "Shipping Agent",
+    "china and earthenware dealer": "China and Earthenware Dealer",
+    "ballast master": "Ballast Master",
+    "foreman": "Foreman",
+    "painter": "Painter",
+    "tea dealer and draper": "Tea Dealer and Draper",
+    "tiler and plasterer": "Tiler and Plasterer",
+    "junior": "Junior",
+    "shoe maker": "Shoe Maker",
+    "basket makers": "Basket Makers",
+    "restaurant": "Restaurant",
+    "physician and surgeon": "Physician and Surgeon",
+    "marble wks": "Marble Works",
+    "guard brecon & merthyr railway": "Guard Brecon & Merthyr Railway",
+    "labourer": "Labourer",
+    "colliery proprietors": "Colliery Proprietors",
+    "bookseller, stationer, and printer": "Bookseller, Stationer, and Printer",
+    "teacher": "Teacher",
+    "boot and shoe manufacturer": "Boot and Shoe Manufacturer",
+    "ladies school": "Ladies School",
+    "dress maker": "Dress Maker",
+    "furniture broker": "Furniture Broker",
+    "matron": "Matron",
+    "master": "Master",
+    "drapers": "Drapers",
+    "shipowner": "Shipowner",
+    "grocer and beer retailer": "Grocer and Beer Retailer",
+    "hair dresser": "Hair Dresser",
+    "marine store dealer": "Marine Store Dealer",
+    "surveyor": "Surveyor",
+    "boat builder": "Boat Builder",
+    "mariner": "Mariner",
+    "wine and spirit merchant": "Wine and Spirit Merchant",
+    "toy dealer": "Toy Dealer",
+    "tobacconist": "Tobacconist",
+    "eating house": "Eating House",
+    "proprietors": "Proprietors",
+    "secretary": "Secretary",
+    "bus conductor": "Bus Conductor",
+    "shipbrokers, etc.": "Shipbrokers, Etc.",
+    "police": "Police",
+    "whlwgt": "Wheelwright",
+    "labour'r": "Labourer",
+    "coal and pitwood merchants": "Coal and Pitwood Merchants",
+    "fruiterer and fishmonger": "Fruiterer and Fishmonger",
+    "drapers, milliners, fancy warehousemen, and house furnishers": "Drapers, Milliners, Fancy Warehousemen, and House Furnishers",
+    "tailors": "Tailors",
+    "fruiterer": "Fruiterer",
+    "undertakers": "Undertakers",
+    "pork butcher": "Pork Butcher",
+    "coal merchant": "Coal Merchant",
+    "photographic artist": "Photographic Artist",
+    "herbalist": "Herbalist",
+    "dyer": "Dyer",
+    "haulier": "Haulier",
+    "earthenware dealer": "Earthenware Dealer",
+    "wharf foreman": "Wharf Foreman",
+    "tidewaiter": "Tidewaiter",
+    "policeman": "Policeman",
+    "painter, plumber and glazier": "Painter, Plumber and Glazier",
+    "manufacturer": "Manufacturer",
+    "upholsteress": "Upholsteress",
+    "hosier": "Hosier",
+    "stone mason": "Stone Mason",
+    "whitesmith": "Whitesmith",
+    "school master": "School Master",
+    "watch maker": "Watch Maker",
+    "coach builders": "Coach Builders",
+    "ship owner": "Ship Owner",
+    "dress and straw bonnet maker": "Dress and Straw Bonnet Maker",
+    "milliner and dress maker": "Milliner and Dress Maker",
+    "hat manufacturer": "Hat Manufacturer",
+    "post office tavern": "Post Office Tavern",
+    "pipe maker": "Pipe Maker",
+    "pipe fitter": "Pipe Fitter",
+    "sanitary engineer": "Sanitary Engineer",
+    "marine engineer": "Marine Engineer",
+    "moulder": "Moulder",
+    "engineers": "Engineers",
+    "timber merchants": "Timber Merchants",
+    "ironworker": "Ironworker",
+    "trav": "Traveller",
+    "incorporated account's": "Incorporated Accountants",
+    "coal exporters": "Coal Exporters",
+    "wagon owners": "Wagon Owners",
+    "coachman": "Coachman",
+    "sweep": "Sweep",
+    "cab and carriage proprietors": "Cab and Carriage Proprietors",
+    "carpenter and builder": "Carpenter and Builder",
+    "analyst": "Analyst",
+    "engineer, &c.": "Engineer",
+    "gardener": "Gardener",
+    "confectioner and baker": "Confectioner and Baker",
+    "engineer & general smith": "Engineer & General Smith",
+    "bookseller and stationer": "Bookseller and Stationer",
+    "stationer and tobacconist": "Stationer and Tobacconist",
+    "umbrella maker": "Umbrella Maker",
+    "solicitors": "Solicitors",
+    "watchmaker": "Watchmaker",
+    "lodging house": "Lodging House",
+    "tripe dresser": "Tripe Dresser",
+    "photographer": "Photographer",
+    "dairyman": "Dairyman",
+    "cattle dealer": "Cattle Dealer",
+    "stationer": "Stationer",
+    "shipbroker": "Shipbroker",
+    "coal dealer": "Coal Dealer",
+    "grocer and provision dealer": "Grocer and Provision Dealer",
+    "grocer and tallow chandler": "Grocer and Tallow Chandler",
+    "water bailiff": "Water Bailiff",
+    "g.w.r. foreman": "G.W.R. Foreman",
+    "clerk of wks": "Clerk of Works",
+    "iron and oil merchants": "Iron and Oil Merchants",
+    "rev.": "Reverend",
+    "fried fish shop": "Fried Fish Shop",
+    "newsagent and wholesale and retail tobacconist": "Newsagent and Wholesale and Retail Tobacconist",
+    "ready-made clothing": "Ready-made Clothing",
+    "fruit and potato merchant": "Fruit and Potato Merchant",
+    "iron and steel merchant": "Iron and Steel Merchant",
+    "shop manager": "Shop Manager",
+    "draper &c": "Draper",
+    "water man": "Water Man",
+    "great western railway guard": "Great Western Railway Guard",
+    "bank manager": "Bank Manager",
+    "ship breaker": "Ship Breaker",
+    "fruit salesman": "Fruit Salesman",
+    "fnceman": "Furnaceman",
+    "gaswrkr": "Gasworker",
+    "bundler": "Bundler",
+    "lodging h": "Lodging House",
+    "wagon exm": "Wagon Examiner",
+    "rly clk": "Railway Clerk",
+    "bklyr": "Bricklayer",
+    "ironwrk": "Ironworker",
+    "ale and porter dealer": "Ale and Porter Dealer",
+    "malster": "Maltster",
+    "g.w.r. guard": "G.W.R. Guard",
+    "corn seed and forage dealer": "Corn Seed and Forage Dealer",
+    "flour and provision merchants": "Flour and Provision Merchants",
+    "undertakers and carriage proprietors": "Undertakers and Carriage Proprietors",
+    "accountants and auditors": "Accountants and Auditors",
+    "egg and fish merchant": "Egg and Fish Merchant",
+    "monmouthshire and south wales supply stores": "Monmouthshire and South Wales Supply Stores",
+    "stock and share broker": "Stock and Share Broker",
+    "timber float": "Timber Float",
+    "laborer": "Labourer",
+    "music and fancy goods warehouse": "Music and Fancy Goods Warehouse",
+    "dock foundry": "Dock Foundry",
+    "french teacher": "French Teacher",
+    "grocer and plasterer": "Grocer and Plasterer",
+    "draper and outfitter": "Draper and Outfitter",
+    "grocer & sundries": "Grocer & Sundries",
+    "steelwkr": "Steelworker",
+    "p.o.": "P.O.",
+    "chaffeur": "Chauffeur",
+    "furnace man": "Furnace Man",
+    "warehouse man": "Warehouse Man",
+    "wiredrawer": "Wire Drawer",
+    "wagon repr": "Wagon Repairer",
+    "m.d.": "M.D.",
+    "ironwr": "Ironworker",
+    "enginedriver": "Engine Driver",
+    "gen. dealer": "General Dealer",
+    "clk": "Clerk",
+    "accountnt": "Accountant",
+    "hmc": "H.M.C.",
+    "crane dr": "Crane Driver",
+    "coachbldr": "Coachbuilder",
+    "elec engineer": "Electrical Engineer",
+    "builder and contractor": "Builder and Contractor",
+    "assistnt": "Assistant",
+    "gen dealer": "General Dealer",
+    "brklayer": "Bricklayer",
+    "mtr driver": "Motor Driver",
+    "account": "Accountant",
+    "solicitr": "Solicitor",
+    "shipchandlers and bonded store merchants": "Shipchandlers and Bonded Store Merchants",
+    "fancy repository and newsagent": "Fancy Repository and Newsagent",
+    "tobacc": "Tobacconist",
+    "solicitor and commissioner for oaths": "Solicitor and Commissioner for Oaths",
+    "civil and mining engineers": "Civil and Mining Engineers",
+    "carputr": "Carpenter",
+    "confectioner and pastrycook": "Confectioner and Pastrycook",
+    "iron and oil merchant": "Iron and Oil Merchant",
+    "refreshmts": "Refreshments",
+    "draper's assistant": "Draper's Assistant",
+    "guard, brecon & merthyr railway": "Guard, Brecon & Merthyr Railway",
+    "shop assist.": "Shop Assistant",
+    "jp": "J.P.",
+    "motor mech": "Motor Mechanic",
+    "fuelwkr": "Fuelworker",
+    "loco. driver": "Locomotive Driver",
+    "timber measurer's office": "Timber Measurer's Office",
+    "g.w.r. enquiry office": "G.W.R. Enquiry Office",
+    "sail and waterproof cover manufacturer": "Sail and Waterproof Cover Manufacturer",
+    "tel. clerk": "Telephone Clerk",
+    "tel clerk": "Telephone Clerk",
+    "tel. fitter": "Telephone Fitter",
+    "tel. engineer": "Telephone Engineer",
+    "tel. engn'r": "Telephone Engineer",
+    "tel inspector": "Telephone Inspector",
+    "lab": "Labourer",
+    "ptr": "Painter",
+    "dr.": "Doctor",
+    "gcr": "Grocer",
+    "mar": "Mariner",
+    "ce": "Civil Engineer",
+    "wid": "Widow",
+    "mrc": "Merchant",
+    "trm": "Coal Trimmer",
+    "mec": "Mechanic",
+    "nse": "Nurse",
+    "grd": "Guard",
+    "inn": "Innkeeper",
+    "geo. foreman": "General Foreman",
+    "surgeon, daily from 4 to 5": "Surgeon",
+    "surgeon—daily from 4 to 5": "Surgeon",
+    "wheelwgt": "Wheelwright",
+    "shoemakr": "Shoemaker",
+    "factoryhand": "Factory Hand",
+    "temp agent": "Temperance Agent",
+    "wdw": "Widow",
+}
 
 COMMON_FORE = {
     "william", "wm.", "john", "jno.", "thomas", "thos.", "george", "geo.",
@@ -196,6 +873,41 @@ def strip_edge_dashes(val: str) -> str:
     return s.strip()
 
 
+JUNCTION_SUFFIX_MAP = {
+    "st": "Street", "street": "Street",
+    "rd": "Road", "road": "Road",
+    "ln": "Lane", "lane": "Lane",
+    "ter": "Terrace", "terr": "Terrace", "terrace": "Terrace",
+    "pl": "Place", "place": "Place",
+    "ct": "Court", "court": "Court",
+    "cres": "Crescent", "crescent": "Crescent",
+    "ave": "Avenue", "avenue": "Avenue",
+    "sq": "Square", "square": "Square",
+    "bldgs": "Buildings", "buildings": "Buildings",
+    "pass": "Passage", "passage": "Passage",
+    "pk": "Park", "park": "Park",
+}
+JUNCTION_HYPHEN_RE = re.compile(
+    r"([A-Za-z'’]+)-("
+    r"street|st\.?|road|rd\.?|lane|ln\.?|terrace|terr?\.?|place|pl\.?|court|ct\.?|"
+    r"wharf|park|pk\.?|crescent|cres\.?|avenue|ave\.?|parade|square|sq\.?|hill|"
+    r"row|walk|way|grove|buildings|bldgs\.?|bridge|yard|passage|pass\.?|alley|"
+    r"close|view|rise|bank|green|cross|dock|quay|mews|villas"
+    r")(?=\b|\s|[.,;\)\]]|$)",
+    re.I,
+)
+
+
+def fix_junction_hyphens(val: str) -> str:
+    if not re.search(r"\bhere\s+(?:is|are)\b", val, re.I):
+        return val
+    def _rep(m: re.Match[str]) -> str:
+        suf = m.group(2).rstrip(".").lower()
+        norm = JUNCTION_SUFFIX_MAP.get(suf, suf.capitalize())
+        return f"{m.group(1)} {norm}"
+    return JUNCTION_HYPHEN_RE.sub(_rep, val)
+
+
 def fix_ho(val: str, col: str) -> str:
     new_val = HO_RE.sub(
         lambda m: m.group(0) if m.group(1).lower() == "westward" else f"{m.group(1)}{m.group(2)}House",
@@ -210,7 +922,9 @@ def fix_ho(val: str, col: str) -> str:
 
 
 def fix_trade(trade: str) -> str:
-    t = trade
+    t = trade.strip()
+    if t.lower() in EXACT_TRADE_OVERRIDES:
+        return EXACT_TRADE_OVERRIDES[t.lower()]
     for pat, rep in REPLACEMENTS:
         t = pat.sub(rep, t)
     return t
@@ -252,6 +966,66 @@ def build_known_surnames(path: Path) -> set[str]:
     return {k for k, v in counts.items() if v >= 3} - NON_SURNAME_WORDS - EXTRA_NON_SURNAME
 
 
+MANUAL_HOUSE_MAP = {
+    "coed pant": "Coed Pant",
+    "penhriw": "Penhriw",
+    "st. gwynlliw": "St. Gwynlliw",
+    "ynys mon": "Ynys Mon",
+    "kenliworth": "Kenilworth",
+    "bron y gaer": "Bron y Gaer",
+    "st. woolos house": "St. Woolos House",
+    "beechcroft": "Beechcroft",
+    "stanhope": "Stanhope",
+    "glenwood": "Glenwood",
+    "st. johns lodge": "St. Johns Lodge",
+    "st. hilliers": "St. Hilliers",
+    "langfield": "Langfield",
+    "hillthorpe": "Hillthorpe",
+    "bryn y mor": "Bryn y Mor",
+    "hartbury": "Hartbury",
+    "lyncombe": "Lyncombe",
+    "sharnbrok": "Sharnbrook",
+    "st. clears": "St. Clears",
+    "rayleigh.": "Rayleigh",
+    "rayleigh": "Rayleigh",
+    "bryn eglwys": "Bryn Eglwys",
+    "brock hurst": "Brockhurst",
+    "broadbent farm": "Broadbent Farm",
+    "foresters arms.": "Foresters Arms",
+    "foresters arms": "Foresters Arms",
+    "clivedn": "Cliveden",
+    "brynawel": "Brynawel",
+    "troed y rhiw": "Troed y Rhiw",
+    "inkerman": "Inkerman",
+}
+
+
+def build_known_buildings(path: Path, known_surnames: set[str]) -> set[str]:
+    bldg_counts: Counter[str] = Counter()
+    trade_counts: Counter[str] = Counter()
+    with open(path, encoding="utf-8", newline="") as f:
+        for r in csv.DictReader(f):
+            b = (r.get("building_name") or "").strip()
+            t = (r.get("trade") or "").strip()
+            if b and re.match(r"^[A-Z][A-Za-z'\-\s]{3,}$", b) and len(b.split()) <= 3:
+                bldg_counts[b.lower()] += 1
+            if t:
+                trade_counts[t.lower()] += 1
+    bad = {
+        "void", "empty", "private", "surgeon", "builders", "limited", "ltd",
+        "house", "house in apartments", "cardiff", "newport", "bristol",
+        "london", "stow hill", "commercial street",
+    }
+    return {
+        k for k, v in bldg_counts.items()
+        if v >= 2
+        and v >= trade_counts[k]
+        and k not in bad
+        and k not in known_surnames
+        and not re.search(r"(?:ers|ors|ists|man|men|maker|smith|wright|keeper|dealer|agent|clerk|limited|street|road|hill)$", k)
+    }
+
+
 def build_street_name_pairs(path: Path) -> dict[str, set[tuple[str, str]]]:
     pairs: dict[str, set[tuple[str, str]]] = defaultdict(set)
     with open(path, encoding="utf-8", newline="") as f:
@@ -279,10 +1053,420 @@ def looks_like_fore(other: str) -> bool:
     return False
 
 
+FORENAME_ABBREV_MAP = {
+    "geo": "George",
+    "chas": "Charles",
+    "wm": "William",
+    "hy": "Henry",
+    "thos": "Thomas",
+    "jas": "James",
+    "saml": "Samuel",
+    "edwd": "Edward",
+    "ed": "Edward",
+    "richd": "Richard",
+    "jno": "John",
+    "dd": "David",
+}
+
+_FORENAME_ABBREV_RE = re.compile(
+    r"^(Geo|CHas|Chas|Wm|Hy|Thos|Jas|Saml|Edwd|Ed|Richd|Jno|Dd)\.?$",
+    re.I,
+)
+_LEADING_FORENAME_TRADE_RE = re.compile(
+    r"^(Geo\.?,?|CHas\.?,?|Chas\.?,?|Wm\.?,?|Hy\.?,?|Thos\.?,?|Jas\.?,?|Saml\.?,?|Edwd\.?,?|Ed\.?,?|Richd\.?,?|Jno\.?,?|Dd\.?,?|John,?|Junr?\.?,?)\s*([A-Za-z].+)$",
+    re.I,
+)
+_COMMON_FORENAMES = {
+    "william", "george", "thomas", "henry", "john", "james", "charles", "edward",
+    "arthur", "albert", "frederick", "robert", "david", "richard", "samuel",
+    "joseph", "walter", "frank", "ernest", "alfred", "harry", "herbert",
+    "harold", "sidney", "stanley", "percy", "reginald", "leonard", "francis",
+    "benjamin", "daniel", "stephen", "philip", "edwin", "horace", "edgar",
+    "ann", "mary", "sarah", "elizabeth", "jane", "margaret", "emma", "alice",
+    "florence", "ellen", "clara", "harriet", "louisa", "charlotte", "martha",
+}
+_KNOWN_SINGLE_TRADES = {
+    "labourer", "baker", "carpenter", "grocer", "butcher", "tailor", "painter",
+    "plumber", "mason", "clerk", "gardener", "dressmaker", "agent", "manager",
+    "widow", "ironworker", "steelworker", "trimmer", "dockman", "boilermaker",
+    "fitter", "smith", "joiner", "plasterer", "draper", "shoemaker", "bootmaker",
+    "watchmaker", "printer", "miner", "collier", "docker", "carter", "driver",
+    "fireman", "guard", "porter", "signalman", "platelayer", "shunter", "seaman",
+    "mariner", "fisherman", "brewer", "cooper", "saddler", "wheelwright",
+    "upholsterer", "accountant", "solicitor", "surgeon", "physician", "chemist",
+    "druggist", "stationer", "newsagent", "tobacconist", "confectioner",
+    "fruiterer", "greengrocer", "fishmonger", "ironmonger", "jeweller",
+    "optician", "photographer", "teacher", "schoolmaster", "minister",
+    "clergyman", "curate", "vicar", "priest", "housekeeper", "laundress",
+    "charwoman", "servant", "cook", "waiter", "barman", "publican", "innkeeper",
+    "victualler", "broker", "merchant", "dealer", "contractor", "builder",
+    "surveyor", "architect", "engineer", "secretary", "cashier", "collector",
+    "inspector", "foreman", "constable", "policeman", "shipwright", "boatman",
+    "pilot", "waterman", "rigger", "stoker", "moulder", "puddler", "roller",
+    "furnaceman", "craneman", "tipper", "haulier", "ostler", "coachman",
+    "groom", "nurse", "midwife", "musician", "artist", "traveller", "hawker",
+    "watchman", "caretaker", "messenger", "postmaster", "postman", "lineman",
+    "linesman", "checker", "weigher", "packer", "warehouseman", "shopkeeper",
+    "assistant", "apprentice", "spinster", "gentleman", "yeoman", "farmer",
+    "dairyman", "florist", "nurseryman", "seedsman", "chandler", "dyer",
+    "currier", "tanner", "glazier", "slater", "tiler", "bricklayer",
+    "brickmaker", "quarryman", "sawyer", "turner", "carver", "engraver",
+    "bookbinder", "compositor", "cutler", "tinsmith", "coppersmith",
+    "blacksmith", "whitesmith", "locksmith", "farrier", "brazier", "founder",
+    "riveter", "caulker", "bundler", "annealer", "wiredrawer", "gasworker",
+    "fuelworker", "cabinetmaker", "chairmaker", "basketmaker", "brushmaker",
+    "hatter", "hosier", "milliner", "costumier", "outfitter", "clothier",
+    "pawnbroker", "auctioneer", "valuer", "bailiff", "sexton", "registrar",
+}
+_STANDALONE_LIMITED_RE = re.compile(
+    r"^(?:(?:&\s*)?Co\.?,?\s*)?(?:Ltd\.?|Limited\.?|Ld\.?)$",
+    re.I,
+)
+_LEADING_LIMITED_RE = re.compile(
+    r"^(?:(?:&\s*)?Co\.?,?\s*)?(?:Ltd\.?|Limited|Ld\.?)[,\s]+(.+)$",
+    re.I,
+)
+_TRAILING_LIMITED_RE = re.compile(
+    r"^(.+?),\s*(?:Ltd\.?|Limited|Ld\.?)\.?$",
+    re.I,
+)
+_STANDALONE_AND_CO_RE = re.compile(
+    r"^(?:&|and)\s+Co\.?,?$",
+    re.I,
+)
+_LEADING_AND_CO_RE = re.compile(
+    r"^(?:&|and)\s+Co\.?,?\s+(.+)$",
+    re.I,
+)
+
+
+def _expand_forename_token(tok: str) -> str:
+    key = tok.strip().rstrip(".,").lower()
+    if key in FORENAME_ABBREV_MAP:
+        return FORENAME_ABBREV_MAP[key]
+    return tok.strip().rstrip(",")
+
+
+def _append_to_forename(r: dict, token: str) -> None:
+    tok = token.strip()
+    if not tok:
+        return
+    fore = (r.get("forename") or "").strip()
+    sur = (r.get("surname") or "").strip()
+    if not fore:
+        if tok.lower() not in sur.lower():
+            r["forename"] = tok
+    elif tok.lower() not in fore.lower():
+        r["forename"] = f"{fore} {tok}".strip()
+
+
+def clean_ltd_and_forename_leaks(r: dict) -> bool:
+    """Phase 1 & Phase 2: strip Ltd./Limited and leaked forenames/initials/titles from trade."""
+    tr = (r.get("trade") or "").strip()
+    if not tr:
+        return False
+
+    # Phase 1a: standalone Ltd. / Limited / Co. Ltd.
+    if _STANDALONE_LIMITED_RE.match(tr):
+        suffix = "Limited" if "limited" in tr.lower() else "Ltd."
+        fore = (r.get("forename") or "").strip()
+        sur = (r.get("surname") or "").strip()
+        if fore and suffix.lower() not in fore.lower() and "ltd" not in fore.lower():
+            r["forename"] = f"{fore}, {suffix}"
+        elif not fore and sur and suffix.lower() not in sur.lower() and "ltd" not in sur.lower():
+            r["surname"] = f"{sur}, {suffix}"
+        r["trade"] = ""
+        return True
+
+    # Phase 1b: leading Ltd., / Limited, / Ld., before a real trade (e.g. "Ltd., printers")
+    m_lead_ltd = _LEADING_LIMITED_RE.match(tr)
+    if m_lead_ltd:
+        rest = m_lead_ltd.group(1).strip().lstrip(",. ")
+        if rest and not rest.startswith("&"):
+            suffix = "Limited" if "limited" in tr.lower()[:12] else "Ltd."
+            fore = (r.get("forename") or "").strip()
+            sur = (r.get("surname") or "").strip()
+            if fore and suffix.lower() not in fore.lower() and "ltd" not in fore.lower():
+                r["forename"] = f"{fore}, {suffix}"
+            elif not fore and sur and suffix.lower() not in sur.lower() and "ltd" not in sur.lower():
+                r["surname"] = f"{sur}, {suffix}"
+            r["trade"] = rest
+            return True
+
+    # Phase 1c: trailing ", Ltd." or ", Limited" on a pure trade (e.g. "shipbrokers and shipowners, Limited")
+    m_trail_ltd = _TRAILING_LIMITED_RE.match(tr)
+    if m_trail_ltd and not re.search(r"\b(?:company|co\.?|bank|assurance|society|association)\b", m_trail_ltd.group(1), re.I):
+        r["trade"] = m_trail_ltd.group(1).strip()
+        return True
+
+    # Phase 1d: standalone "& Co." / "& Co," / "and Co." -> move to forename/surname, clear trade
+    if _STANDALONE_AND_CO_RE.match(tr):
+        fore = (r.get("forename") or "").strip()
+        sur = (r.get("surname") or "").strip()
+        if fore and "& co" not in fore.lower() and "and co" not in fore.lower():
+            r["forename"] = f"{fore} & Co."
+        elif not fore and sur and "& co" not in sur.lower() and "and co" not in sur.lower():
+            r["surname"] = f"{sur} & Co."
+        r["trade"] = ""
+        return True
+
+    # Phase 1e: leading "& Co. <Trade>" / "and Co. <Trade>" -> move "& Co." to forename/surname, keep <Trade>
+    m_lead_co = _LEADING_AND_CO_RE.match(tr)
+    if m_lead_co:
+        rest = m_lead_co.group(1).strip().lstrip(",. ")
+        if rest:
+            fore = (r.get("forename") or "").strip()
+            sur = (r.get("surname") or "").strip()
+            if fore and "& co" not in fore.lower() and "and co" not in fore.lower():
+                r["forename"] = f"{fore} & Co."
+            elif not fore and sur and "& co" not in sur.lower() and "and co" not in sur.lower():
+                r["surname"] = f"{sur} & Co."
+            r["trade"] = rest
+            return True
+
+    # Phase 2a: standalone "The"
+    if tr == "The":
+        bldg = (r.get("building_name") or "").strip()
+        if bldg and not bldg.lower().startswith("the "):
+            r["building_name"] = f"The {bldg}"
+        r["trade"] = ""
+        return True
+
+    # Phase 2b: standalone single initial (e.g. "A.", "M.", "R.", "V.", "G.", "B", "W.")
+    if re.match(r"^[A-Z]\.?$", tr):
+        initial = tr.rstrip(".") + "."
+        _append_to_forename(r, initial)
+        r["trade"] = ""
+        return True
+
+    # Phase 2c: standalone abbreviated forename / Mrs. / junr. (e.g. "Geo.", "CHas.", "Wm,", "Mrs.", "Mrs,")
+    m_fa = _FORENAME_ABBREV_RE.match(tr.rstrip(","))
+    if m_fa:
+        _append_to_forename(r, _expand_forename_token(m_fa.group(1)))
+        r["trade"] = ""
+        return True
+    if re.match(r"^(?:Mrs?\.?,?|Miss|junr?\.?)$", tr, re.I):
+        tok = "Mrs." if tr.lower().rstrip(".,") == "mrs" else tr.rstrip(",")
+        _append_to_forename(r, tok)
+        r["trade"] = ""
+        return True
+    if re.match(r"^(?:Mrs?\.?|Miss)\s+(?:[A-Z]\.?\s*)+$", tr) or re.match(r"^(?:Mrs?\.?|Miss)\s+[A-Z][a-z]+(?:\s+[A-Z]\.?)?,?$", tr):
+        cleaned_mrs = re.sub(r"^(Mrs?)(?:\s+|(?=\.))", r"\1. ", tr.rstrip(",")).replace(".. ", ". ").strip()
+        _append_to_forename(r, cleaned_mrs)
+        r["trade"] = ""
+        return True
+    m_mrs_trade = re.match(r"^(Mrs?\.?|Miss)\s+([a-z].+)$", tr)
+    if m_mrs_trade:
+        tok = "Mrs." if m_mrs_trade.group(1).lower().rstrip(".") == "mrs" else m_mrs_trade.group(1)
+        _append_to_forename(r, tok)
+        r["trade"] = m_mrs_trade.group(2).strip()
+        return True
+
+    # Phase 2d: leading forename/initial + trade (e.g. "Hy. Labourer", "Wm. Ironworker", "Chas. Trimmer", "Geo, dockman")
+    if tr.lower() == "geo. foreman":
+        return False
+    m_lt = _LEADING_FORENAME_TRADE_RE.match(tr)
+    if m_lt:
+        lead_raw = m_lt.group(1).strip().rstrip(",")
+        rest = m_lt.group(2).strip()
+        # Require either whitespace after lead_raw or a period in lead_raw (for Chas.EngineerDriver)
+        if not re.match(r"^(?:do\.?|ditto)$", rest, re.I) and (" " in tr or "." in lead_raw or "," in m_lt.group(1)):
+            if rest.lower() in _COMMON_FORENAMES:
+                _append_to_forename(r, _expand_forename_token(lead_raw))
+                _append_to_forename(r, rest.capitalize())
+                r["trade"] = ""
+                return True
+            if not re.match(r"^[A-Z][a-z]+$", rest) or rest.lower() in _KNOWN_SINGLE_TRADES:
+                _append_to_forename(r, _expand_forename_token(lead_raw))
+                r["trade"] = rest
+                return True
+
+    return False
+
+
+_STANDALONE_FLOOR_ROOM_RE = re.compile(
+    r"^(?:(?:1st|2nd|3rd|4th|5th|ground|top|basement)\s+floor|no\.?\s*\d+\s+committee\s+room|.+(?:—|-)\s*(?:1st|2nd|3rd|4th|ground)\s+floor)\.?$",
+    re.I,
+)
+_TRAILING_FLOOR_RE = re.compile(
+    r",?\s*\b(?:1st|2nd|3rd|4th|5th|ground)\s+floor\.?$",
+    re.I,
+)
+_LEADING_FORENAME_DO_RE = re.compile(
+    r"^(Geo\.?|CHas\.?|Chas\.?|Wm\.?,?|Hy\.?,?|Thos\.?,?|Jas\.?,?|Saml\.?,?|Edwd\.?,?|Ed\.?,?|Richd\.?,?|Jno\.?,?|Dd\.?,?|John)\s+(do\.?|ditto)$",
+    re.I,
+)
+
+
+def clean_phase3_floors_brackets_tel(r: dict) -> bool:
+    """Phase 3: move floors/rooms to building_name, strip bracketed OCR noise, and split '<Forename> do.'."""
+    tr = (r.get("trade") or "").strip()
+    if not tr:
+        return False
+    changed_here = False
+
+    # Strip footnote brackets [*...] and truncated OCR column-bleed [Tav, [Fitter, [House, [View
+    if "[" in tr or "]" in tr:
+        cleaned = re.sub(r"\s*\[\*[^\]]*\]?", "", tr).strip()
+        cleaned = re.sub(r"\s*\[[^\]]*$", "", cleaned).strip()
+        cleaned = cleaned.strip(" ,;[]")
+        if cleaned != tr:
+            r["trade"] = cleaned
+            tr = cleaned
+            changed_here = True
+        if not tr:
+            return True
+
+    # Standalone floor or committee room -> move into building_name
+    if _STANDALONE_FLOOR_ROOM_RE.match(tr):
+        bldg = (r.get("building_name") or "").strip()
+        floor_clean = tr.rstrip(".")
+        if not bldg:
+            r["building_name"] = floor_clean
+        elif floor_clean.lower() not in bldg.lower():
+            r["building_name"] = f"{bldg}, {floor_clean}"
+        r["trade"] = ""
+        return True
+
+    # Trailing ", 2nd Floor." on a real trade
+    m_tf = _TRAILING_FLOOR_RE.search(tr)
+    if m_tf:
+        tr = tr[:m_tf.start()].strip().rstrip(",")
+        r["trade"] = tr
+        changed_here = True
+
+    # "<Abbrev Forename> do." (e.g. "Hy. do.") -> append expanded forename and leave "do." for ditto resolver
+    m_fdo = _LEADING_FORENAME_DO_RE.match(tr)
+    if m_fdo:
+        _append_to_forename(r, _expand_forename_token(m_fdo.group(1)))
+        r["trade"] = "do."
+        return True
+
+    return changed_here
+
+
+_POST_NOMINAL_MAP = {
+    "ma": "M.A.",
+    "md": "M.D.",
+    "mb": "M.B.",
+    "ba": "B.A.",
+}
+
+
+def clean_phase4_short_tokens_and_grid(r: dict) -> bool:
+    """Phase 4: move post-nominal degrees, comma-initials, suffixes, Cox shifts, and clear 1914 grid refs / 2 Do."""
+    tr = (r.get("trade") or "").strip()
+    if not tr:
+        return False
+    tl = tr.lower()
+
+    # Post-nominal degrees (MA, MD, MB, BA) -> forename
+    if tl in _POST_NOMINAL_MAP:
+        _append_to_forename(r, _POST_NOMINAL_MAP[tl])
+        r["trade"] = ""
+        return True
+
+    # Comma-initials (e.g. "T,", "J,", "AE,", "WH,") -> forename
+    m_ci = re.match(r"^([A-Z]{1,2}),$", tr)
+    if m_ci:
+        letters = m_ci.group(1)
+        tok = ".".join(letters) + "."
+        _append_to_forename(r, tok)
+        r["trade"] = ""
+        return True
+
+    # Suffixes ("sen", "Jr.") -> forename
+    if tl in {"sen", "sen.", "jr.", "jr"}:
+        _append_to_forename(r, "senr." if tl.startswith("sen") else "junr.")
+        r["trade"] = ""
+        return True
+
+    # 1914 map grid references ("C 4", "D 5", etc.) on blank-occupant rows
+    if re.match(r"^[A-Z]\s+\d+$", tr) and not (r.get("surname") or "").strip() and not (r.get("forename") or "").strip():
+        r["trade"] = ""
+        return True
+
+    # "2 Do", "1 Do", "2 Ditto", "2, Do."
+    if re.match(r"^\d+,?\s+(?:do\.?|ditto)$", tr, re.I):
+        r["trade"] = ""
+        return True
+
+    # Standalone "(3)" or "Rd."
+    if tr in {"(3)", "Rd."}:
+        r["trade"] = ""
+        return True
+
+    # Shifted "Cox" surname in trade
+    sur = (r.get("surname") or "").strip()
+    fore = (r.get("forename") or "").strip()
+    bldg = (r.get("building_name") or "").strip()
+    if tr == "Cox" and sur.lower() != "cox":
+        if sur.lower() == "stone merchant":
+            r["surname"] = "Cox"
+            r["trade"] = "Stone Merchant"
+            return True
+        if fore.lower() in {"ash cottage", "ivy cottage"}:
+            r["forename"] = sur
+            r["surname"] = "Cox"
+            r["trade"] = ""
+            return True
+        if bldg == "" and fore and sur:
+            r["building_name"] = f"{fore} {bldg}".strip() if bldg else fore
+            r["forename"] = sur
+            r["surname"] = "Cox"
+            r["trade"] = ""
+            return True
+        if bldg == "Inn" and fore == "New" and sur == "John":
+            r["building_name"] = "New Inn"
+            r["forename"] = "John"
+            r["surname"] = "Cox"
+            r["trade"] = ""
+            return True
+
+    return False
+
+
+_STANDALONE_PAREN_NUM_RE = re.compile(
+    r"^\(\s*(?:\d[\d\s\-–,]*(?:\s+to\s+\d+)?|2nd\s+floor|1st\s+floor|3rd\s+floor|4th\s+floor)\s*\)\.?$",
+    re.I,
+)
+_TRAILING_PAREN_NUM_RE = re.compile(
+    r"^(.+?),?\s*\(\s*\d[\d\s\-–,]*(?:\s+to\s+\d+)?\s*\)\.?$",
+    re.I,
+)
+
+
+def clean_parenthesized_numbers(r: dict) -> bool:
+    """Strip trailing parenthesized room/suite/hour numbers from trades (e.g. 'solicitor (7-8)' -> 'solicitor')."""
+    tr = (r.get("trade") or "").strip()
+    if not tr:
+        return False
+
+    if _STANDALONE_PAREN_NUM_RE.match(tr):
+        inner = tr.strip("(). ")
+        if "floor" in inner.lower():
+            bldg = (r.get("building_name") or "").strip()
+            floor_norm = re.sub(r"\bfloor\b", "Floor", inner, flags=re.I)
+            floor_norm = re.sub(r"\b(\d+)(?:st|nd|rd|th)\b", lambda m: m.group(1) + {"1": "st", "2": "nd", "3": "rd"}.get(m.group(1)[-1], "th"), floor_norm, flags=re.I)
+            r["building_name"] = f"{bldg}, {floor_norm}" if bldg and floor_norm.lower() not in bldg.lower() else (bldg or floor_norm)
+        r["trade"] = ""
+        return True
+
+    m_tp = _TRAILING_PAREN_NUM_RE.match(tr)
+    if m_tp:
+        left = m_tp.group(1).strip().rstrip(",")
+        if left and not re.search(r"\b(?:hoists?|huts?|exchange)\b", left, re.I):
+            r["trade"] = left
+            return True
+
+    return False
+
+
 def process_csv(
     path: Path,
     known_surnames: set[str] | None = None,
     street_name_pairs: dict[str, set[tuple[str, str]]] | None = None,
+    known_buildings: set[str] | None = None,
 ) -> int:
     with open(path, encoding="utf-8", newline="") as f:
         reader = csv.DictReader(f)
@@ -303,6 +1487,24 @@ def process_csv(
 
         # Drop spurious empty map-grid-reference rows (e.g. "B 4", "D 3")
         if hn_raw and grid_ref_re.match(hn_raw) and not bldg_raw and not sur and not fore and not tr:
+            dropped += 1
+            continue
+
+        # Drop completely empty rows, 1897 NewportPast nav junk, and "From X to Y" street-header rows
+        if not any((hn_raw, bldg_raw, sur, fore, tr)):
+            dropped += 1
+            continue
+        if "back to previous page" in (sur + " " + fore + " " + tr).lower() or "back to search" in (sur + " " + fore + " " + tr).lower():
+            dropped += 1
+            continue
+        if not fore and not tr and re.match(
+            r"^\(?(?:from\s+\d+|\d+\s+[A-Z]).*?\bto\s+[A-Z].*?(?:street|st\.?|road|rd\.?|hill|parade|place|lane|terrace|wharf)[.)]*$",
+            (f"{hn_raw} {sur}".strip()),
+            re.I,
+        ):
+            dropped += 1
+            continue
+        if hn_raw == "58" and sur.lower().startswith("stow hill to north"):
             dropped += 1
             continue
 
@@ -382,6 +1584,32 @@ def process_csv(
                 tr = ""
                 row_changed = True
 
+        # Normalize "Surname Initials & Son/Co/Bros" -> forename="Initials", surname="Surname & Son/Co/Bros"
+        # and "Initials & Son Surname" -> forename="Initials", surname="Surname & Son"
+        full_firm = f"{sur} {fore}".strip()
+        m_firm = re.match(
+            r"^([A-Z][a-z'\-]+)\s+((?:[A-Z]\.?\s*){1,3})\s*(&\s*(?:Sons?|Co\.?|Bros\.?)(?:\s+Ltd\.?)?)$",
+            full_firm,
+        )
+        if m_firm:
+            new_fore = m_firm.group(2).strip()
+            new_sur = f"{m_firm.group(1)} {m_firm.group(3).strip()}"
+            if r["forename"] != new_fore or r["surname"] != new_sur:
+                r["forename"] = new_fore
+                r["surname"] = new_sur
+                fore, sur = new_fore, new_sur
+                row_changed = True
+        elif sur and not fore:
+            m_front = re.match(
+                r"^((?:[A-Z]\.?\s*){1,3})\s*(&\s*(?:Sons?|Co\.?|Bros\.?))\s+([A-Z][a-z'\-]+)$",
+                sur,
+            )
+            if m_front:
+                r["forename"] = m_front.group(1).strip()
+                r["surname"] = f"{m_front.group(3)} {m_front.group(2).strip()}"
+                fore, sur = r["forename"], r["surname"]
+                row_changed = True
+
         # Fix Esq. (and trailing M.D./J.P./C.E.) stranded in forename so it renders after surname
         if sur == "Knowles, William" and fore.startswith("Esq., 3 Clarence"):
             r["surname"] = "Knowles, Esq."
@@ -395,6 +1623,16 @@ def process_csv(
                 r["forename"] = m_esq.group(1).strip()
                 r["surname"] = f"{sur}, {suffix}"
                 sur, fore = r["surname"], r["forename"]
+                row_changed = True
+
+        # Move leading medical qualification in trade (e.g. "M.D., surgery", "M.D. surgery", "F.R.C.S., surgery") onto surname
+        if sur and fore and tr:
+            m_med = re.match(r"^(M\.D\.|F\.R\.C\.S\.I?\.|L\.R\.C\.P\.|M\.B\.)[,\s]+(.+)$", tr, re.I)
+            if m_med and m_med.group(1).upper() not in sur.upper():
+                r["surname"] = f"{sur}, {m_med.group(1).upper()}"
+                r["trade"] = m_med.group(2).strip().capitalize() if m_med.group(2).strip().lower() == "surgery" else m_med.group(2).strip()
+                sur = r["surname"]
+                tr = r["trade"]
                 row_changed = True
 
         # Swap unambiguous Tier-1 & cross-year-verified Tier-2 surname/forename reversals
@@ -411,6 +1649,7 @@ def process_csv(
                     TITLE_REV_RE.match(sur)
                     or INITIALS_REV_RE.match(sur)
                     or (sur_first in UNAMBIGUOUS_FORE_SET and (sur_first not in known_surnames or swapped_ok))
+                    or (sur_first in ALL_FORE_SET and swapped_ok and not (street_name_pairs and (sur_first, fore_low) in street_name_pairs.get(st_cur, set())))
                 )
             ):
                 r["surname"], r["forename"] = fore, sur
@@ -433,6 +1672,82 @@ def process_csv(
             r["trade"] = ""
             tr = ""
             row_changed = True
+        elif yr_cur == "1936" and r.get("street") == "Stow Hill":
+            if sur == "Rennie" and not fore and tr.lower() == "taylor and till":
+                r["surname"] = "Rennie, Taylor & Till"
+                r["trade"] = "Auctioneers, Valuers & Estate Agents"
+                sur, tr = r["surname"], r["trade"]
+                row_changed = True
+            elif hn == "8" and sur == "Miss M. I." and not fore and tr == "Wall Papers Stores":
+                r["building_name"] = "Wall Papers Stores Ltd."
+                r["surname"] = "Hallett"
+                r["forename"] = "Miss M. I."
+                r["trade"] = "Manageress"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+        elif yr_cur == "1936" and r.get("street") == "Commercial Road" and hn == "47" and sur == "Jones" and fore == "Godfrey [Co.":
+            r["forename"] = "Godfrey"
+            fore = "Godfrey"
+            row_changed = True
+        elif r.get("street") == "Havelock Street":
+            if yr_cur == "1876":
+                if sur == "English" and "Calvinistic" in tr:
+                    r["building_name"] = "English Calvinistic Methodist Presbyterian Church"
+                    r["surname"] = ""
+                    r["trade"] = ""
+                    sur, tr = "", ""
+                    row_changed = True
+                elif sur == "Turner J. T. school":
+                    r["surname"] = "Turner"
+                    r["forename"] = "J. T."
+                    r["trade"] = "School"
+                    sur, fore, tr = "Turner", "J. T.", "School"
+                    row_changed = True
+            elif yr_cur == "1894" and sur in {"James", "John"} and fore in {"Daniells", "Williams", "Jones", "Whelan"}:
+                r["surname"], r["forename"] = fore, sur
+                sur, fore = r["surname"], r["forename"]
+                row_changed = True
+            elif yr_cur == "1905":
+                if hn == "4" and sur == "Wheelan" and fore == "Jas. shopkeeper":
+                    r["forename"] = "Jas."
+                    r["trade"] = "Shopkeeper"
+                    fore, tr = "Jas.", "Shopkeeper"
+                    row_changed = True
+                elif sur == "Presbyterian" and fore == "Chapel":
+                    r["building_name"] = "Presbyterian Chapel"
+                    r["surname"] = ""
+                    r["forename"] = ""
+                    sur, fore = "", ""
+                    row_changed = True
+            elif yr_cur == "1913" and sur == "John" and fore == "surgery" and "McGinn" in tr:
+                r["surname"] = "McGinn, M.D."
+                r["forename"] = "John"
+                r["trade"] = "Surgery"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+            elif yr_cur == "1914" and sur == "John" and tr == "McGinn":
+                r["surname"] = "McGinn"
+                r["forename"] = "John"
+                r["trade"] = ""
+                sur, fore, tr = "McGinn", "John", ""
+                row_changed = True
+            elif yr_cur == "1915" and sur == "John" and fore == "McGinn" and "surgery" in tr.lower():
+                r["surname"] = "McGinn, M.D."
+                r["forename"] = "John"
+                r["trade"] = "Surgery"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+            elif yr_cur == "1924" and "F.R.C.S." in sur and fore == "McGinn John":
+                r["surname"] = "McGinn, F.R.C.S."
+                r["forename"] = "John"
+                r["trade"] = "Surgery"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+            elif yr_cur == "1925" and sur == "McGinn" and fore == "John" and "F.R.C.S." in tr:
+                r["surname"] = "McGinn, F.R.C.S."
+                r["trade"] = "Surgery"
+                sur, tr = r["surname"], r["trade"]
+                row_changed = True
         elif yr_cur == "1893" and r.get("street") == "Duke Street" and hn == "1878":
             r["house_number"] = ""
             row_changed = True
@@ -454,6 +1769,41 @@ def process_csv(
                 fore = r["forename"]
                 tr = ""
                 row_changed = True
+        elif known_surnames and known_buildings and not bldg and sur and fore and tr:
+            if sur.lower() in known_buildings and looks_like_fore(fore) and tr.lower() in known_surnames:
+                r["building_name"] = sur
+                r["surname"] = tr
+                r["trade"] = ""
+                bldg = r["building_name"]
+                sur = r["surname"]
+                tr = ""
+                row_changed = True
+
+        # Normalize "Surname Initials & Son/Co/Bros" -> forename="Initials", surname="Surname & Son/Co/Bros"
+        # and "Initials & Son Surname" -> forename="Initials", surname="Surname & Son"
+        full_firm = f"{sur} {fore}".strip()
+        m_firm = re.match(
+            r"^([A-Z][a-z'\-]+)\s+((?:[A-Z]\.?\s*){1,3})\s*(&\s*(?:Sons?|Co\.?|Bros\.?)(?:\s+Ltd\.?)?)$",
+            full_firm,
+        )
+        if m_firm:
+            new_fore = m_firm.group(2).strip()
+            new_sur = f"{m_firm.group(1)} {m_firm.group(3).strip()}"
+            if r["forename"] != new_fore or r["surname"] != new_sur:
+                r["forename"] = new_fore
+                r["surname"] = new_sur
+                fore, sur = new_fore, new_sur
+                row_changed = True
+        elif sur and not fore:
+            m_front = re.match(
+                r"^((?:[A-Z]\.?\s*){1,3})\s*(&\s*(?:Sons?|Co\.?|Bros\.?))\s+([A-Z][a-z'\-]+)$",
+                sur,
+            )
+            if m_front:
+                r["forename"] = m_front.group(1).strip()
+                r["surname"] = f"{m_front.group(3)} {m_front.group(2).strip()}"
+                fore, sur = r["forename"], r["surname"]
+                row_changed = True
 
         # Fix Esq. (and trailing M.D./J.P./C.E.) stranded in forename so it renders after surname
         if sur == "Knowles, William" and fore.startswith("Esq., 3 Clarence"):
@@ -470,6 +1820,16 @@ def process_csv(
                 sur, fore = r["surname"], r["forename"]
                 row_changed = True
 
+        # Move leading medical qualification in trade (e.g. "M.D., surgery", "M.D. surgery", "F.R.C.S., surgery") onto surname
+        if sur and fore and tr:
+            m_med = re.match(r"^(M\.D\.|F\.R\.C\.S\.I?\.|L\.R\.C\.P\.|M\.B\.)[,\s]+(.+)$", tr, re.I)
+            if m_med and m_med.group(1).upper() not in sur.upper():
+                r["surname"] = f"{sur}, {m_med.group(1).upper()}"
+                r["trade"] = m_med.group(2).strip().capitalize() if m_med.group(2).strip().lower() == "surgery" else m_med.group(2).strip()
+                sur = r["surname"]
+                tr = r["trade"]
+                row_changed = True
+
         # Swap unambiguous Tier-1 & cross-year-verified Tier-2 surname/forename reversals
         if known_surnames and sur and fore and "," not in sur and "," not in fore and not PACKED_FIRM_RE.search(sur + " " + fore):
             sur_first = sur.split()[0].lower().rstrip(".")
@@ -484,6 +1844,7 @@ def process_csv(
                     TITLE_REV_RE.match(sur)
                     or INITIALS_REV_RE.match(sur)
                     or (sur_first in UNAMBIGUOUS_FORE_SET and (sur_first not in known_surnames or swapped_ok))
+                    or (sur_first in ALL_FORE_SET and swapped_ok and not (street_name_pairs and (sur_first, fore_low) in street_name_pairs.get(st_cur, set())))
                 )
             ):
                 r["surname"], r["forename"] = fore, sur
@@ -506,6 +1867,82 @@ def process_csv(
             r["trade"] = ""
             tr = ""
             row_changed = True
+        elif yr_cur == "1936" and r.get("street") == "Stow Hill":
+            if sur == "Rennie" and not fore and tr.lower() == "taylor and till":
+                r["surname"] = "Rennie, Taylor & Till"
+                r["trade"] = "Auctioneers, Valuers & Estate Agents"
+                sur, tr = r["surname"], r["trade"]
+                row_changed = True
+            elif hn == "8" and sur == "Miss M. I." and not fore and tr == "Wall Papers Stores":
+                r["building_name"] = "Wall Papers Stores Ltd."
+                r["surname"] = "Hallett"
+                r["forename"] = "Miss M. I."
+                r["trade"] = "Manageress"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+        elif yr_cur == "1936" and r.get("street") == "Commercial Road" and hn == "47" and sur == "Jones" and fore == "Godfrey [Co.":
+            r["forename"] = "Godfrey"
+            fore = "Godfrey"
+            row_changed = True
+        elif r.get("street") == "Havelock Street":
+            if yr_cur == "1876":
+                if sur == "English" and "Calvinistic" in tr:
+                    r["building_name"] = "English Calvinistic Methodist Presbyterian Church"
+                    r["surname"] = ""
+                    r["trade"] = ""
+                    sur, tr = "", ""
+                    row_changed = True
+                elif sur == "Turner J. T. school":
+                    r["surname"] = "Turner"
+                    r["forename"] = "J. T."
+                    r["trade"] = "School"
+                    sur, fore, tr = "Turner", "J. T.", "School"
+                    row_changed = True
+            elif yr_cur == "1894" and sur in {"James", "John"} and fore in {"Daniells", "Williams", "Jones", "Whelan"}:
+                r["surname"], r["forename"] = fore, sur
+                sur, fore = r["surname"], r["forename"]
+                row_changed = True
+            elif yr_cur == "1905":
+                if hn == "4" and sur == "Wheelan" and fore == "Jas. shopkeeper":
+                    r["forename"] = "Jas."
+                    r["trade"] = "Shopkeeper"
+                    fore, tr = "Jas.", "Shopkeeper"
+                    row_changed = True
+                elif sur == "Presbyterian" and fore == "Chapel":
+                    r["building_name"] = "Presbyterian Chapel"
+                    r["surname"] = ""
+                    r["forename"] = ""
+                    sur, fore = "", ""
+                    row_changed = True
+            elif yr_cur == "1913" and sur == "John" and fore == "surgery" and "McGinn" in tr:
+                r["surname"] = "McGinn, M.D."
+                r["forename"] = "John"
+                r["trade"] = "Surgery"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+            elif yr_cur == "1914" and sur == "John" and tr == "McGinn":
+                r["surname"] = "McGinn"
+                r["forename"] = "John"
+                r["trade"] = ""
+                sur, fore, tr = "McGinn", "John", ""
+                row_changed = True
+            elif yr_cur == "1915" and sur == "John" and fore == "McGinn" and "surgery" in tr.lower():
+                r["surname"] = "McGinn, M.D."
+                r["forename"] = "John"
+                r["trade"] = "Surgery"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+            elif yr_cur == "1924" and "F.R.C.S." in sur and fore == "McGinn John":
+                r["surname"] = "McGinn, F.R.C.S."
+                r["forename"] = "John"
+                r["trade"] = "Surgery"
+                sur, fore, tr = r["surname"], r["forename"], r["trade"]
+                row_changed = True
+            elif yr_cur == "1925" and sur == "McGinn" and fore == "John" and "F.R.C.S." in tr:
+                r["surname"] = "McGinn, F.R.C.S."
+                r["trade"] = "Surgery"
+                sur, tr = r["surname"], r["trade"]
+                row_changed = True
         elif yr_cur == "1893" and r.get("street") == "Duke Street" and hn == "1878":
             r["house_number"] = ""
             row_changed = True
@@ -628,10 +2065,168 @@ def process_csv(
 
         for col in ("building_name", "trade", "surname", "forename"):
             old_val = r.get(col) or ""
-            new_val = strip_edge_dashes(fix_ho(old_val, col))
+            new_val = fix_junction_hyphens(strip_edge_dashes(fix_ho(old_val, col)))
             if new_val != old_val:
                 r[col] = new_val
                 row_changed = True
+
+        # Mini-Plan A: Expand Cot->Cottage, Vil/v->Villa, Vw->View, h->House & capitalize second word in house names
+        def _norm_house(s: str) -> str:
+            s = re.sub(r"\b([A-Za-z][A-Za-z'\-]{2,})\s+(?:cot\.?|c\.?)(?=\b|\s|$)", r"\1 Cottage", s, flags=re.I)
+            s = re.sub(r"\b([A-Za-z][A-Za-z'\-]{2,})\s+(?:vil\.?|v\.?)(?=\b|\s|$)", r"\1 Villa", s, flags=re.I)
+            s = re.sub(r"\b([A-Za-z][A-Za-z'\-]{2,})\s+vw\.?(?=\b|\s|$)", r"\1 View", s, flags=re.I)
+            s = re.sub(r"\b([A-Za-z][A-Za-z'\-]{2,})\s+h\.?(?=\b|\s|$)", r"\1 House", s, flags=re.I)
+            s = re.sub(r"\b([A-Za-z][A-Za-z'\-]{2,})\s+lo\.?(?=\b|\s|$)", r"\1 Lodge", s, flags=re.I)
+            s = re.sub(
+                r"\b([A-Za-z][A-Za-z'\-]{2,})\s+(house|cottage|villa|view|wharf)\b",
+                lambda m: f"{m.group(1)} {m.group(2).capitalize()}",
+                s,
+                flags=re.I,
+            )
+            return s
+
+        for col in ("building_name", "trade"):
+            old_v = (r.get(col) or "").strip()
+            if old_v and (col == "building_name" or not re.search(r"\b(?:boarding|lodging|eating|refreshment|public|coffee|club|custom|watch|mission|school|station|gas|bake|ware|work|ale|wine|beer|hotel|inn|tavern|office|store|shop)\b", old_v, re.I)):
+                new_v = _norm_house(old_v)
+                if new_v != old_v:
+                    r[col] = new_v
+                    row_changed = True
+
+        # Fix building_name holding a known surname while surname holds a forename (e.g. 1894 Havelock St: bldg=Holmes | sur=John)
+        if known_surnames and bldg and not fore and sur and bldg.lower() in known_surnames and looks_like_fore(sur):
+            r["surname"] = bldg
+            r["forename"] = sur
+            r["building_name"] = ""
+            bldg = ""
+            sur = r["surname"]
+            fore = r["forename"]
+            row_changed = True
+
+        # Fix "Surname | '' | Forename, Trade" (e.g. 1902 Havelock St: Daniels | '' | James, signalman)
+        if sur and not fore and not PACKED_FIRM_RE.search(sur) and re.match(r"^[A-Z][a-z'\-]+$", sur) and tr and "," in tr:
+            tr_left, tr_right = [x.strip() for x in tr.split(",", 1)]
+            if tr_left and tr_right and looks_like_fore(tr_left) and not re.search(r"\b(?:house|cottage|villa|inn|hotel|street|road|etc)\b", tr_left, re.I):
+                r["forename"] = tr_left
+                r["trade"] = tr_right
+                fore = r["forename"]
+                tr = r["trade"]
+                row_changed = True
+
+        # Fix 1914-style forename-only stranded in trade when forename is empty (e.g. Daley | '' | Wm.)
+        if (
+            sur
+            and not fore
+            and not PACKED_FIRM_RE.search(sur)
+            and re.match(r"^[A-Z][a-z'\-]+$", sur)
+            and tr
+            and re.match(
+                r"^(?:Mrs?\.?|Miss|Rev\.?|Dr\.?|Wm\.?|Geo\.?|Chas\.?|Thos\.?|Hy\.?|Jas\.?|Edwd\.?|Richd\.?|Robt\.?|Jos\.?|Saml\.?|Benj\.?|Fredk\.?|John|William|George|Charles|Thomas|Henry|James|Edward|Richard|Robert|Joseph|Samuel|Benjamin|Frederick|Walter|Ernest|Frank|Harry|Edwin|Herbert|David|Daniel|Alfred|Arthur|Albert)(?:\s+[A-Z]\.?){0,2}$",
+                tr,
+            )
+        ):
+            r["forename"] = tr
+            r["trade"] = ""
+            fore = tr
+            tr = ""
+            row_changed = True
+
+        # Move title+forename stranded in trade -> forename when forename is empty (e.g. Vaughan | "" | Miss Jessie)
+        if (
+            sur
+            and not fore
+            and not PACKED_FIRM_RE.search(sur)
+            and re.match(r"^[A-Z][a-z'\-]+$", sur)
+            and tr
+            and "," not in tr
+            and re.match(r"^(?:Mrs?\.?|Miss|Rev\.?|Dr\.?)\s+[A-Z][A-Za-z.\s]{0,18}$", tr)
+            and not re.search(r"\b(?:manager|manageress|laundress|dressmaker|teacher|nurse|clerk|agent|widow)\b", tr, re.I)
+        ):
+            r["forename"] = tr
+            r["trade"] = ""
+            fore = tr
+            tr = ""
+            row_changed = True
+
+        # Fix OCR "I Church View" / "l Church View" -> "1 Church View"
+        for col in ("building_name", "trade"):
+            v_icv = (r.get(col) or "").strip()
+            if re.match(r"^[Il]\s+([A-Z][a-z]+\s+(?:View|Terrace|Place|Cottage|Villa))$", v_icv):
+                r[col] = "1 " + v_icv[2:]
+                row_changed = True
+
+        # Move known building names out of trade -> building_name (and split "<Trade>, <KnownBuilding>")
+        bldg_cur = (r.get("building_name") or "").strip()
+        tr_cur = (r.get("trade") or "").strip()
+        if not bldg_cur and tr_cur:
+            if tr_cur.lower() in MANUAL_HOUSE_MAP:
+                r["building_name"] = MANUAL_HOUSE_MAP[tr_cur.lower()]
+                r["trade"] = ""
+                row_changed = True
+            elif re.match(
+                r"^(?:\d+\s+)?[A-Z][A-Za-z'\-]+(?:\s+[A-Za-z'\-]+){0,3}\s+(?:House|Cottage|Villa|View|Wharf)$",
+                tr_cur,
+            ) and not re.search(r"\b(?:boarding|lodging|eating|refreshment|public|coffee|club|custom|watch|mission|school|station|gas|bake|ware|work|ale|wine|beer|hotel|inn|tavern|office|store|shop|coal|iron|timber|patent)\b", tr_cur, re.I):
+                r["building_name"] = tr_cur
+                r["trade"] = ""
+                row_changed = True
+            elif known_buildings and tr_cur.lower() in known_buildings:
+                r["building_name"] = tr_cur
+                r["trade"] = ""
+                row_changed = True
+            elif known_buildings and "," in tr_cur:
+                left, right = [x.strip() for x in tr_cur.rsplit(",", 1)]
+                if right.lower() in MANUAL_HOUSE_MAP:
+                    r["building_name"] = MANUAL_HOUSE_MAP[right.lower()]
+                    r["trade"] = left
+                    row_changed = True
+                elif right.lower() in known_buildings and left and not re.search(r"\b(?:and|at|for|to|of)$", left, re.I):
+                    r["building_name"] = right
+                    r["trade"] = left
+                    row_changed = True
+
+        # Split "<Company> & Co., <Trade>" in trade (e.g. "Mordey | Carney & Co., Ltd., engineers...")
+        sur_cur = (r.get("surname") or "").strip()
+        fore_cur = (r.get("forename") or "").strip()
+        tr_cur_co = (r.get("trade") or "").strip()
+        if sur_cur and not fore_cur and tr_cur_co:
+            m_co_tr = re.match(r"^([A-Z][A-Za-z'\-\s&]+?&\s*(?:Co\.?,?(?:\s*Ltd\.?)?|Sons?)),\s+(.+)$", tr_cur_co)
+            if m_co_tr:
+                r["surname"] = f"{sur_cur}, {m_co_tr.group(1).strip()}"
+                r["trade"] = m_co_tr.group(2).strip()
+                sur_cur = r["surname"]
+                tr_cur_co = r["trade"]
+                row_changed = True
+
+        # Merge company suffix stranded in trade (e.g. "Guest | Keen & Nettlefold, Ltd", "Risca wharf Watts | Watts and Co.")
+        sur_cur = (r.get("surname") or "").strip()
+        fore_cur = (r.get("forename") or "").strip()
+        tr_cur_co = (r.get("trade") or "").strip()
+        if sur_cur and not fore_cur and tr_cur_co and re.search(r"(?:\bCo\.?,?\s*Ltd\.?|\bLtd\.?|\bLimited|\band\s+Co\.?|&\s*Co\.?)$", tr_cur_co) and not re.search(r"\b(?:merchants?|dealers?|builders?|engineers?|grocers?|drapers?|chemists?|printers?|brewers?|agents?|brokers?|proprietors?)\b", tr_cur_co, re.I):
+            r["surname"] = f"{sur_cur}, {tr_cur_co}"
+            r["trade"] = ""
+            row_changed = True
+
+        # Strip escaped "\," in trade (CSV artifact like "Auctioneer\, House Agent")
+        if "\\," in (r.get("trade") or ""):
+            r["trade"] = r["trade"].replace("\\,", ",")
+            row_changed = True
+
+        # Phase 1 & Phase 2: strip Ltd./Limited and leaked forenames/initials/titles from trade
+        if clean_ltd_and_forename_leaks(r):
+            row_changed = True
+
+        # Phase 3: floors/rooms, bracketed OCR noise, and "<Forename> do."
+        if clean_phase3_floors_brackets_tel(r):
+            row_changed = True
+
+        # Phase 4: post-nominal degrees, comma-initials, suffixes, Cox shifts, grid refs
+        if clean_phase4_short_tokens_and_grid(r):
+            row_changed = True
+
+        # Strip trailing parenthesized room/suite/hour numbers (e.g. "solicitor (7-8)")
+        if clean_parenthesized_numbers(r):
+            row_changed = True
 
         old = r.get("trade") or ""
         new = fix_trade(old)
@@ -639,9 +2234,86 @@ def process_csv(
             r["trade"] = new
             row_changed = True
 
+        # Strip trailing telephone numbers from trade (e.g. ". Nat. 221, Maindee", ". Tel. 3504", ". Nat. Tel. 878.")
+        tr_tel = (r.get("trade") or "").strip()
+        m_tel_num = re.search(r"[.;,]?\s*\b(?:Nat\.?\s*Tel\.?|Tel\.?|Nat\.?)\s*(?:No\.?\s*)?\d+.*$", tr_tel, re.I)
+        if m_tel_num and m_tel_num.start() >= 4:
+            left_tel = tr_tel[:m_tel_num.start()].strip().rstrip(".,;")
+            if left_tel:
+                r["trade"] = left_tel
+                row_changed = True
+
+        # Split merged two-line entries in trade (e.g. "labourer, 101 Evans Arthur, labourer")
+        extra_row = None
+        tr_ml = (r.get("trade") or "").strip()
+        m_ml = re.match(
+            r"^(.+?),\s*(\d{1,3}[A-Za-z]?)\s+([A-Z][A-Za-z'\-]+)\s+([A-Z][A-Za-z'\.\-]+),\s*([^,]+)$",
+            tr_ml,
+        )
+        if not m_ml and (r.get("year") or "").strip() == "1886" and r.get("street") == "Marshes Road":
+            m_ml = re.match(
+                r"^(.+?),\s*(\d{1,3}[A-Za-z]?)\s+([A-Z][A-Za-z'\-]+)\s+([A-Z][A-Za-z'\.\-]+(?:\s+[A-Z]\.)?)\s+([a-z][A-Za-z\s]+)$",
+                tr_ml,
+            )
+        if m_ml and not re.search(r"\b(?:street|road|st\.?|rd\.?|avenue|place|lane|hill|parade|terrace|crescent|square|dock|wharf|cardiff|london|bristol|villas?)\b", m_ml.group(4), re.I):
+            t1, hn2, sur2, fore2, t2 = [x.strip() for x in m_ml.groups()]
+            if t1.lower() == "rising sun" and not (r.get("building_name") or "").strip():
+                r["building_name"] = "Rising Sun"
+                r["trade"] = ""
+            else:
+                r["trade"] = fix_trade(t1)
+            extra_row = dict(r)
+            extra_row["house_number"] = hn2
+            extra_row["building_name"] = ""
+            extra_row["surname"] = sur2
+            extra_row["forename"] = fore2
+            extra_row["trade"] = fix_trade(t2)
+            row_changed = True
+
         if row_changed:
             changed += 1
         kept_rows.append(r)
+        if extra_row is not None:
+            kept_rows.append(extra_row)
+
+    # Resolve standalone "do" / "do." / "ditto" in trade from the preceding rows on the same (year, street)
+    for i in range(1, len(kept_rows)):
+        cur = kept_rows[i]
+        cur_year = (cur.get("year") or "").strip()
+        cur_street = (cur.get("street") or "").strip()
+        cur_tr = (cur.get("trade") or "").strip()
+        if not re.match(r"^(?:do\.?|ditto)$", cur_tr, re.I):
+            continue
+        cur_bldg = (cur.get("building_name") or "").strip()
+        if re.search(r"\bSurgery\b", cur_bldg, re.I):
+            cur["trade"] = "Surgery"
+            changed += 1
+            continue
+        resolved = False
+        for back in range(1, 4):
+            if i - back < 0:
+                break
+            prev = kept_rows[i - back]
+            if (prev.get("year") or "").strip() != cur_year or (prev.get("street") or "").strip() != cur_street:
+                break
+            prev_tr = (prev.get("trade") or "").strip()
+            if (
+                prev_tr
+                and not re.match(r"^(?:do\.?|ditto|\(return\)|return|void|vacant)$", prev_tr, re.I)
+                and not re.search(r"\bhere\s+(?:is|are)\b|,\s*do\.?$", prev_tr, re.I)
+            ):
+                cur["trade"] = prev_tr
+                changed += 1
+                resolved = True
+                break
+        if not resolved:
+            prev = kept_rows[i - 1]
+            if (prev.get("year") or "").strip() == cur_year and (prev.get("street") or "").strip() == cur_street:
+                prev_bldg = (prev.get("building_name") or "").strip()
+                if not (prev.get("trade") or "").strip() and prev_bldg and not cur_bldg:
+                    cur["building_name"] = prev_bldg
+                    cur["trade"] = ""
+                    changed += 1
 
     # Fix 1903 Canal Street bleed (38 Canal Parade rows + 9 Canal Street rows + 41 Capel Crescent rows)
     cs_1903 = [
@@ -661,6 +2333,23 @@ def process_csv(
             r["street"] = "Capel Crescent"
         changed += 79
 
+    # Fix 1890 Havelock Street bleed (5 real Havelock St rows + 17 Henry Street Upper Part rows)
+    hs_1890 = [
+        r for r in kept_rows
+        if (r.get("year") or "").strip() == "1890" and r.get("street") == "Havelock Street"
+    ]
+    if (
+        len(hs_1890) == 22
+        and "lowe" in (hs_1890[0].get("surname") or "").lower()
+        and "presbyterian" in (hs_1890[4].get("forename") or hs_1890[4].get("building_name") or "").lower()
+        and "griffiths" in (hs_1890[6].get("surname") or "").lower()
+    ):
+        for r in hs_1890[5:]:
+            r["street"] = "Henry Street"
+            if (r.get("forename") or "").strip().lower() in {"do.", "do"}:
+                r["forename"] = "Building"
+        changed += 17
+
     if changed or dropped:
         with open(path, "w", encoding="utf-8", newline="") as f:
             w = csv.DictWriter(f, fieldnames=fieldnames)
@@ -672,11 +2361,12 @@ def process_csv(
 def main() -> None:
     known_surnames = build_known_surnames(DATA_CSV)
     street_name_pairs = build_street_name_pairs(DATA_CSV)
-    total = process_csv(DATA_CSV, known_surnames, street_name_pairs)
+    known_buildings = build_known_buildings(DATA_CSV, known_surnames)
+    total = process_csv(DATA_CSV, known_surnames, street_name_pairs, known_buildings)
     print(f"Updated {total} rows in {DATA_CSV.name}.")
 
     for vol_csv in sorted(VOL_DIR.glob("*_cleaned.csv")):
-        vc = process_csv(vol_csv, known_surnames, street_name_pairs)
+        vc = process_csv(vol_csv, known_surnames, street_name_pairs, known_buildings)
         if vc:
             print(f"Updated {vc} rows in {vol_csv.name}.")
 

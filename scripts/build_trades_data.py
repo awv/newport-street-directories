@@ -32,7 +32,7 @@ MAX_PUBLIC_YEAR = int(os.environ["MAX_PUBLIC_YEAR"]) if "MAX_PUBLIC_YEAR" in os.
 NON_TRADE_PAT = re.compile(
     r'^(?:mrs\.?|miss\.?|mr\.?|thos\.?|jas\.?|wm\.?|saml\.?|john|geo\.?|chas\.?|hy\.?|richd\.?|'
     r'ltd\.?|limited|co\.?|& co\.?|co\.? ltd\.?|ld\.?|return\.?|junr?\.?|&|&c|etc|;;;|\(return\)|ditto|do\.?|'
-    r'here is|here are|from \d+|the roundabout|\(?flat \d+.*?\)?|tel\.?|telephone)\b',
+    r'here is|here are|from \d+|the roundabout|\(?flat \d+.*?\)?|(?:tel\.?|telephone)(?!\s+(?:linesman|clerk|fitter|engineer|inspector|operator|attendant)))\b',
     re.I
 )
 
@@ -88,7 +88,7 @@ def get_issue_category(t):
         return 'Contains Digits'
     if re.fullmatch(r'(?:do\.?|ditto)', t, re.I) or re.search(r'\b(?:do|ditto)\b', t, re.I):
         return 'Ditto Variants'
-    if re.search(r'^(?:here is|here are|from \d+|the roundabout|\(?flat \d+|tel\.?|telephone)\b', t, re.I):
+    if re.search(r'^(?:here is|here are|from \d+|the roundabout|\(?flat \d+|(?:tel\.?|telephone)(?!\s+(?:linesman|clerk|fitter|engineer|inspector|operator|attendant)))\b', t, re.I):
         return 'Street Waypoints'
     if re.fullmatch(r'(?:&c|etc\.?|nan|\(?return\)?\.?)', t, re.I):
         return 'Floating Suffixes'
@@ -118,6 +118,35 @@ def build():
             total_rows += 1
             t = (r.get("trade") or "").strip()
             if not t:
+                continue
+            tl = t.lower()
+            if (
+                tl in {
+                    "void", "vacant", "vacant site", "vacant sites", "vacant sites.",
+                    "vacant ground", "empty", "unbuilt", "building",
+                    "re-building", "rebuilding", "closed", "house void", "shop void",
+                    "2 houses void", "two houses building", "(baptist)",
+                    "(return)", "return", "(left hand side.)", "(left hand side)",
+                    "(right hand side.)", "(right hand side)",
+                    "see local information", "houses building", "etc.", "etc", "&c.", "&c",
+                    "2 houses building", "house building", "building sites", "pulled down",
+                    "telephone", "tel.", "telephone call office", "telephone exchange",
+                    "telephone office", "telephone co's office", "st.", "rd.",
+                    "cox", "mfs", "bt", "ho", "new", "ll.", "ray", "(3)",
+                    "jones", "williams", "thomas", "evans", "davies", "james",
+                    "mrs.", "mrs", "morgan", "phillips", "lewis", "price",
+                    "jenkins", "richards", "rees", "taylor", "morris", "roberts",
+                    "lloyd", "john", "john,", "powell", "white", "brown",
+                    "mccarthy", "clarke", "oliver", "moore", "martin", "henry,",
+                    "ellis", "llewellyn", "watkins", "wilson", "wright", "griffiths",
+                }
+                or tl.startswith("here is ")
+                or tl.startswith("here are ")
+                or re.search(r"\b(?:vacant|void|unbuilt|taken\s+down|pulled\s+down|demolished)\b", tl)
+                or re.match(r"^\(?(?:see|from)\s+(?:\d|no\.?\s*\d|under\b|local\s+information\b|p\.?p\.?\s*\d|p{1,2}\.?\s*\d|page\s+\d)", tl)
+                or re.match(r"^(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|twelve)\s+houses?\s+(?:void|building|unbuilt)\b", tl)
+                or re.match(r"^(?:\d+,?\s+(?:do\.?|ditto)|[a-z]\s+\d+)$", tl)
+            ):
                 continue
             counts[t] += 1
             yr = r.get("year", "")
