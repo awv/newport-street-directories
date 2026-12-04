@@ -762,6 +762,90 @@ EXACT_TRADE_OVERRIDES = {
     "factoryhand": "Factory Hand",
     "temp agent": "Temperance Agent",
     "wdw": "Widow",
+    "ironmongr": "Ironmonger",
+    "engineer driver": "Engine Driver",
+    "telephone rpr": "Telephone Repairer",
+    "tel. inspetr": "Telephone Inspector",
+    "tel. wireman": "Telephone Wireman",
+    "tel.lineman": "Telephone Lineman",
+    "painter &c": "Painter",
+    "fitter": "Fitter",
+    "brewers and wine merchants": "Brewers and Wine Merchants",
+    "confectner": "Confectioner",
+    "wtchman": "Watchman",
+    "ærated water manufacturers": "Aerated Water Manufacturers",
+    "custom's officer": "Custom's Officer",
+    "ironmgr": "Ironmonger",
+    "railway por": "Railway Porter",
+    "ladies' and children's outfitter": "Ladies' and Children's Outfitter",
+    "tailor hosier and hatter": "Tailor Hosier and Hatter",
+    "porter": "Porter",
+    "iron and brass founders": "Iron and Brass Founders",
+    "waterwks": "Waterworks",
+    "surgeon dent": "Surgeon Dentist",
+    "jewellery & catholic repository": "Jewellery & Catholic Repository",
+    "pilot'sman": "Pilot's Man",
+    "shipwrights and boat builders": "Shipwrights and Boat Builders",
+    "builder's shop": "Builder's Shop",
+    "basket maker and toy dealer": "Basket Maker and Toy Dealer",
+    "stationer branch post office": "Stationer Branch Post Office",
+    "china and glass merchant": "China and Glass Merchant",
+    "pill wagon wks": "Pill Wagon Works",
+    "shipbroker": "Shipbroker",
+    "ærated water manufacturer": "Aerated Water Manufacturer",
+    "coal hoists (9)": "Coal Hoists",
+    "stationer, post office": "Stationer, Post Office",
+    "r'ly inspector": "Railway Inspector",
+    "timber berths": "Timber Berths",
+    "insprtr": "Inspector",
+    "beer rtlr": "Beer Retailer",
+    "ironfoundr": "Ironfounder",
+    "wheelwght": "Wheelwright",
+    "bank clk": "Bank Clerk",
+    "car inspector": "Car Inspector",
+    "custom officer": "Custom Officer",
+    "sewerman": "Sewerman",
+    "dyers & cleaners": "Dyers & Cleaners",
+    "iron worker.": "Iron Worker",
+    "tinwkr": "Tinworker",
+    "electrcn": "Electrician",
+    "works manager": "Works Manager",
+    "tchr": "Teacher",
+    "builder & venetian blind manufacturer": "Builder & Venetian Blind Manufacturer",
+    "shipchandlr": "Shipchandler",
+    "coal tippr": "Coal Tipper",
+    "monumental and architectural stoneworker": "Monumental and Architectural Stoneworker",
+    "ship cpr": "Ship Carpenter",
+    "boiler maker.": "Boiler Maker",
+    "ticket col.": "Ticket Collector",
+    "corn mercts": "Corn Merchants",
+    "bookbindr": "Bookbinder",
+    "wheelrt": "Wheelwright",
+    "water wks": "Water Works",
+    "fancy repos": "Fancy Repository",
+    "custom's offi": "Custom's Officer",
+    "ship brkr": "Ship Broker",
+    "grocer, &c": "Grocer",
+    "stay maker": "Stay Maker",
+    "tavern & public house": "Tavern & Public House",
+    "plumber &c": "Plumber",
+    "hatter &c": "Hatter",
+    "dredger man": "Dredger Man",
+    "hammer man": "Hammer Man",
+    "sewer man": "Sewer Man",
+    "chemist & druggist": "Chemist & Druggist",
+    "hosier &c": "Hosier",
+    "dock gate man": "Dock Gate Man",
+    "time keeper": "Time Keeper",
+    "taxi owner": "Taxi Owner",
+    "plast'er": "Plasterer",
+    "mechic": "Mechanic",
+    "prof music": "Professor of Music",
+    "timber and bark merchants": "Timber and Bark Merchants",
+    "assist'nt": "Assistant",
+    "inland rev.": "Inland Revenue",
+    "kiln settr": "Kiln Setter",
+    "smith's shop": "Smith's Shop",
 }
 
 COMMON_FORE = {
@@ -1065,11 +1149,12 @@ FORENAME_ABBREV_MAP = {
     "ed": "Edward",
     "richd": "Richard",
     "jno": "John",
+    "jn": "John",
     "dd": "David",
 }
 
 _FORENAME_ABBREV_RE = re.compile(
-    r"^(Geo|CHas|Chas|Wm|Hy|Thos|Jas|Saml|Edwd|Ed|Richd|Jno|Dd)\.?$",
+    r"^(Geo|CHas|Chas|Wm|Hy|Thos|Jas|Saml|Edwd|Ed|Richd|Jno|Jn|Dd)\.?$",
     re.I,
 )
 _LEADING_FORENAME_TRADE_RE = re.compile(
@@ -1347,9 +1432,13 @@ def clean_phase3_floors_brackets_tel(r: dict) -> bool:
 
 _POST_NOMINAL_MAP = {
     "ma": "M.A.",
+    "m.a": "M.A.",
     "md": "M.D.",
+    "m.d": "M.D.",
     "mb": "M.B.",
+    "m.b": "M.B.",
     "ba": "B.A.",
+    "b.a": "B.A.",
 }
 
 
@@ -1393,6 +1482,42 @@ def clean_phase4_short_tokens_and_grid(r: dict) -> bool:
 
     # Standalone "(3)" or "Rd."
     if tr in {"(3)", "Rd."}:
+        r["trade"] = ""
+        return True
+
+    # Pure numbers, stray ")", "Return.", "Do. do." / "Do do"
+    if re.match(r"^(?:\d+(?:-\d+)?|\)|return\.?|do\.?\s+do\.?)$", tr, re.I):
+        if "do" in tl:
+            r["trade"] = "do."
+        else:
+            r["trade"] = ""
+        return True
+
+    # Standalone or trailing phone numbers ("Tel. 2000", "—Tel. 3551", "Proprietors. Telephone 2416")
+    if re.match(r"^[—\-]?\s*(?:tel\.?|telephone)\s*\d+\.?$", tr, re.I):
+        r["trade"] = ""
+        return True
+    m_ph = re.search(r"[.;—\s]+\b(?:tel\.?|telephone)\s*\d+\.?$", tr, re.I)
+    if m_ph and m_ph.start() >= 4:
+        r["trade"] = tr[:m_ph.start()].strip(" .,;—")
+        return True
+
+    # Standalone hours or "Surgeon, -Daily From 4 To 5" / "Surgeon, 10 To 12 7 To 8"
+    if re.match(r"^\d+\s+to\s+\d+(?:\s*[;,]|\s*$)", tr, re.I):
+        r["trade"] = ""
+        return True
+    m_hr = re.match(r"^(Surgeon)[,\s—\-]+(?:daily\s+from\s+\d|from\s+\d|\d+\s+to\s+\d).*$", tr, re.I)
+    if m_hr:
+        r["trade"] = "Surgeon"
+        return True
+
+    # Numbered terrace/villa/place/lodge/cottage/building addresses in trade (e.g. "1 Eastgate villas", "1 Vine place", "3 Villas Building")
+    if re.match(r"^\d+[A-Za-z]?\s+[A-Z][A-Za-z'\.\-\s]+\b(?:villas?|terrace|place|lodge|cottages?|buildings?)\.?$", tr, re.I):
+        if not (r.get("building_name") or "").strip():
+            r["building_name"] = tr.rstrip(".")
+        r["trade"] = ""
+        return True
+    if re.match(r"^Nos?\.\s*\d+(?:-\d+)?\s+[A-Z].*(?:road|street|rd\.?|st\.?)\.?$", tr, re.I):
         r["trade"] = ""
         return True
 
@@ -1458,6 +1583,98 @@ def clean_parenthesized_numbers(r: dict) -> bool:
         if left and not re.search(r"\b(?:hoists?|huts?|exchange)\b", left, re.I):
             r["trade"] = left
             return True
+
+    return False
+
+
+_VERIFIED_LOWER_CACHE: set[str] | None = None
+
+
+def _get_verified_lower() -> set[str]:
+    global _VERIFIED_LOWER_CACHE
+    if _VERIFIED_LOWER_CACHE is None:
+        import json
+        vt_path = Path(__file__).resolve().parent.parent / "data" / "verified_trades.json"
+        if vt_path.exists():
+            raw = json.loads(vt_path.read_text(encoding="utf-8"))
+            _VERIFIED_LOWER_CACHE = {
+                v.strip().lower()
+                for v in raw
+                if len(v.strip()) >= 4 and v.strip().lower() not in {"g.w.r.", "building", "house", "office", "street", "road"}
+            }
+        else:
+            _VERIFIED_LOWER_CACHE = set()
+    return _VERIFIED_LOWER_CACHE
+
+
+def clean_verified_prefix_and_semicolons(r: dict) -> bool:
+    """Strip trailing branch/number/manager noise after a verified trade, and normalize ';' between real trades."""
+    tr = (r.get("trade") or "").strip()
+    if not tr:
+        return False
+    verified_lower = _get_verified_lower()
+
+    # 1. Verified trade + delimiter + trailing noise
+    m = re.match(r"^([^,;—\-:]+?)(?:\s*[,;—\-:]\s*)(.+)$", tr)
+    if m:
+        head = m.group(1).strip()
+        tail = m.group(2).strip()
+        if head.lower() in verified_lower:
+            # 1a. Trailing numbers / grid refs / suite ranges / "13 Do." / "&C, 55"
+            if re.match(r"^(?:&c,?\s*)?(?:\d[\d\s\-–,]*|\(\d[\d\s\-–,and]*\)|[A-Z]\s+\d+|\d+\s+do\.?)$", tail, re.I):
+                r["trade"] = head
+                return True
+            # 1b. Trailing branch/etc./call-room/manager notes
+            if (
+                re.match(r"^(?:etc\.?\s*[;,]?\s*(?:and\s+at\b|and$)|and\s+at\b|telephone\s+call\s+room)", tail, re.I)
+                or re.search(r"(?:—|\b[A-Z]\.\s*[A-Z]\.?\s+[A-Z][a-z]+\s+(?:manager|secretary)|secretary\s*&\s*manager)$", tail, re.I)
+            ):
+                r["trade"] = head
+                return True
+            # 1c. Trailing ", &c., and" (e.g. "grocers, tea dealers, &c., and")
+            if re.search(r",\s*&c\.?,?\s*and$", tail, re.I):
+                cleaned_tail = re.sub(r",?\s*&c\.?,?\s*and$", "", tail, flags=re.I).strip()
+                r["trade"] = f"{head} and {cleaned_tail}" if cleaned_tail else head
+                return True
+            # 1d. Trailing house/building name ("1 The Firs", "American House", "Oakfield")
+            if tail in {"1 The Firs", "American House", "Oakfield"}:
+                if not (r.get("building_name") or "").strip():
+                    r["building_name"] = tail
+                r["trade"] = head
+                return True
+
+    # 2. Semicolon-separated real multi-trades (no digits or non-trade notes)
+    if ";" in tr and not re.search(
+        r"\b(?:chairman|clerk|surveyor|manager|secretary|cardiff|london|bristol|street|road|st\.?|rd\.?|tel\.?|floor|office|building|agent\s+for)\b|\d",
+        tr,
+        re.I,
+    ):
+        r["trade"] = re.sub(r"\s*;\s*", ", ", tr).strip(" ,")
+        return True
+
+    # 3. Full-string branch/address/Est. year/leading-&c cleanup
+    orig_tr = tr
+    # 3a. Leading "&C., " / "Etc., " / "Etc, "
+    tr = re.sub(r"^(?:&c\.?|etc\.?)[,\s]+", "", tr, flags=re.I).strip()
+    # 3b. Trailing "; and at ...", ", and , and at ...", ", and at <num/place>"
+    tr = re.sub(r"\s*(?:[;,]|\&c\.?[;,]?)\s*(?:and\s*,?\s*)*and\s+at\b.*$", "", tr, flags=re.I).strip(" ,;")
+    # 3c. Trailing ". Est. 1889"
+    tr = re.sub(r"\.\s*est\.?\s*\d{4}\.?$", "", tr, flags=re.I).strip()
+    # 3d. Trailing ", <num> <Street/Road>" (branch address)
+    tr = re.sub(r",\s*\d+\s+[A-Z][a-z]+(?:[-\s](?:street|road|st\.?|rd\.?))\b.*$", "", tr, flags=re.I).strip(" ,;")
+    # 3e. Full shifted row inside trade: "125 Baker Edward, grocer" / "126-7 White Charles, grocer"
+    m_full_row = re.match(r"^(\d+(?:-\d+)?[A-Za-z]?)\s+([A-Z][A-Za-z'\-]+)\s+([A-Z][A-Za-z'\.\-]+),\s*(.+)$", tr)
+    if m_full_row and not (r.get("surname") or "").strip():
+        r["house_number"] = m_full_row.group(1).strip()
+        r["surname"] = m_full_row.group(2).strip()
+        r["forename"] = m_full_row.group(3).strip()
+        r["trade"] = m_full_row.group(4).strip()
+        return True
+    if tr.lower() in {"etc.", "etc", "&c.", "&c"}:
+        tr = ""
+    if tr != orig_tr:
+        r["trade"] = tr
+        return True
 
     return False
 
@@ -2226,6 +2443,10 @@ def process_csv(
 
         # Strip trailing parenthesized room/suite/hour numbers (e.g. "solicitor (7-8)")
         if clean_parenthesized_numbers(r):
+            row_changed = True
+
+        # Strip verified-trade trailing noise and normalize semicolon-separated real trades
+        if clean_verified_prefix_and_semicolons(r):
             row_changed = True
 
         old = r.get("trade") or ""

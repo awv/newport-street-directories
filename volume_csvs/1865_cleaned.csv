@@ -155,7 +155,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Road,26,,Hayes,Robert,Tailor,commercial_directory
 1865,Commercial Road,26,,Morgan,George,fruit and fish dealer,commercial_directory
 1865,Commercial Road,28,,Coslett,Jno.,Contractor,commercial_directory
-1865,Commercial Road,29,,Dix,Geo.,"grocer, &c",commercial_directory
+1865,Commercial Road,29,,Dix,Geo.,Grocer,commercial_directory
 1865,Commercial Road,31,,Chaplain,Henry,Lancashire clog maker,commercial_directory
 1865,Commercial Road,32,,Baker,George,loan and discount office,commercial_directory
 1865,Commercial Road,32,,Loan And Discount Office,,"Mr. George Baker, manager",commercial_directory
@@ -333,8 +333,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Street,28,,Williams,James,the Lord,commercial_directory
 1865,Commercial Street,29,,Whitrow,Thomas,Boot Maker,commercial_directory
 1865,Commercial Street,30,,Vaughan,William,"jeweller, chronometer and watch maker",commercial_directory
-1865,Commercial Street,31,,Pritchard,Brothers,"wholesale and retail tea dealers, family grocers, and provision merchants, and , and at , and 20 Duke street, Cardiff",commercial_directory
-1865,Commercial Street,32,,Pritchard,Brothers,"wholesale and retail tea dealers, family grocers, and provision merchants, and , and at , and 20 Duke street, Cardiff",commercial_directory
+1865,Commercial Street,31,,Pritchard,Brothers,"wholesale and retail tea dealers, family grocers, and provision merchants",commercial_directory
+1865,Commercial Street,32,,Pritchard,Brothers,"wholesale and retail tea dealers, family grocers, and provision merchants",commercial_directory
 1865,Commercial Street,33,,Bland,Alfred,"pastrycook, confectioner, baker, and tea dealer",commercial_directory
 1865,Commercial Street,34,,Williams,George,"district manager of the British Nation Fire, Life, and Guarantee Society",commercial_directory
 1865,Commercial Street,35,,Graham And Co.,,"accountants, valuers, house and estate agents, agents for the Law Union Fire & Life Insurance Office, and for cements and plaster of Paris",commercial_directory
@@ -425,7 +425,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Street,135,,Evans,William,Tailor and Draper,commercial_directory
 1865,Commercial Street,136,,Westcott & Edwards,,"china and glass warehouse, and Birmingham and Sheffield warehousemen",commercial_directory
 1865,Commercial Street,137,,Jones,Wyndham & Co.,"upholsterers, cabinet makers, and carpet warehousemen",commercial_directory
-1865,Commercial Street,139,,Aston,Alfred,"furnishing and general ironmonger, and at 4 High street, Birmingham",commercial_directory
+1865,Commercial Street,139,,Aston,Alfred,furnishing and general ironmonger,commercial_directory
 1865,Commercial Street,140,,Charles,Thomas,draper and millinery warehouse,commercial_directory
 1865,Commercial Street,141,,Sheppard,Henry,family grocer and provision merchant,commercial_directory
 1865,Commercial Street,142,,Hollins,James,"china, glass, and earthenware warehouse",commercial_directory
@@ -530,12 +530,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Dock Street,151,,Graves,Isaac,Greengrocer,commercial_directory
 1865,Dock Street,152,,Davis,David,bookbinder and stationer,commercial_directory
 1865,Dock Street,153,,Malin,Sidney,"agent for Pickford and Co., railway carriers",commercial_directory
-1865,Dock Street,153,,"PICKFORD AND CO., agents for the London and North Western and Monmouthshire Railway Companies, and general carriers and hauliers. Offices, 153 Dock street, and at Railway station. Mr. S. Malin, agent",,"Dock street, and at Railway station",commercial_directory
+1865,Dock Street,153,,"PICKFORD AND CO., agents for the London and North Western and Monmouthshire Railway Companies, and general carriers and hauliers. Offices, 153 Dock street, and at Railway station. Mr. S. Malin, agent",,Dock street,commercial_directory
 1865,Dock Street,154,,Thomas,David,wholesale tea dealer,commercial_directory
 1865,Dock Street,156,,Jones,John,Temperance Hotel,commercial_directory
 1865,Dolphin Street,3,,Watkins,Mrs. Ann,Greengrocer,commercial_directory
 1865,Dolphin Street,18,,Evans,Mrs.Sarah,gngrocer,commercial_directory
-1865,Dolphin Street,35,,Soden,Frederick,"grocer, &c",commercial_directory
+1865,Dolphin Street,35,,Soden,Frederick,Grocer,commercial_directory
 1865,Dolphin Street,36,,Hooper,Miss Hannah,Butcher,commercial_directory
 1865,Dolphin Street,38,,Morgan,James,Dairyman,commercial_directory
 1865,Dolphin Street,40,,Bartlett,Thomas,Greengrocer,commercial_directory
@@ -548,7 +548,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Dolphin Street,59,,Williams,Wm.,Beer Retailer,commercial_directory
 1865,Dolphin Street,67,,Boyles,William,shopkeeper,commercial_directory
 1865,Dolphin Street,72,,Walker,William,Shoemaker,commercial_directory
-1865,Dolphin Street,81,,Andrew,Cobbledick,"grocer, &c",commercial_directory
+1865,Dolphin Street,81,,Andrew,Cobbledick,Grocer,commercial_directory
 1865,Dolphin Street,86,,Evans,James,Beer Retailer,commercial_directory
 1865,Dolphin Street,92,,Pugsley,John,Master Mariner,commercial_directory
 1865,Dolphin Street,94,,Brooks,Mrs. Elizabeth,Straw Bonnet Maker,commercial_directory
@@ -625,11 +625,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,High Street,20,,Phillips,Edward James,"M.P.S., pharmaceutical chemist",commercial_directory
 1865,High Street,22,,Parry,James,shopkeeper and coal dealer,commercial_directory
 1865,High Street,22,,Wells,Nugent,"jeweller, chronometer maker, and practical optician",commercial_directory
-1865,High Street,24,,Fowler,Edwin And Co.,"merchant tailors, clothiers, and outfitters, and at Commercial street, Pontypool",commercial_directory
+1865,High Street,24,,Fowler,Edwin And Co.,"merchant tailors, clothiers, and outfitters",commercial_directory
 1865,High Street,26,,Little and Son,,outfitters,commercial_directory
 1865,High Street,26A,,Davies,David Edwd.,currier and boot maker,commercial_directory
 1865,High Street,27,,Dew,Henry,"linen and woolen draper, silk mercer, &c",commercial_directory
-1865,High Street,27,,Pritchard,Brothers,"wholesale and retail tea dealers, family grocers, and provision merchants, and , and at , and 20 Duke street, Cardiff",commercial_directory
+1865,High Street,27,,Pritchard,Brothers,"wholesale and retail tea dealers, family grocers, and provision merchants",commercial_directory
 1865,High Street,28,,Davies,Brothers,"wholesale and retail grocers, flour and provision merchants",commercial_directory
 1865,High Street,28,,Davies,Edward,(firm of Davies Brothers),commercial_directory
 1865,High Street,30,,Evans,Richard,"Baugh, linendraper, &c",commercial_directory
@@ -660,7 +660,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,High Street,49,,Davies,William,"Greyhound, &c",commercial_directory
 1865,High Street,50,,Hopkins,William,"hairdresser, and perfumer",commercial_directory
 1865,High Street,51,,Daniel,Edward,"saddler and harness maker, vulcanized india rubber dépôt",commercial_directory
-1865,High Street,52,,Jones,Jacob,"grocer, &c",commercial_directory
+1865,High Street,52,,Jones,Jacob,Grocer,commercial_directory
 1865,High Street,53,,Moss,William,Cabinet Maker,commercial_directory
 1865,High Street,55,,Tadd,"Tadd, Mrs.",millinery warehouse,commercial_directory
 1865,High Street,57,,Weaver,John,goods manager for the Great Western and South Wales Railway Company,commercial_directory
@@ -793,7 +793,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Palmyra Place,5,,Batchelor,George,"solicitor, com. in chancery and com. law courts. Office, Stow hill",commercial_directory
 1865,Palmyra Place,6,,Mackrell,Benjamin M.,Commercial Traveller,commercial_directory
 1865,Park Place,1,,Fawckner,J. F.,,commercial_directory
-1865,Park Place,1,,Fawkner,J. F.,"architect (representative of W. G. Habershon, Esq., architect to the Tredegar Estate Office, 38 Bloomsbury, London, and at Belvedere, Tredegarville, Cardiff)",commercial_directory
+1865,Park Place,1,,Fawkner,J. F.,"architect (representative of W. G. Habershon, Esq., architect to the Tredegar Estate Office, 38 Bloomsbury, London",commercial_directory
 1865,Park Place,2,,Heard,William E.,Shipbroker,commercial_directory
 1865,Park Place,3,,Lewis,James,"manager for Wyndham Jones, and Co",commercial_directory
 1865,Park Street,2,,Bodmen,Rudolph (firm of Bodmer Brothers),"contractor and builder, steam sawing, planing, and moulding mills, Austin Friars, Commercial street",commercial_directory
@@ -851,7 +851,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Skinner Street,4,,Williams,"JOHN ANDREW, commission and general merchant",4 Skinner street,commercial_directory
 1865,South Market Street,11,,Webb,Samson,Basket Maker,commercial_directory
 1865,South Market Street,22,,Richards,Lewis,chimney sweeper,commercial_directory
-1865,South Market Street,23,,Thomas,Robert,"grocer, &c",commercial_directory
+1865,South Market Street,23,,Thomas,Robert,Grocer,commercial_directory
 1865,South Market Street,24,,Price,John,Coal Dealer,commercial_directory
 1865,South Market Street,25,,Thomas,,Tailor,commercial_directory
 1865,South Market Street,31,,Sibly,Mrs. Rebecca,milliner & dressmaker,commercial_directory

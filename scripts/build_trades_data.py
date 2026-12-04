@@ -32,7 +32,7 @@ MAX_PUBLIC_YEAR = int(os.environ["MAX_PUBLIC_YEAR"]) if "MAX_PUBLIC_YEAR" in os.
 NON_TRADE_PAT = re.compile(
     r'^(?:mrs\.?|miss\.?|mr\.?|thos\.?|jas\.?|wm\.?|saml\.?|john|geo\.?|chas\.?|hy\.?|richd\.?|'
     r'ltd\.?|limited|co\.?|& co\.?|co\.? ltd\.?|ld\.?|return\.?|junr?\.?|&|&c|etc|;;;|\(return\)|ditto|do\.?|'
-    r'here is|here are|from \d+|the roundabout|\(?flat \d+.*?\)?|(?:tel\.?|telephone)(?!\s+(?:linesman|clerk|fitter|engineer|inspector|operator|attendant)))\b',
+    r'here is|here are|from \d+|the roundabout|\(?flat \d+.*?\)?|(?:tel\.?|telephone)(?!\s+(?:linesman|lineman|clerk|fitter|engineer|inspector|operator|attendant|repairer|wireman)))\b',
     re.I
 )
 
@@ -88,7 +88,7 @@ def get_issue_category(t):
         return 'Contains Digits'
     if re.fullmatch(r'(?:do\.?|ditto)', t, re.I) or re.search(r'\b(?:do|ditto)\b', t, re.I):
         return 'Ditto Variants'
-    if re.search(r'^(?:here is|here are|from \d+|the roundabout|\(?flat \d+|(?:tel\.?|telephone)(?!\s+(?:linesman|clerk|fitter|engineer|inspector|operator|attendant)))\b', t, re.I):
+    if re.search(r'^(?:here is|here are|from \d+|the roundabout|\(?flat \d+|(?:tel\.?|telephone)(?!\s+(?:linesman|lineman|clerk|fitter|engineer|inspector|operator|attendant|repairer|wireman)))\b', t, re.I):
         return 'Street Waypoints'
     if re.fullmatch(r'(?:&c|etc\.?|nan|\(?return\)?\.?)', t, re.I):
         return 'Floating Suffixes'
@@ -119,6 +119,12 @@ def build():
             t = (r.get("trade") or "").strip()
             if not t:
                 continue
+            # Aggregate trailing "and at <place>" / "& at <place>" branch notes into base trade for trades.json
+            t_agg = re.sub(r"(?:[,;]?\s*(?:etc\.?|&c\.?))?\s*(?:and|&)\s+[Aa]t\s+[A-Z0-9].*$", "", t).strip(" ,;")
+            if t_agg != t:
+                t = t_agg.rstrip(".") if t_agg.endswith(("etc.", "&c.")) else t_agg
+            if not t:
+                continue
             tl = t.lower()
             if (
                 tl in {
@@ -131,8 +137,9 @@ def build():
                     "see local information", "houses building", "etc.", "etc", "&c.", "&c",
                     "2 houses building", "house building", "building sites", "pulled down",
                     "telephone", "tel.", "telephone call office", "telephone exchange",
-                    "telephone office", "telephone co's office", "st.", "rd.",
-                    "cox", "mfs", "bt", "ho", "new", "ll.", "ray", "(3)",
+                    "telephone office", "telephone co's office", "telephone call box",
+                    "and", "or", "of", "in", "at", "for", "to", "st.", "rd.",
+                    "cox", "day", "dix", "fox", "fry", "guy", "o'neill", "mfs", "bt", "ho", "new", "ll.", "ray", "(3)",
                     "jones", "williams", "thomas", "evans", "davies", "james",
                     "mrs.", "mrs", "morgan", "phillips", "lewis", "price",
                     "jenkins", "richards", "rees", "taylor", "morris", "roberts",
@@ -144,6 +151,7 @@ def build():
                 or tl.startswith("here are ")
                 or re.search(r"\b(?:vacant|void|unbuilt|taken\s+down|pulled\s+down|demolished)\b", tl)
                 or re.match(r"^\(?(?:see|from)\s+(?:\d|no\.?\s*\d|under\b|local\s+information\b|p\.?p\.?\s*\d|p{1,2}\.?\s*\d|page\s+\d)", tl)
+                or re.match(r"^(?:and|&)\s+at\b", tl)
                 or re.match(r"^(?:\d+|one|two|three|four|five|six|seven|eight|nine|ten|twelve)\s+houses?\s+(?:void|building|unbuilt)\b", tl)
                 or re.match(r"^(?:\d+,?\s+(?:do\.?|ditto)|[a-z]\s+\d+)$", tl)
             ):
