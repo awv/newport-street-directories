@@ -11,6 +11,13 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\bdraulic\b", re.I), "Hydraulic"),
+    (re.compile(r"\bphotogrpr\b", re.I), "Photographer"),
+    (re.compile(r"\baccntants\b", re.I), "Accountants"),
+    (re.compile(r"\brailwy\b", re.I), "Railway"),
+    (re.compile(r"\btrnr\.?(?=\b|\s|$)", re.I), "Turner"),
+    (re.compile(r"\bspeclist\b", re.I), "Specialist"),
+    (re.compile(r"\bstors\b", re.I), "Stores"),
     (re.compile(r"\bwks\.?(?=\b|\s|$)", re.I), "Works"),
     (re.compile(r"\bwhf\.?(?=\b|\s|$)", re.I), "Wharf"),
     (re.compile(r"\bgrd\.?(?=\b|\s|$)", re.I), "Guard"),
@@ -1225,6 +1232,45 @@ def build_known_surnames(path: Path) -> set[str]:
 
 
 MANUAL_HOUSE_MAP = {
+    "athende": "Athende",
+    "brightholm": "Brightholm",
+    "bryncliffe": "Bryncliffe",
+    "brynglas": "Brynglas",
+    "christchurch": "Christchurch",
+    "dan y rhiw": "Dan y Rhiw",
+    "egremont": "Egremont",
+    "elston": "Elston",
+    "euvoclydon": "Euvoclydon",
+    "fernside": "Fernside",
+    "frwd vale": "Frwd Vale",
+    "glan y don": "Glan y Don",
+    "glan y gwsg": "Glan y Gwsg",
+    "glensherog": "Glensherog",
+    "hilston": "Hilston",
+    "inglewood": "Inglewood",
+    "kelvin side": "Kelvin Side",
+    "kings acre": "Kings Acre",
+    "kings lynn": "Kings Lynn",
+    "lindesfarne": "Lindesfarne",
+    "llan panteg": "Llan Panteg",
+    "parkhurst": "Parkhurst",
+    "redcliflte": "Redcliffe",
+    "southfield": "Southfield",
+    "st. arvan": "St. Arvan",
+    "st. aubin house": "St. Aubin House",
+    "st. dunstans": "St. Dunstans",
+    "st. ives": "St. Ives",
+    "st. ivins": "St. Ivins",
+    "st. julians lodge": "St. Julians Lodge",
+    "st. maur": "St. Maur",
+    "st. monton": "St. Monton",
+    "st. paul's vicarage": "St. Paul's Vicarage",
+    "stadden": "Stadden",
+    "tregon well": "Tregonwell",
+    "tremena": "Tremena",
+    "trevella": "Trevella",
+    "ty cefn": "Ty Cefn",
+    "woodboro": "Woodboro",
     "berrill": "Berrill",
     "gastrell": "Gastrell",
     "gate cottage": "Gate Cottage",
@@ -2850,6 +2896,48 @@ def process_csv(
                         r["forename"] = parts97[1] if len(parts97) > 1 else ""
                         r["trade"] = ""
                     row_changed = True
+            elif not hn97 and s97 and f97 and re.match(r"^\d+[A-Za-z]?$", f97) and re.match(r"^[A-Z][A-Za-z'\-]+,\s*[A-Za-z\.]+$", t97):
+                sur_p, fore_p = [x.strip() for x in t97.split(",", 1)]
+                r["house_number"] = f97
+                r["building_name"] = f"{bn97} ({s97})".strip() if bn97 else s97
+                r["surname"] = sur_p
+                r["forename"] = ".".join(fore_p) + "." if re.match(r"^[A-Z]{1,3}$", fore_p) else _expand_forename_token(fore_p)
+                r["trade"] = ""
+                row_changed = True
+            elif not hn97 and s97 and f97 and (
+                s97 in {"Somerton Lane", "Brickyard Rd", "West Side", "London Wharf", "Cambrian Chambers", "Town Hall Chambers", "Courtybella", "The Gaer", "The Oaks", "8 to 10"}
+                or re.search(r"\b(?:Buildings|Terrace|Lane|Chambers|Wharf|Villas?|Hollies|View)\b", s97, re.I)
+            ):
+                if f97 in {"Black Horse", "King of Prussia"} and "," in t97:
+                    sur_p, fore_p = [x.strip() for x in t97.split(",", 1)]
+                    r["building_name"] = f"{f97} ({s97})"
+                    r["surname"] = sur_p
+                    r["forename"] = ".".join(fore_p) + "." if re.match(r"^[A-Z]{1,3}$", fore_p) else _expand_forename_token(fore_p)
+                    r["trade"] = ""
+                    row_changed = True
+                else:
+                    m97_ft = re.match(r"^([A-Za-z][A-Za-z'\-]*),\s*(.+)$", t97)
+                    if m97_ft and m97_ft.group(1).lower() not in {"proprietor", "manager", "caretaker", "agent", "master", "mistress", "clerk", "superintendent", "foreman"}:
+                        tok_f97, rest_t97 = m97_ft.group(1).strip(), m97_ft.group(2).strip()
+                        r["building_name"] = f"{bn97}, {s97}".strip(", ") if bn97 else s97
+                        occ_parts = f97.split()
+                        if len(occ_parts) == 2 and occ_parts[1] not in {"Bros", "Ltd"}:
+                            r["surname"] = occ_parts[0]
+                            base_fore = occ_parts[1]
+                        else:
+                            r["surname"] = f97
+                            base_fore = ""
+                        if tok_f97.lower() != "ward":
+                            tok_exp = ".".join(tok_f97) + "." if re.match(r"^[A-Z]{1,3}$", tok_f97) else _expand_forename_token(tok_f97)
+                            r["forename"] = f"{base_fore} {tok_exp}".strip() if base_fore else tok_exp
+                        else:
+                            r["forename"] = base_fore
+                        if rest_t97.upper() == "JP":
+                            r["forename"] = f"{r['forename']}, J.P.".strip(", ")
+                            r["trade"] = ""
+                        else:
+                            r["trade"] = fix_trade(rest_t97)
+                        row_changed = True
         elif (r.get("year") or "").strip() == "1900" and (r.get("trade") or "").strip() == "1, S. Mark's View":
             r["trade"] = ""
             row_changed = True
