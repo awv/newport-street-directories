@@ -11,6 +11,21 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\bwhls(?:le)?\.?(?=\b|\s|$)", re.I), "Wholesale"),
+    (re.compile(r"\bhrdbrsher\b", re.I), "Haberdasher"),
+    (re.compile(r"\b(?:mchts|mercts|merchs)\.?(?=\b|\s|$)", re.I), "Merchants"),
+    (re.compile(r"\b(?:mch|mcht|merc|merct|merc['’]t)\.?(?=\b|\s|$)", re.I), "Merchant"),
+    (re.compile(r"\bdpt\.?(?=\b|\s|$)", re.I), "Depot"),
+    (re.compile(r"\bbld['’]?rs\s+hlp['’]?r\b", re.I), "Builder's Helper"),
+    (re.compile(r"\bbld['’]?r\b", re.I), "Builder"),
+    (re.compile(r"\bbld\.?(?=\s+(?:scty|soc|society)\b)", re.I), "Building"),
+    (re.compile(r"\bwagon\s+bld\.?(?=\b|\s|$)", re.I), "Wagon Builder"),
+    (re.compile(r"\bconf\.?(?=\b|\s|$)", re.I), "Confectioner"),
+    (re.compile(r"\bmanuf\.?(?=\s+agent\b)", re.I), "Manufacturing"),
+    (re.compile(r"\bmanuf\.?(?=\b|\s|$)", re.I), "Manufacturer"),
+    (re.compile(r"\bsch['’]l\s*mstr\b", re.I), "Schoolmaster"),
+    (re.compile(r"\bsch['’]l\b", re.I), "School"),
+    (re.compile(r"\bwide\s*\(sic\)\s*drawer\b", re.I), "Wire Drawer"),
     (re.compile(r"\bdraulic\b", re.I), "Hydraulic"),
     (re.compile(r"\bphotogrpr\b", re.I), "Photographer"),
     (re.compile(r"\baccntants\b", re.I), "Accountants"),
@@ -1180,8 +1195,14 @@ def fix_trade(trade: str) -> str:
         return EXACT_TRADE_OVERRIDES[t.lower()]
     for pat, rep in REPLACEMENTS:
         t = pat.sub(rep, t)
-    # Strip trailing ", &c.", " &c", ", etc.", " etc" on multi-char trades
+    # Strip trailing backslash, ", &c.", " &c", ", etc.", " etc" on multi-char trades
+    t = t.rstrip("\\").strip()
     t = re.sub(r"(?<=[A-Za-z]{3})[,\s]+(?:&c|etc)\.?$", "", t, flags=re.I).strip()
+    # Normalize ", &" -> " &" and missing spaces around "&" (e.g. "Booksellers&Stationers" -> "Booksellers & Stationers")
+    t = re.sub(r",\s+&(?=\s+[A-Za-z])", " &", t)
+    t = re.sub(r"(?<=[A-Za-z]{2})&(?=[A-Za-z]{2})", " & ", t)
+    t = re.sub(r"(?<=[A-Za-z]{2})\s+&(?=[A-Za-z]{2})", " & ", t)
+    t = re.sub(r"(?<=[A-Za-z]{2})&(?=\s+[A-Za-z]{2})", " &", t)
     # Strip trailing comma/semicolon and trailing period on full words (keep abbreviations like Confectr., G.P.O.)
     t = t.rstrip(",;").strip()
     if t.endswith(".") and _FULL_WORD_DOT_RE.search(t):
@@ -1232,6 +1253,10 @@ def build_known_surnames(path: Path) -> set[str]:
 
 
 MANUAL_HOUSE_MAP = {
+    "harvey": "Harvey",
+    "liddington": "Liddington",
+    "rosendale": "Rosendale",
+    "st. arvans": "St. Arvans",
     "athende": "Athende",
     "brightholm": "Brightholm",
     "bryncliffe": "Bryncliffe",
