@@ -16,7 +16,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Canal Parade,43,,Hillier,Leah,Grocer,newportpast_html
 1848,Cardiff Road,20,,Wells,W.,Junior,newportpast_html
 1848,Caroline Street,9,,Holmes,E. R.,Surgeon,newportpast_html
-1848,Caroline Street,28,,Wilson,Thomas,Tea Dealer &c.,newportpast_html
+1848,Caroline Street,28,,Wilson,Thomas,Tea Dealer,newportpast_html
 1848,Charles Street,1,,Christophers,William,Printer,newportpast_html
 1848,Charles Street,2,,Kneath,Mrs.,Boarding and Day School,newportpast_html
 1848,Charles Street,3,,Davies,Thomas,Hallier,newportpast_html
@@ -78,12 +78,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,16,,Mullock,Thomas,,newportpast_html
 1848,Commercial Street,17,,Evans,William,"Grocer, Flour Dealer & Provision Merchant",newportpast_html
 1848,Commercial Street,19,,Matthews,W. R.,Grocer and Tea Dealer,newportpast_html
-1848,Commercial Street,20,,Hall and Jenkins,,Solicitors &c.,newportpast_html
+1848,Commercial Street,20,,Hall and Jenkins,,Solicitors,newportpast_html
 1848,Commercial Street,21,,Oliver,C. H.,"Bookseller, Stationer, Printer, Bookbinder & News Agent",newportpast_html
 1848,Commercial Street,22,,Morgan,Hugh,Butcher,newportpast_html
 1848,Commercial Street,23,,Bothomley,Joseph,,newportpast_html
 1848,Commercial Street,23,,Bothomley,Mrs.,Straw Bonnet Maker,newportpast_html
-1848,Commercial Street,24,,Rogers and Company,,Operative Chemists &c.,newportpast_html
+1848,Commercial Street,24,,Rogers and Company,,Operative Chemists,newportpast_html
 1848,Commercial Street,25,,Batershill,J. Henry,Berlin & Fancy Repository,newportpast_html
 1848,Commercial Street,25,,James,Edward,Stone Mason,newportpast_html
 1848,Commercial Street,25,,Whitehall,E.,"Watch & Clockmaker, Silversmith, Jeweller & Engraver",newportpast_html
@@ -92,8 +92,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,27,,Francis,Miss,Straw Bonnet Maker,newportpast_html
 1848,Commercial Street,28,London Stout House,Griffiths,P.,,newportpast_html
 1848,Commercial Street,29,,Tucker,William,Medicine Vender,newportpast_html
-1848,Commercial Street,30,,Vaughan,Wm.,"Watch & Clock maker, Jeweller, Silversmith, Engraver, Dealer in Chronometers, Quadrants &c.",newportpast_html
-1848,Commercial Street,31,,Lucas,Thomas,"Linen & Wollen Draper, Laceman, Glover &c.",newportpast_html
+1848,Commercial Street,30,,Vaughan,Wm.,"Watch & Clock maker, Jeweller, Silversmith, Engraver, Dealer in Chronometers, Quadrants",newportpast_html
+1848,Commercial Street,31,,Lucas,Thomas,"Linen & Wollen Draper, Laceman, Glover",newportpast_html
 1848,Commercial Street,32,,Lewis,David,Builder & Valuer,newportpast_html
 1848,Commercial Street,33,,Harden,Charles,"Baker, Grocer and Confectioner",newportpast_html
 1848,Commercial Street,34,,Nicholas,J. J. junior,"Painter, Plumber and Glazier",newportpast_html
@@ -149,7 +149,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,87,,Ball,John,at Mr. Penny's,newportpast_html
 1848,Commercial Street,87,,Penny,Matthew,,newportpast_html
 1848,Commercial Street,87,,Penny,Samuel,,newportpast_html
-1848,Commercial Street,87,Commercial Brewery,Penny,Wm.,Brewer &c.,newportpast_html
+1848,Commercial Street,87,Commercial Brewery,Penny,Wm.,Brewer,newportpast_html
 1848,Commercial Street,91,,Stock,A. B.,"Schoolmaster, National School",newportpast_html
 1848,Commercial Street,91,,Stock,Mrs.,"Schoolmistress, National School",newportpast_html
 1848,Commercial Street,92,,Phillips,John,"Chemist, Druggist & Seedsman",newportpast_html
@@ -184,7 +184,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,122,,Williams,William,Grocer and Baker,newportpast_html
 1848,Commercial Street,123,,Evans,Sarah,Straw Bonnet Maker,newportpast_html
 1848,Commercial Street,123,,Lewis,John,Butcher,newportpast_html
-1848,Commercial Street,125,,Minchin,J.,"Linen Draper & Fancy Shop, Glover, Haberdasher, Hosier &c.",newportpast_html
+1848,Commercial Street,125,,Minchin,J.,"Linen Draper & Fancy Shop, Glover, Haberdasher, Hosier",newportpast_html
 1848,Commercial Street,126,,Caldecott,Richard,Grocer,newportpast_html
 1848,Commercial Street,127,,Poole,George,"Eating House, Shoulder of Mutton",newportpast_html
 1848,Commercial Street,128,,Hughes,J.,"Hairdresser, Three Black Birds",newportpast_html
@@ -199,7 +199,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,135,,Watkins,William,"Hat Manufacturer, Agent for the sale of Johnson & Company's Idrotobolic Hats",newportpast_html
 1848,Commercial Street,136,,Greenland,W.,"Spirit dealer & Postman, Tradesman's Arms",newportpast_html
 1848,Commercial Street,137,,King,Charles,Ship Owner,newportpast_html
-1848,Commercial Street,137,,King,Thomas,Civil Engineer &c.,newportpast_html
+1848,Commercial Street,137,,King,Thomas,Civil Engineer,newportpast_html
 1848,Commercial Street,138,,Flower,J.,Boot and Shoe Maker,newportpast_html
 1848,Commercial Street,138,,Howells,Elizabeth,Boot & Shoe seller,newportpast_html
 1848,Commercial Street,139,,Oldridge,Isaac,Boot and Shoemaker,newportpast_html
@@ -213,7 +213,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,149,,Else,Stephen,,newportpast_html
 1848,Commercial Street,149,,Williams,A. R.,"Wine & Spirit Merchant, Plough Inn",newportpast_html
 1848,Commercial Street,150,,Harwood,Thomas,Solicitor,newportpast_html
-1848,Commercial Street,151,,Evans,J. J.,"Ironmonger, Tinman, Brazier, Whitesmith, Locksmith, Bellhanger, &c.",newportpast_html
+1848,Commercial Street,151,,Evans,J. J.,"Ironmonger, Tinman, Brazier, Whitesmith, Locksmith, Bellhanger",newportpast_html
 1848,Commercial Street,153,,Brewer,Jehoiada,Surgeon,newportpast_html
 1848,Commercial Street,154,,Thomas,James,"Surgeon, Chemist & Druggist",newportpast_html
 1848,Commercial Street,155,,Pritchard,Edward,"Auctioneer, Land Surveyor, Accountant, Appraiser & Assurance Agent",newportpast_html
@@ -224,13 +224,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,160,,Brixey,William,Staymaker,newportpast_html
 1848,Commercial Street,162,,Bell,Thomas,Eating House,newportpast_html
 1848,Commercial Street,162,,Bell,Thos.,Eating House & Coffee House,newportpast_html
-1848,Commercial Street,163,,Morgan,Edward,"Linen & Woollen Draper, Hosier, Hatter, Glover, Haberdasher, Laceman, Silk Mercer, Undertaker, &c.",newportpast_html
+1848,Commercial Street,163,,Morgan,Edward,"Linen & Woollen Draper, Hosier, Hatter, Glover, Haberdasher, Laceman, Silk Mercer, Undertaker",newportpast_html
 1848,Commercial Street,164,,Wintle,James,Importer of & Dealer in Wines & Spirits,newportpast_html
 1848,Commercial Street,165,Ship and Pilot,Watkins,Edward,Tailor & Innkeeper,newportpast_html
-1848,Commercial Street,166,,Davis and Evans,,"Linen & Woollen Drapers, Silk Mercers, Hosiers, Hatters, Haberdashers, Lacemen, Undertakers, &c.",newportpast_html
+1848,Commercial Street,166,,Davis and Evans,,"Linen & Woollen Drapers, Silk Mercers, Hosiers, Hatters, Haberdashers, Lacemen, Undertakers",newportpast_html
 1848,Commercial Street,167,,Oliver,T. B.,"Bookseller, Stationer, Printer, Bookbinder & News Agent",newportpast_html
 1848,Commercial Street,167,,Pirie,Wm.,,newportpast_html
-1848,Commercial Street,168,,Johns,P.,"Linen & Woollen Draper, Hosier, Hatter, Glover, Laceman, Haberdasher, Undertaker &c.",newportpast_html
+1848,Commercial Street,168,,Johns,P.,"Linen & Woollen Draper, Hosier, Hatter, Glover, Laceman, Haberdasher, Undertaker",newportpast_html
 1848,Commercial Street,170,,Bevan,Miss,Fancy Shop,newportpast_html
 1848,Commercial Street,172,,Edwards,Lewis Tailor,and Draper,newportpast_html
 1848,Commercial Street,173,,Edwards,William,Fruiterer & Newsvender,newportpast_html
@@ -263,7 +263,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Dock Street,7,,Williams,Mrs. M.,Shopkeeper & Toy seller,newportpast_html
 1848,Dock Street,11,,King,the Misses,Ladies' School,newportpast_html
 1848,Dock Street,17,,Woollett,R. F.,"Surgeon &c., & Surgeon to Newport Dispensary",newportpast_html
-1848,George Street,2,,Fry,Harry,Surgeon &c.,newportpast_html
+1848,George Street,2,,Fry,Harry,Surgeon,newportpast_html
 1848,George Street,8,,Williams,L.,,newportpast_html
 1848,George Street,11,,Dickson,Rev. D.,Curate of St. Paul's,newportpast_html
 1848,George Street,15,,Williams,Thomas,Excise Office,newportpast_html
@@ -283,7 +283,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,High Street,4,Bunch of Grapes,Francombe,Elijah,Eating House,newportpast_html
 1848,High Street,5,,Jones,T. J.,Chemist and Druggist,newportpast_html
 1848,High Street,6,,Evans,C.,Timber Merchant,newportpast_html
-1848,High Street,6,,Williams,Mrs. Catherine,Ironmonger &c.,newportpast_html
+1848,High Street,6,,Williams,Mrs. Catherine,Ironmonger,newportpast_html
 1848,High Street,7,,Birch and Davies,,Solicitors & Assurance Agents,newportpast_html
 1848,High Street,7,,Cathcart,J.,Assistant Clerk of Small Debts' Court,newportpast_html
 1848,High Street,7,,Gardner,J. and Son,Beer & Porter Merchants,newportpast_html
@@ -309,7 +309,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,High Street,29,,Evans,D. and Son,Cabinet Makers and Upholsterers,newportpast_html
 1848,High Street,29,,Phillips,E. J.,"Chemist, Druggist & Seedsman",newportpast_html
 1848,High Street,30,,Selman,Draper &c.,,newportpast_html
-1848,High Street,31,,Lewis,Thomas,"Linen & Woollen Draper, Hosier, Hatter, Haberdasher, Glover, Laceman, Undertaker, &c.",newportpast_html
+1848,High Street,31,,Lewis,Thomas,"Linen & Woollen Draper, Hosier, Hatter, Haberdasher, Glover, Laceman, Undertaker",newportpast_html
 1848,High Street,32,,Norris,J.,Solicitor,newportpast_html
 1848,High Street,32,,Polak,Samuel,"Tailor, General Outfitter & Salesman, Great Western Establishment",newportpast_html
 1848,High Street,32,,Zouch and Evans,,"Linen & Woollen Drapers, Silkmercers, Hosiers, Glovers, Haberdashers, Hatters, Lacemen, Undertakers, &c. &c.",newportpast_html
@@ -318,13 +318,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,High Street,34,,Slade,R. C.,"Actuary at Monmouthshire & Glamorganshire Bank, Shipowner & Assurance Agent",newportpast_html
 1848,High Street,36,,Cope,William,"Maltster, Hop & Coal Merchant, Brewer",newportpast_html
 1848,High Street,37,,Evans,Morgan,"Bookseller, Printer & Stationer",newportpast_html
-1848,High Street,37,,Latch,Wm.,"Clock & Watch maker, Silversmith, Jeweller, Engraver &c.",newportpast_html
+1848,High Street,37,,Latch,Wm.,"Clock & Watch maker, Silversmith, Jeweller, Engraver",newportpast_html
 1848,High Street,38,,Morgan,John,Grocer and Tallow Chandler,newportpast_html
 1848,High Street,39,,Loader,Miss,Straw Bonnet Maker,newportpast_html
 1848,High Street,40,,Rees,'William,Currier & Leather seller,newportpast_html
 1848,High Street,41,,Davis,David,Tanner & Bark Merchant,newportpast_html
 1848,High Street,42,,Reed,Samuel,"Stationer, Bookseller, Bookbinder & News Agent",newportpast_html
-1848,High Street,43,,Tayler (Taylor) and Co.,,"Linen & Woollen Drapers, Hosiers, Haberdashers, Glovers, Lacemen &c.",newportpast_html
+1848,High Street,43,,Tayler (Taylor) and Co.,,"Linen & Woollen Drapers, Hosiers, Haberdashers, Glovers, Lacemen",newportpast_html
 1848,High Street,44,,Roper,Henry,Grocer and Provision Dealer,newportpast_html
 1848,High Street,45,,Harrhy,David,Merchant,newportpast_html
 1848,High Street,45,,Harrhy,James,Surgeon,newportpast_html
@@ -350,11 +350,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,High Street,62,,Brewer,Marmaduke,Postmaster,newportpast_html
 1848,High Street,63,,Grout,Joseph,"Fancy Stationer, Tobacco, Snuff & Cigar Dealer",newportpast_html
 1848,High Street,63,,Grout,Mrs.,Milliner and Dressmaker,newportpast_html
-1848,High Street,64,,Morgan,Susanna,"Linen & Woollen Draper, Glover, Hosier, Hatter, Haberdasher, Silk mercer &c.",newportpast_html
-1848,High Street,64,,Morgan,W.,Hay dealer &c.,newportpast_html
+1848,High Street,64,,Morgan,Susanna,"Linen & Woollen Draper, Glover, Hosier, Hatter, Haberdasher, Silk mercer",newportpast_html
+1848,High Street,64,,Morgan,W.,Hay Dealer,newportpast_html
 1848,High Street,65,,Napper,Charles,"Confectioner, Tea Dealer & Grocer",newportpast_html
 1848,High Street,66,,Brewer,William,Surgeon & County Coroner,newportpast_html
-1848,High Street,66,,Stack,Dr.,"Physician, Accoucheur &c.",newportpast_html
+1848,High Street,66,,Stack,Dr.,"Physician, Accoucheur",newportpast_html
 1848,High Street,67,,Wells,Edward,Accountant at Canal Office,newportpast_html
 1848,High Street,68,,Hawkins,J. and J.,Surgeons,newportpast_html
 1848,High Street,68,,Hawkins,Nicol,,newportpast_html
@@ -368,8 +368,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Hill Street,5,,Newman,Captain Charles,,newportpast_html
 1848,Hill Street,7,,James,William,Mason,newportpast_html
 1848,Hill Street,10,,Williams,Thomas,,newportpast_html
-1848,Hill Street,11,,Walker,James,Tea Dealer &c.,newportpast_html
-1848,Hill Street,11,,Walker,John,Tea Dealer &c.,newportpast_html
+1848,Hill Street,11,,Walker,James,Tea Dealer,newportpast_html
+1848,Hill Street,11,,Walker,John,Tea Dealer,newportpast_html
 1848,Hill Street,11,,Wilday,Joseph,,newportpast_html
 1848,Hill Street,12,,Bound,John,,newportpast_html
 1848,Hill Street,15,,Johns,Jos.,Foreman at Messrs. Bailey's Wharf,newportpast_html
@@ -414,7 +414,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Llanarth Street,42,,Williams,Thomas,,newportpast_html
 1848,Llanarth Street,43,,Llewellin,Thomas M.,"Solicitor, Notary Public & Assurance Agent",newportpast_html
 1848,Llanarth Street,43,,Pain,John D.,,newportpast_html
-1848,Llanarth Street,44,,Powell,Joseph,"Carver, Gilder &c.",newportpast_html
+1848,Llanarth Street,44,,Powell,Joseph,"Carver, Gilder",newportpast_html
 1848,Llanarth Street,45,,Pugh,Thomas,Cabinet maker & Upholsterer,newportpast_html
 1848,Market Street,3,,Lowers,Susanna,,newportpast_html
 1848,Market Street,6,Royal Oak,Jordan,Charles,,newportpast_html
@@ -498,8 +498,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Stow Hill,14,,Harris,Eliza,Widow,newportpast_html
 1848,Stow Hill,15,,Fry,Charles,,newportpast_html
 1848,Stow Hill,16,Britannia,Tooze,James,Carpenter,newportpast_html
-1848,Stow Hill,21,,Morris,Thomas,Land Surveyor &c.,newportpast_html
-1848,Stow Hill,21,,"Morris, Jun.",Thomas,"ior, Land Surveyor &c.",newportpast_html
+1848,Stow Hill,21,,Morris,Thomas,Land Surveyor,newportpast_html
+1848,Stow Hill,21,,"Morris, Jun.",Thomas,"ior, Land Surveyor",newportpast_html
 1848,Stow Hill,22,,Pugh,Sarah,Shopkeeper,newportpast_html
 1848,Stow Hill,24,,Williams,John,,newportpast_html
 1848,Stow Hill,25,,Jones,Thomas,,newportpast_html
@@ -514,7 +514,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Stow Hill,89,,Hancock,T. S.,Agent for the Liverpool Steam Boats,newportpast_html
 1848,Stow Hill,99,,Blakey,George,,newportpast_html
 1848,Stow Hill,99,,Groves,J. H.,"Organist of Saint Paul's, Professor of Music & Singing",newportpast_html
-1848,Stow Hill,100,,Prujean,John,Land Surveyor &c.,newportpast_html
+1848,Stow Hill,100,,Prujean,John,Land Surveyor,newportpast_html
 1848,Stow Hill,102,,Rowe,Mrs.,,newportpast_html
 1848,Stow Hill,103,,Middleton,Ann,Boarding & Lodging house Keeper,newportpast_html
 1848,Stow Hill,104,,Williams,George,Tinman & Town Crier,newportpast_html

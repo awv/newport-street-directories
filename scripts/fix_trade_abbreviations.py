@@ -11,6 +11,34 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\b(?:rway|rlway|rlwy|rly)\.?(?=\s|$)", re.I), "Railway"),
+    (re.compile(r"\belec\.?(?=\s+(?:eng|engr|engnr|fitter|works))", re.I), "Electrical"),
+    (re.compile(r"\b(?:engrs|engnrs)\.?(?=\b|\s|$)", re.I), "Engineers"),
+    (re.compile(r"\b(?:engr|engnr)\.?(?=\b|\s|$)", re.I), "Engineer"),
+    (re.compile(r"\b(?:drvr|dvr)\.?(?=\b|\s|$)", re.I), "Driver"),
+    (re.compile(r"\bmerchts\.?(?=\b|\s|$)", re.I), "Merchants"),
+    (re.compile(r"\b(?:mercht|mer\.)(?=\s|$)", re.I), "Merchant"),
+    (re.compile(r"\b(?:proprs|proptrs|proprors)\.?(?=\b|\s|$)", re.I), "Proprietors"),
+    (re.compile(r"\b(?:propr|proptr|proprtr)\.?(?=\b|\s|$)", re.I), "Proprietor"),
+    (re.compile(r"\bnewsagts\.?(?=\b|\s|$)", re.I), "Newsagents"),
+    (re.compile(r"\bnewsagt\.?(?=\b|\s|$)", re.I), "Newsagent"),
+    (re.compile(r"\bagts\.?(?=\b|\s|$)", re.I), "Agents"),
+    (re.compile(r"\bagt\.?(?=\b|\s|$)", re.I), "Agent"),
+    (re.compile(r"\b(?:confr|conftr|confectnr|confectner)\.?(?=\b|\s|$)", re.I), "Confectioner"),
+    (re.compile(r"\b(?:mftrs|manfrs|mfrs)\.?(?=\b|\s|$)", re.I), "Manufacturers"),
+    (re.compile(r"\b(?:mftr|mft|manufter|manfr|mfr)\.?(?=\b|\s|$)", re.I), "Manufacturer"),
+    (re.compile(r"\bgenl\.?(?=\b|\s|$|\.)", re.I), "General"),
+    (re.compile(r"\binsur\.?(?=\b|\s|$)", re.I), "Insurance"),
+    (re.compile(r"\bins\.?(?=\s+(?:agent|agt|broker|supt|inspector|manager))", re.I), "Insurance"),
+    (re.compile(r"\bsupt\.?(?=\b|\s|$)", re.I), "Superintendent"),
+    (re.compile(r"\bwareho['’]?man\b", re.I), "Warehouseman"),
+    (re.compile(r"\bwareho\.?(?=\b|\s|$)", re.I), "Warehouse"),
+    (re.compile(r"\b(?:carptr|carpntr)\.?(?=\b|\s|$)", re.I), "Carpenter"),
+    (re.compile(r"\bjoinr\.?(?=\b|\s|$)", re.I), "Joiner"),
+    (re.compile(r"\bpntrs\.?(?=\b|\s|$)", re.I), "Painters"),
+    (re.compile(r"\bpntr\.?(?=\b|\s|$)", re.I), "Painter"),
+    (re.compile(r"\b(?:makr|mkr)\.?(?=\b|\s|$)", re.I), "Maker"),
+    (re.compile(r"\btobacnst\.?(?=\b|\s|$)", re.I), "Tobacconist"),
     (re.compile(r"\bw['’]r?fingers\b", re.I), "Wharfingers"),
     (re.compile(r"\blab(?:ou)?['’]r(?:er)?\b", re.I), "Labourer"),
     (re.compile(r"\bcheck['’]r\b", re.I), "Checker"),
@@ -1127,6 +1155,8 @@ def fix_trade(trade: str) -> str:
         return EXACT_TRADE_OVERRIDES[t.lower()]
     for pat, rep in REPLACEMENTS:
         t = pat.sub(rep, t)
+    # Strip trailing ", &c.", " &c", ", etc.", " etc" on multi-char trades
+    t = re.sub(r"(?<=[A-Za-z]{3})[,\s]+(?:&c|etc)\.?$", "", t, flags=re.I).strip()
     # Strip trailing comma/semicolon and trailing period on full words (keep abbreviations like Confectr., G.P.O.)
     t = t.rstrip(",;").strip()
     if t.endswith(".") and _FULL_WORD_DOT_RE.search(t):

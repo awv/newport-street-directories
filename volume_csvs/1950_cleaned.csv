@@ -449,7 +449,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Albert Terrace,2,,Brooks,Mrs,,newportpast_html
 1950,Albert Terrace,3,Engineers' Arms,Witts,Ivor,,newportpast_html
 1950,Albert Terrace,4,,Clapp,Mrs Mary,,newportpast_html
-1950,Albert Terrace,5 & 6,,Geo H & Sons Weight,,plumbers &c,newportpast_html
+1950,Albert Terrace,5 & 6,,Geo H & Sons Weight,,plumbers,newportpast_html
 1950,Albert Terrace,7,,Law,Wm,,newportpast_html
 1950,Albert Terrace,8,,Longden,Henry J,,newportpast_html
 1950,Albert Terrace,9,,Bevan,Walter,,newportpast_html
@@ -1816,7 +1816,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Balmoral Road,6,,Yoxall,Miss Mary,,newportpast_html
 1950,Balmoral Road,4,,Wilmott,John,,newportpast_html
 1950,Balmoral Road,2,,Mullins,Cyril Fredk,,newportpast_html
-1950,Baneswell Road,2,,E Franklyn & Sons Barnes,,"auctioneers, estate agents &c",newportpast_html
+1950,Baneswell Road,2,,E Franklyn & Sons Barnes,,"auctioneers, estate agents",newportpast_html
 1950,Baneswell Road,3,,Chas & Sons Phillips,,Grocers,newportpast_html
 1950,Baneswell Road,4,,Walters,Edward J,Grocer,newportpast_html
 1950,Baneswell Road,5,,Bing,Tom,laundry,newportpast_html
@@ -3365,7 +3365,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bridge Street,28,,Smith,A Henry,,newportpast_html
 1950,Bridge Street,29,,Dawkins,Mrs,,newportpast_html
 1950,Bridge Street,31,,Fonesca,AJ,Solicitor,newportpast_html
-1950,Bridge Street,32,,JH Ltd Wagstaff,,ladies hairdresser &c,newportpast_html
+1950,Bridge Street,32,,JH Ltd Wagstaff,,Ladies Hairdresser,newportpast_html
 1950,Bridge Street,32,,Wagstaff,Mrs IM,,newportpast_html
 1950,Bridge Street,33,,Harrison,Noel G,"LDS, RCS Eng, dental surgeon",newportpast_html
 1950,Bridge Street,35,,Baldock,Miss AK,chiropodist,newportpast_html
@@ -3374,7 +3374,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bridge Street,36,,Gould,Henry Geo,,newportpast_html
 1950,Bridge Street,37,,Iggulden,Mrs Catherine,furniture dealer,newportpast_html
 1950,Bridge Street,38,,Pilliner,Jas,,newportpast_html
-1950,Bridge Street,39,,JAD Ltd Williams,,house furnisher &c,newportpast_html
+1950,Bridge Street,39,,JAD Ltd Williams,,house furnisher,newportpast_html
 1950,Bridge Street,39,,Sprod,Mrs,,newportpast_html
 1950,Bridge Street,40,,Morgan,Harold,,newportpast_html
 1950,Bridge Street,41 & 42,,Watkins,Wm,"Watkins Provider, picture frame maker",newportpast_html
@@ -3385,7 +3385,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bridge Street,44,,Sully,Misses,millingers,newportpast_html
 1950,Bridge Street,46,,Freeguard,Mrs M,"The Pat-a-Cake Shop, bakers",newportpast_html
 1950,Bridge Street,46,,mutlow,Albert Edward V,,newportpast_html
-1950,Bridge Street,48,,Hughes,Ron,"Horticultural House, nurserymen &c",newportpast_html
+1950,Bridge Street,48,,Hughes,Ron,"Horticultural House, nurserymen",newportpast_html
 1950,Bridge Street,48,,Steed,Mrs M,,newportpast_html
 1950,Bridge Street,49,,Roberts,Mrs Ada,Tobacconist,newportpast_html
 1950,Bridge Street,50,,Walters,Stanley G,auctioneer,newportpast_html
@@ -3394,19 +3394,19 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bridge Street,53,,Martin & Son,F,Grocers,newportpast_html
 1950,Bridge Street,53,,Rubery,Herbert Geo,,newportpast_html
 1950,Bridge Street,54,,Howell,Treharne,chemist,newportpast_html
-1950,Bridge Street,55,,Thos & Son Parry,,"auctioneers, house agents &c",newportpast_html
+1950,Bridge Street,55,,Thos & Son Parry,,"auctioneers, house agents",newportpast_html
 1950,Bridge Street,57,,Sidney Ltd Goodman,,iron merchants,newportpast_html
 1950,Bridge Street,62,,Ewings,Herbert J,Milliner,newportpast_html
 1950,Bridge Street,63,,Evans,Geo,Greengrocer,newportpast_html
 1950,Bridge Street,64,,Edmunds,Mrs EA,"Janel, ladies outfitters",newportpast_html
 1950,Bridge Street,65,,Ince,Herman,jeweller,newportpast_html
-1950,Bridge Street,67,,Miller,J Leslie,"furrier, costumier &c",newportpast_html
+1950,Bridge Street,67,,Miller,J Leslie,"furrier, costumier",newportpast_html
 1950,Bridge Street,69a,,White,Leslie,Ladies Hairdresser,newportpast_html
 1950,Bridge Street,70,,Jones,Geo,turf commission agent,newportpast_html
 1950,Bridge Street,71,,Davies & Son,JM,butchers,newportpast_html
 1950,Bridge Street,71,,Turner & Son,W,ladies & gents bespoke tailors,newportpast_html
 1950,Bridge Street,72,,John Ltd Lawrence,,Grocers,newportpast_html
-1950,Bridge Street,73,,H & T Ltd Davies,,pork butchers &c,newportpast_html
+1950,Bridge Street,73,,H & T Ltd Davies,,pork butchers,newportpast_html
 1950,Bridge Street,74,,E Franklyn & Sons Barnes,,auctioneers,newportpast_html
 1950,Bridge Street,75,,Ince,C,jeweller,newportpast_html
 1950,Bridge Street,75,,Earnshaw,Geo,,newportpast_html
@@ -4930,14 +4930,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Caerleon Road,26,,Forse,Mrs,,newportpast_html
 1950,Caerleon Road,24,,Kenney,Wm J,,newportpast_html
 1950,Caerleon Road,22,,Phillips,Bertram,,newportpast_html
-1950,Caerleon Road,20,,Watkins,H,"proprietor, Watkins Garage, motor engineers &c",newportpast_html
+1950,Caerleon Road,20,,Watkins,H,"proprietor, Watkins Garage, motor engineers",newportpast_html
 1950,Caerleon Road,18,,Bain,Chas R,,newportpast_html
 1950,Caerleon Road,18,,Warren,E,Grocer,newportpast_html
 1950,Caerleon Road,16,,Adams,FM,Tobacconist,newportpast_html
 1950,Caerleon Road,14,,Smith Ltd Ford,,motor engineers,newportpast_html
 1950,Caerleon Road,14,,Prowse & Son,WH,builders,newportpast_html
 1950,Caerleon Road,12,,Heard,Wm,,newportpast_html
-1950,Caerleon Road,10,,Seary & Co,J,printers &c,newportpast_html
+1950,Caerleon Road,10,,Seary & Co,J,printers,newportpast_html
 1950,Caerleon Road,8,,Iles,Walter,printer,newportpast_html
 1950,Caerleon Road,6,,Harvey,Mrs Anne E,wardrobe dealer,newportpast_html
 1950,Caerleon Road,4,,Hart,Thos,,newportpast_html
@@ -5747,7 +5747,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Charles Street,28,,Warren,Miss,,newportpast_html
 1950,Charles Street,30,,Wrench,Ellis Wm,,newportpast_html
 1950,Charles Street,31,,Monty & L Mendleson,,repairing tailors,newportpast_html
-1950,Charles Street,32,,Bown & Co,PW,"heating, sanitary & electrical engineers &c",newportpast_html
+1950,Charles Street,32,,Bown & Co,PW,"heating, sanitary & electrical engineers",newportpast_html
 1950,Charles Street,32,,Paul,Edward J,,newportpast_html
 1950,Charles Street,33,,Edwards,Edgar,Ladies Hairdresser,newportpast_html
 1950,Charles Street,33a,,Edwards,Douglas T,,newportpast_html
@@ -6237,7 +6237,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,426,,Twinning,Mrs M,,newportpast_html
 1950,Chepstow Road,424,,Williams,Mrs Mary C,newsagent,newportpast_html
 1950,Chepstow Road,424,,Williams,Royston Jas,,newportpast_html
-1950,Chepstow Road,422,,Sandiford,E,"(late Burnett), confectioner, library &c",newportpast_html
+1950,Chepstow Road,422,,Sandiford,E,"(late Burnett), confectioner, library",newportpast_html
 1950,Chepstow Road,420,,Ernest Ltd Williams,,bakers & catering contractors,newportpast_html
 1950,Chepstow Road,418,,Davies,TV,Butcher,newportpast_html
 1950,Chepstow Road,416,,Tobias,AJ,fishmonger,newportpast_html
@@ -6268,7 +6268,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,,,,Morgan,"Miss Valerie, hairdresser",newportpast_html
 1950,Chepstow Road,330,,GA Ltd Jeanes,,"ironmongers, fancy goods & toy dealers",newportpast_html
 1950,Chepstow Road,328a,,Williams,D Alun,,newportpast_html
-1950,Chepstow Road,326,,GA Ltd Jeanes,,"builders, decorators &c",newportpast_html
+1950,Chepstow Road,326,,GA Ltd Jeanes,,"builders, decorators",newportpast_html
 1950,Chepstow Road,324,,Williams,Arthur E,,newportpast_html
 1950,Chepstow Road,322,,Brewer,Mrs,,newportpast_html
 1950,Chepstow Road,320,,Williams,Mrs,,newportpast_html
@@ -6299,7 +6299,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,268,,Ltd Mechans,,Engineers,newportpast_html
 1950,Chepstow Road,268a,,Hutchings & Son,RA,antique dealers,newportpast_html
 1950,Chepstow Road,266,,WG & GR Stedman,,newsagent,newportpast_html
-1950,Chepstow Road,264,,Hodges,John Eric J,"paint, wallpaper, hardware &c",newportpast_html
+1950,Chepstow Road,264,,Hodges,John Eric J,"paint, wallpaper, hardware",newportpast_html
 1950,Chepstow Road,262,,Geo Ltd Shelley,,Chemists,newportpast_html
 1950,Chepstow Road,262,,Shelley,John RE,,newportpast_html
 1950,Chepstow Road,260,,Murdoch,Mrs EB,Tobacconist,newportpast_html
@@ -8111,7 +8111,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Road,186,,Foley,Edward,,newportpast_html
 1950,Commercial Road,186,,Hourhaine,Ronald,,newportpast_html
 1950,Commercial Road,186,,Taylor,Roy Reginald,corn merchant,newportpast_html
-1950,Commercial Road,187a,,Williams,WF,"Ruperra Furnishing Stores, french polishers &c",newportpast_html
+1950,Commercial Road,187a,,Williams,WF,"Ruperra Furnishing Stores, french polishers",newportpast_html
 1950,Commercial Road,187,,Cody,Edmund,,newportpast_html
 1950,Commercial Road,188,,Dacy,E,"secretary, Irish National Workmen's Club & Institute",newportpast_html
 1950,Commercial Road,189,,Carter,Thos Chas,Hairdresser,newportpast_html
@@ -8153,7 +8153,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,30,,Mayne & Co,,gowns,newportpast_html
 1950,Commercial Street,,,,Williams,"Brothers, wholesale hairdressers sundries men",newportpast_html
 1950,Commercial Street,,,,Priddle Mrs. Annie,,newportpast_html
-1950,Commercial Street,35,,John & Son Ltd Ciceri,,"china, glass, cutlery &c",newportpast_html
+1950,Commercial Street,35,,John & Son Ltd Ciceri,,"china, glass, cutlery",newportpast_html
 1950,Commercial Street,35,,Allen,Leonard A,,newportpast_html
 1950,Commercial Street,36,,Leicester House,Evans,"WE & Co Ltd, quality shoe retailers",newportpast_html
 1950,Commercial Street,37,,David,GJ,Hare & Greyhound Public House,newportpast_html
@@ -8170,7 +8170,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,,,Stanley,Walter,,newportpast_html
 1950,Commercial Street,43,,Stone,Mrs A,dress agency,newportpast_html
 1950,Commercial Street,43,,Hawkins,L,,newportpast_html
-1950,Commercial Street,46,,RH Ltd Johns,,printers &c,newportpast_html
+1950,Commercial Street,46,,RH Ltd Johns,,printers,newportpast_html
 1950,Commercial Street,47,,Mansbridge,Donald,,newportpast_html
 1950,Commercial Street,47,,Bumcombe,Thos,,newportpast_html
 1950,Commercial Street,47,,Jenkins,Mrs,,newportpast_html
@@ -8192,7 +8192,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,59,Isca Inn,Hathway,Geo,,newportpast_html
 1950,Commercial Street,60,,Howell,Salvo,Baker,newportpast_html
 1950,Commercial Street,61,,Wilkes,Thos Henry,,newportpast_html
-1950,Commercial Street,62,,Carter,JM,"Carter's Modern Library, confectioner, tobacconist &c",newportpast_html
+1950,Commercial Street,62,,Carter,JM,"Carter's Modern Library, confectioner, tobacconist",newportpast_html
 1950,Commercial Street,62,,Hibbs & Co,J,,newportpast_html
 1950,Commercial Street,62,,CO Ellis,,,newportpast_html
 1950,Commercial Street,63,,Brothers Ltd Mander,,decorators merchants,newportpast_html
@@ -8211,7 +8211,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,72,,Gorvett,Frank Noel,,newportpast_html
 1950,Commercial Street,73,,Lyle,Mrs J,Wyndham Arms Public House,newportpast_html
 1950,Commercial Street,76a,,Mills,Ernest John,Hairdresser,newportpast_html
-1950,Commercial Street,77,,Sewell & Co,,"plumbers, heating, lighting &c",newportpast_html
+1950,Commercial Street,77,,Sewell & Co,,"plumbers, heating, lighting",newportpast_html
 1950,Commercial Street,77,,Brady,Chas Christopher,,newportpast_html
 1950,Commercial Street,78,,Griffiths,Rhys Wm,Oddfellows Arms Public House,newportpast_html
 1950,Commercial Street,79,,Bollington,Miss EI,"Bollingtons, ladies & children's outfitters",newportpast_html
@@ -8262,7 +8262,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,112,,Ewings,Herbert J,Milliner,newportpast_html
 1950,Commercial Street,113,,Stanley,Francis John,,newportpast_html
 1950,Commercial Street,114,,Cook,Mrs L,"Madam Jeka, FBPI, phrenologist",newportpast_html
-1950,Commercial Street,115 & 116 & 120,,Gabb & Sons Ltd,,"house furnishers, repairs &c",newportpast_html
+1950,Commercial Street,115 & 116 & 120,,Gabb & Sons Ltd,,"house furnishers, repairs",newportpast_html
 1950,Commercial Street,117,,Cook,Mrs A,Central Cafe & Hotel,newportpast_html
 1950,Commercial Street,118,,Ottery,Clifford David,,newportpast_html
 1950,Commercial Street,118,,Warwick,Herbert Jas,,newportpast_html
@@ -8274,7 +8274,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,123,,FP Ltd Gibb,,fishmongers,newportpast_html
 1950,Commercial Street,125,,GF & Co Ltd Lovell,,confectioners,newportpast_html
 1950,Commercial Street,126,Exchange Inn,Little,Mrs AM,,newportpast_html
-1950,Commercial Street,127 & 128 & 129,,T & Co Ltd Morgan,,"milliners, fashion specialists &c",newportpast_html
+1950,Commercial Street,127 & 128 & 129,,T & Co Ltd Morgan,,"milliners, fashion specialists",newportpast_html
 1950,Commercial Street,127,,Evans,Mrs,,newportpast_html
 1950,Commercial Street,129,,Wilkinson,Chas Wm,,newportpast_html
 1950,Commercial Street,129,,Huggins,Henry,,newportpast_html
@@ -8282,7 +8282,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,130,,Brace,Fredk,Herbalist,newportpast_html
 1950,Commercial Street,131,,Davies,Mrs M,Tobacconist,newportpast_html
 1950,Commercial Street,132,,Brothers Ltd Johnson,,Dyers & Cleaners,newportpast_html
-1950,Commercial Street,132,,Walters,A,"P Walters, watch, clock maker & jeweller &c",newportpast_html
+1950,Commercial Street,132,,Walters,A,"P Walters, watch, clock maker & jeweller",newportpast_html
 1950,Commercial Street,132a,,Walters,Adolph,,newportpast_html
 1950,Commercial Street,133,,Griffiths,Alfred Ernest,,newportpast_html
 1950,Commercial Street,135,,Dodd,Robt Wm,Tradesmen's Arms Public House,newportpast_html
@@ -8313,7 +8313,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,174,,Underwood,Peter E,barrister at law,newportpast_html
 1950,Commercial Street,174,,Davies,Arthur,barrister at law,newportpast_html
 1950,Commercial Street,174,,Morris,WE,,newportpast_html
-1950,Constables Lane,,,"Herbert Alexandra Joinery Works, HJ & Co Ltd",,building contractors & joiners &c,newportpast_html
+1950,Constables Lane,,,"Herbert Alexandra Joinery Works, HJ & Co Ltd",,building contractors & joiners,newportpast_html
 1950,Constance Street,,,,Padden,"Fredk AW, boot repairer",newportpast_html
 1950,Constance Street,1,,Lewis,Wm,,newportpast_html
 1950,Constance Street,3,,Williams,Martin,,newportpast_html
@@ -9246,7 +9246,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Coverack Road,46,,Bale,David Thos,,newportpast_html
 1950,Coverack Road,48,,Smith,Leslie Harry,,newportpast_html
 1950,Coverack Road,,,Uskside Paint Mills,Jenkins,"HS, paint manufacturer",newportpast_html
-1950,Coverack Road,,,,Ward Thomas,"W Ltd, wagon builders &c",newportpast_html
+1950,Coverack Road,,,,Ward Thomas,"W Ltd, wagon builders",newportpast_html
 1950,Coverack Road,31,,Smith,Geo,,newportpast_html
 1950,Coverack Road,29,,Denning,Henry Edward,,newportpast_html
 1950,Coverack Road,27,,Morgan,John,,newportpast_html
@@ -10223,8 +10223,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Dock Street,36,,Roberts,Brothers,newsagents,newportpast_html
 1950,Dock Street,36b,,Farrow,Brothers,plate & sheet glass merchants,newportpast_html
 1950,Dock Street,37 & 38,Neptune Inn,McDermott,Patrick,,newportpast_html
-1950,Dock Street,39,,Wade & Son,,solicitors &c,newportpast_html
-1950,Dock Street,39,,Wade,David Treharne Newton,solicitor &c,newportpast_html
+1950,Dock Street,39,,Wade & Son,,Solicitors,newportpast_html
+1950,Dock Street,39,,Wade,David Treharne Newton,Solicitor,newportpast_html
 1950,Dock Street,39,,Wade,Newton Lloyd,Solicitor,newportpast_html
 1950,Dock Street,39,,Redpath,Phillip Rayson,Solicitor,newportpast_html
 1950,Dock Street,39,,Payne,Alfred,,newportpast_html
@@ -10340,9 +10340,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Dock Street,154,,Edwards,Stanley,,newportpast_html
 1950,Dock Street,155,,Morgan,Francis,,newportpast_html
 1950,Dock Street,156,,Blanks,Mrs,,newportpast_html
-1950,Dock Street,157,,Jones,BO,"Proprietor , E Perman, plumber, heating &c",newportpast_html
+1950,Dock Street,157,,Jones,BO,"Proprietor , E Perman, plumber, heating",newportpast_html
 1950,Dock Street,159,,RH Ltd Johns,,printers (works),newportpast_html
-1950,Dock Street,160 & 161,,R & Sons Ltd Alger,,"heating, electrical &c",newportpast_html
+1950,Dock Street,160 & 161,,R & Sons Ltd Alger,,"heating, electrical",newportpast_html
 1950,Dock Street,163,,Thos H Ltd Howell,,steel merchants (warehouse),newportpast_html
 1950,Dock Street,164 & 165 & 166,,Wolfe & Sons Ltd Phillips,,pawnbrokers & outfitters,newportpast_html
 1950,Dock Street,,,,Mullock,"& Son Ltd, printers",newportpast_html
@@ -14918,8 +14918,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Hewertson Street,105,,Reece,Kenneth,,newportpast_html
 1950,High Street,79,,J Kyrle Ltd Fletcher,,antique dealers,newportpast_html
 1950,High Street,80,,Hendon,Reginald F,,newportpast_html
-1950,High Street,81,,Jones,Douglas A,"FACCA, accountant &c",newportpast_html
-1950,High Street,81,,Willmett & Sons,H,"house, land & estate agents &c",newportpast_html
+1950,High Street,81,,Jones,Douglas A,"FACCA, accountant",newportpast_html
+1950,High Street,81,,Willmett & Sons,H,"house, land & estate agents",newportpast_html
 1950,High Street,81,,Driscoll,WJ,watch & clock repairer,newportpast_html
 1950,High Street,82,,G & C Fox,,jewellers,newportpast_html
 1950,High Street,82,,Wm Ltd Morris,,colliery agents,newportpast_html
@@ -21735,7 +21735,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Penllyn Avenue,7,,Smale,Wm,,newportpast_html
 1950,Penllyn Avenue,5,,Williams,Albert T,,newportpast_html
 1950,Penllyn Avenue,3,,Clarke,Jas,,newportpast_html
-1950,Penllyn Avenue,1,,Bulley,Henry Chas,"grocer, newsagent, confectioner &c",newportpast_html
+1950,Penllyn Avenue,1,,Bulley,Henry Chas,"grocer, newsagent, confectioner",newportpast_html
 1950,Penllyn Avenue,1,,Greenwell,Thos Fredk,,newportpast_html
 1950,Penllyn Avenue,,,,Davis,"H & Sons, monumental masons",newportpast_html
 1950,Pentonville,2,,Davies,Misses,,newportpast_html
@@ -26429,7 +26429,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Stow Hill,107,,Hill,Wm,,newportpast_html
 1950,Stow Hill,107,,Moore,David,,newportpast_html
 1950,Stow Hill,,,,"Jenkins John, Ltd.",builders (workshop),newportpast_html
-1950,Stow Hill,105,,The Deanery,Davies,"Very Rev Joseph Gwyn, MA, LL D, Vicar of St Woolos Cathedral &c",newportpast_html
+1950,Stow Hill,105,,The Deanery,Davies,"Very Rev Joseph Gwyn, MA, LL D, Vicar of St Woolos Cathedral",newportpast_html
 1950,Stow Hill,103a,,Martin,SC,decorator (workshop),newportpast_html
 1950,Stow Hill,103,,Rankin,Mrs GM,,newportpast_html
 1950,Stow Hill,101,,Rodriguez,JJ,,newportpast_html
@@ -26469,9 +26469,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Stow Hill,19,,Began,Jas Chas,,newportpast_html
 1950,Stow Hill,19,,Walters,Wm Robt,,newportpast_html
 1950,Stow Hill,19,,Williams,Fredk,,newportpast_html
-1950,Stow Hill,17,,Frank & Sons Lewis,,solicitors &c,newportpast_html
-1950,Stow Hill,17,,Lewis,W Pitt,solicitor &c,newportpast_html
-1950,Stow Hill,17,,Lewis,Frank Herbert,solicitor &c,newportpast_html
+1950,Stow Hill,17,,Frank & Sons Lewis,,Solicitors,newportpast_html
+1950,Stow Hill,17,,Lewis,W Pitt,Solicitor,newportpast_html
+1950,Stow Hill,17,,Lewis,Frank Herbert,Solicitor,newportpast_html
 1950,Stow Hill,9,St Mary'S Presbytery,Colbert,Rev John,"Rector, Roman Catholic",newportpast_html
 1950,Stow Hill,,St Mary'S Presbytery,,Scott,"Rev Geo Louis, BA, STL, Roman Catholic",newportpast_html
 1950,Stow Hill,,St Mary'S Presbytery,,Stokes,"Rev Maurice, Roman Catholic",newportpast_html
@@ -27253,7 +27253,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Tredegar Street,,,,Howard,"JE Ltd, agricultural engineers & agents",newportpast_html
 1950,Tredegar Street,,,,"Moxhams, Ltd.",motor engineers,newportpast_html
 1950,Tredegar Street,,,,Price,"GL, wool merchants",newportpast_html
-1950,Tredegar Street,,,,Newcombe,"Brothers Ltd, agricultural merchants &c",newportpast_html
+1950,Tredegar Street,,,,Newcombe,"Brothers Ltd, agricultural merchants",newportpast_html
 1950,Tregare Street,,,,Tucker,"Brothers, builders",newportpast_html
 1950,Tregare Street,1,,"Hockey, Sen.",Mrs,,newportpast_html
 1950,Tregare Street,2,,Harrison,Vernon,,newportpast_html
