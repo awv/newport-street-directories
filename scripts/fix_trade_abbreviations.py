@@ -11,6 +11,12 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\bshp\.?(?=\s+[A-Za-z])", re.I), "Ship"),
+    (re.compile(r"\bgwr\b", re.I), "G.W.R."),
+    (re.compile(r"\bw['’]house\b", re.I), "Warehouse"),
+    (re.compile(r"\bmarr?nr\.?(?=\b|\s|$)", re.I), "Mariner"),
+    (re.compile(r"\bdelr\.?(?=\b|\s|$)", re.I), "Dealer"),
+    (re.compile(r"\bsurveyr\b", re.I), "Surveyor"),
     (re.compile(r"\bwhls(?:le)?\.?(?=\b|\s|$)", re.I), "Wholesale"),
     (re.compile(r"\bhrdbrsher\b", re.I), "Haberdasher"),
     (re.compile(r"\b(?:mchts|mercts|merchs)\.?(?=\b|\s|$)", re.I), "Merchants"),
@@ -1253,6 +1259,8 @@ def build_known_surnames(path: Path) -> set[str]:
 
 
 MANUAL_HOUSE_MAP = {
+    "brynbyfrid": "Brynhyfryd",
+    "brynhyfrid": "Brynhyfryd",
     "harvey": "Harvey",
     "liddington": "Liddington",
     "rosendale": "Rosendale",
