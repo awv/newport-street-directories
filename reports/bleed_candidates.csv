@@ -34,7 +34,6 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1971,Parkfield Place,3,2,416,17,24.47,,416
 1902,Chesterfield Street,48,2,15,28.5,24.0,4,
 1936,Canning Street,24,1.0,35,35,24.0,15,
-1927,Penylan Terrace,39,5,116,5,23.2,5,88
 1894,Victoria Chambers,23,1,38,83.0,23.0,20,38
 1936,Westfield Crescent,23,1,16,16,23.0,1,
 1971,Crindau Road,144,16,312,14.0,22.29,1,1
@@ -42,7 +41,6 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1971,Serpentine Road,61,11.0,204,10,20.4,1,
 1933,Ford Street,181,9.0,74,9.0,20.11,,1
 1900,Salisbury Road,60,3.0,131,43,20.0,6,131
-1900,Powell's Place,25,5,60,3,20.0,,4
 1890,Brodawell Gardens,20,1.0,13,13,20.0,1,
 1950,Ford Street,176,9.0,74,9.0,19.56,2,1
 1971,Blaen-Y-Pant Crescent,106,15.5,95,5.0,19.0,1b,
@@ -337,6 +335,7 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1900,Locke Street,114,27,35,25,4.22,1,35
 1938,Oakfield Road,82,19.5,99,49,4.21,,
 1971,Wharf Road,30,87.5,472,112,4.21,3,472
+1927,Penylan Terrace,21,5,5,5,4.2,5,
 1908,Prospect Street,54,13,46,12,4.15,12,33
 1938,Barthropp Street,54,13,61,22,4.15,,1
 1936,Bryngwyn Road,182,44,74,62,4.14,,
@@ -515,6 +514,7 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1882,Upper Raglan Street,110,37,71,42,2.97,,30
 1890,Calne Place,58,19.5,89,80,2.97,11,
 1933,Oakfield Road,58,19.5,99,49,2.97,2,9
+1927,Penylan Road,40,32,116,39,2.97,116,
 1925,Bailey Street,142,48.0,99,44.0,2.96,1,2
 1882,Baneswell Road,68,23.0,29,20.0,2.96,1,
 1915,Brynhyfryd Road,60,24,74,25.0,2.96,40,

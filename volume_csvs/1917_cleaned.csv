@@ -1350,7 +1350,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Baneswell Road,,,,,QUEEN'S BUILDINGS—,vision_ocr
 1917,Baneswell Road,1,,Pappe,John,outfitter,vision_ocr
 1917,Baneswell Road,2,,Wellsteed,Thos.,purveyor,vision_ocr
-1917,Baneswell Road,3,,Phillips Charles & Sons,,"grocers, etc.",vision_ocr
+1917,Baneswell Road,3,,Phillips Charles & Sons,,Grocers,vision_ocr
 1917,Baneswell Road,4,,Lewis,H. P.,"Baker, Grocer and Confectioner",vision_ocr
 1917,Baneswell Road,5,,Chinese Laundry,,,vision_ocr
 1917,Baneswell Road,6-6A,,"Canterbury lamb stores, H. Woodley & Co.",,,vision_ocr
@@ -4970,7 +4970,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Road,,,,here is Constable's Lane,,vision_ocr
 1917,Commercial Road,,,Herbert & Co.,H. J.,builders & contractors,vision_ocr
 1917,Commercial Road,,Herbert's Alexandra Brewery Ltd.,,,,vision_ocr
-1917,Commercial Road,109,,Scott,J. H.,"clothier, etc.",vision_ocr
+1917,Commercial Road,109,,Scott,J. H.,clothier,vision_ocr
 1917,Commercial Road,,,,here is Church Street,,vision_ocr
 1917,Commercial Road,,,,Railway crossing,,vision_ocr
 1917,Commercial Road,,,Pullin,T.,Pillgwenlly Coal Co.,vision_ocr
@@ -5079,7 +5079,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Road,190,,,,,vision_ocr
 1917,Commercial Road,191,,Fisher,F.,Restaurant,vision_ocr
 1917,Commercial Road,192,,Robins,E.,clothes dealer,vision_ocr
-1917,Commercial Road,193,,Brash,J. R. F.,"watchmaker, etc.",vision_ocr
+1917,Commercial Road,193,,Brash,J. R. F.,Watchmaker,vision_ocr
 1917,Commercial Road,193,,Harding,E. W.,bootmaker,vision_ocr
 1917,Commercial Road,193,,,,London & Prov. Stamp Trading Co.,vision_ocr
 1917,Commercial Road,194-5,,Pell,A. G.,manufact'ng confectioner,vision_ocr
@@ -8914,7 +8914,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Goodrich Crescent,83,,Gillham,Fred.,boilermaker,vision_ocr
 1917,Goodrich Crescent,85,,Ley,Wm. Hy.,Butcher,vision_ocr
 1917,Goodrich Crescent,87,,Smith,Geo. Fredk.,guard,vision_ocr
-1917,Goodrich Crescent,89,,Jenkins,Thomas,dk. police,vision_ocr
+1917,Goodrich Crescent,89,,Jenkins,Thomas,Dock Police,vision_ocr
 1917,Goodrich Crescent,91,,Workman,Henry J.,gas worker,vision_ocr
 1917,Goodrich Crescent,93,,Irving,Michael,Ironmonger,vision_ocr
 1917,Goodrich Crescent,95,,Howes,Fredk. George,,vision_ocr
@@ -9892,7 +9892,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,High Street,,,,here is Thomas Street,,vision_ocr
 1917,High Street,,Corn Exchange,Newport Exchange,,,vision_ocr
 1917,High Street,,Corn Exchange Exchange Chambers,Rees & Sons,W. G.,,vision_ocr
-1917,High Street,,Corn Exchange Exchange Chambers,Rees,Blethyn T.,C.E.,vision_ocr
+1917,High Street,,Corn Exchange Exchange Chambers,Rees,Blethyn T.,Civil Engineer,vision_ocr
 1917,High Street,63,,Davis Lloyds & Wilson,,solicitors ocmmissioners for oaths,vision_ocr
 1917,High Street,63,,South Mon. Conservative Asstn.,C. F. Davey agt.,,vision_ocr
 1917,High Street,63,,R.N.V.R. Recruiting Of.,,,vision_ocr
@@ -12572,7 +12572,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Mill Parade,,,,Rhoswen wharf,Cardiff and Newport Patent Fuel Co.,vision_ocr
 1917,Mill Parade,,,A. R. Adams & Son,,engineers & boilermakers,vision_ocr
 1917,Mill Parade,,,Newport Foundry Co.,,,vision_ocr
-1917,Mill Parade,,,Shearman John & Co. (Npt.) Ltd.,,"engineers, etc.",vision_ocr
+1917,Mill Parade,,,Shearman John & Co. (Npt.) Ltd.,,Engineers,vision_ocr
 1917,Mill Parade,,,Tredegar Dry Dock and Wharf Co. Ltd.,,"engineers and ship repairers, dry dock owners and wharfingers",vision_ocr
 1917,Mill Street,1,Eastern Valleys,Hill,Geo.,,vision_ocr
 1917,Mill Street,19,,Smith,George,,vision_ocr
@@ -14912,7 +14912,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,St. Edward Street,21,,Lewis,Mrs. M.,,vision_ocr
 1917,St. Edward Street,22,,Jones,John Thomas,,vision_ocr
 1917,St. Edward Street,23,,Stephens,Mrs. Fanny,,vision_ocr
-1917,St. Edward Street,24,,Neale,James,dk. police,vision_ocr
+1917,St. Edward Street,24,,Neale,James,Dock Police,vision_ocr
 1917,St. Edward Street,25,,Kinnersley,Mrs. A.,,vision_ocr
 1917,St. Edward Street,26,,Dumayne,Charles,,vision_ocr
 1917,St. Edward Street,27,,Smith,Robert,,vision_ocr
@@ -16201,7 +16201,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Stow Hill,,The Shrubbery,Lyne,R.,,vision_ocr
 1917,Stow Hill,218,,Harries,W. D.,Hairdresser and Tobacconist,vision_ocr
 1917,Stow Hill,,Shop void,,,,vision_ocr
-1917,Stow Hill,,,Simmonds,"C. P., grocer",,vision_ocr
+1917,Stow Hill,,,Simmonds,C. P.,Grocer,vision_ocr
 1917,Stow Hill,220A,West Park Library,Wise,Miss E.,,vision_ocr
 1917,Stow Hill,220,,Williams,C.,Grocer,vision_ocr
 1917,Stow Hill,222,,Ambrey,Miss E. M.,Confectioner,vision_ocr
@@ -17443,7 +17443,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,West Street,3,,Curtis,Thomas,Haulier,vision_ocr
 1917,West Street,4,,Hemmings,Walt.,Porter,vision_ocr
 1917,West Street,5,,Green,George,Haulier,vision_ocr
-1917,West Street,6,,Landers,Jas.,"grocer, etc.",vision_ocr
+1917,West Street,6,,Landers,Jas.,Grocer,vision_ocr
 1917,West Street,20,,Hayter,Thomas,Steward,vision_ocr
 1917,West Street,21,,Capel,Thomas,,vision_ocr
 1917,West Street,22,,Ingram,Wm.,crane driver,vision_ocr

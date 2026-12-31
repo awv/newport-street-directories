@@ -2672,8 +2672,8 @@
       },
       "audit_status": "NAME_VERIFIED",
       "notes": "",
-      "latitude": "51.6013560",
-      "longitude": "-2.9603558"
+      "latitude": "51.5920000",
+      "longitude": "-2.9825000"
     },
     "caldicot-street": {
       "canonical_name": "Caldicot Street",
@@ -3611,8 +3611,8 @@
       },
       "audit_status": "NAME_VERIFIED",
       "notes": "",
-      "latitude": "51.5991187",
-      "longitude": "-2.9338326"
+      "latitude": "51.5888000",
+      "longitude": "-2.9765000"
     },
     "chesterfield-street": {
       "canonical_name": "Chesterfield Street",
@@ -4647,8 +4647,8 @@
       },
       "audit_status": "NAME_VERIFIED",
       "notes": "",
-      "latitude": "51.5728991",
-      "longitude": "-2.9692247"
+      "latitude": "51.5808000",
+      "longitude": "-2.9752000"
     },
     "coseley-street": {
       "canonical_name": "Coseley Street",
@@ -33832,6 +33832,7 @@
       "notes": "Recorded in 1878 directory as connecting Corn Street to Canal Parade.",
       "latitude": "",
       "longitude": ""
-    }
+    },
+    "slug": "streets"
   }
 }
