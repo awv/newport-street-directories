@@ -11,6 +11,44 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\bw['’]r?fingers\b", re.I), "Wharfingers"),
+    (re.compile(r"\blab(?:ou)?['’]r(?:er)?\b", re.I), "Labourer"),
+    (re.compile(r"\bcheck['’]r\b", re.I), "Checker"),
+    (re.compile(r"\bchaff['’]r\b", re.I), "Chauffeur"),
+    (re.compile(r"\bconf['’]rs\b", re.I), "Confectioners"),
+    (re.compile(r"\beng['’]r\b", re.I), "Engineer"),
+    (re.compile(r"\bbldrs['’]", re.I), "Builders'"),
+    (re.compile(r"\bcondt['’]r\b", re.I), "Conductor"),
+    (re.compile(r"\bdecor['’]t['’]r\b", re.I), "Decorator"),
+    (re.compile(r"\bmech['’]nc\b", re.I), "Mechanic"),
+    (re.compile(r"\bship['’]r\b", re.I), "Shipper"),
+    (re.compile(r"\bboilerm['’]kr\b", re.I), "Boilermaker"),
+    (re.compile(r"\bironm['’]r\b", re.I), "Ironmonger"),
+    (re.compile(r"\binspt['’]r\b", re.I), "Inspector"),
+    (re.compile(r"\bwareh['’]seman\b", re.I), "Warehouseman"),
+    (re.compile(r"\bironf['’]d['’]r\b", re.I), "Ironfounder"),
+    (re.compile(r"\bgreeng['’]er\b", re.I), "Greengrocer"),
+    (re.compile(r"\bcraned['’]vr\b", re.I), "Crane Driver"),
+    (re.compile(r"\btelegrap['’]st\b", re.I), "Telegraphist"),
+    (re.compile(r"\bfurnishr\b", re.I), "Furnisher"),
+    (re.compile(r"\bgangr\b", re.I), "Ganger"),
+    (re.compile(r"\bmakrs\b", re.I), "Makers"),
+    (re.compile(r"\bemplyee\b", re.I), "Employee"),
+    (re.compile(r"\bnewsagnt\b", re.I), "Newsagent"),
+    (re.compile(r"\bchandlr\b", re.I), "Chandler"),
+    (re.compile(r"\bjewellr\b", re.I), "Jeweller"),
+    (re.compile(r"\berectr\b", re.I), "Erector"),
+    (re.compile(r"\bshipchandlrs\b", re.I), "Shipchandlers"),
+    (re.compile(r"\btemprance\b", re.I), "Temperance"),
+    (re.compile(r"\bforema\b", re.I), "Foreman"),
+    (re.compile(r"\btelegrph\b", re.I), "Telegraph"),
+    (re.compile(r"\bpostmastr\b", re.I), "Postmaster"),
+    (re.compile(r"\bhelpr\b", re.I), "Helper"),
+    (re.compile(r"\bfoundrs\b", re.I), "Founders"),
+    (re.compile(r"\bmechn\.?(?=\b|\s|$)", re.I), "Mechanic"),
+    (re.compile(r"\brailwaym\b", re.I), "Railwayman"),
+    (re.compile(r"\bstonem\b", re.I), "Stonemason"),
+    (re.compile(r"\bbirm['’]gham\b", re.I), "Birmingham"),
     (re.compile(r"\bi['’]worker\b", re.I), "Ironworker"),
     (re.compile(r"\bi,\s*worker\b", re.I), "Ironworker"),
     (re.compile(r"\bcochbldr\b", re.I), "Coachbuilder"),
@@ -1053,12 +1091,35 @@ def fix_ho(val: str, col: str) -> str:
     return new_val
 
 
+_TYPO_OVERRIDES_PATH = Path(__file__).with_name("trade_typo_overrides.json")
+if _TYPO_OVERRIDES_PATH.exists():
+    import json as _json
+    with open(_TYPO_OVERRIDES_PATH, encoding="utf-8") as _tf:
+        for _k, _v in _json.load(_tf).items():
+            EXACT_TRADE_OVERRIDES.setdefault(_k, _v)
+
+_FULL_WORD_DOT_RE = re.compile(
+    r"[a-z]{2,}(?:er|ers|or|ors|an|ist|ists|ant|ants|ent|ents|ry|se|op|ce|le|te|ck|th|nd|ing)\.$"
+)
+_AND_KEEP_PHRASES_RE = re.compile(r"\b(?:births\s+and\s+deaths|weights\s+and\s+measures|arts\s+and\s+crafts)\b", re.I)
+
+
 def fix_trade(trade: str) -> str:
     t = trade.strip()
     if t.lower() in EXACT_TRADE_OVERRIDES:
         return EXACT_TRADE_OVERRIDES[t.lower()]
     for pat, rep in REPLACEMENTS:
         t = pat.sub(rep, t)
+    # Strip trailing comma/semicolon and trailing period on full words (keep abbreviations like Confectr., G.P.O.)
+    t = t.rstrip(",;").strip()
+    if t.endswith(".") and _FULL_WORD_DOT_RE.search(t):
+        t = t[:-1].strip()
+    # Normalize " and " -> " & " (preserving set phrases like "Births and Deaths")
+    if re.search(r"\s+and\s+", t, re.I) and not _AND_KEEP_PHRASES_RE.search(t):
+        t = re.sub(r"\s+\band\b\s+", " & ", t, flags=re.I)
+    t = re.sub(r"\s{2,}", " ", t).strip()
+    if t.lower() in EXACT_TRADE_OVERRIDES:
+        return EXACT_TRADE_OVERRIDES[t.lower()]
     return t
 
 
@@ -2590,6 +2651,53 @@ def process_csv(
                 r["building_name"], r["surname"], r["forename"], r["trade"] = "Elstow", "Hussey", "George", ""
                 row_changed = True
 
+        # Fix 1897 column-shifted rows where terrace/house name shifted into surname/forename and "No., Surname, Forename[, Trade]" landed in trade
+        if (r.get("year") or "").strip() == "1897":
+            hn97 = (r.get("house_number") or "").strip()
+            bn97 = (r.get("building_name") or "").strip()
+            s97 = (r.get("surname") or "").strip()
+            f97 = (r.get("forename") or "").strip()
+            t97 = (r.get("trade") or "").strip()
+            m97 = re.match(r"^(\d+[A-Za-z]?(?:\s*[-–/]\s*\d+)?),\s*([A-Z].*)$", t97)
+            if not hn97 and m97:
+                num97 = m97.group(1).strip()
+                parts97 = [p.strip() for p in m97.group(2).split(",") if p.strip()]
+                if parts97:
+                    bname97 = f"{f97} ({s97})" if (s97 and f97) else (f97 or s97)
+                    sur97 = parts97[0]
+                    cred_set = {"JP", "J.P.", "MD", "M.D.", "MSA", "M.S.A.", "BA", "B.A."}
+                    fore_list = []
+                    trade_list = []
+                    for idx97, p97 in enumerate(parts97[1:]):
+                        if idx97 == 0 or p97.upper() in cred_set:
+                            fore_list.append(p97)
+                        else:
+                            trade_list.append(p97)
+                    if bn97 in {"Miss", "Mrs", "Mr"} and (not fore_list or not fore_list[0].startswith(bn97)):
+                        fore_list.insert(0, bn97)
+                    r["house_number"] = num97
+                    r["building_name"] = bname97
+                    r["surname"] = sur97
+                    r["forename"] = ", ".join(fore_list)
+                    r["trade"] = fix_trade(", ".join(trade_list)) if trade_list else ""
+                    row_changed = True
+            elif not hn97 and s97 and f97 and re.search(r"\b(?:Rd|Road|Park|Terrace|Lane|Gardens|Place)\b", s97, re.I) and re.search(r"\b(?:House|Villa|Cottage|Mount|View)\b", f97, re.I):
+                m97_no_num = re.match(r"^([A-Z][A-Za-z'’-]+),\s*(.+)$", t97)
+                if m97_no_num:
+                    parts97 = [p.strip() for p in t97.split(",") if p.strip()]
+                    r["building_name"] = f"{f97} ({s97})"
+                    r["surname"] = parts97[0]
+                    if len(parts97) >= 3:
+                        r["forename"] = ", ".join(parts97[1:-1])
+                        r["trade"] = fix_trade(parts97[-1])
+                    else:
+                        r["forename"] = parts97[1] if len(parts97) > 1 else ""
+                        r["trade"] = ""
+                    row_changed = True
+        elif (r.get("year") or "").strip() == "1900" and (r.get("trade") or "").strip() == "1, S. Mark's View":
+            r["trade"] = ""
+            row_changed = True
+
         # Fix site-wide trailing suffixes in forename (e.g. "Latch | Thomas, jun." -> "Latch, Jun. | Thomas")
         sur_suf = (r.get("surname") or "").strip()
         fore_suf = (r.get("forename") or "").strip()
@@ -3256,6 +3364,29 @@ def process_csv(
                     cur["building_name"] = prev_bldg
                     cur["trade"] = ""
                     changed += 1
+
+    # Collapse exact casing-variant groups to their dominant Title/Mixed-Case form
+    case_counts: dict[str, Counter[str]] = defaultdict(Counter)
+    for r in kept_rows:
+        t_cur = (r.get("trade") or "").strip()
+        if t_cur:
+            case_counts[t_cur.lower()][t_cur] += 1
+    case_canonical: dict[str, str] = {}
+    for tl, cnts in case_counts.items():
+        if len(cnts) > 1:
+            # Prefer non-lowercase, non-ALL-CAPS (when len > 4) with highest count
+            def _case_score(item):
+                s, c = item
+                is_title = not s.islower() and not (s.isupper() and len(s) > 4)
+                return (1 if is_title else 0, 1 if s[0].isupper() else 0, c)
+            case_canonical[tl] = max(cnts.items(), key=_case_score)[0]
+    for r in kept_rows:
+        t_cur = (r.get("trade") or "").strip()
+        if t_cur:
+            canon = case_canonical.get(t_cur.lower())
+            if canon and canon != t_cur:
+                r["trade"] = canon
+                changed += 1
 
     # Fix 1903 Canal Street bleed (38 Canal Parade rows + 9 Canal Street rows + 41 Capel Crescent rows)
     cs_1903 = [

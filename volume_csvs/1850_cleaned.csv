@@ -163,8 +163,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,High Street,,,Stewart,John,Bakers & Flour Dealers,commercial_directory
 1850,Commercial Street,,,Thomas,William,Bakers & Flour Dealers,commercial_directory
 1850,High Street,,,MONMOUTHSHIRE,& GLAMORGANSHIRE BANKING COMPANY,Bankers,commercial_directory
-1850,Commercial Street,,,Edmund Elmes Beckingham,manager,West Of England And South Wales District Bank,commercial_directory
-1850,High Street,,,Williams,William & Sons (OLD BANK,West Of England And South Wales District Bank,commercial_directory
+1850,Commercial Street,,,Edmund Elmes Beckingham,manager,West Of England & South Wales District Bank,commercial_directory
+1850,High Street,,,Williams,William & Sons (OLD BANK,West Of England & South Wales District Bank,commercial_directory
 1850,High Street,,,James Salter,actuary,Savings' Bank,commercial_directory
 1850,,,,Evans Charles,Rodney wharf,Bark Merchants,commercial_directory
 1850,Canal Parade,,,Jenkins,J. & J. & Co,Bark Merchants,commercial_directory
@@ -205,11 +205,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Baneswell Road,,,Waters,,Blacksmiths,commercial_directory
 1850,Canal Parade,,,Wilkes,,Blacksmiths,commercial_directory
 1850,Cross Street,,,Williams,,Blacksmiths,commercial_directory
-1850,,,,Coxon Nicholas,Jack's pill,Block And Pump Makers,commercial_directory
-1850,Pillgwenlly,,,Gould,,Block And Pump Makers,commercial_directory
-1850,Canal Parade,,,Parratt,,Block And Pump Makers,commercial_directory
-1850,Docks,,,Taylor,,Block And Pump Makers,commercial_directory
-1850,Pillgwenlly,,,Taylor,,Block And Pump Makers,commercial_directory
+1850,,,,Coxon Nicholas,Jack's pill,Block & Pump Makers,commercial_directory
+1850,Pillgwenlly,,,Gould,,Block & Pump Makers,commercial_directory
+1850,Canal Parade,,,Parratt,,Block & Pump Makers,commercial_directory
+1850,Docks,,,Taylor,,Block & Pump Makers,commercial_directory
+1850,Pillgwenlly,,,Taylor,,Block & Pump Makers,commercial_directory
 1850,Corn Street,,,Cairus,Charles,Bonded Store Merchants,commercial_directory
 1850,Skinner Street,,,Morse,,Bonded Store Merchants,commercial_directory
 1850,High Street,,,Evans,Morgan (and library,Booksellers & Stationers,commercial_directory
@@ -266,13 +266,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,High Street,,,Whitchurch,,Boot & Shoe Makers,commercial_directory
 1850,,,,Wilmot John,Christchurch,Boot & Shoe Makers,commercial_directory
 1850,,,,Woodley John,Temple st,Boot & Shoe Makers,commercial_directory
-1850,Commercial Street,,,Evans,Job Jenkins,Braziers And Tin-Plate Workers,commercial_directory
-1850,High Street,,,Hawkius,,Braziers And Tin-Plate Workers,commercial_directory
-1850,High Street,,,Jeffries,,Braziers And Tin-Plate Workers,commercial_directory
-1850,Cardiff Road,,,Jones,,Braziers And Tin-Plate Workers,commercial_directory
-1850,,,,Morris,Dolphin st,Braziers And Tin-Plate Workers,commercial_directory
-1850,Skinner Street,,,Summers,,Braziers And Tin-Plate Workers,commercial_directory
-1850,Stow Hill,,,Williams,,Braziers And Tin-Plate Workers,commercial_directory
+1850,Commercial Street,,,Evans,Job Jenkins,Braziers & Tin-Plate Workers,commercial_directory
+1850,High Street,,,Hawkius,,Braziers & Tin-Plate Workers,commercial_directory
+1850,High Street,,,Jeffries,,Braziers & Tin-Plate Workers,commercial_directory
+1850,Cardiff Road,,,Jones,,Braziers & Tin-Plate Workers,commercial_directory
+1850,,,,Morris,Dolphin st,Braziers & Tin-Plate Workers,commercial_directory
+1850,Skinner Street,,,Summers,,Braziers & Tin-Plate Workers,commercial_directory
+1850,Stow Hill,,,Williams,,Braziers & Tin-Plate Workers,commercial_directory
 1850,,,,Allfrey,Edward John & Co. Castle Brewery,Brewers,commercial_directory
 1850,,,,Gregory Henry,Cambrian Brewery,Brewers,commercial_directory
 1850,Baneswell Road,,,Rees,& Williams,Brewers,commercial_directory
@@ -382,9 +382,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Stow Hill,,,Smith,Charles,Cider Merchants,commercial_directory
 1850,Palmyra Place,,,Barber,Edmond Scott,Civil Engineers,commercial_directory
 1850,Stow Hill,,,Morris,Thomas,Civil Engineers,commercial_directory
-1850,High Street,,,Briant,William,Clothes Dealers And Outfitters,commercial_directory
-1850,High Street,,,Harry,John,Clothes Dealers And Outfitters,commercial_directory
-1850,Commercial Street,,,Polak,Samuel,Clothes Dealers And Outfitters,commercial_directory
+1850,High Street,,,Briant,William,Clothes Dealers & Outfitters,commercial_directory
+1850,High Street,,,Harry,John,Clothes Dealers & Outfitters,commercial_directory
+1850,Commercial Street,,,Polak,Samuel,Clothes Dealers & Outfitters,commercial_directory
 1850,Commercial Street,,,Day,Henry & Edward,Coach Builders,commercial_directory
 1850,Skinner Street,,,Roberts,Lazarus,Coach Builders,commercial_directory
 1850,Skinner Street,,,Shafton Samuel,Upper,Coach Builders,commercial_directory
@@ -402,23 +402,23 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Pillgwenlly,,,Williams Isaac (to Roger Lewis),[Rock coal wharf,Coal Agents,commercial_directory
 1850,,,,Williams John,"(to the Rock Co.) Tooze James, John st",Coal Agents,commercial_directory
 1850,Pillgwenlly,,,Young,Benjamin (to Sir Thomas Phillips,Coal Agents,commercial_directory
-1850,,,,For the Agents,see the preceding head,Coal Owners And Coal Merchants,commercial_directory
-1850,Pillgwenlly,,,Abercarn,and Gwythen Coal Co,Coal Owners And Coal Merchants,commercial_directory
-1850,,,,Blaendare Coal Co,"Blaendare wharf Carr, Cargill & Co., Jack's pill",Coal Owners And Coal Merchants,commercial_directory
-1850,Dock Street,,,Cartwright William Sheeward,and Waterloo wharf,Coal Owners And Coal Merchants,commercial_directory
-1850,,,,Cwmffrood Coal Co,Cwmffrood coal wharf,Coal Owners And Coal Merchants,commercial_directory
-1850,Canal Parade,,,Ebbw Vale Iron & Coal Co,Ebbw Vale yard,Coal Owners And Coal Merchants,commercial_directory
-1850,Cross Street,,,Elderton Harbin Smith,Town lock,Coal Owners And Coal Merchants,commercial_directory
-1850,Canal Parade,,,Jones,John,Coal Owners And Coal Merchants,commercial_directory
-1850,,,,Jones Joseph,"Mariner's wharf Latch, Cope & Co., Penner wharf",Coal Owners And Coal Merchants,commercial_directory
-1850,Pillgwenlly,,,Newport,Red Ash Coal CoM.-PANY,Coal Owners And Coal Merchants,commercial_directory
-1850,Pillgwenlly,,,Porthmawr Coal Comany,Porth-mawr wharf,Coal Owners And Coal Merchants,commercial_directory
-1850,Pillgwenlly,,,Powell Thomas,Town wharf,Coal Owners And Coal Merchants,commercial_directory
-1850,Pillgwenlly,,,Prothero Thomas,wharf,Coal Owners And Coal Merchants,commercial_directory
-1850,Skinner Street,,,Rock Coal Company,"John Wil-liams, Rock coal wharf",Coal Owners And Coal Merchants,commercial_directory
-1850,,,,Rosser William,"Canal side Russell John, Risca wharf",Coal Owners And Coal Merchants,commercial_directory
-1850,Commercial Wharf,,,TREDEGAR COAL COMPANY,Tre-degar coal wharf,Coal Owners And Coal Merchants,commercial_directory
-1850,Commercial Street,,,Young,Benjamin,Coal Owners And Coal Merchants,commercial_directory
+1850,,,,For the Agents,see the preceding head,Coal Owners & Coal Merchants,commercial_directory
+1850,Pillgwenlly,,,Abercarn,and Gwythen Coal Co,Coal Owners & Coal Merchants,commercial_directory
+1850,,,,Blaendare Coal Co,"Blaendare wharf Carr, Cargill & Co., Jack's pill",Coal Owners & Coal Merchants,commercial_directory
+1850,Dock Street,,,Cartwright William Sheeward,and Waterloo wharf,Coal Owners & Coal Merchants,commercial_directory
+1850,,,,Cwmffrood Coal Co,Cwmffrood coal wharf,Coal Owners & Coal Merchants,commercial_directory
+1850,Canal Parade,,,Ebbw Vale Iron & Coal Co,Ebbw Vale yard,Coal Owners & Coal Merchants,commercial_directory
+1850,Cross Street,,,Elderton Harbin Smith,Town lock,Coal Owners & Coal Merchants,commercial_directory
+1850,Canal Parade,,,Jones,John,Coal Owners & Coal Merchants,commercial_directory
+1850,,,,Jones Joseph,"Mariner's wharf Latch, Cope & Co., Penner wharf",Coal Owners & Coal Merchants,commercial_directory
+1850,Pillgwenlly,,,Newport,Red Ash Coal CoM.-PANY,Coal Owners & Coal Merchants,commercial_directory
+1850,Pillgwenlly,,,Porthmawr Coal Comany,Porth-mawr wharf,Coal Owners & Coal Merchants,commercial_directory
+1850,Pillgwenlly,,,Powell Thomas,Town wharf,Coal Owners & Coal Merchants,commercial_directory
+1850,Pillgwenlly,,,Prothero Thomas,wharf,Coal Owners & Coal Merchants,commercial_directory
+1850,Skinner Street,,,Rock Coal Company,"John Wil-liams, Rock coal wharf",Coal Owners & Coal Merchants,commercial_directory
+1850,,,,Rosser William,"Canal side Russell John, Risca wharf",Coal Owners & Coal Merchants,commercial_directory
+1850,Commercial Wharf,,,TREDEGAR COAL COMPANY,Tre-degar coal wharf,Coal Owners & Coal Merchants,commercial_directory
+1850,Commercial Street,,,Young,Benjamin,Coal Owners & Coal Merchants,commercial_directory
 1850,Pillgwenlly,,,Barber,Ann & Eliza,Confectioners,commercial_directory
 1850,Commercial Street,,,Bowen,William,Confectioners,commercial_directory
 1850,High Street,,,Griffiths,Henry,Confectioners,commercial_directory
@@ -434,9 +434,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Llanarth Street,,,Tooze James,Court y bella terrace,Corn Merchants,commercial_directory
 1850,Llanarth Street,,,Nancekivell,John,Corn Merchants,commercial_directory
 1850,Griffin Street,,,Townsend,William,Corn Merchants,commercial_directory
-1850,Llanarth Street,,,Davies,James,Curriers And Leather Cutters,commercial_directory
-1850,Commercial Street,,,Lewis,Edward James,Curriers And Leather Cutters,commercial_directory
-1850,Skinner Street,,,Rees,William,Curriers And Leather Cutters,commercial_directory
+1850,Llanarth Street,,,Davies,James,Curriers & Leather Cutters,commercial_directory
+1850,Commercial Street,,,Lewis,Edward James,Curriers & Leather Cutters,commercial_directory
+1850,Skinner Street,,,Rees,William,Curriers & Leather Cutters,commercial_directory
 1850,Pentonville,,,Avery,John,Eating-House Keepers,commercial_directory
 1850,Llanarth Street,,,Green,James,Eating-House Keepers,commercial_directory
 1850,Thomas Street,,,Morris,Jane,Eating-House Keepers,commercial_directory
@@ -461,18 +461,18 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,High Street,,,UNITED KINGDOM (life),Birch & Davis,Fire &C. Office Agents,commercial_directory
 1850,Dock Street,,,UNIVERSAL (life),"William Henry Jones,  [High st",Fire &C. Office Agents,commercial_directory
 1850,Stow Hill,,,UNITED KINGDOM (life),Birch & Davis,Fire &C. Office Agents,commercial_directory
-1850,Skinner Street,,,Atkins,John,Fruiterers And Green-Grocers,commercial_directory
-1850,Commercial,,,Green,John,Fruiterers And Green-Grocers,commercial_directory
-1850,Canal Parade,,,Jones,James,Fruiterers And Green-Grocers,commercial_directory
-1850,Dock Street,,,Jones James,Jack's pill,Fruiterers And Green-Grocers,commercial_directory
-1850,High Street,,,Jones,[High st,Fruiterers And Green-Grocers,commercial_directory
-1850,High Street,,,Jones,[High st,Fruiterers And Green-Grocers,commercial_directory
-1850,High Street,,,Jones,[High st,Fruiterers And Green-Grocers,commercial_directory
-1850,Commercial Road,,,Mauhire,William,Fruiterers And Green-Grocers,commercial_directory
-1850,Cross Street,,,O’Leary,Daniel,Fruiterers And Green-Grocers,commercial_directory
-1850,Llanarth Street,,,Richards,Edwin,Fruiterers And Green-Grocers,commercial_directory
-1850,Commercial Road,,,Skinner,Henry,Fruiterers And Green-Grocers,commercial_directory
-1850,Pillgwenlly,,,Walcott,William,Fruiterers And Green-Grocers,commercial_directory
+1850,Skinner Street,,,Atkins,John,Fruiterers & Green-Grocers,commercial_directory
+1850,Commercial,,,Green,John,Fruiterers & Green-Grocers,commercial_directory
+1850,Canal Parade,,,Jones,James,Fruiterers & Green-Grocers,commercial_directory
+1850,Dock Street,,,Jones James,Jack's pill,Fruiterers & Green-Grocers,commercial_directory
+1850,High Street,,,Jones,[High st,Fruiterers & Green-Grocers,commercial_directory
+1850,High Street,,,Jones,[High st,Fruiterers & Green-Grocers,commercial_directory
+1850,High Street,,,Jones,[High st,Fruiterers & Green-Grocers,commercial_directory
+1850,Commercial Road,,,Mauhire,William,Fruiterers & Green-Grocers,commercial_directory
+1850,Cross Street,,,O’Leary,Daniel,Fruiterers & Green-Grocers,commercial_directory
+1850,Llanarth Street,,,Richards,Edwin,Fruiterers & Green-Grocers,commercial_directory
+1850,Commercial Road,,,Skinner,Henry,Fruiterers & Green-Grocers,commercial_directory
+1850,Pillgwenlly,,,Walcott,William,Fruiterers & Green-Grocers,commercial_directory
 1850,,,,&c,Travelling,"Shopkeepers, &C. Also Tea Dealers",commercial_directory
 1850,Commercial Street,,,Bassett,William,"Shopkeepers, &C. Also Tea Dealers",commercial_directory
 1850,Llanarth Street,,,Bowen,John,"Shopkeepers, &C. Also Tea Dealers",commercial_directory
@@ -564,27 +564,27 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Commercial Street,,,Evans,Job Jenkins,Ironmongers,commercial_directory
 1850,High Street,,,Jeffries,Benjamin,Ironmongers,commercial_directory
 1850,High Street,,,Williams,Catherine,Ironmongers,commercial_directory
-1850,High Street,,,Bryant,William Henry,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Davis,& Evans,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,High Street,,,Davis,Thomas,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,High Street,,,Dew,Henry,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Dumayne,John,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Elliott,Richard,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,High Street,,,Evans,& Richards,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Road,,,Fulford,John,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Road,,,John,Philip,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,High Street,,,Lewis,Thomas,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Minchill,John,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Morgan,Edward,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Morgan,James M,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,High Street,,,Morgan,William,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Oakley,Henry,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Road,,,Orr,John,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Phillips,John,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Price,,,Benjamin,,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,High Street,,,Taylor,George,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Thomas,Edward,See Also Tea Dealers And Drapers –Travelling,commercial_directory
-1850,Commercial Street,,,Viucent,Allen,See Also Tea Dealers And Drapers –Travelling,commercial_directory
+1850,High Street,,,Bryant,William Henry,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Davis,& Evans,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,High Street,,,Davis,Thomas,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,High Street,,,Dew,Henry,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Dumayne,John,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Elliott,Richard,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,High Street,,,Evans,& Richards,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Road,,,Fulford,John,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Road,,,John,Philip,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,High Street,,,Lewis,Thomas,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Minchill,John,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Morgan,Edward,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Morgan,James M,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,High Street,,,Morgan,William,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Oakley,Henry,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Road,,,Orr,John,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Phillips,John,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Price,,,Benjamin,,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,High Street,,,Taylor,George,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Thomas,Edward,See Also Tea Dealers & Drapers –Travelling,commercial_directory
+1850,Commercial Street,,,Viucent,Allen,See Also Tea Dealers & Drapers –Travelling,commercial_directory
 1850,,,,Allfrey,Edward J. Castle Brewery,Maltsters,commercial_directory
 1850,High Street,,,Cope,William,Maltsters,commercial_directory
 1850,Skinner Street,,,Gregory,& Evans [rd,Maltsters,commercial_directory
@@ -658,22 +658,22 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Clarence Place,,,Potter,Peter,Nursery & Seedsmen,commercial_directory
 1850,Cardiff Road,,,Tubb,Daniel,Nursery & Seedsmen,commercial_directory
 1850,,,,Monmouthshire,Slater's,Newport,commercial_directory
-1850,Commercial Street,,,Ball,William,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Llanarth Street,,,Chapman,Mark,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial Street,,,Clark,John,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial,,,Collings,Wm. Masters,"Painters, Plumbers And Glaziers",commercial_directory
-1850,,,,Davies,Joseph Pillgwelly,"Painters, Plumbers And Glaziers",commercial_directory
-1850,George Street,,,Davies,William,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial Street,,,Daw,Llewellin,"Painters, Plumbers And Glaziers",commercial_directory
-1850,,,,Gough,John (sign painter) George,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial Road,,,Jobus,Charles,"Painters, Plumbers And Glaziers",commercial_directory
-1850,,,,Jones,Benjamin Ruperra st,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Cardiff Road,,,Jones,William,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Corn Street,,,Preater,William,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial Road,,,Sanders,James,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial Road,,,Shepherd,George,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Cardiff Road,,,West,Joseph Barlow,"Painters, Plumbers And Glaziers",commercial_directory
-1850,Commercial Street,,,Wilkinson,Robert,"Painters, Plumbers And Glaziers",commercial_directory
+1850,Commercial Street,,,Ball,William,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Llanarth Street,,,Chapman,Mark,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial Street,,,Clark,John,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial,,,Collings,Wm. Masters,"Painters, Plumbers & Glaziers",commercial_directory
+1850,,,,Davies,Joseph Pillgwelly,"Painters, Plumbers & Glaziers",commercial_directory
+1850,George Street,,,Davies,William,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial Street,,,Daw,Llewellin,"Painters, Plumbers & Glaziers",commercial_directory
+1850,,,,Gough,John (sign painter) George,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial Road,,,Jobus,Charles,"Painters, Plumbers & Glaziers",commercial_directory
+1850,,,,Jones,Benjamin Ruperra st,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Cardiff Road,,,Jones,William,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Corn Street,,,Preater,William,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial Road,,,Sanders,James,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial Road,,,Shepherd,George,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Cardiff Road,,,West,Joseph Barlow,"Painters, Plumbers & Glaziers",commercial_directory
+1850,Commercial Street,,,Wilkinson,Robert,"Painters, Plumbers & Glaziers",commercial_directory
 1850,Commercial Street,,,Leake,Nary,Pawnbrokers,commercial_directory
 1850,Llanarth Street,,,Nelson,Anne,Pawnbrokers,commercial_directory
 1850,Llanarth Street,,,Wilde,Moses & Son,Pawnbrokers,commercial_directory
@@ -706,11 +706,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Clarence Place,,,Green,Richard Wm,Rope & Twine Merchants,commercial_directory
 1850,,,,Jones,Sarah Mill st,Rope & Twine Merchants,commercial_directory
 1850,Dock Street,,,Richards,Benjamin,Rope & Twine Merchants,commercial_directory
-1850,Market Street,,,Brown,Llewellin,Saddlers And Harness Makers,commercial_directory
-1850,High Street,,,Daniel,Edward,Saddlers And Harness Makers,commercial_directory
-1850,High Street,,,Hopkins,Daniel,Saddlers And Harness Makers,commercial_directory
-1850,Commercial Street,,,Powell,William,Saddlers And Harness Makers,commercial_directory
-1850,Market Street,,,Matthew,Thomas,Saddlers And Harness Makers,commercial_directory
+1850,Market Street,,,Brown,Llewellin,Saddlers & Harness Makers,commercial_directory
+1850,High Street,,,Daniel,Edward,Saddlers & Harness Makers,commercial_directory
+1850,High Street,,,Hopkins,Daniel,Saddlers & Harness Makers,commercial_directory
+1850,Commercial Street,,,Powell,William,Saddlers & Harness Makers,commercial_directory
+1850,Market Street,,,Matthew,Thomas,Saddlers & Harness Makers,commercial_directory
 1850,Canal Parade,,,Cook,& Turner,Sail Makers,commercial_directory
 1850,Corn Street,,,Edwards,Rogers & Co,Sail Makers,commercial_directory
 1850,,,,Knapp,James Nelson Pillgwenly,Sail Makers,commercial_directory
@@ -847,8 +847,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Commercial Street,,,Briggs,Mary Ann,Stay Makers,commercial_directory
 1850,Dock Street,,,Le,Mesurier Sophia & Mary and Nancy,Stay Makers,commercial_directory
 1850,Commercial Street,,,Way,Grace,Stay Makers,commercial_directory
-1850,,,,Uskside Iron Company,"(locomotive, marine and stationary engines",Steam Engine And Boiler Manufacturers,commercial_directory
-1850,,,,Pillgwenly-John,Hughes manager,Steam Engine And Boiler Manufacturers,commercial_directory
+1850,,,,Uskside Iron Company,"(locomotive, marine and stationary engines",Steam Engine & Boiler Manufacturers,commercial_directory
+1850,,,,Pillgwenly-John,Hughes manager,Steam Engine & Boiler Manufacturers,commercial_directory
 1850,Hill Street,,,Haddou,Christopher,Stone Masons,commercial_directory
 1850,Commercial Street,,,James,Edward,Stone Masons,commercial_directory
 1850,Hill Street,,,James,William,Stone Masons,commercial_directory
@@ -1046,7 +1046,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Baneswell Road,,,Williams,Robert,Taverns & Public Houses,commercial_directory
 1850,Commercial Street,,,Williams,Thomas,Taverns & Public Houses,commercial_directory
 1850,,,,Williams William,Dolphin st,Taverns & Public Houses,commercial_directory
-1850,,,,TEA,DEALERS AND DRAPERS,Tea Dealers And Drapers,commercial_directory
+1850,,,,TEA,DEALERS AND DRAPERS,Tea Dealers & Drapers,commercial_directory
 1850,,,,—TRAVELLING,,—Travelling,commercial_directory
 1850,Hill Street,,,Currie,John,—Travelling,commercial_directory
 1850,,,,Furguson William,"Ruperra st Furguson William, Ruperra st",—Travelling,commercial_directory
@@ -1054,26 +1054,26 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Hill Street,,,Walker,James,—Travelling,commercial_directory
 1850,Hill Street,,,Walker,John,—Travelling,commercial_directory
 1850,Dock Street,,,Wilson,Thomas,—Travelling,commercial_directory
-1850,,,,TILERS,AND PLASTERERS,Tilers And Plasterers,commercial_directory
-1850,Commercial Street,,,Ball,William,Tilers And Plasterers,commercial_directory
-1850,Llanarth Street,,,Chapman,Mark,Tilers And Plasterers,commercial_directory
-1850,Stow Hill,,,Valentine,Daniel,Tilers And Plasterers,commercial_directory
-1850,Cardiff Road,,,Davies,Edward,Tilers And Plasterers,commercial_directory
-1850,Cross Street,,,Eelington,John,Tilers And Plasterers,commercial_directory
-1850,Union Street,,,Jayne,George,Tilers And Plasterers,commercial_directory
-1850,Commercial Street,,,Jones,David,Tilers And Plasterers,commercial_directory
-1850,Dock Street,,,Todd,Peter,Tilers And Plasterers,commercial_directory
-1850,,,,Turner David,"Queen st Turner David, Queen st",Tilers And Plasterers,commercial_directory
+1850,,,,TILERS,AND PLASTERERS,Tilers & Plasterers,commercial_directory
+1850,Commercial Street,,,Ball,William,Tilers & Plasterers,commercial_directory
+1850,Llanarth Street,,,Chapman,Mark,Tilers & Plasterers,commercial_directory
+1850,Stow Hill,,,Valentine,Daniel,Tilers & Plasterers,commercial_directory
+1850,Cardiff Road,,,Davies,Edward,Tilers & Plasterers,commercial_directory
+1850,Cross Street,,,Eelington,John,Tilers & Plasterers,commercial_directory
+1850,Union Street,,,Jayne,George,Tilers & Plasterers,commercial_directory
+1850,Commercial Street,,,Jones,David,Tilers & Plasterers,commercial_directory
+1850,Dock Street,,,Todd,Peter,Tilers & Plasterers,commercial_directory
+1850,,,,Turner David,"Queen st Turner David, Queen st",Tilers & Plasterers,commercial_directory
 1850,,,,TIMBER,MERCHANTS,Timber Merchants,commercial_directory
-1850,Canal Parade,,,*,Batchelor T. B,"Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,,,,Evans Charles,"Rodney wharf Evans Charles, Rodney wharf","Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,Canal Parade,,,*,Nicholas J. J. & Co,"Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,Canal Parade,,,Powell,Thomas,"Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,Church,,,*,Williams William & Co. Mariners' wharf,"Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,dock,,,Willmett William,Dry,"Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,Canal Parade,,,Young,Adam,"Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,,,,Young John,"Rodney wharf Young John, Rodney wharf","Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
-1850,,,,Young William,"Jack's pill Young William, Jack's pill","Marked Thus * Are Importers Of Foreign Timber And Deal, & Also Slate Merchants",commercial_directory
+1850,Canal Parade,,,*,Batchelor T. B,"Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,,,,Evans Charles,"Rodney wharf Evans Charles, Rodney wharf","Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,Canal Parade,,,*,Nicholas J. J. & Co,"Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,Canal Parade,,,Powell,Thomas,"Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,Church,,,*,Williams William & Co. Mariners' wharf,"Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,dock,,,Willmett William,Dry,"Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,Canal Parade,,,Young,Adam,"Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,,,,Young John,"Rodney wharf Young John, Rodney wharf","Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
+1850,,,,Young William,"Jack's pill Young William, Jack's pill","Marked Thus * Are Importers Of Foreign Timber & Deal, & Also Slate Merchants",commercial_directory
 1850,,,,TIN-PLATE,MANUFACTURERS,Tin-Plate Manufacturers,commercial_directory
 1850,,,,Abercarn Tin Company,"Abercarn Works—John Green, agent Abercarn Tin Company, Abercarn Works—John Green, agent",Tin-Plate Manufacturers,commercial_directory
 1850,,,,Banks & Co. Pontymister Works—John Green,"agent Banks & Co. Pontymister Works—John Green, agent",Tin-Plate Manufacturers,commercial_directory
@@ -1159,7 +1159,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Stow Hill,,,Williams George,town crier,"Pritchard & Thomas, Potato Merchants, Ebenezer Terrace",commercial_directory
 1850,Commercial Street,,,Williams,Thos. herbalist,"Pritchard & Thomas, Potato Merchants, Ebenezer Terrace",commercial_directory
 1850,,,,Public Buildings,"Offices, &c. Public Buildings, Offices, &c","Pritchard & Thomas, Potato Merchants, Ebenezer Terrace",commercial_directory
-1850,,,,PLACES OF WORSHIP,AND THEIR MINISTERS,"Places Of Worship, And Their Ministers",commercial_directory
+1850,,,,PLACES OF WORSHIP,AND THEIR MINISTERS,"Places Of Worship, & Their Ministers",commercial_directory
 1850,,,,CHURCHES,OF THE ESTABLISHMENT,Churches Of The Establishment,commercial_directory
 1850,,,,Saint Woollos'-Rev. Edward Hawkins,"vicar; Rev. Wm. Feetham, curate. Saint Woollos'-Rev. Edward Hawkins, vicar; Rev. Wm. Feetham, curate",Churches Of The Establishment,commercial_directory
 1850,Commercial Street,,,Saint Paul's. —Rev. Henry Wybrow,"incumbent; Rev. David Dickson and Rev. Walter Deacon Isaac, curates",Churches Of The Establishment,commercial_directory
