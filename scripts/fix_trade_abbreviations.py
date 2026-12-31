@@ -11,6 +11,10 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\brl['’]way\b", re.I), "Railway"),
+    (re.compile(r"\b(?:drv['’]r|driv['’]r|dv['’]r|dv['’]vr)\b", re.I), "Driver"),
+    (re.compile(r"\binsptr\.?(?=\b|\s|$)", re.I), "Inspector"),
+    (re.compile(r"\bfnd['’]r\b", re.I), "Founder"),
     (re.compile(r"\br['’]lwy\b", re.I), "Railway"),
     (re.compile(r"\bblacksm(?:['’]h|\.)?(?=\b|\s|$)", re.I), "Blacksmith"),
     (re.compile(r"\bcoppersm(?:['’]h|\.)?(?=\b|\s|$)", re.I), "Coppersmith"),
@@ -1264,6 +1268,17 @@ def build_known_surnames(path: Path) -> set[str]:
 
 
 MANUAL_HOUSE_MAP = {
+    "bellevue": "Bellevue",
+    "cambria cottages": "Cambria Cottages",
+    "claremont villa": "Claremont Villa",
+    "ham house": "Ham House",
+    "hughendon": "Hughendon",
+    "lliswerry frm": "Lliswerry Farm",
+    "terrace end house": "Terrace End House",
+    "the lindens": "The Lindens",
+    "thistle cottage": "Thistle Cottage",
+    "whitefield": "Whitefield",
+    "wrington villa": "Wrington Villa",
     "brynbyfrid": "Brynhyfryd",
     "brynhyfrid": "Brynhyfryd",
     "harvey": "Harvey",
