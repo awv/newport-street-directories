@@ -11,6 +11,11 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\br['’]lwy\b", re.I), "Railway"),
+    (re.compile(r"\bblacksm(?:['’]h|\.)?(?=\b|\s|$)", re.I), "Blacksmith"),
+    (re.compile(r"\bcoppersm(?:['’]h|\.)?(?=\b|\s|$)", re.I), "Coppersmith"),
+    (re.compile(r"\bcom['’]?l\.?(?=\s+trav)", re.I), "Commercial"),
+    (re.compile(r"\btrav(?:e?ll?r|l+r)\b", re.I), "Traveller"),
     (re.compile(r"\bshp\.?(?=\s+[A-Za-z])", re.I), "Ship"),
     (re.compile(r"\bgwr\b", re.I), "G.W.R."),
     (re.compile(r"\bw['’]house\b", re.I), "Warehouse"),
