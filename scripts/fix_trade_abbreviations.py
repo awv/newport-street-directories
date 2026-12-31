@@ -11,6 +11,24 @@ DATA_CSV = ROOT / "data.csv"
 VOL_DIR = ROOT / "volume_csvs"
 
 REPLACEMENTS = [
+    (re.compile(r"\bwks\.?(?=\b|\s|$)", re.I), "Works"),
+    (re.compile(r"\bwhf\.?(?=\b|\s|$)", re.I), "Wharf"),
+    (re.compile(r"\bgrd\.?(?=\b|\s|$)", re.I), "Guard"),
+    (re.compile(r"\bbldng\.?(?=\b|\s|$)", re.I), "Building"),
+    (re.compile(r"\bcert\.?(?=\s+[A-Za-z])", re.I), "Certified"),
+    (re.compile(r"\bd['’]?l['’]?r\.?(?=\b|\s|$)", re.I), "Dealer"),
+    (re.compile(r"\bm['’]?ngr\.?(?=\b|\s|$)", re.I), "Manager"),
+    (re.compile(r"\bbutc['’]r\b", re.I), "Butcher"),
+    (re.compile(r"\bcarp[en]*['’]?t['’]?r\b", re.I), "Carpenter"),
+    (re.compile(r"\bsol['’]?tr['’]s\b", re.I), "Solicitor's"),
+    (re.compile(r"\bsol['’]?trs\b", re.I), "Solicitors"),
+    (re.compile(r"\bsol['’]?tr\b", re.I), "Solicitor"),
+    (re.compile(r"\bd['’]vr\.?(?=\b|\s|$)", re.I), "Driver"),
+    (re.compile(r"\bcoachb['’]ldr\b", re.I), "Coachbuilder"),
+    (re.compile(r"\bb['’]ldr\b", re.I), "Builder"),
+    (re.compile(r"\buphols['’]trer\b", re.I), "Upholsterer"),
+    (re.compile(r"\bdeco['’]r\b", re.I), "Decorator"),
+    (re.compile(r"\bcash['’]r\b", re.I), "Cashier"),
     (re.compile(r"\b(?:rway|rlway|rlwy|rly)\.?(?=\s|$)", re.I), "Railway"),
     (re.compile(r"\belec\.?(?=\s+(?:eng|engr|engnr|fitter|works))", re.I), "Electrical"),
     (re.compile(r"\b(?:engrs|engnrs)\.?(?=\b|\s|$)", re.I), "Engineers"),
@@ -1207,6 +1225,13 @@ def build_known_surnames(path: Path) -> set[str]:
 
 
 MANUAL_HOUSE_MAP = {
+    "berrill": "Berrill",
+    "gastrell": "Gastrell",
+    "gate cottage": "Gate Cottage",
+    "lawson": "Lawson",
+    "montpellier": "Montpellier",
+    "oakey": "Oakey",
+    "somerton": "Somerton",
     "alcombe": "Alcombe",
     "alfryn": "Alfryn",
     "arenzano": "Arenzano",
