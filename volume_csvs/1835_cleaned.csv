@@ -109,7 +109,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,Canal Parade,,,Taylor,William,"Block & Pump Makers, Canal Parade",commercial_directory
 1835,Canal Parade,,,Parratt,James,"Booksellers & Stationers, Canal Parade",commercial_directory
 1835,Westgate Street,,,Evans,Morgan,"Booksellers & Stationers, Westgate St",commercial_directory
-1835,Commercial,,,Loder,Wm (periodical,"Booksellers & Stationers, (Periodical) Commercial",commercial_directory
+1835,Commercial,,,Loder,William (periodical,"Booksellers & Stationers, (Periodical) Commercial",commercial_directory
 1835,High Street,,,Reed,Samuel (and trunk maker,"Booksellers & Stationers, (Periodical) Commercial",commercial_directory
 1835,Westgate Street,,,Webber,Henry & Son,"Boot & Shoe Makers, Westgate St",commercial_directory
 1835,Caerleon,,,Fletcher,William,"Boot & Shoe Makers, Caerleon",commercial_directory
@@ -208,7 +208,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,Canal Parade,,,Thairle,Harriet,"Carpenters & Joiners, Caerleon",commercial_directory
 1835,Thomas Street,,,Venn,Elizabeth,"Carpenters & Joiners, Caerleon",commercial_directory
 1835,Commercial Street,,,Williams,Catherine,"Carpenters & Joiners, Caerleon",commercial_directory
-1835,Commercial,,,*Annely,Jno. & Co. whf,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
+1835,Commercial,,,*Annely,John & Co. whf,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,Pillgwenlly,,,*Coombs Samuel,Jun,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,Cinder Hill,,,*Crosfield,Aaron whf,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,,,,*Cwmdws,Coal Co. Cwmdws Cwmdws,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
@@ -219,10 +219,10 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,,,,*Hughes,Thomas Kingshill house Kingshill house,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,Pillgwenlly,,,*Jones John-Edward Tamplin,agent,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,,,,Jones,Joseph Sunny bank Sunny bank,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
-1835,,,,*Jones,Wm. Steam packet office yd Steam packet office yd,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
+1835,,,,*Jones,William Steam packet office yd Steam packet office yd,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,,,,Latch,Joseph Jacks pill Jacks pill,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,High Street,,,Lewis,Ann,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
-1835,,,,*Monkhouse William Jackson,"Cwmdws-Thomas Martin & Jas. Crumlyn Jackson, Cwmdws-Thomas Martin & Jas. Crumlyn","Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
+1835,,,,*Monkhouse William Jackson,"Cwmdws-Thomas Martin & James Crumlyn Jackson, Cwmdws-Thomas Martin & James Crumlyn","Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,Stow Hill,,,*Perkins,Hopkin,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,,,,*Phillips,Ths. & Son Westgate house Westgate house,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
 1835,Canal Parade,,,*Powell,Thomas & Co,"Coal Owners & Coal Merchants, Commercial Whf",commercial_directory
@@ -311,9 +311,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,,,,Heath Cock,William Jones Bridge,Inns,commercial_directory
 1835,High Street,,,Church,,Inns,commercial_directory
 1835,Commercial,,,Parrot,Morgan Morgan,Inns,commercial_directory
-1835,High Street,,,Tresdegar Arms,Wm. Phillips,Inns,commercial_directory
-1835,Commercial Street,,,Westgate,(& posting-house) Wm. & Stephen Iggulden,Inns,commercial_directory
-1835,,,,Russell,Wm. (& hammered ploughshare manufactr.) Newport Forge,Iron Forgers,commercial_directory
+1835,High Street,,,Tresdegar Arms,William Phillips,Inns,commercial_directory
+1835,Commercial Street,,,Westgate,(& posting-house) William & Stephen Iggulden,Inns,commercial_directory
+1835,,,,Russell,William (& hammered ploughshare manufactr.) Newport Forge,Iron Forgers,commercial_directory
 1835,,,,Aston,Elizabeth Bridge foundry,Iron Founders,commercial_directory
 1835,,,,Davies,James Pillgwelly,Iron Founders,commercial_directory
 1835,Skinner Street,,,Edwards,William,Iron Founders,commercial_directory
@@ -356,7 +356,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,Canal Parade,,,Young,John,Linen & Woollen Drapers,commercial_directory
 1835,Canal Parade,,,Cook,& Turner,Marine Stores--Dealers In,commercial_directory
 1835,,,,Murry,Courtney Mill st,Marine Stores--Dealers In,commercial_directory
-1835,Thomas Street,,,Tresdegar Arms,Wm. Phillips,Marine Stores--Dealers In,commercial_directory
+1835,Thomas Street,,,Tresdegar Arms,William Phillips,Marine Stores--Dealers In,commercial_directory
 1835,Cross Street,,,Venn,Isaac,Marine Stores--Dealers In,commercial_directory
 1835,Canal Parade,,,Williams,Charles,Marine Stores--Dealers In,commercial_directory
 1835,packet wharf,,,Burton,John,"See Also Iron, Coal & Other Merchants, Under Their Respective Heads",commercial_directory
@@ -455,12 +455,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,Market Street,,,Cross Keys,John Lewis,Taverns & Public Houses,commercial_directory
 1835,,,,Crown & Anchor,"Thomas, Canal pride",Taverns & Public Houses,commercial_directory
 1835,High Street,,,Crown Inn,Thomas Whitaker,Taverns & Public Houses,commercial_directory
-1835,Commercial Street,,,Druid,Geo. French Davis,Taverns & Public Houses,commercial_directory
+1835,Commercial Street,,,Druid,George French Davis,Taverns & Public Houses,commercial_directory
 1835,Pentonville,,,Freemasons' Arms,"Thomas Gregory, [ Parade",Taverns & Public Houses,commercial_directory
 1835,,,,George and Dragon,James Whitebread,Taverns & Public Houses,commercial_directory
 1835,Canal Parade,,,Globe,Mary Gething,Taverns & Public Houses,commercial_directory
 1835,Cross Street,,,Hope & Anchor,Ann Colcombe,Taverns & Public Houses,commercial_directory
-1835,Pentonville,,,King William,Jas. Harwood,Taverns & Public Houses,commercial_directory
+1835,Pentonville,,,King William,James Harwood,Taverns & Public Houses,commercial_directory
 1835,Caerleon,,,King's Arms,Rich. Ashfield,Taverns & Public Houses,commercial_directory
 1835,Pillgwenlly,,,King's Arms,John Price,Taverns & Public Houses,commercial_directory
 1835,Caerleon,,,King's Head,John Lloyd,Taverns & Public Houses,commercial_directory
@@ -487,8 +487,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,Commercial Street,,,Salutation,Sarah Hopkins,"Potters' Arms, John Clark, Corn St",commercial_directory
 1835,Commercial Street,,,Ship,James Lodge,"Potters' Arms, John Clark, Corn St",commercial_directory
 1835,Market,,,Ship,"Mary Jenkins,  at","Potters' Arms, John Clark, Corn St",commercial_directory
-1835,Pillgwenlly,,,Ship-a-Ground,Thos. Baker,"Potters' Arms, John Clark, Corn St",commercial_directory
-1835,Skinner Street,,,Ship & Ground,Edwd. Jenkins,"Potters' Arms, John Clark, Corn St",commercial_directory
+1835,Pillgwenlly,,,Ship-a-Ground,Thomas Baker,"Potters' Arms, John Clark, Corn St",commercial_directory
+1835,Skinner Street,,,Ship & Ground,Edward Jenkins,"Potters' Arms, John Clark, Corn St",commercial_directory
 1835,Canal Parade,,,Ship & Castle,Rich.Speary,"Potters' Arms, John Clark, Corn St",commercial_directory
 1835,Skinner Street,,,Ship & Pilot,Evan Jones,"Potters' Arms, John Clark, Corn St",commercial_directory
 1835,Commercial Street,,,Commercial Boat,Edward Watkins,"Potters' Arms, John Clark, Corn St",commercial_directory
@@ -648,7 +648,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,Caerleon,,,Horton,John,Stone Masons,commercial_directory
 1835,Caerleon,,,Jayne,George,Stone Masons,commercial_directory
 1835,Caerleon,,,Jones,John,Stone Masons,commercial_directory
-1835,Canal Parade,,,*Batchelor,Benj. & Co,"Importers Of Foreign Timber & Deals, & Also Slate Merchants",commercial_directory
+1835,Canal Parade,,,*Batchelor,Benjamin & Co,"Importers Of Foreign Timber & Deals, & Also Slate Merchants",commercial_directory
 1835,High Street,,,*Harry,Rebecca,"Importers Of Foreign Timber & Deals, & Also Slate Merchants",commercial_directory
 1835,Canal Parade,,,*Jones,Nicholas & Co,"Importers Of Foreign Timber & Deals, & Also Slate Merchants",commercial_directory
 1835,Caerleon,,,Morgan,James,"Importers Of Foreign Timber & Deals, & Also Slate Merchants",commercial_directory
@@ -694,7 +694,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1835,,,,Jones Wm. brick maker,Rodney wharf,"Traveller For E. & J. Allfrey & Co. Brewers, Pentonville",commercial_directory
 1835,High Street,,,Monmouthshire,Canal Company Monmouthshire canal office,"Traveller For E. & J. Allfrey & Co. Brewers, Pentonville",commercial_directory
 1835,Commercial Street,,,Morris,Elizabeth,"Traveller For E. & J. Allfrey & Co. Brewers, Pentonville",commercial_directory
-1835,Pentonville,,,Newman,Wm,"Traveller For E. & J. Allfrey & Co. Brewers, Pentonville",commercial_directory
+1835,Pentonville,,,Newman,William,"Traveller For E. & J. Allfrey & Co. Brewers, Pentonville",commercial_directory
 1835,High Street,,,Rossiter,Aaron,"Traveller For E. & J. Allfrey & Co. Brewers, Pentonville",commercial_directory
 1835,Moderator wharf,,,Wm,Harry,Castletown & St. Mellons,commercial_directory
 1835,Moderator wharf,,,To NEWBRIDGE,CWM DWS,Castletown & St. Mellons,commercial_directory

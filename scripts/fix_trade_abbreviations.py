@@ -1301,6 +1301,20 @@ FORENAME_ABBREV_MAP = {
     "thos": "Thomas",
     "jas": "James",
     "saml": "Samuel",
+    "benj": "Benjamin",
+    "robt": "Robert",
+    "jos": "Joseph",
+    "fredk": "Frederick",
+    "elizth": "Elizabeth",
+    "danl": "Daniel",
+    "nathl": "Nathaniel",
+    "alexr": "Alexander",
+    "steph": "Stephen",
+    "christr": "Christopher",
+    "michl": "Michael",
+    "patk": "Patrick",
+    "margt": "Margaret",
+    "cath": "Catherine",
     "edwd": "Edward",
     "ed": "Edward",
     "richd": "Richard",
@@ -2626,6 +2640,51 @@ def process_csv(
             r["surname"] = f"{sur_cur}, {tr_cur_co}"
             r["trade"] = ""
             row_changed = True
+
+        # Fix 1904 numeric-surname house leaks
+        if (r.get("year") or "").strip() == "1904":
+            st04 = r.get("street") or ""
+            s04 = (r.get("surname") or "").strip()
+            t04 = (r.get("trade") or "").strip()
+            if st04 == "Clifton Road" and s04 == "1" and t04 == "Pant-yr-Eos Cottage Jones Edward":
+                r["building_name"], r["surname"], r["forename"], r["trade"] = "1 Pant-yr-Eos Cottage", "Jones", "Edward", ""
+                row_changed = True
+            elif st04 == "Commercial Road" and s04 == "91 & 92" and t04 == "American House Basham J, draper & milliner":
+                r["house_number"], r["building_name"], r["surname"], r["forename"], r["trade"] = "90-92", "American House", "Basham", "J.", "Draper & Milliner"
+                row_changed = True
+            elif st04 == "Fairoak Avenue" and s04 == "1" and t04 == "Torquay Villas Clarke The Misses":
+                r["building_name"], r["surname"], r["forename"], r["trade"] = "1 Torquay Villas", "Clarke", "The Misses", ""
+                row_changed = True
+            elif st04 == "Godfrey Road" and s04 == "2" and t04 == "St Ia Villa Prestidge Miss":
+                r["building_name"], r["surname"], r["forename"], r["trade"] = "2 St Ia Villa", "Prestidge", "Miss", ""
+                row_changed = True
+
+        # Un-reverse "Surname INITIALS" when forename is empty (946 rows in 1904, e.g. "Prosser AS" -> "Prosser | A. S.")
+        sur_ri = (r.get("surname") or "").strip()
+        fore_ri = (r.get("forename") or "").strip()
+        if not fore_ri and sur_ri:
+            m_ri = re.match(r"^([A-Z][a-z'\-]+)\s+([A-Z]{1,3})$", sur_ri)
+            if m_ri and m_ri.group(1) not in {"No", "Lot", "Plot", "Flat", "Room", "Unit", "Ward", "St", "Mt"} and m_ri.group(2) not in {"II", "III", "IV", "VI", "JP", "MD", "BA", "MA", "RN", "GPO", "GWR", "HMS", "LTD", "CO", "PLC", "YMCA", "YWCA"}:
+                r["surname"] = m_ri.group(1)
+                r["forename"] = ".".join(m_ri.group(2)) + "."
+                row_changed = True
+
+        # Expand abbreviated forename tokens site-wide (e.g. Saml -> Samuel, Benj -> Benjamin, Jas -> James, Geo -> George)
+        fore_exp = (r.get("forename") or "").strip()
+        if fore_exp:
+            toks_f = fore_exp.split()
+            new_toks_f = []
+            f_changed = False
+            for tok in toks_f:
+                key_f = tok.strip().rstrip(".,").lower()
+                if key_f in FORENAME_ABBREV_MAP:
+                    new_toks_f.append(FORENAME_ABBREV_MAP[key_f])
+                    f_changed = True
+                else:
+                    new_toks_f.append(tok)
+            if f_changed:
+                r["forename"] = " ".join(new_toks_f)
+                row_changed = True
 
         # Strip escaped "\," in trade (CSV artifact like "Auctioneer\, House Agent")
         if "\\," in (r.get("trade") or ""):
