@@ -575,6 +575,9 @@
       <button class="tab-btn" data-tab="overridden" onclick="switchTab('overridden')">
         ✏️ Custom Rules & Mappings <span class="tab-badge" id="tab-count-overridden">0</span>
       </button>
+      <button class="tab-btn" data-tab="houses" onclick="switchTab('houses')">
+        🏠 Houses <span class="tab-badge" id="tab-count-houses" style="background: #efe6dc; color: #7a4b25;">0</span>
+      </button>
     </div>
 
     <!-- CONTROLS & FILTERS -->
@@ -641,6 +644,7 @@
         <button class="btn btn-primary btn-small" onclick="batchMergePrompt()">🔗 Merge Selected Into...</button>
         <button class="btn btn-secondary btn-small" onclick="batchTitleCase()">🔤 Title Case Selected</button>
         <button class="btn btn-secondary btn-small" onclick="batchMarkNonTrade()">🚫 Mark Non-Trade / Private</button>
+        <button class="btn btn-secondary btn-small" onclick="batchMarkHouse()">🏠 Mark House Name</button>
         <button class="btn btn-secondary btn-small" onclick="batchMarkVerified(true)">✓ Mark Verified</button>
         <button class="btn btn-secondary btn-small" style="margin-left: auto;" onclick="clearSelection()">Clear Selection</button>
       </div>
@@ -829,6 +833,8 @@
     let tradeOverrides = JSON.parse(localStorage.getItem('trade_overrides') || '{}');
     let verifiedTrades = new Set(JSON.parse(localStorage.getItem('trade_verified') || '[]'));
     let verifiedLowerSet = new Set();
+    let houseTrades = new Set(JSON.parse(localStorage.getItem('trade_houses') || '[]'));
+    let houseLowerSet = new Set();
     let selectedTrades = new Set();
 
     function rebuildVerifiedLowerSet() {
@@ -840,6 +846,16 @@
       }
     }
     rebuildVerifiedLowerSet();
+
+    function rebuildHouseLowerSet() {
+      houseLowerSet.clear();
+      for (const t of houseTrades) {
+        if (t && typeof t === 'string') {
+          houseLowerSet.add(t.toLowerCase().trim());
+        }
+      }
+    }
+    rebuildHouseLowerSet();
     
     let currentTab = 'all';
     let searchQuery = '';
@@ -968,6 +984,7 @@
       let twinsCount = 0;
       let verifiedCount = 0;
       let overriddenCount = 0;
+      let housesCount = 0;
 
       // Filter raw trades
       filteredTrades = rawTradesData.filter(item => {
@@ -975,6 +992,7 @@
         const lowerTrade = rawTrade.toLowerCase();
         const effectiveTrade = tradeOverrides[lowerTrade] || rawTrade;
         const isOverridden = Boolean(tradeOverrides[lowerTrade]);
+        const isHouse = houseLowerSet.has(lowerTrade);
         const isVerified = verifiedLowerSet.has(lowerTrade) || (isOverridden && verifiedLowerSet.has(effectiveTrade.toLowerCase()));
         const hasIssue = Boolean(item.iss);
         const hasTwin = Boolean(item.ctw);
@@ -984,12 +1002,14 @@
         if (hasTwin) twinsCount++;
         if (isVerified) verifiedCount++;
         if (isOverridden) overriddenCount++;
+        if (isHouse) housesCount++;
 
         // Tab match
         if (currentTab === 'issues' && !hasIssue) return false;
         if (currentTab === 'twins' && !hasTwin) return false;
         if (currentTab === 'verified' && !isVerified) return false;
         if (currentTab === 'overridden' && !isOverridden) return false;
+        if (currentTab === 'houses' && !isHouse) return false;
 
         // Issue sub-category match
         if (currentIssueCat && item.ic !== currentIssueCat) return false;
@@ -1026,6 +1046,7 @@
       document.getElementById('tab-count-twins').innerText = twinsCount.toLocaleString();
       document.getElementById('tab-count-verified').innerText = verifiedCount.toLocaleString();
       document.getElementById('tab-count-overridden').innerText = overriddenCount.toLocaleString();
+      document.getElementById('tab-count-houses').innerText = housesCount.toLocaleString();
 
       // Sort
       filteredTrades.sort((a, b) => {
@@ -1075,6 +1096,7 @@
         const lowerTrade = rawTrade.toLowerCase();
         const override = tradeOverrides[lowerTrade];
         const isOverridden = Boolean(override);
+        const isHouse = houseLowerSet.has(lowerTrade);
         const isVerified = verifiedLowerSet.has(lowerTrade) || (isOverridden && verifiedLowerSet.has(override.toLowerCase()));
         const hasIssue = Boolean(item.iss);
         const hasTwin = Boolean(item.ctw);
@@ -1104,6 +1126,9 @@
         }
 
         let badgesHtml = '';
+        if (isHouse) {
+          badgesHtml += `<span class="status-badge" style="background: #efe6dc; color: #7a4b25;">🏠 House</span> `;
+        }
         if (isOverridden) {
           badgesHtml += `<span class="status-badge badge-overridden">✏️ &rarr; ${escapeHtml(override)}</span> `;
         }
@@ -1162,6 +1187,7 @@
           <div style="display: flex; gap: 0.35rem; justify-content: flex-end; flex-wrap: wrap;">
             <button class="btn btn-small btn-secondary" onclick="editTradeRule('${escapeJsStr(rawTrade)}')">Merge / Rule</button>
             ${rawTrade !== item.tc ? `<button class="btn btn-small" onclick="quickTitleCase('${escapeJsStr(rawTrade)}', '${escapeJsStr(item.tc)}')">🔤 Title Case</button>` : ''}
+            <button class="btn btn-small ${isHouse ? 'btn-primary' : 'btn-secondary'}" onclick="toggleHouse('${escapeJsStr(rawTrade)}')">${isHouse ? '🏠 House ✓' : '🏠 House'}</button>
             <button class="btn btn-small ${isVerified ? 'btn-secondary' : ''}" onclick="toggleVerified('${escapeJsStr(rawTrade)}')">${isVerified ? 'Unmark' : '✓ Verify'}</button>
           </div>
         `;
@@ -1337,6 +1363,37 @@
       saveOverrides();
       selectedTrades.clear();
       updateRulesBadge();
+      applyFilters();
+    }
+
+    function saveHouses() {
+      localStorage.setItem('trade_houses', JSON.stringify(Array.from(houseTrades)));
+    }
+
+    function toggleHouse(rawTrade) {
+      const lower = rawTrade.toLowerCase().trim();
+      if (houseLowerSet.has(lower)) {
+        for (const h of Array.from(houseTrades)) {
+          if (h.toLowerCase().trim() === lower) {
+            houseTrades.delete(h);
+          }
+        }
+      } else {
+        houseTrades.add(rawTrade);
+      }
+      rebuildHouseLowerSet();
+      saveHouses();
+      applyFilters();
+    }
+
+    function batchMarkHouse() {
+      if (selectedTrades.size === 0) return;
+      selectedTrades.forEach(t => {
+        houseTrades.add(t);
+      });
+      rebuildHouseLowerSet();
+      saveHouses();
+      selectedTrades.clear();
       applyFilters();
     }
 
@@ -1531,6 +1588,7 @@
     function exportAllAuditJSON() {
       const payload = {
         overrides: tradeOverrides,
+        houses: Array.from(houseTrades).sort((a,b) => a.localeCompare(b)),
         verified: Array.from(verifiedTrades).sort((a,b) => a.localeCompare(b))
       };
       const dataStr = "data:text/json;charset=utf-8," + encodeURIComponent(JSON.stringify(payload, null, 2));
