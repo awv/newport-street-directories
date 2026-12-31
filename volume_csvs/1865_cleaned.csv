@@ -61,7 +61,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Cardiff Road,9,,Harry,John,shopkeeper,commercial_directory
 1865,Cardiff Road,10,,Ablart,Mrs. Ann,shopkeeper,commercial_directory
 1865,Cardiff Road,13,,Bethell,John,Cattle Dealer,commercial_directory
-1865,Cardiff Road,15,,Derrett,William jun.,"brewer, Newport Brewery, Dock street",commercial_directory
+1865,Cardiff Road,15,,"Derrett, Jun.",William,"brewer, Newport Brewery, Dock street",commercial_directory
 1865,Cardiff Road,16,,Hail,James,Beer Retailer,commercial_directory
 1865,Cardiff Road,17,,Prosser,Mrs. Ann,,commercial_directory
 1865,Cardiff Road,18,,Regan,Daniel,Dairyman,commercial_directory
@@ -97,7 +97,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Charles Street,27,,Dudley,Sarah,shopkr,commercial_directory
 1865,Charles Street,28,,Poyner,Mrs. Fanny,Dressmaker,commercial_directory
 1865,Charles Street,29,,Todd,"Todd, Mrs. Ann",Toy Dealer,commercial_directory
-1865,Church Street,1,,"Saml., Channing",,Butcher,commercial_directory
+1865,Church Street,1,,Channing,Samuel,Butcher,commercial_directory
 1865,Church Street,3,,Prewett,Daniel,"grocer and baker, and , Pillgwenlly",commercial_directory
 1865,Church Street,4,,Lewis,William,"Tredegar Arms Inn, Pillgwenlly",commercial_directory
 1865,Church Street,5,,Davies,Evan,Greengrocer,commercial_directory
@@ -130,9 +130,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Road,1,,Shorbridge,Wm.,Confectioner,commercial_directory
 1865,Commercial Road,1,,Wood,James,Furniture Broker,commercial_directory
 1865,Commercial Road,2,,Thomas,William,Grocer and Baker,commercial_directory
-1865,Commercial Road,3,,"Jno., Castrey",,shopkeeper,commercial_directory
+1865,Commercial Road,3,,Castrey,John,shopkeeper,commercial_directory
 1865,Commercial Road,3,,Scard,George,Beer Retailer,commercial_directory
-1865,Commercial Road,4,,Duckham,Robert senr.,,commercial_directory
+1865,Commercial Road,4,,"Duckham, Sen.",Robert,,commercial_directory
 1865,Commercial Road,6,,Davies,Morris,Photographer,commercial_directory
 1865,Commercial Road,7,,Evans,Charles,"shopkeeper and beer retailer, & George st",commercial_directory
 1865,Commercial Road,8,,Church,Charles,"beer retailer, and seamen's boarding house",commercial_directory
@@ -226,7 +226,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Road,107,,Roberts,Thomas,Greengrocer,commercial_directory
 1865,Commercial Road,108,,Williams,Mrs. Catherine,Confectioner,commercial_directory
 1865,Commercial Road,109,,Thompson,William,Grocer,commercial_directory
-1865,Commercial Road,110,,"Saml., Channing",,Butcher,commercial_directory
+1865,Commercial Road,110,,Channing,Samuel,Butcher,commercial_directory
 1865,Commercial Road,111,,Morgan,William,"chemist, stationer, and sub-postmaster",commercial_directory
 1865,Commercial Road,111,,Powell,Edward,Beer Retailer,commercial_directory
 1865,Commercial Road,112,,Pitman,Henry Charles,"shopkeeper, Commercial road",commercial_directory
@@ -279,7 +279,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Road,182,,Evans,Griffith,"civil engineer and iron and brass founder, Emlyn foundry, Lower Cross street",commercial_directory
 1865,Commercial Road,183,,West,Mr. Joseph,,commercial_directory
 1865,Commercial Road,184,,Phillips,Frederick,shipping agent for the Rock Coal Company,commercial_directory
-1865,Commercial Road,185,,Gething,Robert junr.,(firm of J. N. Knapp and Co.),commercial_directory
+1865,Commercial Road,185,,"Gething, Jun.",Robert,(firm of J. N. Knapp and Co.),commercial_directory
 1865,Commercial Road,186,,James,William,,commercial_directory
 1865,Commercial Road,187,,Cole,,,commercial_directory
 1865,Commercial Road,188,,Ballard,Thos. Acton,"woolstapler and wool merchant, Pillgwenlly. . ACTON",commercial_directory
@@ -288,7 +288,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Road,192,,Limbery,Thos.,,commercial_directory
 1865,Commercial Road,193,,Gething,Mr. Robert,,commercial_directory
 1865,Commercial Road,193,,Gething,Robert,Harbour Master,commercial_directory
-1865,Commercial Road,194,,Garrett,James senr.,,commercial_directory
+1865,Commercial Road,194,,"Garrett, Sen.",James,,commercial_directory
 1865,Commercial Road,195,,Oakley,Henry,timber and bark merchant,commercial_directory
 1865,Commercial Road,197,,Paterson,Henry,"travelling draper, Commercial road",commercial_directory
 1865,Commercial Road,198,,Lancaster,the Misses E. T. and M. J.,Berlin wool and fancy repository,commercial_directory
@@ -299,7 +299,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Road,204,,Jones,Mrs. Mary,,commercial_directory
 1865,Commercial Road,205,,Price,David,"grocer,&c",commercial_directory
 1865,Commercial Road,206,,Beard,Miss Alice,coffee and dining rooms,commercial_directory
-1865,Commercial Road,207,,Daniel,Lewis,"JAMES salt merchant, drysalter and stores",commercial_directory
+1865,Commercial Road,207,,Lewis,Daniel,"JAMES salt merchant, drysalter and stores",commercial_directory
 1865,Commercial Street,1,,Newman,Edward,"upholsterer, cabinet maker, and pianoforte and music warehouse",commercial_directory
 1865,Commercial Street,3,,Williams,Hy. Levi,"M.P.S. (by examination), pharmaceutical chemist, and manufacturer of soda water, lemonade, & mineral water",commercial_directory
 1865,Commercial Street,4,,Wansbrough,Thomas P.,"plumber, glazier, painter, paperhanger, &c",commercial_directory
@@ -351,7 +351,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Street,47,,Gardner,Henry,Boot and Shoe Maker,commercial_directory
 1865,Commercial Street,48,,Francis,David,"currier, &c",commercial_directory
 1865,Commercial Street,50,,Goldstein,Morris,Pawnbroker and Outfitter,commercial_directory
-1865,Commercial Street,51,,Ewina,James jun,,commercial_directory
+1865,Commercial Street,51,,"Ewina, Jun.",James,,commercial_directory
 1865,Commercial Street,52,,Jones,Mrs.,"Sarah, fancy repository and tobacconist, &c",commercial_directory
 1865,Commercial Street,53,,Rogers,Mrs.,millinery warehouse,commercial_directory
 1865,Commercial Street,54,,Westcott,George,Pork Butcher,commercial_directory
@@ -359,7 +359,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Street,56,,Stacey,John,Confectioner and Baker,commercial_directory
 1865,Commercial Street,57,,Batson,Geo.,"basket maker and toy warehouse, BATSON, GEO",commercial_directory
 1865,Commercial Street,58,,Mogford,John,Pork Butcher,commercial_directory
-1865,Commercial Street,60,,Duckham,Robert jun,,commercial_directory
+1865,Commercial Street,60,,"Duckham, Jun.",Robert,,commercial_directory
 1865,Commercial Street,61,,Sydenham,John,Saddler and Harness Maker,commercial_directory
 1865,Commercial Street,62,,Shellam,Daniel,Fruiterer,commercial_directory
 1865,Commercial Street,63,,Bingley,John,grocer and butcher,commercial_directory
@@ -392,7 +392,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Commercial Street,106,,Powell,James,Boot and Shoe Maker,commercial_directory
 1865,Commercial Street,107,,Matthews,John,corn and flour merchant,commercial_directory
 1865,Commercial Street,108,,Lloyd,Joseph,Beer Retailer,commercial_directory
-1865,Commercial Street,109,,Harry,Edmund,"printer, &c",commercial_directory
+1865,Commercial Street,109,,Edmund,Harry,"printer, &c",commercial_directory
 1865,Commercial Street,109,,Partridge,Henry,"auctioneer, valuer, house and estate agent",commercial_directory
 1865,Commercial Street,110,,Davis,Richard,"greengrocer, painter, &c",commercial_directory
 1865,Commercial Street,111,,Pughs,Mrs. Jane,register office for servants,commercial_directory
@@ -489,7 +489,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Dock Parade,18,,Gould,Richard,mast and block maker,commercial_directory
 1865,Dock Parade,20,,Pearce,James,"pilot, Pillgwenlly Dock parade, Pillgwenlly",commercial_directory
 1865,Dock Parade,23,,Richards,Mrs. Priscilla,Grocer,commercial_directory
-1865,Dock Parade,41,,"Mrs. Lydia, Cheeseman",,Beer Retailer,commercial_directory
+1865,Dock Parade,41,,Cheeseman,Mrs. Lydia,Beer Retailer,commercial_directory
 1865,Dock Street,1,,Druiff,William,"pawnbroker, pawnbroker, &",commercial_directory
 1865,Dock Street,1,,Jones,William,Beer Retailer,commercial_directory
 1865,Dock Street,2,,Goddard,Chas.,pianofortemaker,commercial_directory
@@ -502,7 +502,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Dock Street,6,,Finch,,"William House., accountant",commercial_directory
 1865,Dock Street,6,,Harse,Samuel,district manager for the Briton Medical and General Life Association; agent for the Norwich and London Accidental Death Insurance Company,commercial_directory
 1865,Dock Street,6,,Watkins,Alfred Octavius,architect,commercial_directory
-1865,Dock Street,7,,Derrett,Wm. senr.,,commercial_directory
+1865,Dock Street,7,,"Derrett, Sen.",Wm.,,commercial_directory
 1865,Dock Street,7,,ironmasters,LEVICK and SIMPSON,"Office, . Mr. Charles Simpson, agent. Works at Blaina",commercial_directory
 1865,Dock Street,7,,Tovey,D. & I.,"general funeral furnishing establishment, and undertakers",commercial_directory
 1865,Dock Street,9,,Baynham,Henry,Shipowner,commercial_directory
@@ -573,7 +573,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Frederick Street,17,,Thomas,,Master Mariner,commercial_directory
 1865,Frederick Street,25,,Redmore,H. J.,Master Mariner,commercial_directory
 1865,Frederick Street,26,,Tuplin,John O.,Master Mariner,commercial_directory
-1865,George Street,2,,Daniel,Lewis,"JAMES salt merchant, drysalter and stores",commercial_directory
+1865,George Street,2,,Lewis,Daniel,"JAMES salt merchant, drysalter and stores",commercial_directory
 1865,George Street,4,,Evans,Peter,Shoemaker,commercial_directory
 1865,George Street,5,,Andrews,Joseph,Greengrocer,commercial_directory
 1865,George Street,8,,Thomas,Rev. Wm. (Baptist),,commercial_directory
@@ -598,13 +598,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Griffin Street,3,,Naish,Mrs. Sebra,"basket, chair, and sieve maker",commercial_directory
 1865,Griffin Street,12,,Huntleysupp.,Robert,"shipping agent at the butter merchant, and grocer and provision factor",commercial_directory
 1865,Griffin Street,13,,Huntleysupp.,Robert,"shipping agent at the butter merchant, and grocer and provision factor",commercial_directory
-1865,Hereford Place,1,,"Morgan, Mrs.",,,commercial_directory
+1865,Hereford Place,1,,Morgan,Mrs.,,commercial_directory
 1865,Hereford Place,2,,Morgan,Thomas John,merchant's clerk,commercial_directory
 1865,Hereford Place,3,,Williams,"Miss Mary, lodging house",,commercial_directory
 1865,Hereford Place,4,,Whitaker,Jno. David,Clerk,commercial_directory
 1865,Hereford Place,6,,Evans,Isaac,brewer's clerk,commercial_directory
-1865,Hereford Place,9,,James,Gwatkin,"shoeing and general smith, wheelwright, and implement maker, Clarence place",commercial_directory
-1865,Hereford Place,11,,Bryan,Joseph jun,collector for gas company,commercial_directory
+1865,Hereford Place,9,,Gwatkin,James,"shoeing and general smith, wheelwright, and implement maker, Clarence place",commercial_directory
+1865,Hereford Place,11,,"Bryan, Jun.",Joseph,collector for gas company,commercial_directory
 1865,Hereford Place,12,,Rawlings,John,Clerk,commercial_directory
 1865,High Street,2,,Harris,George,"OLD GREEN Hotel, & wine & spirit vaults",commercial_directory
 1865,High Street,3,,Clarke,William,grocer and corn dealer,commercial_directory
@@ -695,7 +695,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Hill Street,27,,Davies,,,commercial_directory
 1865,Hill Street,28,,Spencer,Mrs.,ladies boarding and day school,commercial_directory
 1865,Hill Street,30,,Nicholas,Miss Catherine,milliner and mantler maker,commercial_directory
-1865,Hill Street,31,,"Miss E. T., Collins",,Dress and Mantle Maker,commercial_directory
+1865,Hill Street,31,,Collins,Miss E. T.,Dress and Mantle Maker,commercial_directory
 1865,Hill Street,32,,Dibble,Mrs.,Milliner and Dressmaker,commercial_directory
 1865,Hill Street,35,,Nelson,Miss Kate,Milliner,commercial_directory
 1865,Hill Street,35,,Richards,Mrs. Sarah,Dress and Mantle Maker,commercial_directory
@@ -768,7 +768,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Mellon Street,13,,Rogers,Richard,Beer Retailer,commercial_directory
 1865,Merchant Street,1,,Turner,Thomas,sail maker and ship chandler,commercial_directory
 1865,Merchant Street,9,,Morris,John,Shoemaker,commercial_directory
-1865,Mill Parade,3,,Parry,James jun,,commercial_directory
+1865,Mill Parade,3,,"Parry, Jun.",James,,commercial_directory
 1865,Morgan Street,1,,Kirby,Conyers,,commercial_directory
 1865,Morgan Street,1,,Parnall,Henry James,miller,commercial_directory
 1865,Morgan Street,4,,Williams,"Miss Sarah, milliner","4 Morgan street, Park place",commercial_directory
@@ -901,7 +901,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Temple Street,7,,Honeywill,John,Tailor,commercial_directory
 1865,Temple Street,17,,Small,Edward,Pilot,commercial_directory
 1865,Temple Street,19,,Cox,Charles,Pilot,commercial_directory
-1865,Thomas Street,12,,Edmonds,Jas. jun,,commercial_directory
+1865,Thomas Street,12,,"Edmonds, Jun.",Jas.,,commercial_directory
 1865,Tredegar Place,3,,Little,Robert and Christopher,travelling drapers,commercial_directory
 1865,Tredegar Place,7,,Beckingham,E. E.,"agent for W. and A. Gilbey, wine importers and distillers, of London, Dublin, and Edinburgh. Stores and offices, . . E",commercial_directory
 1865,Tredegar Place,7,,commission agents,"Lewis, Mrs. and Miles",Office,commercial_directory
@@ -922,8 +922,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Victoria Place,1,,Scott,Richard J.,Surgeon,commercial_directory
 1865,Victoria Place,2,,Brown,James,ironmaster,commercial_directory
 1865,Victoria Place,6,,Morrison,Martin,,commercial_directory
-1865,Victoria Place,8,,Howe,Frederick,(firm of Howeand Corps),commercial_directory
-1865,Victoria Place,9,,"Esq., 9 Victoria place",,,commercial_directory
+1865,Victoria Place,8,,Howe,Frederick,(firm of Howe and Corps),commercial_directory
 1865,Victoria Place,10,,Harris,Mrs. T. G.,Ladies School,commercial_directory
 1865,Victoria Place,11,,Williams,Walter Hy.,Agent,commercial_directory
 1865,Victoria Place,18,,Corps,George,(firm of Howe and Corps),commercial_directory

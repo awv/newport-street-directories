@@ -116,7 +116,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1914,Agincourt Street,43,,White,Wm. H.,bottlemkr,vision_ocr
 1914,Agincourt Street,45,,Potts,Walter A.,Labourer,vision_ocr
 1914,Agincourt Street,47,,Bates,Mrs. Mercy,l'ndress,vision_ocr
-1914,Agincourt Street,,,,,(return),vision_ocr
 1914,Agincourt Street,46,,Short,Albert,Labourer,vision_ocr
 1914,Agincourt Street,44,,Sullivan,Michael Jno.,,vision_ocr
 1914,Agincourt Street,42,,O'Rouke,Mrs. E.,,vision_ocr
@@ -149,15 +148,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1914,Ailesbury Street,13,,Burr,Frank,collier,vision_ocr
 1914,Ailesbury Street,15,,Stevens,Edwd.,Labourer,vision_ocr
 1914,Ailesbury Street,17,,Heirene,Dennis,,vision_ocr
-1914,Ailesbury Street,19,,Morris,John junr.,,vision_ocr
-1914,Ailesbury Street,21,,Morris,John senr.,,vision_ocr
+1914,Ailesbury Street,19,,"Morris, Jun.",John,,vision_ocr
+1914,Ailesbury Street,21,,"Morris, Sen.",John,,vision_ocr
 1914,Ailesbury Street,23,,Brewis,Joseph,glass wkr,vision_ocr
 1914,Ailesbury Street,25,,Mole,Lawrence E.,,vision_ocr
 1914,Ailesbury Street,27,,Wood,Thomas,Labourer,vision_ocr
 1914,Ailesbury Street,29,,Basham,Edward,labr,vision_ocr
 1914,Ailesbury Street,31,,Crowley,Charles,Labourer,vision_ocr
 1914,Ailesbury Street,33,,Smith,Thos.,bottle blower,vision_ocr
-1914,Ailesbury Street,,,,,(return),vision_ocr
 1914,Ailesbury Street,44,,Walker,Rd.,glass worker,vision_ocr
 1914,Ailesbury Street,42,,Underwood,Wm.,fireman,vision_ocr
 1914,Ailesbury Street,40,,Taylor,Jas. H.,Carpenter,vision_ocr
@@ -229,7 +227,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1914,Albany Street,,,,,here is Aragon Street.,vision_ocr
 1914,Albany Street,,,,Gas Co.'s Crindau works,,vision_ocr
 1914,Albany Street,,,Ltd.,S. Wales Glass Manufacturing Co.,,vision_ocr
-1914,Albany Street,,,,,(return),vision_ocr
 1914,Albany Street,,,,Stone & Tinson,chemical manufacturers,vision_ocr
 1914,Albany Terrace,5,,Webberley,Mrs. Rose,,vision_ocr
 1914,Albany Terrace,4,,Osborne,William,,vision_ocr
@@ -401,7 +398,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Albion Street,19,,Harris,Henry,Painter,vision_ocr
 1914,Albion Street,20,,Beattie,William,cook,vision_ocr
 1914,Albion Street,21,,Lee,William,Labourer,vision_ocr
-1914,Albion Street,22,,James,Morgan,Fitter,vision_ocr
+1914,Albion Street,22,,Morgan,James,Fitter,vision_ocr
 1914,Albion Street,23,,Iles,Charles,Labourer,vision_ocr
 1914,Albion Street,24,,Kane,Robert,boilermaker,vision_ocr
 1914,Albion Street,25,,Wiltshire,J. O.,bootmaker,vision_ocr
@@ -572,7 +569,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Alexandra Road,71,,Watts,Wm. George,Pilot,vision_ocr
 1914,Alexandra Road,69,,Harwin,Wm.,,vision_ocr
 1914,Alexandra Road,67,,Knowles,T. C.,,vision_ocr
-1914,Alexandra Road,65,,Elliott,George W. junr.,,vision_ocr
+1914,Alexandra Road,65,,"Elliott, Jun.",George W.,,vision_ocr
 1914,Alexandra Road,63,,Murray,Jno. R.,,vision_ocr
 1914,Alexandra Road,61,,Beer,Edwin,,vision_ocr
 1914,Alexandra Road,59,,Pearce,Mrs. M. A.,,vision_ocr
@@ -694,7 +691,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Alma Street,27,,Hannan,Dl.,Fitter,vision_ocr
 1914,Alma Street,29,,Woodruff,Samuel,rigger,vision_ocr
 1914,Alma Street,31,,Nottingham,W. H.,,vision_ocr
-1914,Alma Street,33,,Yates,Jas. senr.,Engine Driver,vision_ocr
+1914,Alma Street,33,,"Yates, Sen.",Jas.,Engine Driver,vision_ocr
 1914,Alma Street,35,,Stratford,Mrs. Mary,,vision_ocr
 1914,Alma Street,37,,Bowbie,George,printer,vision_ocr
 1914,Alma Street,39,,Hobbs,Jno. C.,guard,vision_ocr
@@ -975,7 +972,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Archibald Street,39,,Giulietti,Clem.,Ironworker,vision_ocr
 1914,Archibald Street,40,,Williams,Herbert,labr,vision_ocr
 1914,Archibald Street,41,,Bower,John,G.W.R.,vision_ocr
-1914,Archibald Street,42,,Alexander,James junr.,,vision_ocr
+1914,Archibald Street,42,,"Alexander, Jun.",James,,vision_ocr
 1914,Archibald Street,43,,Willey,George,Mason,vision_ocr
 1914,Archibald Street,44,,Davies,Fred. C.,shearer,vision_ocr
 1914,Archibald Street,45,,Rudge,Thos. V.,Labourer,vision_ocr
@@ -1157,7 +1154,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Bailey Street,1,,Lewis,Miss I.,Greengrocer,vision_ocr
 1914,Bailey Street,2,,Evans,Mrs. Matilda,,vision_ocr
 1914,Bailey Street,3,,Jones,Albert,Labourer,vision_ocr
-1914,Bailey Street,4,,Francis,Matthew,Agent,vision_ocr
+1914,Bailey Street,4,,Matthew,Francis,Agent,vision_ocr
 1914,Bailey Street,5,,Sergeant,Wm.,Mason,vision_ocr
 1914,Bailey Street,6,,Spanswick,Henry,,vision_ocr
 1914,Bailey Street,7,,Cousins,Mrs. Annie,,vision_ocr
@@ -1417,7 +1414,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Barrack Hill,116,,Connell,Mrs. E.,,vision_ocr
 1914,Barrack Hill,114,,Taylor,James,Labourer,vision_ocr
 1914,Barrack Hill,112,,Jones,Joseph,G.W.R.,vision_ocr
-1914,Barrack Hill,110,,Gibson,Geo. senr.,,vision_ocr
+1914,Barrack Hill,110,,"Gibson, Sen.",Geo.,,vision_ocr
 1914,Barrack Hill,102,,Williams,Alfd.,Ironworker,vision_ocr
 1914,Barrack Hill,100,,Glover,Fredk.,Ironworker,vision_ocr
 1914,Barrack Hill,88,,Collier,Charles C.,,vision_ocr
@@ -1753,7 +1750,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Blenheim Road,14,,Warren,William,,vision_ocr
 1914,Blenheim Road,16,,Shaw,Frederick C.,,vision_ocr
 1914,Blenheim Road,18,,Swales,Stanley,,vision_ocr
-1914,Blenheim Road,20,,Gillman,Frank junr.,,vision_ocr
+1914,Blenheim Road,20,,"Gillman, Jun.",Frank,,vision_ocr
 1914,Blenheim Road,23,,Lewis,James,,vision_ocr
 1914,Blenheim Road,21,,Thomason,Henry S.,,vision_ocr
 1914,Blenheim Road,19,,Constance,Samuel,,vision_ocr
@@ -1931,7 +1928,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Bond Street,20,,Amos,Chas. Ed.,Labourer,vision_ocr
 1914,Bond Street,21,,Harris,Wm.,Foreman,vision_ocr
 1914,Bond Street,22,,Blake,Albert,oil merchant,vision_ocr
-1914,Bond Street,,,,,(return),vision_ocr
 1914,Bond Street,23,,Moss,Rd. Wm.,Carpenter,vision_ocr
 1914,Bond Street,24,,Leyshon,Augustus,,vision_ocr
 1914,Bond Street,25,,Bladon,Hy. G.,eng. dvr,vision_ocr
@@ -1950,7 +1946,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Bream Place,7,,Gratchell,Karl,,vision_ocr
 1914,Bream Place,8,,Davies,Mrs. Margaret,,vision_ocr
 1914,Bream Place,,,,Abbott & Baker's,stores,vision_ocr
-1914,Bream Place,,,,,(return),vision_ocr
 1914,Bream Place,,,,Ayliffe & Son's,motor garage,vision_ocr
 1914,Bream Place,,,,Harringron J.,Builder's Yard,vision_ocr
 1914,Bream Place,9,,Trump,H. J.,,vision_ocr
@@ -1965,13 +1960,12 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Bream Place,18,,Stanton,Alfred,Labourer,vision_ocr
 1914,Brickyard Road,,,,,(RIGHT HAND SIDE.),vision_ocr
 1914,Brickyard Road,1,,James,James,Labourer,vision_ocr
-1914,Brickyard Road,2,,Cronk,James senr.,labr,vision_ocr
+1914,Brickyard Road,2,,"Cronk, Sen.",James,labr,vision_ocr
 1914,Brickyard Road,3,,Jones,John,driver,vision_ocr
 1914,Brickyard Road,4,,Hughes,Thomas,burner,vision_ocr
 1914,Brickyard Road,5,,Cronk,Jonathan,labr,vision_ocr
 1914,Brickyard Road,6,,Phillips,Thos.,brickmaker,vision_ocr
 1914,Brickyard Road,7,,Barrett,William,Labourer,vision_ocr
-1914,Brickyard Road,,,,,(return),vision_ocr
 1914,Brickyard Road,9,,Phillips,William,Labourer,vision_ocr
 1914,Brickyard Road,9,,Eastey,Joseph,Labourer,vision_ocr
 1914,Brickyard Road,,,Ltd,St. Julian's Brick Co.,,vision_ocr
@@ -2035,7 +2029,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Bridge Street,41-2,,James,A. T. W.,printer,vision_ocr
 1914,Bridge Street,42A,,Farmer,A. W.,dairy,vision_ocr
 1914,Bridge Street,42B,,Ltd.,A. W. & Sons,Bland,vision_ocr
-1914,Bridge Street,,,,,(return),vision_ocr
 1914,Bridge Street,43,,Hoskin,F.,jeweller,vision_ocr
 1914,Bridge Street,44,,Sully,Misses,milliners and fancy drapers,vision_ocr
 1914,Bridge Street,45,,Durston,M.,bootmakers,vision_ocr
@@ -2176,7 +2169,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Broad Street,,,,White & Jewell,,vision_ocr
 1914,Broad Street,5,,Price,Michael,helper,vision_ocr
 1914,Broad Street,,,,(return),,vision_ocr
-1914,Broad Street,6,,Bridge,John junr.,,vision_ocr
+1914,Broad Street,6,,"Bridge, Jun.",John,,vision_ocr
 1914,Broad Street,7,,Casey,James,,vision_ocr
 1914,Broad Street,8,,Thomas,George,seaman,vision_ocr
 1914,Broad Street,,,Waite,Chas.,brass founder,vision_ocr
@@ -2579,7 +2572,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Caerleon Road,209,,James,& Son,coal yard,vision_ocr
 1914,Caerleon Road,213,Royst'n House,Locke,W. Milton,,vision_ocr
 1914,Caerleon Road,,,Locke,Miss M. A.,Art schl,vision_ocr
-1914,Caerleon Road,215,,Pickett,Frank junr.,,vision_ocr
+1914,Caerleon Road,215,,"Pickett, Jun.",Frank,,vision_ocr
 1914,Caerleon Road,217,,Smith,George,printer,vision_ocr
 1914,Caerleon Road,219,Fairview,Jones,Jno. Rees,,vision_ocr
 1914,Caerleon Road,221,,Maybery,Edgar Jas.,,vision_ocr
@@ -2983,7 +2976,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Cambrian Road,21,,Pitt,Wm. R.,Mason,vision_ocr
 1914,Cambrian Road,23,,Corton,Geo. F.,Ironworker,vision_ocr
 1914,Cambrian Road,25,,Plimmer,Wm. J.,Ironworker,vision_ocr
-1914,Cambrian Road,27,,James,Aubrey,Ironworker,vision_ocr
+1914,Cambrian Road,27,,Aubrey,James,Ironworker,vision_ocr
 1914,Cambrian Road,29,,Taylor,William,Ironworker,vision_ocr
 1914,Cambrian Road,,,,(return),,vision_ocr
 1914,Cambrian Road,12,,Moore,James,Ironworker,vision_ocr
@@ -3018,7 +3011,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Cambrian Road,,Corridor Toilet Saloon-H. E. Ross,,,,vision_ocr
 1914,Cambridge Road,1d,,Ltd.,Marks & Spencer,bazaar,vision_ocr
 1914,Cambridge Road,,Greyhound Hotel-George Carter,,,,vision_ocr
-1914,Cambridge Road,,,Watkins,W. jun.,Toy Dealer,vision_ocr
+1914,Cambridge Road,,,"Watkins, Jun.",W.,Toy Dealer,vision_ocr
 1914,Cambridge Road,,,,Greenhouse & Co.,Tailors,vision_ocr
 1914,Cambridge Road,,,,Newport & S. W. Wine and Spirit Co.'s Vaults,,vision_ocr
 1914,Cambridge Road,,,,NEWPORT ARCADE-See 43 High-street,,vision_ocr
@@ -3116,7 +3109,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Canal Street,2,,Baldwin,Charles,Fitter,vision_ocr
 1914,Canal Street,3,,Yhnell,Albert,Painter,vision_ocr
 1914,Canal Street,4,,Chorley,F. G.,mason's labr,vision_ocr
-1914,Canal Street,,,,,(return),vision_ocr
 1914,Canal Street,5,,Williams,Wm. E.,Labourer,vision_ocr
 1914,Canal Street,6,,Harding,Wm.,Carpenter,vision_ocr
 1914,Canal Street,7,,Davies,David Hy.,Mason,vision_ocr
@@ -3153,7 +3145,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Canon Street,16,,Morgan,Thomas,hobbler,vision_ocr
 1914,Canon Street,17,,Callanan,Michael,,vision_ocr
 1914,Canon Street,18,,Perrett,Wm. Francis,,vision_ocr
-1914,Canon Street,,,,,(return),vision_ocr
 1914,Canon Street,20,,Wintle,Chas. Aug.,labr,vision_ocr
 1914,Canon Street,21,,Butler,Robert,,vision_ocr
 1914,Canon Street,22,,Twine,Frederick,,vision_ocr
@@ -3243,7 +3234,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Capel Crescent,65,,Shergold,Thos.,eng. drvr,vision_ocr
 1914,Capel Crescent,66,,Morgan,Mrs. Annie,,vision_ocr
 1914,Capel Crescent,,,,,path to Cardiff-road,vision_ocr
-1914,Capel Crescent,,,,,(return),vision_ocr
 1914,Capel Crescent,68,,Wreford,W.,shipwright,vision_ocr
 1914,Capel Crescent,69,,Allen,Charles,Baker,vision_ocr
 1914,Capel Crescent,70,,Morgan,Charles Askew,,vision_ocr
@@ -3408,7 +3398,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Cardiff Road,40,,Davies,R. H.,bootmaker,vision_ocr
 1914,Cardiff Road,41,,Smith,Jas.,Confectioner,vision_ocr
 1914,Cardiff Road,42,,,English Record Co.,,vision_ocr
-1914,Cardiff Road,43,,Gillard,C. H. jun.,gasfitter,vision_ocr
+1914,Cardiff Road,43,,"Gillard, Jun.",C. H.,gasfitter,vision_ocr
 1914,Cardiff Road,44,,Harding,E. W.,1d. bazaar,vision_ocr
 1914,Cardiff Road,,,Downing,F.,furniture dlr,vision_ocr
 1914,Cardiff Road,45,Prince of Wales Hotel,Jones,Theo. C.,,vision_ocr
@@ -3770,7 +3760,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Chepstow Road,217,,Refuge Assurance Co. Ltd.,,,vision_ocr
 1914,Chepstow Road,,Milverton House,Webb,A. E.,,vision_ocr
 1914,Chepstow Road,219,,Grear,Christopher Herbt.,,vision_ocr
-1914,Chepstow Road,,,Morris,Abraham junr,,vision_ocr
+1914,Chepstow Road,,,"Morris, Jun.",Abraham,,vision_ocr
 1914,Chepstow Road,221,,Reece,Mrs. M. E.,,vision_ocr
 1914,Chepstow Road,223,,Duffner,George Albert,,vision_ocr
 1914,Chepstow Road,225,Ferndale,Williams,Edgar O.,,vision_ocr
@@ -4028,7 +4018,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Chepstow Road,110,,Roach & Limbrick,,The Misses,vision_ocr
 1914,Chepstow Road,110,,Robertson,W. E.,tobcnst,vision_ocr
 1914,Chepstow Road,108,,Curtis,W. D.,hosier & outfitter,vision_ocr
-1914,Chepstow Road,106,,Atherton,H. jun.,Confectioner,vision_ocr
+1914,Chepstow Road,106,,"Atherton, Jun.",H.,Confectioner,vision_ocr
 1914,Chepstow Road,104,,Holbrook,G. H.,florist,vision_ocr
 1914,Chepstow Road,102,,Cobbledick & Isaac,,milliners,vision_ocr
 1914,Chepstow Road,100,,Eastmans Ltd.,,purveyors,vision_ocr
@@ -4130,7 +4120,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Christchurch Road,,Clement Dale,Cole,Ern. Jno.,,vision_ocr
 1914,Christchurch Road,,Fair View,Clissold,Chas. F.,,vision_ocr
 1914,Christchurch Road,,Camp View,Challens,Montague Robert,,vision_ocr
-1914,Christchurch Road,,Caswell,Cleaver,William Bath junr.,,vision_ocr
+1914,Christchurch Road,,Caswell,"Cleaver, Jun.",William Bath,,vision_ocr
 1914,Christchurch Road,,Penrhiw,Owen,Jas. E.,,vision_ocr
 1914,Christchurch Road,,,,(RIGHT HAND SIDE.),,vision_ocr
 1914,Christchurch Road,2,,Rowlands,David,,vision_ocr
@@ -4202,7 +4192,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Christchurch Road,,Hill top,Lewis,William,,vision_ocr
 1914,Christchurch Road,,Overhill House,Harris,J. H.,,vision_ocr
 1914,Christchurch Road,,High View,Hill,Henry,,vision_ocr
-1914,Christchurch Road,,Wood View,Thomas,Oswald,,vision_ocr
+1914,Christchurch Road,,Wood View,Oswald,Thomas,,vision_ocr
 1914,Christchurch Road,,,,PENYLAN TERRACE-,,vision_ocr
 1914,Christchurch Road,1,,Morgan,Jas. Bertram,Marine Engineer,vision_ocr
 1914,Christchurch Road,2,,Golightly,William S.,,vision_ocr
@@ -4724,7 +4714,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Coldra Road,52,,,Duckham Brice,,vision_ocr
 1914,Coldra Road,54,,,Brown Lorenzo,Mariner,vision_ocr
 1914,Coldra Road,56,,,Green Frank,Clerk,vision_ocr
-1914,Coldra Road,,,,,(return),vision_ocr
 1914,Coldra Road,67,,,Wyer William,,vision_ocr
 1914,Coldra Road,65,,,Toogood Arthur,,vision_ocr
 1914,Coldra Road,63,,,Ellis G. J.,,vision_ocr
@@ -4780,7 +4769,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Colne Street,33,,Marshall,John,guard,vision_ocr
 1914,Colne Street,35,,Pates,William,car driver,vision_ocr
 1914,Colne Street,37,,Deakin,George,,vision_ocr
-1914,Colne Street,,,,,(return),vision_ocr
 1914,Colne Street,,,,Recreation ground,,vision_ocr
 1914,Colne Street,24,,Fry,Frederick,,vision_ocr
 1914,Colne Street,22,,Cox,,,vision_ocr
@@ -4808,7 +4796,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Collingwood Street,4,,Hough,Richard Alfred,,vision_ocr
 1914,Collingwood Street,2,,Grainger,Alfd.,mill wkr,vision_ocr
 1914,Collingwood Street,,,Healey & Peart,,The South Wales Malleable Iron F'ndy,vision_ocr
-1914,Collingwood Street,,,,,(return),vision_ocr
 1914,Collingwood Street,,,Every,Hy. Alex.,Ironworker,vision_ocr
 1914,Collingwood Street,3,,Norton,Thomas,Ironworker,vision_ocr
 1914,Collingwood Street,5,,Davies,John,Ironworker,vision_ocr
@@ -4831,7 +4818,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Colne Street,,,Litt,Alfred,printer,vision_ocr
 1914,Colne Street,6,,Gough,Mrs. Laura,,vision_ocr
 1914,Colne Street,2,,Richards,Wm.,Foreman,vision_ocr
-1914,Colne Street,,,,,(return),vision_ocr
 1914,Colne Street,1,,Warren,Herbert Clifton,wheelwright,vision_ocr
 1914,Colne Street,3,,Giles,John,Haulier,vision_ocr
 1914,Colne Street,5,,Russell,Benj.,fireman,vision_ocr
@@ -5430,7 +5416,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Constance Street,45,,Maddison,W. O.,engineer,vision_ocr
 1914,Constance Street,47,,Harold,Thomas Jas.,sergt. instructor,vision_ocr
 1914,Constance Street,49,,Uphill,W. J.,wheelwright's yard,vision_ocr
-1914,Constance Street,,,,,(return),vision_ocr
 1914,Constance Street,,,Sowdon,Wm.,bldr's yard,vision_ocr
 1914,Constance Street,58,,McCullough,J.,cabinetmkr,vision_ocr
 1914,Constance Street,56,,Daniels,Thomas Henry,,vision_ocr
@@ -5515,7 +5500,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Conway Road,152,,Dart,James,seaman,vision_ocr
 1914,Conway Road,154,,Lewis,William,Painter,vision_ocr
 1914,Conway Road,,,,Builder's yard,,vision_ocr
-1914,Conway Road,,,,,(return),vision_ocr
 1914,Conway Road,,,,Vacant sites,,vision_ocr
 1914,Conway Road,,,Goring,George,shopkeeper,vision_ocr
 1914,Conway Road,,,Ball,R. W.,lab.,vision_ocr
@@ -5540,7 +5524,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Coomassie Street,13,,Walters,Wm.,eng. dvr.,vision_ocr
 1914,Coomassie Street,14,,Wren,Edwin J.,deal carrier,vision_ocr
 1914,Coomassie Street,15,,Lynch,Edwd.,engineer,vision_ocr
-1914,Coomassie Street,,,,,(return),vision_ocr
 1914,Coomassie Street,17,Belmont,Collins,Alfred,,vision_ocr
 1914,Coomassie Street,18,,Cousins,Geo.,engine driver,vision_ocr
 1914,Coomassie Street,19,,Wyer,Frederick,,vision_ocr
@@ -5597,7 +5580,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Corelli Street,61,,Gale,Wm.,brakesman,vision_ocr
 1914,Corelli Street,63,,Holtom,Mrs. Annie,,vision_ocr
 1914,Corelli Street,65,,Lee,,,vision_ocr
-1914,Corelli Street,,,,,(return),vision_ocr
 1914,Corelli Street,,,Robbins,Joseph,,vision_ocr
 1914,Corelli Street,,,Hitchings,Fredk.,striker,vision_ocr
 1914,Corelli Street,,,Branchflower,John,,vision_ocr
@@ -5615,7 +5597,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Corn Street,,,,,here is Dock Street,vision_ocr
 1914,Corn Street,8,Workmen's Hotel,,Monmouthshire,,vision_ocr
 1914,Corn Street,,,Ltd.,Cambrian Tent and Tarpaulin Co.,,vision_ocr
-1914,Corn Street,,,,,(return),vision_ocr
 1914,Corn Street,13,,Lawrence,& Son,marine stores,vision_ocr
 1914,Corn Street,14-5,The Cottage Hotel,,,,vision_ocr
 1914,Corn Street,16,Potter's Arms,Priest,Wm. J.,,vision_ocr
@@ -5707,7 +5688,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Corporation Road,181,,Adams,Alfred,hay and corn merchant,vision_ocr
 1914,Corporation Road,183,,Spiers,Mrs. Hester,shop,vision_ocr
 1914,Corporation Road,185,,Lewis,E. L.,Grocer,vision_ocr
-1914,Corporation Road,187,,King,Edwd. junr.,shop,vision_ocr
+1914,Corporation Road,187,,"King, Jun.",Edwd.,shop,vision_ocr
 1914,Corporation Road,189,,Marshall,A.,Butcher,vision_ocr
 1914,Corporation Road,191,,Bickley,Mrs. J.,Draper,vision_ocr
 1914,Corporation Road,193,,Powell,Geo.,Confectioner,vision_ocr
@@ -5738,7 +5719,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Corporation Road,,,,here is Vivian Road,,vision_ocr
 1914,Corporation Road,,,,Alsop & Hayes,motor gar.,vision_ocr
 1914,Corporation Road,263,,Alsop,Arthur,smith,vision_ocr
-1914,Corporation Road,265,,Francis,Bert,Labourer,vision_ocr
+1914,Corporation Road,265,,Bert,Francis,Labourer,vision_ocr
 1914,Corporation Road,267,,Whitburn,Wm.,Carpenter,vision_ocr
 1914,Corporation Road,269,,Walters,Jas. Wm.,ironw'r,vision_ocr
 1914,Corporation Road,271,,McGeever,Patrick,,vision_ocr
@@ -6470,7 +6451,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Dewsland Park Road,34,,Griffiths,Morgan H.,,vision_ocr
 1914,Dewsland Park Road,36,Pentyla,Adams,Alfred,,vision_ocr
 1914,Dewsland Park Road,38,,Thompson,George Wm.,,vision_ocr
-1914,Dewsland Park Road,40,,Thompson,Geo. Wm. junr.,,vision_ocr
+1914,Dewsland Park Road,40,,"Thompson, Jun.",Geo. Wm.,,vision_ocr
 1914,Dewsland Park Road,42,Maes-y-mor,Jones,James,,vision_ocr
 1914,Dewsland Park Road,44,Rosedene,Harries,Mrs. E. E.,,vision_ocr
 1914,Dewsland Park Road,46,,Sach,R. G.,,vision_ocr
@@ -6649,7 +6630,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Town Dock,,,,Newport Trading Co. — D. Vicary,,vision_ocr
 1914,Dock Street,1,,Wilcox,E.,rope & twine wks,vision_ocr
 1914,Dock Street,2,,Fussell,H. J. G.,saddler,vision_ocr
-1914,Dock Street,3,,Carter,W. J. junr.,hairdrsr,vision_ocr
+1914,Dock Street,3,,"Carter, Jun.",W. J.,hairdrsr,vision_ocr
 1914,Dock Street,4,,Phillips,Mrs. A.,Tobacconist,vision_ocr
 1914,Dock Street,5,,Williams,W. H.,bootmaker,vision_ocr
 1914,Dock Street,6,,,Evans & Lewis,,vision_ocr
@@ -6888,7 +6869,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Dock Street,140,,O'Neill,Thos.,General Shop,vision_ocr
 1914,Dock Street,141,,Coughlan,James,coffee tavern,vision_ocr
 1914,Dock Street,142,,Barker,Wm.,Lodging House,vision_ocr
-1914,Dock Street,143,,Coughlan,James senr.,,vision_ocr
+1914,Dock Street,143,,"Coughlan, Sen.",James,,vision_ocr
 1914,Dock Street,144,,Lee,Frank,Hairdresser,vision_ocr
 1914,Dock Street,145,,Allen & Sons,A.,bakers and grocers,vision_ocr
 1914,Dock Street,,,,here is Ebenezer Terrace,,vision_ocr
@@ -7014,7 +6995,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Dolphin Street,54,,Mooney,John,Labourer,vision_ocr
 1914,Dolphin Street,55,,Thomas,Wm.,trimmer,vision_ocr
 1914,Dolphin Street,56,,Morse,Eli,Contractor,vision_ocr
-1914,Dolphin Street,57,,Allingham,Chas. sen.,labr,vision_ocr
+1914,Dolphin Street,57,,"Allingham, Sen.",Chas.,labr,vision_ocr
 1914,Dolphin Street,58,,Hourahane,John,Labourer,vision_ocr
 1914,Dolphin Street,59,,Kelham,James,seaman,vision_ocr
 1914,Dolphin Street,60,,Stock,James,pipemaker,vision_ocr
@@ -7423,7 +7404,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Durham Road,111,,Clarke,George,Labourer,vision_ocr
 1914,Durham Road,113,,Field,Thos.,signalman,vision_ocr
 1914,Durham Road,115,,Page,Herbert Henry,,vision_ocr
-1914,Durham Road,117,,Dowdall,Fred. junr.,Carpenter,vision_ocr
+1914,Durham Road,117,,"Dowdall, Jun.",Fred.,Carpenter,vision_ocr
 1914,Durham Road,119,,Jenkins,Dd. Jas.,Chauffeur,vision_ocr
 1914,Durham Road,121,,Williams,E.,ticket colctr,vision_ocr
 1914,Durham Road,123,,Gorvin,Francis W.,joiner,vision_ocr
@@ -7807,7 +7788,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Essex Street,1,,Royston,Arthur G.,,vision_ocr
 1914,Essex Street,3,,Jones,Charles,,vision_ocr
 1914,Essex Street,5,,Williams,Mrs. Emily,,vision_ocr
-1914,Essex Street,,,,,(return),vision_ocr
 1914,Essex Street,4,,Davies,David,,vision_ocr
 1914,Essex Street,2,,Wilkins,Thomas,,vision_ocr
 1914,Eton Road,,,,,Corporation-road to Marlborough-road,vision_ocr
@@ -7839,7 +7819,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Eton Road,43,,Void,,,vision_ocr
 1914,Eton Road,45,Ellesmere,Griffiths,Mrs. E. S.,,vision_ocr
 1914,Eton Road,48,Cambridge,Austin,A. W.,,vision_ocr
-1914,Eton Road,,,,,(return),vision_ocr
 1914,Eton Road,46,Pen-y-bryn,Edwards,A.,,vision_ocr
 1914,Eton Road,44,Beta,McKeer,George,,vision_ocr
 1914,Eton Road,42,Penrhiw,Ball,George,,vision_ocr
@@ -7899,14 +7878,13 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Eveswell Park,,,Lewis,Gwenlyn,Williams,vision_ocr
 1914,Eveswell Park,,,Henry M.,Dolecoed,Fenemore,vision_ocr
 1914,Eveswell Park,,,Wm.,Bryntirion,Hinxman,vision_ocr
-1914,Eveswell Park,,,George,Elstow,Hussey,vision_ocr
+1914,Eveswell Park,,Elstow,Hussey,George,,vision_ocr
 1914,Eveswell Park,,,Staddon,Albert Wm.,Brownscombe,vision_ocr
-1914,Eveswell Park,,,James,Rosendale,Basham,vision_ocr
+1914,Eveswell Park,,,Rosendale,James,Basham,vision_ocr
 1914,Eveswell Park,,,Richard,Mount Eveswell,Richards,vision_ocr
 1914,Eveswell Park,,,,,Vacant sites,vision_ocr
 1914,Eveswell Park,,,Chas W.,Mnt. Pleasant,Ellis,vision_ocr
 1914,Eveswell Park,,,,,Vacant sites,vision_ocr
-1914,Eveswell Park,,,,,(return),vision_ocr
 1914,Eveswell Park,,,,,Vacant sites,vision_ocr
 1914,Eveswell Park,,,Joseph,Rydal Mount,Cliffe,vision_ocr
 1914,Eveswell Park,,,Jas. J.,Bourton,Mansfield,vision_ocr
@@ -7934,7 +7912,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Eveswell Street,15,,Garland,John,,vision_ocr
 1914,Eveswell Street,16,,Thomas,Chas.,,vision_ocr
 1914,Eveswell Street,17,,J. H.,,Alezander,vision_ocr
-1914,Eveswell Street,,,,,(return),vision_ocr
 1914,Eveswell Street,18,,Wilmot,Gustave,,vision_ocr
 1914,Eveswell Street,19,,Hill,Sydney,,vision_ocr
 1914,Eveswell Street,20,,Hill,William,,vision_ocr
@@ -8211,7 +8188,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Fields Park Avenue,16,Elmfield,Pritchard,John,,vision_ocr
 1914,Fields Park Avenue,14,Crantock,Davies,Wm.,,vision_ocr
 1914,Fields Park Avenue,12,,Ward,Charles F.,,vision_ocr
-1914,Fields Park Avenue,10,Stow Hut,Isaac,Wilfrid,,vision_ocr
+1914,Fields Park Avenue,10,Stow Hut,Wilfrid,Isaac,,vision_ocr
 1914,Fields Park Avenue,8,,Pratt,Stanley Arthur,,vision_ocr
 1914,Fields Park Avenue,6,Shawford,Morris,Charles,,vision_ocr
 1914,Fields Park Avenue,4,,Watkins,Charles,,vision_ocr
@@ -8279,16 +8256,16 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Fields Road,12,,Cecil J.,Laurel Bank,Tanchan,vision_ocr
 1914,Fields Road,13,Kaboh,,void,,vision_ocr
 1914,Fields Road,14,,J. Stiven,St. Iven,Barrie,vision_ocr
-1914,Fields Road,15,,Arthur,Leighton,Stevens,vision_ocr
+1914,Fields Road,15,,Leighton,Arthur,Stevens,vision_ocr
 1914,Fields Road,16,,Brentor,W.,Moore,vision_ocr
-1914,Fields Road,17,,John,Tresco,Thomas,vision_ocr
+1914,Fields Road,17,,Tresco,John,Thomas,vision_ocr
 1914,Fields Road,,,,,Vacant sites,vision_ocr
 1914,Fields Road,17A,,Walters,Mrs. Sarah J.,,vision_ocr
 1914,Fields Road,,,E. Hope,Staple-grove,Schiele,vision_ocr
-1914,Fields Road,18,,John,Newlands,Rosser,vision_ocr
-1914,Fields Road,19,,John,Tynewydd,Hazell,vision_ocr
+1914,Fields Road,18,,Newlands,John,Rosser,vision_ocr
+1914,Fields Road,19,,Tynewydd,John,Hazell,vision_ocr
 1914,Fields Road,20,,David,Warley,Rees,vision_ocr
-1914,Fields Road,21,,John,Claremont,Williams,vision_ocr
+1914,Fields Road,21,,Claremont,John,Williams,vision_ocr
 1914,Fields Road,21A,,J. H.,Gatacre,Murrow,vision_ocr
 1914,Fields Road,22,,R. S.,Winsford,Colquhoun,vision_ocr
 1914,Fields Road,23,,W.,Cefn Coch,Phillips,vision_ocr
@@ -8307,7 +8284,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Fields Road,36,,Fred C.,Greylands,Jones,vision_ocr
 1914,Fields Road,37,,Mrs. G.,Briar-glen,Hammond,vision_ocr
 1914,Fields Road,38,,John F.,Mossbank,Jupp,vision_ocr
-1914,Fields Road,39,,Charles,Elmhurst,Brown,vision_ocr
+1914,Fields Road,39,Elmhurst,Brown,Charles,,vision_ocr
 1914,Fields Road,,,Richards,Arthur B.,,vision_ocr
 1914,Fields Road,40,,C. M.,Charleville,Ayliffe,vision_ocr
 1914,Fields Road,41,,Ralph,Kendal,Burge,vision_ocr
@@ -8378,7 +8355,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Frank Street,13,,Jones,Robert,Blacksmith,vision_ocr
 1914,Frank Street,14,,Fereday,Andrew,,vision_ocr
 1914,Frederick Street,1-2,,McNamara,Mrs. Mary,,vision_ocr
-1914,Frederick Street,3,,Thomas,Austin,Labourer,vision_ocr
+1914,Frederick Street,3,,Austin,Thomas,Labourer,vision_ocr
 1914,Frederick Street,4,,Price,Mrs. Alice,,vision_ocr
 1914,Frederick Street,5,,Hayden,John,Labourer,vision_ocr
 1914,Frederick Street,6,,Regan,John,seaman,vision_ocr
@@ -8408,7 +8385,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Friars Road,3,Henbury Villa,Howell,Osmond,,vision_ocr
 1914,Friars Road,4,,Wilks,Miss Emily,,vision_ocr
 1914,Friars Road,5,,Sims,Frederick,G.W.R.,vision_ocr
-1914,Friars Road,6,,Thomas,Percival,,vision_ocr
+1914,Friars Road,6,,Percival,Thomas,,vision_ocr
 1914,Friars Road,,,,The Friars-void,,vision_ocr
 1914,Friars Street,4,,Bevan,M.,house furnisher,vision_ocr
 1914,Friars Street,6,,,,void,vision_ocr
@@ -8832,7 +8809,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Goodrich Crescent,131,,Snell,Joseph,,vision_ocr
 1914,Goodrich Crescent,133,,Evans,John,Labourer,vision_ocr
 1914,Goodrich Crescent,,,Sowdon H.,,carpt. &c. yard,vision_ocr
-1914,Goodrich Crescent,,,,,(return),vision_ocr
 1914,Goodrich Crescent,36,,Marlow,John,Mason,vision_ocr
 1914,Goodrich Crescent,34,,Mogford,J. T.,brewery hd,vision_ocr
 1914,Goodrich Crescent,32,,Cooper,Arnold,,vision_ocr
@@ -8889,7 +8865,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Gordon Street,33,,Jones,Edward,Ironworker,vision_ocr
 1914,Gordon Street,34,,Underwood,Albert A.,tramways,vision_ocr
 1914,Gordon Street,35,,Jackson,Charles,Ironworker,vision_ocr
-1914,Gordon Street,,,,,(return),vision_ocr
 1914,Gordon Street,36,,Void,,,vision_ocr
 1914,Gordon Street,37,,Hyndman,John,,vision_ocr
 1914,Gordon Street,38,,Wilmot,Mrs. Mary A.,,vision_ocr
@@ -8926,7 +8901,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Gore Street,11,,Williams,John,G.W.R.,vision_ocr
 1914,Gore Street,13,,Weeks,Herbt.,watchmkr,vision_ocr
 1914,Gore Street,15,,Price,Geo. Dd.,G.W.R.,vision_ocr
-1914,Gore Street,,,,,(return),vision_ocr
 1914,Gore Street,22,,Evans,James,smith,vision_ocr
 1914,Gore Street,20,,Huntley,W.,wheelwright,vision_ocr
 1914,Gore Street,18,,Bull,Henry,Fitter,vision_ocr
@@ -8962,7 +8936,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Grafton Road,4,,Morgan,Godfrey,,vision_ocr
 1914,Grafton Road,2,,Jenkins,Ernest Rowland,,vision_ocr
 1914,Grafton Road,,,,,here is Corporation Road,vision_ocr
-1914,Grafton Road,,,,,(return),vision_ocr
 1914,Grafton Road,1,Graftonh Ward Alfred,Delahay,W. H.,,vision_ocr
 1914,Grafton Road,3,Capstone House,,,,vision_ocr
 1914,Grafton Road,5,Strathmore,Prin,Mrs. Naomi,,vision_ocr
@@ -9209,7 +9182,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Hamilton Street,44,,Sockett,Sylvanus,Ironworker,vision_ocr
 1914,Hamilton Street,42,,Attewell,Edwin,Ironworker,vision_ocr
 1914,Hamilton Street,40,,Mannion,Michael,Ironworker,vision_ocr
-1914,Hamilton Street,38,,Sockett,Jos. junr.,Ironworker,vision_ocr
+1914,Hamilton Street,38,,"Sockett, Jun.",Jos.,Ironworker,vision_ocr
 1914,Hamilton Street,36,,Coyle,Patrick,Ironworker,vision_ocr
 1914,Hamilton Street,34,,Barkham,Wm. T.,Ironworker,vision_ocr
 1914,Hamilton Street,32,,Baugh,Fredk.,Ironworker,vision_ocr
@@ -9285,7 +9258,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Harrow Road,19,,Otton,Ralph Hy. C.,,vision_ocr
 1914,Harrow Road,21,,Clissitt,Cyrus T.,,vision_ocr
 1914,Harrow Road,23,Deanhouse,Parsons,Mark,,vision_ocr
-1914,Harrow Road,25,Watford,James,Rees,,vision_ocr
+1914,Harrow Road,25,Watford,Rees,James,,vision_ocr
 1914,Harrow Road,27,Frome vale,Watkins,Jas. Wm.,,vision_ocr
 1914,Harrow Road,29,Kilburn,Crick,Albt. Ed.,,vision_ocr
 1914,Harrow Road,31,Grove House,Saunders,Harold,,vision_ocr
@@ -9309,7 +9282,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Hawthorne Avenue,,,Birkett,Mrs. Kate,,vision_ocr
 1914,Hawthorne Avenue,,,Hancock,Mrs. Annie,,vision_ocr
 1914,Hawthorne Avenue,,,Wright,Arthur,,vision_ocr
-1914,Henry Street,1,,Charles,Morgan,,vision_ocr
+1914,Henry Street,1,,Morgan,Charles,,vision_ocr
 1914,Henry Street,2,,Dennis,Marney,,vision_ocr
 1914,Henry Street,3,,Taylor,Mrs. Lavinia,,vision_ocr
 1914,Henry Street,4,,John,Hemminds,,vision_ocr
@@ -9331,9 +9304,9 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Henry Street,19,,Morgan,Mrs. Emma,,vision_ocr
 1914,Henry Street,20,,Lock,James Thomas,,vision_ocr
 1914,Henry Street,21,,Hallett,Mrs. Amy,,vision_ocr
-1914,Henry Street,22,,Robbins,,J. C.,vision_ocr
+1914,Henry Street,22,,Robbins,J. C.,,vision_ocr
 1914,Henry Street,23,,Bees,Miss Louisa,,vision_ocr
-1914,Henry Street,24,,Hogan,,R. J.,vision_ocr
+1914,Henry Street,24,,Hogan,R. J.,,vision_ocr
 1914,Henry Street,25,,Blakemore,,,vision_ocr
 1914,Henry Street,26,,Derrick,Mrs. Ellen,,vision_ocr
 1914,Henry Street,27,,Hillier,Thomas,,vision_ocr
@@ -9358,45 +9331,45 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Henry Street,46,,Jessop,Mrs. Alice M.,,vision_ocr
 1914,Henry Street,47,,Ryan,Thomas P.,,vision_ocr
 1914,Henry Street,48,,Thomas,Geo.,,vision_ocr
-1914,Henry Street,49,,Hutton,,Henry John,vision_ocr
+1914,Henry Street,49,,Hutton,Henry John,,vision_ocr
 1914,Henry Street,50,,Rogers,Arthur,,vision_ocr
 1914,Henry Street,51,,Perkins,J.,,vision_ocr
 1914,Henry Street,52,,Bartlett,William,,vision_ocr
 1914,Henry Street,53,,Jukes,William,,vision_ocr
 1914,Henry Street,54,,Smith,,Alfd. Edwin,vision_ocr
-1914,Henry Street,55,,Jacob,Davies,,vision_ocr
-1914,Henry Street,56,,Williams,,William Henry,vision_ocr
-1914,Henry Street,57,,Walker,,Thomas Henry,vision_ocr
+1914,Henry Street,55,,Davies,Jacob,,vision_ocr
+1914,Henry Street,56,,Williams,William Henry,,vision_ocr
+1914,Henry Street,57,,Walker,Thomas Henry,,vision_ocr
 1914,Henry Street,59,,Waite,George,,vision_ocr
 1914,Henry Street,60,,Rowland,Davies,,vision_ocr
 1914,Henry Street,61,,Collier,Charles,,vision_ocr
-1914,Henry Street,62,,John,Button,,vision_ocr
+1914,Henry Street,62,,Button,John,,vision_ocr
 1914,Henry Street,63,,Winfield,Charles,,vision_ocr
 1914,Henry Street,64,,Myles,William,,vision_ocr
 1914,Henry Street,65,,Morgan,Davies,,vision_ocr
 1914,Henry Street,66,,Cox,William James,,vision_ocr
 1914,Henry Street,67,,Sydney,George,,vision_ocr
 1914,Henry Street,68,,Bresnan,Mrs. Elizabeth,,vision_ocr
-1914,Henry Street,69,,James,Brown,,vision_ocr
+1914,Henry Street,69,,Brown,James,,vision_ocr
 1914,Henry Street,70,,Sydney,George,,vision_ocr
 1914,Henry Street,71,,Truman,William Henry,,vision_ocr
 1914,Henry Street,72,,King,Joseph,,vision_ocr
-1914,Henry Street,73,,John,Payne,,vision_ocr
+1914,Henry Street,73,,Payne,John,,vision_ocr
 1914,Henry Street,74,,Williams,Edward,,vision_ocr
-1914,Henry Street,75,,Church,,George,vision_ocr
+1914,Henry Street,75,,Church,George,,vision_ocr
 1914,Henry Street,76,,Finnigan,Richard,,vision_ocr
-1914,Henry Street,77,,Doggett,,F. J.,vision_ocr
+1914,Henry Street,77,,Doggett,F. J.,,vision_ocr
 1914,Henry Street,78,,Norvill,,Albt. J.,vision_ocr
 1914,Henry Street,79,,Holley,Mrs. Elizabeth,,vision_ocr
-1914,Henry Street,80,,Larcombe,,J. D.,vision_ocr
+1914,Henry Street,80,,Larcombe,J. D.,,vision_ocr
 1914,Henry Street,81,,Hersey,William,,vision_ocr
 1914,Henry Street,82,,Hopkins,,Orestes,vision_ocr
 1914,Henry Street,83,,Rowe,Albert,,vision_ocr
 1914,Henry Street,84,,Coombes,Hy.,,vision_ocr
-1914,Henry Street,85,,Edward,Rees,,vision_ocr
+1914,Henry Street,85,,Rees,Edward,,vision_ocr
 1914,Henry Street,86,,Price,Arthur J.,,vision_ocr
 1914,Henry Street,87,,Jones,Thomas J.,,vision_ocr
-1914,Henry Street,88,,Thomas,Rees,,vision_ocr
+1914,Henry Street,88,,Rees,Thomas,,vision_ocr
 1914,Henry Street,89,,Lee,Henry,,vision_ocr
 1914,Henry Street,90,,Jesse,Redman,,vision_ocr
 1914,Henry Street,91,,Niblett,Mrs. Elizabeth,,vision_ocr
@@ -9411,31 +9384,31 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Henry Street,99,,Coombes,Robert,,vision_ocr
 1914,Henry Street,100,,Hooper,Mrs. Prudence,,vision_ocr
 1914,Henry Street,101,,William,James,,vision_ocr
-1914,Henry Street,102,,Collins,,Henry Geo.,vision_ocr
+1914,Henry Street,102,,Collins,Henry George,,vision_ocr
 1914,Henry Street,103,,Parker,Robert,,vision_ocr
 1914,Henry Street,104,,Webber,John Henry,,vision_ocr
-1914,Henry Street,105,,Baldwin,,H. K.,vision_ocr
+1914,Henry Street,105,,Baldwin,H. K.,,vision_ocr
 1914,Henry Street,106,,Griffiths,William,,vision_ocr
-1914,Henson Street,2,,David,Richards,,vision_ocr
+1914,Henson Street,2,,Richards,David,,vision_ocr
 1914,Henson Street,4,,Davies,Alfred,,vision_ocr
-1914,Henson Street,6,,John,Bennett,,vision_ocr
-1914,Henson Street,8,,Foy,,Jabez Wm.,vision_ocr
-1914,Henson Street,10,,James,Osborne,,vision_ocr
+1914,Henson Street,6,,Bennett,John,,vision_ocr
+1914,Henson Street,8,,Foy,Jabez William,,vision_ocr
+1914,Henson Street,10,,Osborne,James,,vision_ocr
 1914,Henson Street,12,,Turberville,Alfred,,vision_ocr
-1914,Henson Street,14,,Sellick,,Chris. J.,vision_ocr
+1914,Henson Street,14,,Sellick,Chris. J.,,vision_ocr
 1914,Henson Street,16,,Norton,John Henry,,vision_ocr
 1914,Henson Street,18,,Thacker,George Alfred,,vision_ocr
 1914,Henson Street,20,,Healey,John Charles,,vision_ocr
 1914,Henson Street,22,,Spicer,William,,vision_ocr
 1914,Henson Street,24,,Rogers,Albert,,vision_ocr
 1914,Henson Street,26,,Cooper,William Henry,,vision_ocr
-1914,Henson Street,28,,Philip,Williams,,vision_ocr
+1914,Henson Street,28,,Williams,Philip,,vision_ocr
 1914,Henson Street,30,,Avery,Edward,,vision_ocr
 1914,Henson Street,32,,Arthur,Ingra,,vision_ocr
-1914,Henson Street,34,,Phillips,,Albert Edward,vision_ocr
+1914,Henson Street,34,,Phillips,Albert Edward,,vision_ocr
 1914,Henson Street,36,,Oakley,Harry,,vision_ocr
-1914,Henson Street,38,,Anthony,White,,vision_ocr
-1914,Henson Street,40,,John,Gould,,vision_ocr
+1914,Henson Street,38,,White,Anthony,,vision_ocr
+1914,Henson Street,40,,Gould,John,,vision_ocr
 1914,Henson Street,42,,Dovey,Walter,,vision_ocr
 1914,Henson Street,44,,Walker,Samuel,,vision_ocr
 1914,Henson Street,3,,Wilkes,Jos.,,vision_ocr
@@ -9443,8 +9416,8 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Herbert Street,1,,Waters,John P.,,vision_ocr
 1914,Herbert Street,2,,Morris,Miss Edith,,vision_ocr
 1914,Herbert Street,3,,Andrew,Coleman,,vision_ocr
-1914,Herbert Street,4,,McLoughlin,,William,vision_ocr
-1914,Herbert Street,5,,Trump,,J. J.,vision_ocr
+1914,Herbert Street,4,,McLoughlin,William,,vision_ocr
+1914,Herbert Street,5,,Trump,J. J.,,vision_ocr
 1914,Herbert Street,6,,Davidson,Jas.,,vision_ocr
 1914,Herbert Street,7,,Williams,James M.,,vision_ocr
 1914,Herbert Street,8,,Stevens,Mrs. Maria A.,,vision_ocr
@@ -9456,7 +9429,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Herbert Street,14,,Jones,Mrs. Mary,,vision_ocr
 1914,Herbert Street,15,,Rosser,Thos.,coach builder,vision_ocr
 1914,Herbert Street,,,,Scrope cottage,,vision_ocr
-1914,Herbert Street,,,,,(return),vision_ocr
 1914,Herbert Street,16,,,Oddfellows' Hall,,vision_ocr
 1914,Herbert Street,17,,Webb,George,guard,vision_ocr
 1914,Herbert Street,,,,GOTHIC VILLAS,,vision_ocr
@@ -9503,7 +9475,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Hereford Street,23,,Millichamp,Wm.,traveller,vision_ocr
 1914,Hereford Street,24,,Hayward,Robt. Jas.,Ironworker,vision_ocr
 1914,Hereford Street,25,,Christopeher,D. J.,G.W.R.,vision_ocr
-1914,Hereford Street,,,,,(return),vision_ocr
 1914,Hereford Street,,,,ST. MATTHEW'S CHURCH,,vision_ocr
 1914,Hereford Street,26,,Sidney,Mrs. M. A.,,vision_ocr
 1914,Hereford Street,27,,Faulks,Wm.,Labourer,vision_ocr
@@ -9574,7 +9545,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Hewertson Street,36,,Boon,Henry,wireman,vision_ocr
 1914,Hewertson Street,,,,,here is Evans Street,vision_ocr
 1914,Hewertson Street,,,,SHAFTESBURY STREET SCHOOLS,,vision_ocr
-1914,Hewertson Street,,,,,(return),vision_ocr
 1914,Hewertson Street,48,,Howell,Edward,Fitter,vision_ocr
 1914,Hewertson Street,49,,Williams,James,collier,vision_ocr
 1914,Hewertson Street,50,,Naish,Alfred,,vision_ocr
@@ -9769,7 +9739,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,High Street,,,Ltd.,Newport & S. W. Wine and Spirit Co.,,vision_ocr
 1914,High Street,46,,Jones,A. E.,,vision_ocr
 1914,High Street,47,,,Newport Trimming Shop,,vision_ocr
-1914,High Street,48,,Watkins,Wm. jun.,,vision_ocr
+1914,High Street,48,,"Watkins, Jun.",Wm.,,vision_ocr
 1914,High Street,49,Greyhound Hotel,Carter,George,,vision_ocr
 1914,High Street,50,,,Greenland & Co.,"stationers and fancy dealers, Noah's Ark Corrider",vision_ocr
 1914,High Street,,,,Marks & Spencer Ltd.,1d. bazaar,vision_ocr
@@ -10103,7 +10073,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Jedburgh Street,55,,Sims,Robert,trimmer,vision_ocr
 1914,Jedburgh Street,57,,Clarke,Henry,Labourer,vision_ocr
 1914,Jedburgh Street,59,,Dwyer,Robert,pilotsman,vision_ocr
-1914,Jedburgh Street,61,,Davies,Aug'. H. junr.,labr,vision_ocr
+1914,Jedburgh Street,61,,"Davies, Jun.",Aug'. H.,labr,vision_ocr
 1914,Jedburgh Street,63,,Smith,Dd. Wm.,Labourer,vision_ocr
 1914,Jedburgh Street,65,,Brunnock,John,blacksmh,vision_ocr
 1914,Jedburgh Street,67,,Jarman,William,Platelayer,vision_ocr
@@ -10155,7 +10125,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Jedburgh Street,38,,Roberts,Geo. C.,fish bar,vision_ocr
 1914,Jedburgh Street,36,,Taylor,W. H.,dk. guard,vision_ocr
 1914,Jedburgh Street,34,,Richards,Wm. John,labr,vision_ocr
-1914,Jedburgh Street,32,,Morgan,Theophilus junr,,vision_ocr
+1914,Jedburgh Street,32,,"Morgan, Jun.",Theophilus,,vision_ocr
 1914,Jedburgh Street,30,,Dalley,Tom,Painter,vision_ocr
 1914,Jedburgh Street,28,,Welsher,Johathan,labr,vision_ocr
 1914,Jedburgh Street,26,,Richardson,Philip,,vision_ocr
@@ -10278,7 +10248,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Jones Street,35,,Halse,Mrs. Elizabeth,,vision_ocr
 1914,Jones Street,36,,Jones,Thomas,,vision_ocr
 1914,Jones Street,37,,Vokins,W.,Grocer,vision_ocr
-1914,Jones Street,,,,,(return),vision_ocr
 1914,Jones Street,38,,Daymond,S. W.,Grocer,vision_ocr
 1914,Jones Street,39,,Robinson,Thomas A.,,vision_ocr
 1914,Jones Street,40,,Whiting,Thomas,Labourer,vision_ocr
@@ -10324,7 +10293,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Junction Road,4,,Howell,Fredk.,Labourer,vision_ocr
 1914,Junction Road,5,,Hughes,Shadrach,collier,vision_ocr
 1914,Junction Road,6,,Hurley,Hy.,gas stoker,vision_ocr
-1914,Junction Road,7,,Holmes,Ed. jun.,Bricklayer,vision_ocr
+1914,Junction Road,7,,"Holmes, Jun.",Ed.,Bricklayer,vision_ocr
 1914,Junction Road,8,,Brooks,Wm.,Ironworker,vision_ocr
 1914,Junction Road,,,,,here is Bishop Street,vision_ocr
 1914,Junction Road,9,,Walsh,John,Labourer,vision_ocr
@@ -10343,7 +10312,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Keene Street,15,,Berry,Samuel,Ironworker,vision_ocr
 1914,Keene Street,17,,Nichol,Wm. Jas.,Ironworker,vision_ocr
 1914,Keene Street,,,,,Vacant sites,vision_ocr
-1914,Keene Street,,,,,(return),vision_ocr
 1914,Keene Street,10,,Edwards,John,boilermkr,vision_ocr
 1914,Keene Street,8,,Davies,Job,Ironworker,vision_ocr
 1914,Keene Street,6,,Davies,Alfred,Ironworker,vision_ocr
@@ -10356,7 +10324,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Kelvedon Street,8,,Gillham,F. G.,boilermaker,vision_ocr
 1914,Kelvedon Street,10,,Adlington,Wm. Benj.,dlr,vision_ocr
 1914,Kelvedon Street,,,,,Vacant sites,vision_ocr
-1914,Kelvedon Street,,,,,(return),vision_ocr
 1914,Kelvedon Street,,,,,Vacant sites,vision_ocr
 1914,Kelvedon Street,7,,Sheppard,Thos.,Ironworker,vision_ocr
 1914,Kelvedon Street,9,,London,Wm. G.,Ironworker,vision_ocr
@@ -10373,7 +10340,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Kenilworth Road,15,,Paterson,G. W. W.,Ironworker,vision_ocr
 1914,Kenilworth Road,17,,Williams,Henry,prof.golf'r,vision_ocr
 1914,Kenilworth Road,19,,,,,vision_ocr
-1914,Kenilworth Road,,,,,(return),vision_ocr
 1914,Kenilworth Road,20,,Stevenston,Thos.,Ironworker,vision_ocr
 1914,Kenilworth Road,18,,Morris,Wm.,sheetweigher,vision_ocr
 1914,Kenilworth Road,16,,Hayes,John P.,ironwrkr,vision_ocr
@@ -10390,7 +10356,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Kensington Grove,5,,Holder,William,,vision_ocr
 1914,Kensington Grove,7,,Blair,Archibald,,vision_ocr
 1914,Kensington Grove,9,,Hatfield,Mrs. Sarah,,vision_ocr
-1914,Kensington Grove,,,,,(return),vision_ocr
 1914,Kensington Grove,12,,Fletcher,Robert,,vision_ocr
 1914,Kensington Grove,10,,Clarke,Herbert W.,,vision_ocr
 1914,Kensington Grove,8,,Hodges,Harry,decorator,vision_ocr
@@ -10646,7 +10611,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Lewis Street,2,,Hughes,Chas.,H.M.C.,vision_ocr
 1914,Lewis Street,3,,,Void,,vision_ocr
 1914,Lewis Street,4,,Fitzgerald,Thos.,Labourer,vision_ocr
-1914,Lewis Street,5,,Parkes,J. H. jun.,smith,vision_ocr
+1914,Lewis Street,5,,"Parkes, Jun.",J. H.,smith,vision_ocr
 1914,Lewis Street,6,,Jones,Jos. H.,Fitter,vision_ocr
 1914,Lewis Street,7,,Brooks,Harry,Labourer,vision_ocr
 1914,Lewis Street,,,Harbour,Walter,,vision_ocr
@@ -10821,7 +10786,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Lilleshall Street,7,,Boswell,Richard,fireman,vision_ocr
 1914,Lilleshall Street,5,,Pugh,Fred,Ironworker,vision_ocr
 1914,Lilleshall Street,3,,Ayres,Frederick,Labourer,vision_ocr
-1914,Lilleshall Street,1,,Carwardine,John Wm.,i.w.,vision_ocr
+1914,Lilleshall Street,1,,Carwardine,John Wm.,Ironworker,vision_ocr
 1914,Linden Road,,,,Somerton Garden Estate (LEFT HAND SIDE.),,vision_ocr
 1914,Linden Road,,,Vacant sites,,,vision_ocr
 1914,Linden Road,,Penrhyn,Edwards,Mrs. Kate,,vision_ocr
@@ -10934,7 +10899,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Lime Street,6,,Lamprey,Edgar,Cranedriver,vision_ocr
 1914,Lime Street,4,,Manship,Abram,stevedore,vision_ocr
 1914,Lime Street,2,,,,,vision_ocr
-1914,Linton Street,1,,Coleman,Samuel senr.,,vision_ocr
+1914,Linton Street,1,,"Coleman, Sen.",Samuel,,vision_ocr
 1914,Linton Street,3,,Hayes,Dennis,hobbler,vision_ocr
 1914,Linton Street,5,,Hayes,Ernest,seaman,vision_ocr
 1914,Linton Street,7,,Vickery,John,Labourer,vision_ocr
@@ -10968,7 +10933,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Liscombe Street,46,,Kitson,Thomas,Ironworker,vision_ocr
 1914,Liscombe Street,48,,Willings,Job,Ironworker,vision_ocr
 1914,Liscombe Street,50,,Campbell,Jos.,boilermaker,vision_ocr
-1914,Liscombe Street,,,,,(return),vision_ocr
 1914,Liscombe Street,57,,Smith,Isaiah,Ironworker,vision_ocr
 1914,Liscombe Street,55,,Carless,James,Ironworker,vision_ocr
 1914,Liscombe Street,53,,Williams,Enoch,Ironworker,vision_ocr
@@ -11003,7 +10967,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Liverpool Street,5,,Phelps,Wm. W.,bricklayer,vision_ocr
 1914,Liverpool Street,7,,Williams,Richard,carptr,vision_ocr
 1914,Liverpool Street,9,,Cornish,Wm.,engine driver,vision_ocr
-1914,Liverpool Street,,,,,(return),vision_ocr
 1914,Liverpool Street,16,,Mitchell,Thomas,Tailor,vision_ocr
 1914,Liverpool Street,14,,Harris,Dd.,boilermaker,vision_ocr
 1914,Liverpool Street,12,,Charstensen,Kristian,,vision_ocr
@@ -11051,7 +11014,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Livingstone Place,36,,Munn,Arthur J.,Ironworker,vision_ocr
 1914,Livingstone Place,37,,Lyne,Robert,Labourer,vision_ocr
 1914,Livingstone Place,38,,Taylor,Louis G.,motorman,vision_ocr
-1914,Livingstone Place,,,,,(return),vision_ocr
 1914,Livingstone Place,39,,Jones,George,Richard,vision_ocr
 1914,Livingstone Place,40,,Owen,William,Labourer,vision_ocr
 1914,Livingstone Place,41,,Probert,Wm. J.,Blacksmith,vision_ocr
@@ -11288,7 +11250,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Lloyd Street,23,,Pitt,Edwin,Labourer,vision_ocr
 1914,Lloyd Street,25,,Davies,James,,vision_ocr
 1914,Lloyd Street,27,,Edwards,Thos.,marker,vision_ocr
-1914,Lloyd Street,29,,Edwards,T. junr.,Ironworker,vision_ocr
+1914,Lloyd Street,29,,"Edwards, Jun.",T.,Ironworker,vision_ocr
 1914,Lloyd Street,31,,Jones,Tom,Ironworker,vision_ocr
 1914,Lloyd Street,33,,Jackson,Alfred,Ironworker,vision_ocr
 1914,Lloyd Street,35,,Tyrrell,Wm.,roadman,vision_ocr
@@ -11580,7 +11542,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Magor Street,62,,Arnold,Frank,Ironworker,vision_ocr
 1914,Magor Street,60,,Lewis,Harry,Ironworker,vision_ocr
 1914,Magor Street,58,,Aston,George,Ironworker,vision_ocr
-1914,Magor Street,56,,Whild,Thomas junr.,,vision_ocr
+1914,Magor Street,56,,"Whild, Jun.",Thomas,,vision_ocr
 1914,Magor Street,54,,Kelly,Herbert Wm.,Ironworker,vision_ocr
 1914,Magor Street,52,,Yeates,Samuel,Ironworker,vision_ocr
 1914,Magor Street,50,,Jones,Jas.,mill worker,vision_ocr
@@ -12975,7 +12937,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Oakley Street,6,,Meeson,Wm. R.,fireman,vision_ocr
 1914,Oakley Street,8,,Phillips,Benj.,engineer,vision_ocr
 1914,Oakley Street,10,,Goodwin,John,ironwoker,vision_ocr
-1914,Oakley Street,12,,James,Aubrey,Steelworker,vision_ocr
+1914,Oakley Street,12,,Aubrey,James,Steelworker,vision_ocr
 1914,Oakley Street,14,,Clarke,Chas.,Ironworker,vision_ocr
 1914,Oakley Street,16,,Williams,Joseph Henry,Ironworker,vision_ocr
 1914,Oakley Street,18,,White,Joseph,Labourer,vision_ocr
@@ -13089,7 +13051,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Orchard Street,27,,Birt,William,stoker,vision_ocr
 1914,Orchard Street,29,,Hobbs,Mrs. Sarah,,vision_ocr
 1914,Orchard Street,31,,Chaplin,Bert,guard,vision_ocr
-1914,Orchard Street,33,,Thomas,Tom,Fitter,vision_ocr
+1914,Orchard Street,33,,Tom,Thomas,Fitter,vision_ocr
 1914,Orchard Street,35,,Harris,Ernest Edward,motorman,vision_ocr
 1914,Orchard Street,37,,Grinnell,Wm. Geo.,labr,vision_ocr
 1914,Orchard Street,39,,Watt,Albert,Labourer,vision_ocr
@@ -13222,7 +13184,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Park Square,11,The Mount,Williams,Herbt. Egerton,Surgeon,vision_ocr
 1914,Park Square,12,,Smith,A. H.,,vision_ocr
 1914,Park Square,13,Balmoral Villa,Thomas,W. Calvin,,vision_ocr
-1914,Park Square,,,,,(return),vision_ocr
 1914,Park Square,14-15,,Stanley,Mrs. S. A.,,vision_ocr
 1914,Park Square,16,,Williams,Wallace R.,,vision_ocr
 1914,Park Square,17,,Evans,Mrs. Samuel,,vision_ocr
@@ -13273,7 +13234,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Penllyn Avenue,34,,Albert,William,Mason,vision_ocr
 1914,Penllyn Avenue,36,,Albert,,Mason,vision_ocr
 1914,Penllyn Avenue,,,West Park Steam Laundry Company Ltd.,,,vision_ocr
-1914,Penllyn Avenue,,,,,(return),vision_ocr
 1914,Penllyn Avenue,37,,James,Albert,Oliver,vision_ocr
 1914,Penllyn Avenue,35,,Wiggins,James,,vision_ocr
 1914,Penllyn Avenue,33,,Rose,Edwd. J.,,vision_ocr
@@ -13303,7 +13263,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Pentonville,7,Silverton House,Seidler,Wm.,,vision_ocr
 1914,Pentonville,8,Gwynfa,Morris,Abraham,,vision_ocr
 1914,Pentonville,,,Tredegar Estate office,,,vision_ocr
-1914,Pentonville,,,,,(return),vision_ocr
 1914,Pentonville,9,COUNTY COUNCIL OFFICES,Gustard,H. Stafford,Clerk,vision_ocr
 1914,Pentonville,,,Wm.,,Tanner,vision_ocr
 1914,Pentonville,,,Dr. Rocyn,County Health Department,Jones,vision_ocr
@@ -13351,7 +13310,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Portskewett Street,3,,Bishop,Albert,,vision_ocr
 1914,Portskewett Street,5,,Potts,James,Ironworker,vision_ocr
 1914,Portskewett Street,7,,Andrews,Alfred,Ironworker,vision_ocr
-1914,Portskewett Street,9,,Windsor,M. junr.,Ironworker,vision_ocr
+1914,Portskewett Street,9,,"Windsor, Jun.",M.,Ironworker,vision_ocr
 1914,Portskewett Street,11,,Davies,Mrs. Edith,,vision_ocr
 1914,Portskewett Street,13,,Gibson,Henry William,,vision_ocr
 1914,Portskewett Street,15,,Price,John,,vision_ocr
@@ -13359,7 +13318,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Portskewett Street,19,,Mitchell,Thos.,Ironworker,vision_ocr
 1914,Portskewett Street,21,,Evans,Samuel,Ironworker,vision_ocr
 1914,Portskewett Street,23,,Jones,John,Ironworker,vision_ocr
-1914,Portskewett Street,25,,Windsor,Mark senr.,,vision_ocr
+1914,Portskewett Street,25,,"Windsor, Sen.",Mark,,vision_ocr
 1914,Portskewett Street,27,,Meredith,William Henry,,vision_ocr
 1914,Portskewett Street,29,,Flyn,Mrs. B.,,vision_ocr
 1914,Portskewett Street,31,,Wilson,J. H.,Ironworker,vision_ocr
@@ -14123,7 +14082,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Redland Street,102,,Larsen,Thomas,engineer,vision_ocr
 1914,Redland Street,100,,Snell,Wm.,glass works,vision_ocr
 1914,Redland Street,98,,Sales,Thos. W.,Bottlemaker,vision_ocr
-1914,Redland Street,96,,Thomas,Lewis,Carpenter,vision_ocr
+1914,Redland Street,96,,Lewis,Thomas,Carpenter,vision_ocr
 1914,Redland Street,94,,Bryant,Edward,,vision_ocr
 1914,Redland Street,92,,Max,George,railwayman,vision_ocr
 1914,Redland Street,90,,Bullen,John,shunter,vision_ocr
@@ -14905,7 +14864,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,St. Julian Street,22,,Carnell,Thos.,Labourer,vision_ocr
 1914,St. Julian Street,23,,Oakley,Charles,,vision_ocr
 1914,St. Julian Street,24,,Jones,William J.,printer,vision_ocr
-1914,St. Julian Street,25,,Deardon,J. junr.,Painter,vision_ocr
+1914,St. Julian Street,25,,"Deardon, Jun.",J.,Painter,vision_ocr
 1914,St. Julian Street,26,,Locke,Wm.,Labourer,vision_ocr
 1914,St. Julian Street,27,,Bromley,Mrs. Ann,shop,vision_ocr
 1914,St. Julian Street,28,,,,Void,vision_ocr
@@ -14913,8 +14872,8 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,St. Julian Street,30,,Hull,Samuel,guard,vision_ocr
 1914,St. Julian's Avenue,,,(RIGHT HAND SIDE.),,,vision_ocr
 1914,St. Julian's Avenue,2,The Lodge,Hazell,Mrs. A.,,vision_ocr
-1914,St. Julian's Avenue,4,Hazelmene,Thomas,Gwilym,,vision_ocr
-1914,St. Julian's Avenue,6,Sunnydale,Thomas,Lewis,,vision_ocr
+1914,St. Julian's Avenue,4,Hazelmene,Gwilym,Thomas,,vision_ocr
+1914,St. Julian's Avenue,6,Sunnydale,Lewis,Thomas,,vision_ocr
 1914,St. Julian's Avenue,,,,,House building,vision_ocr
 1914,St. Julian's Avenue,,,,,Vacant sites,vision_ocr
 1914,St. Julian's Avenue,,,Galliford,David Robert,,vision_ocr
@@ -15046,7 +15005,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,St. Mary Street,48,,Evans,John,Baker,vision_ocr
 1914,St. Mary Street,49,,Fishwick,Albert H. D.,,vision_ocr
 1914,St. Mary Street,50,,Absolom,John,Labourer,vision_ocr
-1914,St. Mary Street,51,,Davies,Jonathan junr.,,vision_ocr
+1914,St. Mary Street,51,,"Davies, Jun.",Jonathan,,vision_ocr
 1914,St. Mary Street,52,,Smith,Thos. H.,plumber,vision_ocr
 1914,St. Mary Street,53,,Harris,John,Labourer,vision_ocr
 1914,St. Mary Street,54,,Abbott,George,Labourer,vision_ocr
@@ -15417,7 +15376,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Shaftesbury Street,54-52,,,Workmen's Reform Clb,,vision_ocr
 1914,Shaftesbury Street,50,,Wynn,Robert,steam haulage contractor & gen car'r,vision_ocr
 1914,Shaftesbury Street,46,,Ltd.,W. W. Ware & Co.,,vision_ocr
-1914,Shaftesbury Street,44,,Pugsley,J. junr.,shoeing smith,vision_ocr
+1914,Shaftesbury Street,44,,"Pugsley, Jun.",J.,shoeing smith,vision_ocr
 1914,Shaftesbury Street,,,Ltd.,Armour & Co.,meat importers,vision_ocr
 1914,Shaftesbury Street,42,,Ltd.,Swift Beef Co.,,vision_ocr
 1914,Shaftesbury Street,40,,Gradden,John,engineer,vision_ocr
@@ -15829,7 +15788,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Stafford Road,19,,Potterat,Henry,confctner,vision_ocr
 1914,Stafford Road,21,,Day Alf.,Victor,salesman,vision_ocr
 1914,Stafford Road,23,,Griffiths,Thos.,weighman,vision_ocr
-1914,Stafford Road,25,,Thomas,Jesse,Fitter,vision_ocr
+1914,Stafford Road,25,,Jesse,Thomas,Fitter,vision_ocr
 1914,Stafford Road,27,,Davies,George E.,,vision_ocr
 1914,Stafford Road,29,,Bond,B. W.,,vision_ocr
 1914,Stafford Road,31,,James,,,vision_ocr
@@ -15905,7 +15864,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Stockton Road,10,,Webb,W. H. A.,,vision_ocr
 1914,Stockton Road,12,,Salter,Thomas,boilermakr,vision_ocr
 1914,Stockton Road,14,,Dyer,Thos.,ironfoundre,vision_ocr
-1914,Stockton Road,16,,Dyer,Thos. Geo. junr.,ironfounder,vision_ocr
+1914,Stockton Road,16,,"Dyer, Jun.",Thos. Geo.,ironfounder,vision_ocr
 1914,Stockton Road,18,,Edwards,George,Builder,vision_ocr
 1914,Stockton Road,20,,Fielder,Thos.,rubber wkr,vision_ocr
 1914,Stockton Road,22,,Edwards,Ralph,Mason,vision_ocr
@@ -15980,7 +15939,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Stockton Road,57,,Green,Fredk. Edgar,ptr.,vision_ocr
 1914,Stockton Road,55,,Phillips,Ed. Gorvin,cptr,vision_ocr
 1914,Stockton Road,53,,Hartland,Jas. S.,Clerk,vision_ocr
-1914,Stockton Road,51,,Jones,Chas. junr.,Builder,vision_ocr
+1914,Stockton Road,51,,"Jones, Jun.",Chas.,Builder,vision_ocr
 1914,Stockton Road,,,,here is Oak Street,,vision_ocr
 1914,Stockton Road,49,,Blatchley,Fred,,vision_ocr
 1914,Stockton Road,47,,Williams,Charles,Police,vision_ocr
@@ -15999,7 +15958,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Stockton Road,21,,Smith,William,traveller,vision_ocr
 1914,Stockton Road,19,,Beard,Charles L.,shipwright,vision_ocr
 1914,Stockton Road,,,,here is Filey Road,,vision_ocr
-1914,Stockton Road,17,,Thomas,Tom,mar. engnr,vision_ocr
+1914,Stockton Road,17,,Tom,Thomas,mar. engnr,vision_ocr
 1914,Stockton Road,15,,Rees,William,Fitter,vision_ocr
 1914,Stockton Road,13,,Dent,Tom,Labourer,vision_ocr
 1914,Stockton Road,11,,Tucker,William,,vision_ocr
@@ -16484,7 +16443,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Temple Street,,NAVvIES' MISSION ROOM,,,,vision_ocr
 1914,Temple Street,10,,Boreham,H. J.,decorator,vision_ocr
 1914,Temple Street,,,Brownscombe,A. W.,Builder and Contractor,vision_ocr
-1914,Temple Street,,,,,(return),vision_ocr
 1914,Temple Street,11,,Cambray,Harry,Painter,vision_ocr
 1914,Temple Street,12,,Elworthy,Wm. Robert,,vision_ocr
 1914,Temple Street,13,,Godwin,John,Labourer,vision_ocr
@@ -16544,7 +16502,6 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Trinity Place,3,,Morrison,James,,vision_ocr
 1914,Trinity Place,4,,Maher,Chas. Ed.,trimmer,vision_ocr
 1914,Trinity Place,5,,Gearon,Michael,trimmer,vision_ocr
-1914,Trinity Place,,,,,(return),vision_ocr
 1914,Trinity Place,6,,Hannan,John,boilermkr,vision_ocr
 1914,Trinity Place,7,,Lee,jr. Anthony,Labourer,vision_ocr
 1914,Trinity Place,8,,O'Brien,Daniel,Labourer,vision_ocr
@@ -16582,7 +16539,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Tunnel Terrace,2,,Ryder,Wm.,inspctr G.W.R.,vision_ocr
 1914,Tunnel Terrace,3,,Thorne,Mrs. Sarah,,vision_ocr
 1914,Tunnel Terrace,4,,Brown,Fredk.,plasterer,vision_ocr
-1914,Tunnel Terrace,5,,Weight,George H. junr.,,vision_ocr
+1914,Tunnel Terrace,5,,"Weight, Jun.",George H.,,vision_ocr
 1914,Tunnel Terrace,6,,Thomas,Fredk. J.,Clerk,vision_ocr
 1914,Tunnel Terrace,7,,Haines,J. S.,railway clerk,vision_ocr
 1914,Tunnel Terrace,8,,Watkins,Reg. J.,checker,vision_ocr
@@ -16685,9 +16642,9 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Upton Road,26,,Phillips,Godfrey,,vision_ocr
 1914,Upton Road,24,,Kicke,J. Le C.,Fitter,vision_ocr
 1914,Upton Road,22,,Rendell,Wm.,signalman,vision_ocr
-1914,Upton Road,20,,Mitchell,Thos. Wm. junr.,,vision_ocr
+1914,Upton Road,20,,"Mitchell, Jun.",Thos. Wm.,,vision_ocr
 1914,Upton Road,18,,Cleverly,Frank,Gardener,vision_ocr
-1914,Upton Road,16,,Francis,Jenkyn,,vision_ocr
+1914,Upton Road,16,,Jenkyn,Francis,,vision_ocr
 1914,Upton Road,14,,Pobjoy,Chas.,Foreman,vision_ocr
 1914,Upton Road,12,,Mitchell,Thomas W.,senr.,vision_ocr
 1914,Upton Road,10,,Garland,Herbert,Gardener,vision_ocr
@@ -16763,105 +16720,105 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Victoria Avenue,28,,Webber,James,Builder,vision_ocr
 1914,Victoria Avenue,29,,Whittaker,Albt. E.,Painter,vision_ocr
 1914,Victoria Avenue,30,Glencoe Villa,Bristow,Frank,,vision_ocr
-1914,Victoria Road,31,,Hylands,Geo. H.,,vision_ocr
-1914,Victoria Road,32,,Holbrook,Wm. J.,florist,vision_ocr
-1914,Victoria Road,33,,Spencer,Geo. H.,Tailor,vision_ocr
-1914,Victoria Road,34,,Service,John R.,,vision_ocr
-1914,Victoria Road,35,May Villa,Turner,H. A. W.,,vision_ocr
-1914,Victoria Road,36,,Fraser,David,,vision_ocr
-1914,Victoria Road,37,,Barrett,Mrs. A. Winifred,,vision_ocr
-1914,Victoria Road,38,,Berry,James,verger,vision_ocr
-1914,Victoria Road,39,,Harwood,Mrs. Eliza,,vision_ocr
-1914,Victoria Road,40,Tynte Cottage,Williams,Ralph,,vision_ocr
-1914,Victoria Road,41,,Jones,Joseph,Blacksmith,vision_ocr
-1914,Victoria Road,42,,Holcombe,Hy.,signalmn,vision_ocr
-1914,Victoria Road,43,,Brooks,Mrs. Emily,,vision_ocr
-1914,Victoria Road,44,,Walters,Fredk. Wm,crpt,vision_ocr
-1914,Victoria Road,45,,Vowles,Thos.,Labourer,vision_ocr
-1914,Victoria Road,,,Vowles,Arthur M.,Haulier,vision_ocr
-1914,Victoria Road,,,Davies,William,,vision_ocr
-1914,Victoria Road,46,,Wilson,Miss H. E.,,vision_ocr
-1914,Victoria Road,47,,Hayes,George,,vision_ocr
-1914,Victoria Road,48,,Ball,Tom,,vision_ocr
-1914,Victoria Road,49,,Hall,Mrs. Emma,,vision_ocr
-1914,Victoria Road,49A,,Bryant,A. T.,,vision_ocr
-1914,Victoria Road,49B,,Jones,Henry,plumber,vision_ocr
-1914,Victoria Road,50,,Metcalfe,James,,vision_ocr
-1914,Victoria Road,51,,Cole,David,,vision_ocr
-1914,Victoria Road,52,,Holbrook,Mrs. E.,,vision_ocr
-1914,Victoria Road,53,,Michael Evans,Rev. D.,,vision_ocr
-1914,Victoria Road,54,,Williams,W. J. G.,Registrar of Births & Deaths,vision_ocr
-1914,Victoria Road,55,,Williams,J. A. D.,,vision_ocr
-1914,Victoria Road,56,,Maloney,Thomas,gardenr,vision_ocr
-1914,Victoria Road,57,,Harward,Miss M. A.,,vision_ocr
-1914,Victoria Road,58,Rosenheim,Dix,Mrs. R.,,vision_ocr
-1914,Victoria Road,59,Lindens,Harper,Miss M.,,vision_ocr
-1914,Victoria Road,60,,Thackwell,Fred W.,,vision_ocr
-1914,Victoria Road,61,,Harness,Geo. Ed.,seaman,vision_ocr
-1914,Victoria Road,62,,Whittaker,Geo. Henry,,vision_ocr
-1914,Victoria Road,63,,Bennett,Edwin,,vision_ocr
-1914,Victoria Road,64,,Evans,Thos. Jas.,Ironworker,vision_ocr
-1914,Victoria Road,65,,Tweedy,Herbert E.,Clerk,vision_ocr
-1914,Victoria Road,66,,Whitehouse,James,,vision_ocr
-1914,Victoria Road,67,,McLellan,Stanley M.,,vision_ocr
-1914,Victoria Road,68,Brynderyn,Brown,L. J.,,vision_ocr
-1914,Victoria Road,69,,Rowland,Arthur,,vision_ocr
-1914,Victoria Road,70,,Taylor,Frederick H.,,vision_ocr
-1914,Victoria Road,71,Gunnersbury,Lucan-Davies,Rev. W. T.,,vision_ocr
-1914,Victoria Road,72,Dundree,Stokes,R. G. B.,,vision_ocr
-1914,Victoria Road,73,Sunny side,Manhire,Mrs. M. E.,,vision_ocr
-1914,Victoria Road,74,Churchill Villa,Felton,T. J.,,vision_ocr
-1914,Victoria Road,75,Mendip Villa,,,,vision_ocr
-1914,Victoria Road,76,,Markin,George Henry,,vision_ocr
-1914,Victoria Road,77,,Berry,Mrs. Lydia,,vision_ocr
-1914,Victoria Road,78,,Davies,William,smith,vision_ocr
-1914,Victoria Road,79,,Homer,Albert,Police,vision_ocr
-1914,Victoria Road,80,,Hill,Ernest Geo.,smith,vision_ocr
-1914,Victoria Road,81,,Johns,Henry,bricklayer,vision_ocr
-1914,Victoria Road,82,,Francis,Mrs A. B.,,vision_ocr
-1914,Victoria Road,83,,Venn,John James,,vision_ocr
-1914,Victoria Road,84,,Thomas,Jos. B.,boilermkr,vision_ocr
-1914,Victoria Road,85,,Bray,George William,,vision_ocr
-1914,Victoria Road,86,,Alker,Jas.,Watchmaker,vision_ocr
-1914,Victoria Road,87,,Bradford,Walter,foreman mason,vision_ocr
-1914,Victoria Road,88,,Mills,Allen,florist,vision_ocr
-1914,Victoria Road,89,,Mitchell,William Henry,,vision_ocr
-1914,Victoria Road,90,,Coward,Edwd.,Gardener,vision_ocr
-1914,Victoria Road,91,,Cooper,Henry,engineer,vision_ocr
-1914,Victoria Road,92,,Burbidge,Frank John,,vision_ocr
-1914,Victoria Road,93,Avenue Villa,Rutter,Jas.,,vision_ocr
-1914,Victoria Road,94,,Bannister,G. H.,schoolmsr,vision_ocr
-1914,Victoria Road,95,,Shopland,Chas.,Builder,vision_ocr
-1914,Victoria Road,96,Fernside,Hawkins,Edwd.,,vision_ocr
-1914,Victoria Road,97,Holt Villa,Lane,George,,vision_ocr
-1914,Victoria Road,,,Lane,Percy,sign writer,vision_ocr
-1914,Victoria Road,98,Swiss Villa,Graham,John,,vision_ocr
-1914,Victoria Road,99,Marienberg,Parkinson,J.,,vision_ocr
-1914,Victoria Road,100,,Williams,C. G.,Registrar of Births and Deaths,vision_ocr
-1914,Victoria Road,101,,Williams,Miss S. A.,,vision_ocr
-1914,Victoria Road,,Victoria nursery,Holbrook,W.,,vision_ocr
-1914,Victoria Road,102,,Sturley,Wm.,lathrender,vision_ocr
-1914,Victoria Road,103,,Morgan,Arthur,Painter,vision_ocr
-1914,Victoria Road,104,,Shattock,Jas.,Ironworker,vision_ocr
-1914,Victoria Road,106,Cowling Cottage,Taylor,Mrs. Mary,,vision_ocr
-1914,Victoria Road,107,,Jory,Geo.,cab proprietor,vision_ocr
-1914,Victoria Road,108,,Williams,Robert J.,roller,vision_ocr
-1914,Victoria Road,,Clyde Villa,,,,vision_ocr
-1914,Victoria Road,109,Silverton Villa,Fry,Robt.,,vision_ocr
-1914,Victoria Road,110,,Chesterton,W.,Butcher,vision_ocr
-1914,Victoria Road,111,,Harvey,John,Baker,vision_ocr
-1914,Victoria Road,112,,Jenkins,Mrs. W.,,vision_ocr
-1914,Victoria Road,113,,Stone,George,,vision_ocr
-1914,Victoria Road,114,,Jones,George,assistant,vision_ocr
-1914,Victoria Road,120,,Haynes,A. E.,seaman,vision_ocr
-1914,Victoria Road,121,,Thomas,Thos.,traveller,vision_ocr
-1914,Victoria Road,122,,Stephenson,Harold,Ironworker,vision_ocr
-1914,Victoria Road,123,,Dodds,Robt. J.,Clerk,vision_ocr
-1914,Victoria Road,124,,Padden,Hy.,asst. managr,vision_ocr
-1914,Victoria Road,125,,Sanders,Joseph,assistant,vision_ocr
-1914,Victoria Road,126,,Reeves,Hy. John,printer,vision_ocr
-1914,Victoria Road,127,,Chave,Mrs. Hannah,,vision_ocr
-1914,Victoria Road,128,,Evans,Alfred Aug.,,vision_ocr
+1914,Victoria Avenue,31,,Hylands,Geo. H.,,vision_ocr
+1914,Victoria Avenue,32,,Holbrook,Wm. J.,florist,vision_ocr
+1914,Victoria Avenue,33,,Spencer,Geo. H.,Tailor,vision_ocr
+1914,Victoria Avenue,34,,Service,John R.,,vision_ocr
+1914,Victoria Avenue,35,May Villa,Turner,H. A. W.,,vision_ocr
+1914,Victoria Avenue,36,,Fraser,David,,vision_ocr
+1914,Victoria Avenue,37,,Barrett,Mrs. A. Winifred,,vision_ocr
+1914,Victoria Avenue,38,,Berry,James,verger,vision_ocr
+1914,Victoria Avenue,39,,Harwood,Mrs. Eliza,,vision_ocr
+1914,Victoria Avenue,40,Tynte Cottage,Williams,Ralph,,vision_ocr
+1914,Victoria Avenue,41,,Jones,Joseph,Blacksmith,vision_ocr
+1914,Victoria Avenue,42,,Holcombe,Hy.,signalmn,vision_ocr
+1914,Victoria Avenue,43,,Brooks,Mrs. Emily,,vision_ocr
+1914,Victoria Avenue,44,,Walters,Fredk. Wm,crpt,vision_ocr
+1914,Victoria Avenue,45,,Vowles,Thos.,Labourer,vision_ocr
+1914,Victoria Avenue,,,Vowles,Arthur M.,Haulier,vision_ocr
+1914,Victoria Avenue,,,Davies,William,,vision_ocr
+1914,Victoria Avenue,46,,Wilson,Miss H. E.,,vision_ocr
+1914,Victoria Avenue,47,,Hayes,George,,vision_ocr
+1914,Victoria Avenue,48,,Ball,Tom,,vision_ocr
+1914,Victoria Avenue,49,,Hall,Mrs. Emma,,vision_ocr
+1914,Victoria Avenue,49A,,Bryant,A. T.,,vision_ocr
+1914,Victoria Avenue,49B,,Jones,Henry,plumber,vision_ocr
+1914,Victoria Avenue,50,,Metcalfe,James,,vision_ocr
+1914,Victoria Avenue,51,,Cole,David,,vision_ocr
+1914,Victoria Avenue,52,,Holbrook,Mrs. E.,,vision_ocr
+1914,Victoria Avenue,53,,Michael Evans,Rev. D.,,vision_ocr
+1914,Victoria Avenue,54,,Williams,W. J. G.,Registrar of Births & Deaths,vision_ocr
+1914,Victoria Avenue,55,,Williams,J. A. D.,,vision_ocr
+1914,Victoria Avenue,56,,Maloney,Thomas,gardenr,vision_ocr
+1914,Victoria Avenue,57,,Harward,Miss M. A.,,vision_ocr
+1914,Victoria Avenue,58,Rosenheim,Dix,Mrs. R.,,vision_ocr
+1914,Victoria Avenue,59,Lindens,Harper,Miss M.,,vision_ocr
+1914,Victoria Avenue,60,,Thackwell,Fred W.,,vision_ocr
+1914,Victoria Avenue,61,,Harness,Geo. Ed.,seaman,vision_ocr
+1914,Victoria Avenue,62,,Whittaker,Geo. Henry,,vision_ocr
+1914,Victoria Avenue,63,,Bennett,Edwin,,vision_ocr
+1914,Victoria Avenue,64,,Evans,Thos. Jas.,Ironworker,vision_ocr
+1914,Victoria Avenue,65,,Tweedy,Herbert E.,Clerk,vision_ocr
+1914,Victoria Avenue,66,,Whitehouse,James,,vision_ocr
+1914,Victoria Avenue,67,,McLellan,Stanley M.,,vision_ocr
+1914,Victoria Avenue,68,Brynderyn,Brown,L. J.,,vision_ocr
+1914,Victoria Avenue,69,,Rowland,Arthur,,vision_ocr
+1914,Victoria Avenue,70,,Taylor,Frederick H.,,vision_ocr
+1914,Victoria Avenue,71,Gunnersbury,Lucan-Davies,Rev. W. T.,,vision_ocr
+1914,Victoria Avenue,72,Dundree,Stokes,R. G. B.,,vision_ocr
+1914,Victoria Avenue,73,Sunny side,Manhire,Mrs. M. E.,,vision_ocr
+1914,Victoria Avenue,74,Churchill Villa,Felton,T. J.,,vision_ocr
+1914,Victoria Avenue,75,Mendip Villa,,,,vision_ocr
+1914,Victoria Avenue,76,,Markin,George Henry,,vision_ocr
+1914,Victoria Avenue,77,,Berry,Mrs. Lydia,,vision_ocr
+1914,Victoria Avenue,78,,Davies,William,smith,vision_ocr
+1914,Victoria Avenue,79,,Homer,Albert,Police,vision_ocr
+1914,Victoria Avenue,80,,Hill,Ernest Geo.,smith,vision_ocr
+1914,Victoria Avenue,81,,Johns,Henry,bricklayer,vision_ocr
+1914,Victoria Avenue,82,,Francis,Mrs A. B.,,vision_ocr
+1914,Victoria Avenue,83,,Venn,John James,,vision_ocr
+1914,Victoria Avenue,84,,Thomas,Jos. B.,boilermkr,vision_ocr
+1914,Victoria Avenue,85,,Bray,George William,,vision_ocr
+1914,Victoria Avenue,86,,Alker,Jas.,Watchmaker,vision_ocr
+1914,Victoria Avenue,87,,Bradford,Walter,foreman mason,vision_ocr
+1914,Victoria Avenue,88,,Mills,Allen,florist,vision_ocr
+1914,Victoria Avenue,89,,Mitchell,William Henry,,vision_ocr
+1914,Victoria Avenue,90,,Coward,Edwd.,Gardener,vision_ocr
+1914,Victoria Avenue,91,,Cooper,Henry,engineer,vision_ocr
+1914,Victoria Avenue,92,,Burbidge,Frank John,,vision_ocr
+1914,Victoria Avenue,93,Avenue Villa,Rutter,Jas.,,vision_ocr
+1914,Victoria Avenue,94,,Bannister,G. H.,schoolmsr,vision_ocr
+1914,Victoria Avenue,95,,Shopland,Chas.,Builder,vision_ocr
+1914,Victoria Avenue,96,Fernside,Hawkins,Edwd.,,vision_ocr
+1914,Victoria Avenue,97,Holt Villa,Lane,George,,vision_ocr
+1914,Victoria Avenue,,,Lane,Percy,sign writer,vision_ocr
+1914,Victoria Avenue,98,Swiss Villa,Graham,John,,vision_ocr
+1914,Victoria Avenue,99,Marienberg,Parkinson,J.,,vision_ocr
+1914,Victoria Avenue,100,,Williams,C. G.,Registrar of Births and Deaths,vision_ocr
+1914,Victoria Avenue,101,,Williams,Miss S. A.,,vision_ocr
+1914,Victoria Avenue,,Victoria nursery,Holbrook,W.,,vision_ocr
+1914,Victoria Avenue,102,,Sturley,Wm.,lathrender,vision_ocr
+1914,Victoria Avenue,103,,Morgan,Arthur,Painter,vision_ocr
+1914,Victoria Avenue,104,,Shattock,Jas.,Ironworker,vision_ocr
+1914,Victoria Avenue,106,Cowling Cottage,Taylor,Mrs. Mary,,vision_ocr
+1914,Victoria Avenue,107,,Jory,Geo.,cab proprietor,vision_ocr
+1914,Victoria Avenue,108,,Williams,Robert J.,roller,vision_ocr
+1914,Victoria Avenue,,Clyde Villa,,,,vision_ocr
+1914,Victoria Avenue,109,Silverton Villa,Fry,Robt.,,vision_ocr
+1914,Victoria Avenue,110,,Chesterton,W.,Butcher,vision_ocr
+1914,Victoria Avenue,111,,Harvey,John,Baker,vision_ocr
+1914,Victoria Avenue,112,,Jenkins,Mrs. W.,,vision_ocr
+1914,Victoria Avenue,113,,Stone,George,,vision_ocr
+1914,Victoria Avenue,114,,Jones,George,assistant,vision_ocr
+1914,Victoria Avenue,120,,Haynes,A. E.,seaman,vision_ocr
+1914,Victoria Avenue,121,,Thomas,Thos.,traveller,vision_ocr
+1914,Victoria Avenue,122,,Stephenson,Harold,Ironworker,vision_ocr
+1914,Victoria Avenue,123,,Dodds,Robt. J.,Clerk,vision_ocr
+1914,Victoria Avenue,124,,Padden,Hy.,asst. managr,vision_ocr
+1914,Victoria Avenue,125,,Sanders,Joseph,assistant,vision_ocr
+1914,Victoria Avenue,126,,Reeves,Hy. John,printer,vision_ocr
+1914,Victoria Avenue,127,,Chave,Mrs. Hannah,,vision_ocr
+1914,Victoria Avenue,128,,Evans,Alfred Aug.,,vision_ocr
 1914,Victoria Crescent,1,,Hale,Wm. Chas.,Builder,vision_ocr
 1914,Victoria Crescent,2,,Jones,Mrs. Esther,,vision_ocr
 1914,Victoria Crescent,3,,Perry,Mrs. Elizabeth A. M.,,vision_ocr
@@ -16907,14 +16864,14 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Victoria Place,,,Evans,Miss Ruth,,vision_ocr
 1914,Victoria Place,13,,Hitchcox,Cyril W.,,vision_ocr
 1914,Victoria Place,14,,Gardner,Wm.,architect,vision_ocr
-1914,Victoria Place,7,,Brewer,R. E. W.,Surgeon,vision_ocr
+1914,Victoria Place,7,,Brewer,Reginald E. W.,Surgeon,vision_ocr
 1914,Victoria Place,8,,Faithfull,Christopher,,vision_ocr
 1914,Victoria Place,9,Hillstowe House,Roberts,Miss G. H.,,vision_ocr
 1914,Victoria Place,10,,,,,vision_ocr
 1914,Victoria Place,11,,Roberts,Mrs. E. T.,,vision_ocr
 1914,Victoria Place,12,,Morgan,Mrs. Annie,,vision_ocr
 1914,Victoria Place,,,Bowden,A. W.,,vision_ocr
-1914,Victoria Road,,Congregational Church,,,,vision_ocr
+1914,Victoria Avenue,,Congregational Church,,,,vision_ocr
 1914,Victoria Square,5,,Connors,Mrs. Louisa,,vision_ocr
 1914,Victoria Square,6,,Tucker,Thos.,Porter,vision_ocr
 1914,Victoria Square,7,,Saysill,George,guard,vision_ocr
@@ -17106,13 +17063,13 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Walsall Street,2,,Raybould,Arthur,Ironworker,vision_ocr
 1914,Walsall Street,4,,Mincher,Jos. Chas.,Ironworker,vision_ocr
 1914,Walsall Street,6,,Russell,Wm.,Ironworker,vision_ocr
-1914,Walsall Street,8,,Attwood,A. sen.,Carpenter,vision_ocr
+1914,Walsall Street,8,,"Attwood, Sen.",A.,Carpenter,vision_ocr
 1914,Walsall Street,10,,Morgan,Joseph,,vision_ocr
 1914,Walsall Street,12,,Warne,Wm. J.,Mason,vision_ocr
 1914,Walsall Street,14,,George,George,collier,vision_ocr
 1914,Walsall Street,16,,Garbett,Alfred,Ironworker,vision_ocr
 1914,Walsall Street,18,,Marks,Arthur,Ironworker,vision_ocr
-1914,Walsall Street,20,,Attwood,Anthony junr,,vision_ocr
+1914,Walsall Street,20,,"Attwood, Jun.",Anthony,,vision_ocr
 1914,Walsall Street,22,,Davies,Wm.,Fitter,vision_ocr
 1914,Walsall Street,24,,Jones,Edward,wareh'man,vision_ocr
 1914,Walsall Street,26,,Wilkes,Jos. C.,Ironworker,vision_ocr
@@ -17192,7 +17149,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Watchhouse Parade,2,,Phillis,Wm.,fuel worker,vision_ocr
 1914,Watchhouse Parade,3,,Phillis,Geo.,fuel worker,vision_ocr
 1914,Watchhouse Parade,4,,Yendall,Wm.,coal trim'r,vision_ocr
-1914,Watchhouse Parade,5,,John,Mitchell,Labourer,vision_ocr
+1914,Watchhouse Parade,5,,Mitchell,John,Labourer,vision_ocr
 1914,Watchhouse Parade,,,F. T.,Waterloo Hotel,Ellis,vision_ocr
 1914,Watchhouse Parade,13,,Minnett,T.,Restaurant,vision_ocr
 1914,Watchhouse Parade,14-15,,Ltd.,Tuck & Co.,,vision_ocr
@@ -17211,7 +17168,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Watchhouse Parade,28,,Crawford,Robert,,vision_ocr
 1914,Watchhouse Parade,29,,Attwell,Edgar George,,vision_ocr
 1914,Watchhouse Parade,30,,,Swift & Son,cab proprtrs,vision_ocr
-1914,Watchhouse Parade,,,Swift,Uriah senr.,,vision_ocr
+1914,Watchhouse Parade,,,"Swift, Sen.",Uriah,,vision_ocr
 1914,Watchhouse Parade,31,,Morgan & Son,W.,Mat and Bag Merchants,vision_ocr
 1914,Watchhouse Parade,32-34,,Ltd.,Dawson T. & Co.,,vision_ocr
 1914,Watchhouse Parade,,,Robins,C.,warehouseman,vision_ocr
@@ -17694,7 +17651,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Williams Street,59,,Manley & Son,,,vision_ocr
 1914,Williams Street,60,,Thomas,John,,vision_ocr
 1914,Williams Street,61,,Kelly,George,,vision_ocr
-1914,Williams Street,62,,Alf.,,Thomas,vision_ocr
+1914,Williams Street,62,,Alf.,Thomas,,vision_ocr
 1914,Williams Street,63,,Thomas,Chas.,,vision_ocr
 1914,Williams Street,64,,Evans,Mrs. Elizabeth,,vision_ocr
 1914,Williams Street,65,,Holtom,Edwd.,,vision_ocr
@@ -17807,7 +17764,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Windsor Terrace,,,Davies,"Rev. D. T., B.A., B.D.",,vision_ocr
 1914,Windsor Terrace,19,Springhill,Williams,A. E.,,vision_ocr
 1914,Wingate Street,,F 5,,,,vision_ocr
-1914,Wingate Street,1,,Francis,Andrew,hoistman,vision_ocr
+1914,Wingate Street,1,,Andrew,Francis,hoistman,vision_ocr
 1914,Wingate Street,3,,Campbell,Malcolm,,vision_ocr
 1914,Wingate Street,5,,Coliins,John,trimmer,vision_ocr
 1914,Wingate Street,7,,Jones,David,trimmer,vision_ocr
@@ -17941,7 +17898,7 @@ resident,ALBERT AVENUE,20-21""",vision_ocr
 1914,Wolseley Street,54,,Jones,Wm. Hy.,Labourer,vision_ocr
 1914,Wolseley Street,52,,Ball,Alfred,guard,vision_ocr
 1914,Wolseley Street,50,,Davies,Albert,Labourer,vision_ocr
-1914,Wolseley Street,48,,Thomas,Lewis,Labourer,vision_ocr
+1914,Wolseley Street,48,,Lewis,Thomas,Labourer,vision_ocr
 1914,Wolseley Street,46,,Thomas,Wm.,Labourer,vision_ocr
 1914,Wolseley Street,44,,Berry,Thomas G.,Labourer,vision_ocr
 1914,Wolseley Street,42,,Williams,Jas.,boilermaker,vision_ocr

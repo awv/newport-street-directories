@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>4 Blewitt Street — Newport Street Directory</title>
+  <style>
+    :root {
+      --bg: #151b26;
+      --surface: #1f2736;
+      --ink: #eceef2;
+      --muted: #a6b0c3;
+      --accent: #7aa7e0;
+      --gold: #e0bd63;
+      --border: #2e384d;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
+    .dossier { max-width: 920px; margin: 0 auto; padding: 1.75rem 1.5rem 2.5rem; }
+    .top-bar { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.74rem; font-weight: 700; color: var(--accent); margin: 0 0 0.3rem; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); line-height: 1.15; margin: 0 0 0.25rem; }
+    .subtitle { color: var(--muted); font-size: 0.96rem; margin: 0; }
+    .btn { appearance: none; border: 1px solid var(--accent); background: var(--accent); color: #111622; border-radius: 6px; padding: 0.45rem 0.9rem; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .hero-frame { background: #10151f; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 1rem; }
+    .hero-frame svg { display: block; width: 100%; height: auto; }
+    .dusk-sky { opacity: 1; }
+    .dusk-shade { opacity: 0.20; }
+    .room-light { opacity: 0.32; transition: opacity 0.28s ease; pointer-events: none; }
+    .room-light--soft { opacity: 0.12; }
+    .house-group:hover .room-light { opacity: 0.96; }
+    .house-group:hover .room-light--soft { opacity: 0.65; }
+
+    .stats-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
+    @media (max-width: 680px) { .stats-strip { grid-template-columns: 1fr; } }
+    .stat-box { background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 0.65rem 0.85rem; }
+    .stat-label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.15rem; }
+    .stat-val { font-family: Georgia, serif; font-size: 0.96rem; font-weight: 700; color: var(--ink); }
+
+    .panel { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 8px; padding: 0.95rem 1.15rem; margin-bottom: 1rem; }
+    .panel h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.04rem; margin: 0 0 0.5rem; color: var(--gold); }
+    .summary-text { margin: 0 0 0.7rem; font-size: 0.9rem; }
+
+    .era-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: #141a24; border: 1px solid var(--border); }
+    .era-seg-mar { width: 26%; background: #4a78b5; }
+    .era-seg-han { width: 28%; background: #6b9b7e; }
+    .era-seg-jen { width: 46%; background: #d4a64a; }
+    .era-legend { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.4rem; font-size: 0.75rem; color: var(--muted); }
+    .era-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; }
+
+    .dir-list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 1.65rem; }
+    @media (max-width: 680px) { .dir-list { columns: 1; } }
+    .dir-list li { display: flex; gap: 0.5rem; align-items: baseline; font-size: 0.85rem; padding: 0.3rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); break-inside: avoid; }
+    .d-era { flex: 0 0 84px; font-size: 0.76rem; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .d-main { flex: 1; min-width: 0; }
+    .d-role { color: var(--muted); font-style: italic; }
+    .badge-fam { display: inline-block; margin-left: 4px; font-size: 0.68rem; font-weight: 700; color: #111622; background: var(--gold); padding: 0.05rem 0.35rem; border-radius: 3px; vertical-align: middle; }
+
+    .neigh-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+    @media (max-width: 720px) { .neigh-grid { grid-template-columns: 1fr; } }
+    .neigh-card { background: rgba(15, 20, 30, 0.45); border: 1px solid var(--border); border-radius: 6px; padding: 0.55rem 0.75rem; font-size: 0.8rem; }
+    .neigh-yr { display: inline-block; font-size: 0.72rem; font-weight: 700; color: var(--accent); margin-bottom: 0.2rem; }
+
+    .site-footer { margin-top: 0.75rem; font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .qr-wrap { display: flex; align-items: center; gap: 0.5rem; }
+    .qr-svg { width: 42px; height: 42px; background: #fff; padding: 2px; border-radius: 3px; }
+
+    @page { size: A4 portrait; margin: 9mm 12mm; }
+    @media print {
+      body { background: #ffffff !important; color: #1f1c18 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .dossier { max-width: 100%; padding: 0; }
+      .actions { display: none !important; }
+      .top-bar { margin-bottom: 6px; border-bottom: 1.5px solid #2b2825; padding-bottom: 5px; }
+      .eyebrow { color: #1e467a; font-size: 8.5pt; margin-bottom: 1px; }
+      h1 { font-size: 19pt; color: #1f1c18; }
+      .subtitle { color: #5a534c; font-size: 9pt; }
+      .hero-frame { background: transparent !important; border: 1px solid #c9c0b1; border-radius: 4px; margin-bottom: 8px; display: block; }
+      .hero-frame svg { display: block; width: 100%; max-width: 100%; max-height: 82mm; }
+      .dusk-sky, .dusk-shade, .room-light { opacity: 0 !important; }
+      .stats-strip { gap: 8px; margin-bottom: 8px; }
+      .stat-box { background: #fcfaf5 !important; border: 1px solid #d5ccb9; padding: 5px 8px; border-radius: 4px; }
+      .stat-label { font-size: 6.8pt; color: #5a534c; }
+      .stat-val { font-size: 8.5pt; color: #1f1c18; }
+      .panel { background: #fcfaf5 !important; border: 1px solid #d5ccb9; border-top: 2.5px solid #1e467a; border-radius: 4px; padding: 7px 10px; margin-bottom: 7px; }
+      .panel h2 { color: #1e467a; font-size: 9.8pt; margin-bottom: 4px; }
+      .summary-text { color: #2b2825; font-size: 8.3pt; line-height: 1.38; margin-bottom: 5px; }
+      .era-bar { height: 7px; border-color: #c9c0b1; }
+      .era-legend { font-size: 7pt; color: #5a534c; margin-top: 3px; }
+      .dir-list { columns: 2; column-gap: 14px; }
+      .dir-list li { font-size: 8pt; padding: 2.5px 0; border-bottom: 1px solid #e6dfd1; break-inside: avoid; }
+      .d-era { flex: 0 0 66px; font-size: 7.4pt; color: #1e467a; }
+      .d-role { color: #5a534c; }
+      .badge-fam { font-size: 6.3pt; padding: 0 4px; background: #e8c973; }
+      .neigh-grid { gap: 8px; }
+      .neigh-card { background: #f5f2ea !important; border-color: #d5ccb9; padding: 5px 8px; font-size: 7.4pt; }
+      .neigh-yr { font-size: 7pt; color: #1e467a; margin-bottom: 1px; }
+      .site-footer { margin-top: 6px; font-size: 7.5pt; color: #5a534c; }
+      .qr-svg { width: 34px; height: 34px; border: 1px solid #d5ccb9; }
+    }
+  </style>
+</head>
+<body>
+  <main class="dossier">
+    <header class="top-bar">
+      <div>
+        <p class="eyebrow">NEWPORT STREET DIRECTORY</p>
+        <h1>4 Blewitt Street</h1>
+        <p class="subtitle">A record of this property from 1862 to 1971</p>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" onclick="window.print()">Print / Save A4 PDF</button>
+      </div>
+    </header>
+
+    <div class="hero-frame">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 440" width="880" height="440" id="blewitt-4-svg">
+  <defs>
+    <linearGradient id="bw4-daySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#DCE8F2"/>
+      <stop offset="100%" stop-color="#F5F3EE"/>
+    </linearGradient>
+    <linearGradient id="bw4-duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192338"/>
+      <stop offset="65%" stop-color="#3B4566"/>
+      <stop offset="100%" stop-color="#8C6B6E"/>
+    </linearGradient>
+    <linearGradient id="bw4-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6E8292"/>
+      <stop offset="100%" stop-color="#2B3640"/>
+    </linearGradient>
+    <radialGradient id="bw4-warm" cx="50%" cy="55%" r="65%">
+      <stop offset="0%" stop-color="#FFF2BD"/>
+      <stop offset="55%" stop-color="#F7C45F"/>
+      <stop offset="100%" stop-color="#C97D2E"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="880" height="440" fill="url(#bw4-daySky)"/>
+<rect class="dusk-sky" x="0" y="0" width="880" height="440" fill="url(#bw4-duskSky)"/>
+<rect x="210" y="16" width="38" height="48" fill="#A6533D" stroke="#252320" stroke-width="1.1"/>
+<rect x="218" y="8" width="8" height="8" fill="#C48668" stroke="#252320" stroke-width="0.9"/>
+<rect x="498" y="24" width="54" height="46" fill="#A6533D" stroke="#252320" stroke-width="1.2"/>
+<rect x="508" y="16" width="8" height="8" fill="#C48668" stroke="#252320" stroke-width="0.9"/>
+<rect x="528" y="16" width="8" height="8" fill="#C48668" stroke="#252320" stroke-width="0.9"/>
+<g opacity="0.65">
+  <rect x="0" y="54" width="220" height="328" fill="#D4CEC2" stroke="#252320" stroke-width="1"/>
+  <rect x="0" y="46" width="220" height="8" fill="#46433E"/>
+  <rect x="64" y="82" width="76" height="86" fill="#52606D" stroke="#F7F7F5" stroke-width="2.5"/>
+  <path d="M 68 382 L 68 258 A 34 24 0 0 1 136 258 L 136 382 Z" fill="#BEB7AA" stroke="#252320" stroke-width="1"/>
+  <rect x="76" y="266" width="52" height="116" fill="#F7F7F5" stroke="#252320" stroke-width="1"/>
+</g>
+<g opacity="0.65">
+  <rect x="660" y="82" width="220" height="312" fill="#D4CEC2" stroke="#252320" stroke-width="1"/>
+  <polygon points="660,82 880,82 880,66 660,66" fill="#5A554E" stroke="#252320" stroke-width="1"/>
+  <rect x="734" y="112" width="74" height="84" fill="#52606D" stroke="#F7F7F5" stroke-width="2.5"/>
+  <rect x="734" y="246" width="74" height="90" fill="#52606D" stroke="#F7F7F5" stroke-width="2.5"/>
+</g>
+<g class="house-group">
+  <rect x="220" y="68" width="440" height="320" fill="#B9D7E8" stroke="#252320" stroke-width="1.5"/>
+  <rect x="218" y="62" width="444" height="8" fill="#F7F7F5" stroke="#252320" stroke-width="1.1"/>
+  <rect x="220" y="374" width="440" height="14" fill="#323335" stroke="#252320" stroke-width="1"/>
+  <rect x="223" y="70" width="6" height="304" fill="#F7F7F5" stroke="#252320" stroke-width="0.8"/>
+  <rect x="652" y="70" width="6" height="304" fill="#2A2C2E" stroke="#252320" stroke-width="0.8"/>
+  <rect x="296.0" y="98" width="76" height="92" fill="url(#bw4-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light room-light--soft" x="298.0" y="100" width="72" height="88" fill="url(#bw4-warm)"/>
+  <rect x="298.0" y="100" width="72" height="88" fill="none" stroke="#F7F7F5" stroke-width="4"/>
+  <line x1="298.0" y1="122" x2="370.0" y2="122" stroke="#F7F7F5" stroke-width="3.5"/>
+  <line x1="298.0" y1="122" x2="370.0" y2="122" stroke="#252320" stroke-width="0.8"/>
+  <rect x="290.0" y="191" width="88" height="6" fill="#3A3B3D" stroke="#252320" stroke-width="1"/>
+  <rect x="508.0" y="102" width="76" height="92" fill="url(#bw4-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light room-light--soft" x="510.0" y="104" width="72" height="88" fill="url(#bw4-warm)"/>
+  <rect x="510.0" y="104" width="72" height="88" fill="none" stroke="#F7F7F5" stroke-width="4"/>
+  <line x1="510.0" y1="126" x2="582.0" y2="126" stroke="#F7F7F5" stroke-width="3.5"/>
+  <line x1="510.0" y1="126" x2="582.0" y2="126" stroke="#252320" stroke-width="0.8"/>
+  <rect x="502.0" y="195" width="88" height="6" fill="#3A3B3D" stroke="#252320" stroke-width="1"/>
+  <rect x="296.0" y="240" width="76" height="96" fill="url(#bw4-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light" x="298.0" y="242" width="72" height="92" fill="url(#bw4-warm)"/>
+  <rect x="298.0" y="242" width="72" height="92" fill="none" stroke="#F7F7F5" stroke-width="4"/>
+  <line x1="298.0" y1="264" x2="370.0" y2="264" stroke="#F7F7F5" stroke-width="3.5"/>
+  <line x1="298.0" y1="264" x2="370.0" y2="264" stroke="#252320" stroke-width="0.8"/>
+  <rect x="290.0" y="337" width="88" height="6" fill="#3A3B3D" stroke="#252320" stroke-width="1"/>
+  <rect x="324" y="352" width="16" height="9" fill="#DCE0E4" stroke="#252320" stroke-width="0.8"/>
+  <path d="M 508 388 L 508 262 A 38 26 0 0 1 584 262 L 584 388 Z" fill="#9BBAD0" stroke="#252320" stroke-width="1.2"/>
+  <rect x="515" y="264" width="62" height="124" fill="#F7F7F5" stroke="#252320" stroke-width="1.2"/>
+  <path d="M 529 294 A 17 14 0 0 1 563 294 Z" fill="url(#bw4-glass)" stroke="#252320" stroke-width="1"/>
+  <path class="room-light" d="M 530 293 A 16 13 0 0 1 562 293 Z" fill="url(#bw4-warm)"/>
+  <text x="546" y="309" text-anchor="middle" font-family="Georgia, serif" font-size="11" font-weight="bold" fill="#B58E2E">4</text>
+  <rect x="524" y="316" width="18" height="24" fill="none" stroke="#D2D5D9" stroke-width="1.2"/>
+  <rect x="550" y="316" width="18" height="24" fill="none" stroke="#D2D5D9" stroke-width="1.2"/>
+  <rect x="524" y="348" width="18" height="28" fill="none" stroke="#D2D5D9" stroke-width="1.2"/>
+  <rect x="550" y="348" width="18" height="28" fill="none" stroke="#D2D5D9" stroke-width="1.2"/>
+  <rect x="538" y="341" width="16" height="4" fill="#6F747A"/>
+</g>
+<rect x="0" y="388" width="880" height="28" fill="#7D7A75" stroke="#252320" stroke-width="1.1"/>
+<rect x="506" y="388" width="80" height="28" fill="#9E9A93" stroke="#252320" stroke-width="0.9"/>
+<rect x="0" y="416" width="880" height="24" fill="#423F3C"/>
+<rect class="dusk-shade" x="0" y="0" width="880" height="440" fill="#141C2E" pointer-events="none"/>
+</svg>
+    </div>
+
+    <div class="stats-strip">
+      <div class="stat-box">
+        <span class="stat-label">Recorded Span</span>
+        <span class="stat-val">1862–1971 (36 entries)</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Longest-Standing Occupant</span>
+        <span class="stat-val">Charles Hancock (1890–1920)</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Household Stability</span>
+        <span class="stat-val">Only 8 households in 109 yrs</span>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>Directory Summary</h2>
+      <p class="summary-text">Recorded across 36 Newport street directory entries from 1862 to 1971, covering just 8 distinct tenant and household periods—reflecting remarkable long-term stability. Occupiers worked across maritime, building, and industrial trades including master mariner, Baneswell, Ship Carpenter, Smith, Plasterer, and Steelworker. Notably, Charles Hancock (Plasterer) remained here for 1890–1920, followed by the Jenkins family from 1924 through 1971.</p>
+      <div class="era-bar" aria-label="Property occupancy timeline">
+        <span class="era-seg-mar" title="Early Trades &amp; Maritime (1862–1887)"></span>
+        <span class="era-seg-han" title="Charles Hancock, Plasterer (1890–1920)"></span>
+        <span class="era-seg-jen" title="Jenkins Family (1924–1971)"></span>
+      </div>
+      <div class="era-legend">
+        <span><i class="era-dot" style="background:#4a78b5"></i>1862–1887: Maritime &amp; Smith</span>
+        <span><i class="era-dot" style="background:#6b9b7e"></i>1890–1920: Charles Hancock (Plasterer)</span>
+        <span><i class="era-dot" style="background:#d4a64a"></i>1924–1971: Jenkins Family (Steelworker &amp; Descendants)</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Chronological Tenant &amp; Occupant Record (1862 &ndash; 1971)</h2>
+      <ol class="dir-list">
+          <li><span class="d-era">1862</span><span class="d-main"><strong>Joshua Williams</strong><span class="d-role"> &mdash; master mariner, Baneswell</span></span></li>
+          <li><span class="d-era">1876</span><span class="d-main"><strong>Mrs. Mary Ann Box</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1878</span><span class="d-main"><strong>Henry G. Philips</strong><span class="d-role"> &mdash; Ship Carpenter</span></span></li>
+          <li><span class="d-era">1882</span><span class="d-main"><strong>Charles Vick</strong><span class="d-role"> &mdash; Smith</span></span></li>
+          <li><span class="d-era">1886 – 1887</span><span class="d-main"><strong>Mrs. Ellen Dallman</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1890 – 1920</span><span class="d-main"><strong>Charles Hancock</strong><span class="d-role"> &mdash; Plasterer</span></span></li>
+          <li><span class="d-era">1924 – 1938</span><span class="d-main"><strong>Evan Jenkins</strong><span class="d-role"> &mdash; Steelworker</span></span></li>
+          <li><span class="d-era">1946 – 1971</span><span class="d-main"><strong>Arthur Jenkins</strong><span class="d-role"></span> <span class="badge-fam">Family continuity</span></span></li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Next-Door Neighbours (Nos. 2 &amp; 6 Blewitt Street)</h2>
+      <div class="neigh-grid">
+        <div class="neigh-card"><span class="neigh-yr">1895</span><div><strong>No. 2:</strong> Arthur Hart (Carman)<br/><strong>No. 6:</strong> Mrs Maria Marshall</div></div>
+        <div class="neigh-card"><span class="neigh-yr">1924</span><div><strong>No. 2:</strong> Mrs. Minnie Coleman<br/><strong>No. 6:</strong> William Swattridge (Labourer)</div></div>
+        <div class="neigh-card"><span class="neigh-yr">1950</span><div><strong>No. 2:</strong> Mrs Florence R Murphy<br/><strong>No. 6:</strong> William Swattridge</div></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>A Newport Cornucopia Project</span>
+      <span class="qr-wrap"><span>Scan for online directory</span><?xml version='1.0' encoding='UTF-8'?>
+<svg class="qr-svg" width="9.3mm" height="9.3mm" version="1.1" viewBox="0 0 9.3 9.3" xmlns="http://www.w3.org/2000/svg"><path d="M0.3,0.3H0.6V0.6H0.3zM0.6,0.3H0.9V0.6H0.6zM0.9,0.3H1.2V0.6H0.9zM1.2,0.3H1.5V0.6H1.2zM1.5,0.3H1.8V0.6H1.5zM1.8,0.3H2.1V0.6H1.8zM2.1,0.3H2.4V0.6H2.1zM3,0.3H3.3V0.6H3zM3.3,0.3H3.6V0.6H3.3zM4.5,0.3H4.8V0.6H4.5zM6,0.3H6.3V0.6H6zM6.9,0.3H7.2V0.6H6.9zM7.2,0.3H7.5V0.6H7.2zM7.5,0.3H7.8V0.6H7.5zM7.8,0.3H8.1V0.6H7.8zM8.1,0.3H8.4V0.6H8.1zM8.4,0.3H8.7V0.6H8.4zM8.7,0.3H9V0.6H8.7zM0.3,0.6H0.6V0.9H0.3zM2.1,0.6H2.4V0.9H2.1zM2.7,0.6H3V0.9H2.7zM3.3,0.6H3.6V0.9H3.3zM3.9,0.6H4.2V0.9H3.9zM4.2,0.6H4.5V0.9H4.2zM5.4,0.6H5.7V0.9H5.4zM6,0.6H6.3V0.9H6zM6.3,0.6H6.6V0.9H6.3zM6.9,0.6H7.2V0.9H6.9zM8.7,0.6H9V0.9H8.7zM0.3,0.9H0.6V1.2H0.3zM0.9,0.9H1.2V1.2H0.9zM1.2,0.9H1.5V1.2H1.2zM1.5,0.9H1.8V1.2H1.5zM2.1,0.9H2.4V1.2H2.1zM3.6,0.9H3.9V1.2H3.6zM3.9,0.9H4.2V1.2H3.9zM4.8,0.9H5.1V1.2H4.8zM5.7,0.9H6V1.2H5.7zM6,0.9H6.3V1.2H6zM6.9,0.9H7.2V1.2H6.9zM7.5,0.9H7.8V1.2H7.5zM7.8,0.9H8.1V1.2H7.8zM8.1,0.9H8.4V1.2H8.1zM8.7,0.9H9V1.2H8.7zM0.3,1.2H0.6V1.5H0.3zM0.9,1.2H1.2V1.5H0.9zM1.2,1.2H1.5V1.5H1.2zM1.5,1.2H1.8V1.5H1.5zM2.1,1.2H2.4V1.5H2.1zM3.3,1.2H3.6V1.5H3.3zM3.6,1.2H3.9V1.5H3.6zM4.2,1.2H4.5V1.5H4.2zM5.1,1.2H5.4V1.5H5.1zM5.7,1.2H6V1.5H5.7zM6.9,1.2H7.2V1.5H6.9zM7.5,1.2H7.8V1.5H7.5zM7.8,1.2H8.1V1.5H7.8zM8.1,1.2H8.4V1.5H8.1zM8.7,1.2H9V1.5H8.7zM0.3,1.5H0.6V1.8H0.3zM0.9,1.5H1.2V1.8H0.9zM1.2,1.5H1.5V1.8H1.2zM1.5,1.5H1.8V1.8H1.5zM2.1,1.5H2.4V1.8H2.1zM2.7,1.5H3V1.8H2.7zM3,1.5H3.3V1.8H3zM3.3,1.5H3.6V1.8H3.3zM3.9,1.5H4.2V1.8H3.9zM4.2,1.5H4.5V1.8H4.2zM5.1,1.5H5.4V1.8H5.1zM5.4,1.5H5.7V1.8H5.4zM5.7,1.5H6V1.8H5.7zM6,1.5H6.3V1.8H6zM6.9,1.5H7.2V1.8H6.9zM7.5,1.5H7.8V1.8H7.5zM7.8,1.5H8.1V1.8H7.8zM8.1,1.5H8.4V1.8H8.1zM8.7,1.5H9V1.8H8.7zM0.3,1.8H0.6V2.1H0.3zM2.1,1.8H2.4V2.1H2.1zM3,1.8H3.3V2.1H3zM3.9,1.8H4.2V2.1H3.9zM4.5,1.8H4.8V2.1H4.5zM4.8,1.8H5.1V2.1H4.8zM5.1,1.8H5.4V2.1H5.1zM5.4,1.8H5.7V2.1H5.4zM6,1.8H6.3V2.1H6zM6.3,1.8H6.6V2.1H6.3zM6.9,1.8H7.2V2.1H6.9zM8.7,1.8H9V2.1H8.7zM0.3,2.1H0.6V2.4H0.3zM0.6,2.1H0.9V2.4H0.6zM0.9,2.1H1.2V2.4H0.9zM1.2,2.1H1.5V2.4H1.2zM1.5,2.1H1.8V2.4H1.5zM1.8,2.1H2.1V2.4H1.8zM2.1,2.1H2.4V2.4H2.1zM2.7,2.1H3V2.4H2.7zM3.3,2.1H3.6V2.4H3.3zM3.9,2.1H4.2V2.4H3.9zM4.5,2.1H4.8V2.4H4.5zM5.1,2.1H5.4V2.4H5.1zM5.7,2.1H6V2.4H5.7zM6.3,2.1H6.6V2.4H6.3zM6.9,2.1H7.2V2.4H6.9zM7.2,2.1H7.5V2.4H7.2zM7.5,2.1H7.8V2.4H7.5zM7.8,2.1H8.1V2.4H7.8zM8.1,2.1H8.4V2.4H8.1zM8.4,2.1H8.7V2.4H8.4zM8.7,2.1H9V2.4H8.7zM3,2.4H3.3V2.7H3zM3.3,2.4H3.6V2.7H3.3zM3.9,2.4H4.2V2.7H3.9zM4.8,2.4H5.1V2.7H4.8zM5.4,2.4H5.7V2.7H5.4zM5.7,2.4H6V2.7H5.7zM0.3,2.7H0.6V3H0.3zM0.9,2.7H1.2V3H0.9zM1.5,2.7H1.8V3H1.5zM2.1,2.7H2.4V3H2.1zM3,2.7H3.3V3H3zM3.9,2.7H4.2V3H3.9zM5.1,2.7H5.4V3H5.1zM5.4,2.7H5.7V3H5.4zM6.3,2.7H6.6V3H6.3zM7.5,2.7H7.8V3H7.5zM8.4,2.7H8.7V3H8.4zM0.6,3H0.9V3.3H0.6zM1.2,3H1.5V3.3H1.2zM1.5,3H1.8V3.3H1.5zM1.8,3H2.1V3.3H1.8zM2.4,3H2.7V3.3H2.4zM3.3,3H3.6V3.3H3.3zM3.6,3H3.9V3.3H3.6zM4.2,3H4.5V3.3H4.2zM4.8,3H5.1V3.3H4.8zM5.1,3H5.4V3.3H5.1zM5.4,3H5.7V3.3H5.4zM6.3,3H6.6V3.3H6.3zM6.6,3H6.9V3.3H6.6zM6.9,3H7.2V3.3H6.9zM7.8,3H8.1V3.3H7.8zM8.7,3H9V3.3H8.7zM0.3,3.3H0.6V3.6H0.3zM0.9,3.3H1.2V3.6H0.9zM1.2,3.3H1.5V3.6H1.2zM1.5,3.3H1.8V3.6H1.5zM2.1,3.3H2.4V3.6H2.1zM2.7,3.3H3V3.6H2.7zM3.3,3.3H3.6V3.6H3.3zM3.9,3.3H4.2V3.6H3.9zM4.5,3.3H4.8V3.6H4.5zM4.8,3.3H5.1V3.6H4.8zM5.1,3.3H5.4V3.6H5.1zM5.7,3.3H6V3.6H5.7zM6.6,3.3H6.9V3.6H6.6zM7.5,3.3H7.8V3.6H7.5zM8.1,3.3H8.4V3.6H8.1zM8.4,3.3H8.7V3.6H8.4zM8.7,3.3H9V3.6H8.7zM0.9,3.6H1.2V3.9H0.9zM2.7,3.6H3V3.9H2.7zM3,3.6H3.3V3.9H3zM3.6,3.6H3.9V3.9H3.6zM3.9,3.6H4.2V3.9H3.9zM4.2,3.6H4.5V3.9H4.2zM4.5,3.6H4.8V3.9H4.5zM5.1,3.6H5.4V3.9H5.1zM5.4,3.6H5.7V3.9H5.4zM5.7,3.6H6V3.9H5.7zM6,3.6H6.3V3.9H6zM6.3,3.6H6.6V3.9H6.3zM6.9,3.6H7.2V3.9H6.9zM7.2,3.6H7.5V3.9H7.2zM8.4,3.6H8.7V3.9H8.4zM0.3,3.9H0.6V4.2H0.3zM0.6,3.9H0.9V4.2H0.6zM1.2,3.9H1.5V4.2H1.2zM1.5,3.9H1.8V4.2H1.5zM2.1,3.9H2.4V4.2H2.1zM2.7,3.9H3V4.2H2.7zM3,3.9H3.3V4.2H3zM3.6,3.9H3.9V4.2H3.6zM3.9,3.9H4.2V4.2H3.9zM4.5,3.9H4.8V4.2H4.5zM4.8,3.9H5.1V4.2H4.8zM5.4,3.9H5.7V4.2H5.4zM5.7,3.9H6V4.2H5.7zM6.6,3.9H6.9V4.2H6.6zM6.9,3.9H7.2V4.2H6.9zM7.2,3.9H7.5V4.2H7.2zM7.8,3.9H8.1V4.2H7.8zM8.4,3.9H8.7V4.2H8.4zM8.7,3.9H9V4.2H8.7zM0.3,4.2H0.6V4.5H0.3zM0.9,4.2H1.2V4.5H0.9zM1.2,4.2H1.5V4.5H1.2zM2.7,4.2H3V4.5H2.7zM4.5,4.2H4.8V4.5H4.5zM4.8,4.2H5.1V4.5H4.8zM6.3,4.2H6.6V4.5H6.3zM6.9,4.2H7.2V4.5H6.9zM7.8,4.2H8.1V4.5H7.8zM8.7,4.2H9V4.5H8.7zM0.3,4.5H0.6V4.8H0.3zM0.9,4.5H1.2V4.8H0.9zM1.5,4.5H1.8V4.8H1.5zM2.1,4.5H2.4V4.8H2.1zM2.4,4.5H2.7V4.8H2.4zM3.9,4.5H4.2V4.8H3.9zM4.2,4.5H4.5V4.8H4.2zM5.4,4.5H5.7V4.8H5.4zM6.3,4.5H6.6V4.8H6.3zM6.9,4.5H7.2V4.8H6.9zM7.2,4.5H7.5V4.8H7.2zM7.8,4.5H8.1V4.8H7.8zM8.4,4.5H8.7V4.8H8.4zM8.7,4.5H9V4.8H8.7zM0.3,4.8H0.6V5.1H0.3zM0.6,4.8H0.9V5.1H0.6zM1.8,4.8H2.1V5.1H1.8zM2.4,4.8H2.7V5.1H2.4zM3.3,4.8H3.6V5.1H3.3zM3.9,4.8H4.2V5.1H3.9zM4.8,4.8H5.1V5.1H4.8zM5.4,4.8H5.7V5.1H5.4zM6.3,4.8H6.6V5.1H6.3zM6.6,4.8H6.9V5.1H6.6zM6.9,4.8H7.2V5.1H6.9zM7.8,4.8H8.1V5.1H7.8zM8.4,4.8H8.7V5.1H8.4zM0.3,5.1H0.6V5.4H0.3zM0.6,5.1H0.9V5.4H0.6zM1.5,5.1H1.8V5.4H1.5zM2.1,5.1H2.4V5.4H2.1zM2.7,5.1H3V5.4H2.7zM3.3,5.1H3.6V5.4H3.3zM3.9,5.1H4.2V5.4H3.9zM5.1,5.1H5.4V5.4H5.1zM5.4,5.1H5.7V5.4H5.4zM6,5.1H6.3V5.4H6zM6.3,5.1H6.6V5.4H6.3zM6.6,5.1H6.9V5.4H6.6zM6.9,5.1H7.2V5.4H6.9zM7.2,5.1H7.5V5.4H7.2zM7.8,5.1H8.1V5.4H7.8zM8.4,5.1H8.7V5.4H8.4zM8.7,5.1H9V5.4H8.7zM1.5,5.4H1.8V5.7H1.5zM2.4,5.4H2.7V5.7H2.4zM3.3,5.4H3.6V5.7H3.3zM3.6,5.4H3.9V5.7H3.6zM3.9,5.4H4.2V5.7H3.9zM4.2,5.4H4.5V5.7H4.2zM4.8,5.4H5.1V5.7H4.8zM5.1,5.4H5.4V5.7H5.1zM5.4,5.4H5.7V5.7H5.4zM6.3,5.4H6.6V5.7H6.3zM6.9,5.4H7.2V5.7H6.9zM7.8,5.4H8.1V5.7H7.8zM8.1,5.4H8.4V5.7H8.1zM8.7,5.4H9V5.7H8.7zM0.3,5.7H0.6V6H0.3zM1.2,5.7H1.5V6H1.2zM1.5,5.7H1.8V6H1.5zM2.1,5.7H2.4V6H2.1zM3,5.7H3.3V6H3zM3.3,5.7H3.6V6H3.3zM4.5,5.7H4.8V6H4.5zM4.8,5.7H5.1V6H4.8zM5.1,5.7H5.4V6H5.1zM5.4,5.7H5.7V6H5.4zM5.7,5.7H6V6H5.7zM6.3,5.7H6.6V6H6.3zM6.6,5.7H6.9V6H6.6zM6.9,5.7H7.2V6H6.9zM7.2,5.7H7.5V6H7.2zM7.5,5.7H7.8V6H7.5zM8.4,5.7H8.7V6H8.4zM8.7,5.7H9V6H8.7zM0.6,6H0.9V6.3H0.6zM0.9,6H1.2V6.3H0.9zM1.5,6H1.8V6.3H1.5zM1.8,6H2.1V6.3H1.8zM2.4,6H2.7V6.3H2.4zM3.3,6H3.6V6.3H3.3zM4.2,6H4.5V6.3H4.2zM4.5,6H4.8V6.3H4.5zM5.1,6H5.4V6.3H5.1zM5.4,6H5.7V6.3H5.4zM5.7,6H6V6.3H5.7zM6.6,6H6.9V6.3H6.6zM7.8,6H8.1V6.3H7.8zM8.4,6H8.7V6.3H8.4zM0.3,6.3H0.6V6.6H0.3zM0.9,6.3H1.2V6.6H0.9zM1.2,6.3H1.5V6.6H1.2zM2.1,6.3H2.4V6.6H2.1zM2.7,6.3H3V6.6H2.7zM3,6.3H3.3V6.6H3zM4.5,6.3H4.8V6.6H4.5zM4.8,6.3H5.1V6.6H4.8zM5.1,6.3H5.4V6.6H5.1zM5.4,6.3H5.7V6.6H5.4zM6.3,6.3H6.6V6.6H6.3zM6.6,6.3H6.9V6.6H6.6zM6.9,6.3H7.2V6.6H6.9zM7.2,6.3H7.5V6.6H7.2zM7.5,6.3H7.8V6.6H7.5zM2.7,6.6H3V6.9H2.7zM3.3,6.6H3.6V6.9H3.3zM3.6,6.6H3.9V6.9H3.6zM4.5,6.6H4.8V6.9H4.5zM4.8,6.6H5.1V6.9H4.8zM6.3,6.6H6.6V6.9H6.3zM7.5,6.6H7.8V6.9H7.5zM8.1,6.6H8.4V6.9H8.1zM8.4,6.6H8.7V6.9H8.4zM8.7,6.6H9V6.9H8.7zM0.3,6.9H0.6V7.2H0.3zM0.6,6.9H0.9V7.2H0.6zM0.9,6.9H1.2V7.2H0.9zM1.2,6.9H1.5V7.2H1.2zM1.5,6.9H1.8V7.2H1.5zM1.8,6.9H2.1V7.2H1.8zM2.1,6.9H2.4V7.2H2.1zM3.3,6.9H3.6V7.2H3.3zM3.9,6.9H4.2V7.2H3.9zM4.2,6.9H4.5V7.2H4.2zM5.4,6.9H5.7V7.2H5.4zM6,6.9H6.3V7.2H6zM6.3,6.9H6.6V7.2H6.3zM6.9,6.9H7.2V7.2H6.9zM7.5,6.9H7.8V7.2H7.5zM7.8,6.9H8.1V7.2H7.8zM8.4,6.9H8.7V7.2H8.4zM8.7,6.9H9V7.2H8.7zM0.3,7.2H0.6V7.5H0.3zM2.1,7.2H2.4V7.5H2.1zM5.4,7.2H5.7V7.5H5.4zM5.7,7.2H6V7.5H5.7zM6.3,7.2H6.6V7.5H6.3zM7.5,7.2H7.8V7.5H7.5zM7.8,7.2H8.1V7.5H7.8zM8.7,7.2H9V7.5H8.7zM0.3,7.5H0.6V7.8H0.3zM0.9,7.5H1.2V7.8H0.9zM1.2,7.5H1.5V7.8H1.2zM1.5,7.5H1.8V7.8H1.5zM2.1,7.5H2.4V7.8H2.1zM2.7,7.5H3V7.8H2.7zM3.3,7.5H3.6V7.8H3.3zM4.8,7.5H5.1V7.8H4.8zM5.1,7.5H5.4V7.8H5.1zM5.4,7.5H5.7V7.8H5.4zM5.7,7.5H6V7.8H5.7zM6.3,7.5H6.6V7.8H6.3zM6.6,7.5H6.9V7.8H6.6zM6.9,7.5H7.2V7.8H6.9zM7.2,7.5H7.5V7.8H7.2zM7.5,7.5H7.8V7.8H7.5zM8.4,7.5H8.7V7.8H8.4zM0.3,7.8H0.6V8.1H0.3zM0.9,7.8H1.2V8.1H0.9zM1.2,7.8H1.5V8.1H1.2zM1.5,7.8H1.8V8.1H1.5zM2.1,7.8H2.4V8.1H2.1zM3,7.8H3.3V8.1H3zM3.9,7.8H4.2V8.1H3.9zM4.2,7.8H4.5V8.1H4.2zM5.1,7.8H5.4V8.1H5.1zM6.3,7.8H6.6V8.1H6.3zM7.2,7.8H7.5V8.1H7.2zM7.5,7.8H7.8V8.1H7.5zM8.1,7.8H8.4V8.1H8.1zM0.3,8.1H0.6V8.4H0.3zM0.9,8.1H1.2V8.4H0.9zM1.2,8.1H1.5V8.4H1.2zM1.5,8.1H1.8V8.4H1.5zM2.1,8.1H2.4V8.4H2.1zM2.7,8.1H3V8.4H2.7zM3.3,8.1H3.6V8.4H3.3zM3.9,8.1H4.2V8.4H3.9zM5.4,8.1H5.7V8.4H5.4zM6,8.1H6.3V8.4H6zM7.2,8.1H7.5V8.4H7.2zM7.5,8.1H7.8V8.4H7.5zM7.8,8.1H8.1V8.4H7.8zM8.7,8.1H9V8.4H8.7zM0.3,8.4H0.6V8.7H0.3zM2.1,8.4H2.4V8.7H2.1zM3,8.4H3.3V8.7H3zM3.3,8.4H3.6V8.7H3.3zM3.6,8.4H3.9V8.7H3.6zM3.9,8.4H4.2V8.7H3.9zM4.5,8.4H4.8V8.7H4.5zM4.8,8.4H5.1V8.7H4.8zM5.1,8.4H5.4V8.7H5.1zM5.4,8.4H5.7V8.7H5.4zM6,8.4H6.3V8.7H6zM6.3,8.4H6.6V8.7H6.3zM6.6,8.4H6.9V8.7H6.6zM7.2,8.4H7.5V8.7H7.2zM7.5,8.4H7.8V8.7H7.5zM8.4,8.4H8.7V8.7H8.4zM0.3,8.7H0.6V9H0.3zM0.6,8.7H0.9V9H0.6zM0.9,8.7H1.2V9H0.9zM1.2,8.7H1.5V9H1.2zM1.5,8.7H1.8V9H1.5zM1.8,8.7H2.1V9H1.8zM2.1,8.7H2.4V9H2.1zM2.7,8.7H3V9H2.7zM3.3,8.7H3.6V9H3.3zM3.6,8.7H3.9V9H3.6zM3.9,8.7H4.2V9H3.9zM5.4,8.7H5.7V9H5.4zM6,8.7H6.3V9H6zM6.3,8.7H6.6V9H6.3zM6.6,8.7H6.9V9H6.6zM7.2,8.7H7.5V9H7.2zM8.4,8.7H8.7V9H8.4zM8.7,8.7H9V9H8.7z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none" /></svg></span>
+    </footer>
+  </main>
+</body>
+</html>

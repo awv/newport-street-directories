@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Newport Directory Archive — Trade Trend Maps</title>
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@500;600;700&family=Instrument+Serif:ital@0;1&family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="stylesheet" href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css" integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY=" crossorigin=""/>
+
+  <style>
+    :root {
+      --bg: #F8F9FA;
+      --card-bg: #FFFFFF;
+      --accent: #C89D54;
+      --accent-dark: #8C6226;
+      --accent-light: #FBF7EE;
+      --text-primary: #0F172A;
+      --text-secondary: #64748B;
+      --text-muted: #94A3B8;
+      --border-color: #E2E8F0;
+      --font-heading: 'Cinzel', serif;
+      --font-serif: 'Instrument Serif', Georgia, serif;
+      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, sans-serif;
+    }
+
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    html, body {
+      font-family: var(--font-body);
+      background-color: var(--bg);
+      color: var(--text-primary);
+      height: 100vh;
+      display: flex;
+      flex-direction: column;
+      overflow: hidden;
+    }
+
+    .canvas-header {
+      background: #FFFFFF;
+      border-bottom: 1px solid var(--border-color);
+      padding: 0.7rem 1.5rem;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 1rem;
+      z-index: 1000;
+      flex-shrink: 0;
+    }
+
+    .breadcrumb-container {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      font-size: 0.88rem;
+      color: var(--text-secondary);
+      flex-wrap: wrap;
+    }
+
+    .breadcrumb-container a {
+      color: var(--text-secondary);
+      text-decoration: none;
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+    }
+
+    .breadcrumb-container a:hover { color: var(--accent-dark); }
+    .breadcrumb-container .current { color: var(--text-primary); font-weight: 600; }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+    }
+
+    .header-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.4rem;
+      padding: 0.42rem 0.8rem;
+      background: #FFFFFF;
+      border: 1px solid var(--border-color);
+      border-radius: 6px;
+      color: var(--text-primary);
+      text-decoration: none;
+      font-size: 0.8rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .header-btn:hover {
+      background: #F8FAFC;
+      border-color: #CBD5E1;
+      color: var(--accent-dark);
+    }
+
+    .workspace {
+      flex: 1;
+      display: grid;
+      grid-template-columns: 1fr 390px;
+      min-height: 0;
+    }
+
+    #map { width: 100%; height: 100%; z-index: 1; }
+
+    .sidebar {
+      background: #FFFFFF;
+      border-left: 1px solid var(--border-color);
+      display: flex;
+      flex-direction: column;
+      min-height: 0;
+      overflow: hidden;
+    }
+
+    .sidebar-section {
+      padding: 0.95rem 1.2rem;
+      border-bottom: 1px solid var(--border-color);
+    }
+
+    .eyebrow {
+      font-size: 0.68rem;
+      font-weight: 700;
+      text-transform: uppercase;
+      letter-spacing: 0.08em;
+      color: var(--accent-dark);
+      margin-bottom: 0.25rem;
+    }
+
+    .trade-select {
+      width: 100%;
+      margin-top: 0.35rem;
+      padding: 0.5rem 0.65rem;
+      font-family: var(--font-body);
+      font-size: 0.9rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      background: #FFFFFF;
+      border: 1px solid #CBD5E1;
+      border-radius: 6px;
+      cursor: pointer;
+    }
+
+    .quick-pills {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 0.35rem;
+      margin-top: 0.6rem;
+    }
+
+    .pill-btn {
+      padding: 0.24rem 0.55rem;
+      border-radius: 999px;
+      border: 1px solid var(--border-color);
+      background: #F8FAFC;
+      color: var(--text-secondary);
+      font-size: 0.72rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .pill-btn:hover { border-color: var(--accent); color: var(--accent-dark); }
+    .pill-btn.active {
+      background: var(--accent-light);
+      border-color: var(--accent);
+      color: var(--accent-dark);
+      font-weight: 600;
+    }
+
+    .panel-title {
+      font-family: var(--font-heading);
+      font-size: 1.05rem;
+      font-weight: 600;
+      color: var(--text-primary);
+      margin-top: 0.65rem;
+    }
+
+    .kpi-row {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 0.65rem;
+      margin-top: 0.65rem;
+    }
+
+    .kpi-card {
+      background: var(--accent-light);
+      border: 1px solid #EFE3CA;
+      border-radius: 8px;
+      padding: 0.55rem 0.7rem;
+    }
+
+    .kpi-val {
+      font-family: var(--font-serif);
+      font-size: 1.7rem;
+      line-height: 1;
+      color: var(--accent-dark);
+    }
+
+    .kpi-lbl {
+      font-size: 0.7rem;
+      color: var(--text-secondary);
+      margin-top: 0.18rem;
+    }
+
+    .controls-row {
+      display: flex;
+      align-items: center;
+      gap: 0.5rem;
+      margin-top: 0.7rem;
+    }
+
+    .play-btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.35rem;
+      padding: 0.38rem 0.7rem;
+      border-radius: 6px;
+      border: 1px solid var(--accent);
+      background: var(--accent);
+      color: #FFFFFF;
+      font-size: 0.76rem;
+      font-weight: 600;
+      cursor: pointer;
+    }
+
+    .play-btn:hover { background: var(--accent-dark); border-color: var(--accent-dark); }
+
+    .mode-btn {
+      padding: 0.38rem 0.68rem;
+      border-radius: 6px;
+      border: 1px solid var(--border-color);
+      background: #FFFFFF;
+      color: var(--text-primary);
+      font-size: 0.76rem;
+      font-weight: 500;
+      cursor: pointer;
+    }
+
+    .mode-btn.active {
+      background: var(--text-primary);
+      color: #FFFFFF;
+      border-color: var(--text-primary);
+    }
+
+    .year-slider {
+      width: 100%;
+      margin-top: 0.6rem;
+      accent-color: var(--accent-dark);
+      cursor: pointer;
+    }
+
+    .slider-labels {
+      display: flex;
+      justify-content: space-between;
+      font-size: 0.7rem;
+      color: var(--text-muted);
+      margin-top: 0.15rem;
+    }
+
+    .chart-wrap {
+      display: flex;
+      align-items: flex-end;
+      gap: 2px;
+      height: 68px;
+      margin-top: 0.6rem;
+      padding-top: 0.35rem;
+    }
+
+    .chart-bar {
+      flex: 1;
+      background: #E2E8F0;
+      border-radius: 2px 2px 0 0;
+      cursor: pointer;
+      min-height: 3px;
+      transition: background 0.15s ease;
+    }
+
+    .chart-bar:hover { background: var(--accent); }
+    .chart-bar.active { background: #B45309; }
+
+    .legend {
+      display: flex;
+      align-items: center;
+      gap: 0.65rem;
+      font-size: 0.72rem;
+      color: var(--text-secondary);
+      margin-top: 0.55rem;
+      flex-wrap: wrap;
+    }
+
+    .legend-dot {
+      display: inline-block;
+      width: 9px;
+      height: 9px;
+      border-radius: 50%;
+      margin-right: 0.25rem;
+    }
+
+    .street-list {
+      flex: 1;
+      overflow-y: auto;
+      padding: 0.4rem 0.75rem;
+    }
+
+    .street-item {
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      padding: 0.45rem 0.55rem;
+      border-radius: 6px;
+      cursor: pointer;
+      font-size: 0.82rem;
+      border-bottom: 1px solid #F1F5F9;
+    }
+
+    .street-item:hover { background: var(--accent-light); }
+    .street-name { font-weight: 500; color: var(--text-primary); }
+    .street-meta { font-size: 0.7rem; color: var(--text-secondary); }
+
+    .street-count {
+      font-weight: 700;
+      font-size: 0.8rem;
+      color: #9A3412;
+      background: #FFEDD5;
+      padding: 0.16rem 0.48rem;
+      border-radius: 999px;
+      min-width: 2.1rem;
+      text-align: center;
+    }
+
+    .popup-title {
+      font-family: var(--font-heading);
+      font-size: 0.95rem;
+      font-weight: 600;
+      margin-bottom: 0.25rem;
+    }
+
+    .popup-stat {
+      font-size: 0.82rem;
+      color: #334155;
+      margin-bottom: 0.45rem;
+    }
+
+    .popup-link {
+      display: inline-block;
+      font-size: 0.78rem;
+      font-weight: 600;
+      color: var(--accent-dark);
+      text-decoration: none;
+    }
+
+    .popup-link:hover { text-decoration: underline; }
+
+    @media (max-width: 900px) {
+      .workspace {
+        grid-template-columns: 1fr;
+        grid-template-rows: 52% 48%;
+      }
+      .sidebar {
+        border-left: none;
+        border-top: 1px solid var(--border-color);
+      }
+    }
+  </style>
+</head>
+<body>
+  <header class="canvas-header">
+    <nav class="breadcrumb-container" aria-label="Breadcrumb">
+      <a href="index.html"><i class="ph ph-books"></i> Home</a>
+      <i class="ph ph-caret-right"></i>
+      <a href="map.html">Map Explorer</a>
+      <i class="ph ph-caret-right"></i>
+      <span class="current">Trade Trend Maps</span>
+    </nav>
+    <div class="header-actions">
+      <a href="trades.html" class="header-btn"><i class="ph ph-briefcase"></i> Trades Audit</a>
+      <a href="map.html" class="header-btn"><i class="ph ph-map-trifold"></i> All Streets Map</a>
+    </div>
+  </header>
+
+  <main class="workspace">
+    <div id="map"></div>
+
+    <aside class="sidebar">
+      <div class="sidebar-section">
+        <div class="eyebrow">Occupation &amp; Sector Explorer</div>
+        <select class="trade-select" id="trade-select" aria-label="Select occupation or sector"></select>
+
+        <div class="quick-pills" id="quick-pills"></div>
+
+        <h1 class="panel-title" id="year-heading">All Years</h1>
+
+        <div class="kpi-row">
+          <div class="kpi-card">
+            <div class="kpi-val" id="kpi-workers">—</div>
+            <div class="kpi-lbl" id="kpi-workers-lbl">Entries</div>
+          </div>
+          <div class="kpi-card">
+            <div class="kpi-val" id="kpi-streets">—</div>
+            <div class="kpi-lbl">Mapped Streets</div>
+          </div>
+        </div>
+
+        <div class="controls-row">
+          <button type="button" class="play-btn" id="play-btn"><i class="ph ph-play"></i> Play Timeline</button>
+          <button type="button" class="mode-btn active" id="all-years-btn">All Years</button>
+        </div>
+
+        <input type="range" class="year-slider" id="year-slider" min="0" max="0" value="0" aria-label="Select directory year">
+        <div class="slider-labels">
+          <span id="lbl-min-year">—</span>
+          <span id="lbl-mid-year">—</span>
+          <span id="lbl-max-year">—</span>
+        </div>
+
+        <div class="chart-wrap" id="timeline-chart" aria-label="Entries by year"></div>
+
+        <div class="legend">
+          <span><span class="legend-dot" style="background:#F59E0B;"></span>Low</span>
+          <span><span class="legend-dot" style="background:#EA580C;"></span>Moderate</span>
+          <span><span class="legend-dot" style="background:#DC2626;"></span>High</span>
+          <span><span class="legend-dot" style="background:#7F1D1D;"></span>Peak Cluster</span>
+          <span><span class="legend-dot" style="background:#1D4ED8;"></span>Landmarks</span>
+        </div>
+      </div>
+
+      <div class="street-list" id="street-list"></div>
+    </aside>
+  </main>
+
+  <script src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js" integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo=" crossorigin=""></script>
+  <script>
+    const map = L.map('map').setView([51.584, -2.990], 13);
+    L.tileLayer('https://tile.openstreetmap.org/{z}/{x}/{y}.png', {
+      attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+      maxZoom: 19
+    }).addTo(map);
+
+    const landmarks = [
+      {
+        name: "Lysaght's Orb Ironworks",
+        lat: 51.5768, lng: -2.9745,
+        desc: "Relocated from Wolverhampton c. 1898–1900, driving East Newport's Ironworker boom."
+      },
+      {
+        name: "Alexandra Docks",
+        lat: 51.5645, lng: -2.9915,
+        desc: "Major coal-exporting docks—centre for Coal Trimmers, Dock Labourers, and Mariners."
+      },
+      {
+        name: "Newport High Street Station (G.W.R.)",
+        lat: 51.5886, lng: -3.0005,
+        desc: "Main Great Western Railway hub—centre for Engine Drivers, Guards, and Railway Clerks."
+      }
+    ];
+
+    for (const lm of landmarks) {
+      L.circleMarker([lm.lat, lm.lng], {
+        radius: 7,
+        color: '#1E3A8A',
+        weight: 2,
+        fillColor: '#1D4ED8',
+        fillOpacity: 0.9
+      }).addTo(map).bindPopup(`<div class="popup-title">${lm.name}</div><div class="popup-stat">${lm.desc}</div>`);
+    }
+
+    const QUICK_PRESETS = [
+      'Ironworker',
+      'Coal Trimmer',
+      'Seaman',
+      'Engine Driver',
+      'Grocer',
+      'Carpenter',
+      'Clerk',
+      'Sector: Maritime & Docks',
+      'Sector: Railway'
+    ];
+
+    const markersLayer = L.layerGroup().addTo(map);
+    let mapData = null;
+    let currentKey = 'Ironworker';
+    let showAllYears = true;
+    let currentYearIdx = 0;
+    let playTimer = null;
+
+    const elSelect = document.getElementById('trade-select');
+    const elPills = document.getElementById('quick-pills');
+    const elHeading = document.getElementById('year-heading');
+    const elWorkers = document.getElementById('kpi-workers');
+    const elWorkersLbl = document.getElementById('kpi-workers-lbl');
+    const elStreets = document.getElementById('kpi-streets');
+    const elSlider = document.getElementById('year-slider');
+    const elMinYear = document.getElementById('lbl-min-year');
+    const elMidYear = document.getElementById('lbl-mid-year');
+    const elMaxYear = document.getElementById('lbl-max-year');
+    const elPlayBtn = document.getElementById('play-btn');
+    const elAllBtn = document.getElementById('all-years-btn');
+    const elChart = document.getElementById('timeline-chart');
+    const elList = document.getElementById('street-list');
+
+    function getColor(count, maxVal) {
+      const ratio = maxVal > 0 ? count / maxVal : 0;
+      if (ratio >= 0.55) return '#7F1D1D';
+      if (ratio >= 0.28) return '#DC2626';
+      if (ratio >= 0.12) return '#EA580C';
+      return '#F59E0B';
+    }
+
+    function getRadius(count, maxVal) {
+      const ratio = maxVal > 0 ? count / maxVal : 0;
+      return Math.max(5, Math.min(26, 5 + Math.sqrt(ratio) * 20));
+    }
+
+    function stopPlay() {
+      if (playTimer) {
+        clearInterval(playTimer);
+        playTimer = null;
+      }
+      elPlayBtn.innerHTML = '<i class="ph ph-play"></i> Play Timeline';
+    }
+
+    function buildTimelineBars() {
+      const g = mapData.groups[currentKey];
+      elChart.innerHTML = '';
+      const maxY = Math.max(1, ...Object.values(g.totalsByYear));
+      elSlider.max = Math.max(0, g.years.length - 1);
+      elSlider.value = currentYearIdx;
+      elMinYear.textContent = g.years[0] || '—';
+      elMidYear.textContent = g.years[Math.floor(g.years.length / 2)] || '—';
+      elMaxYear.textContent = g.years[g.years.length - 1] || '—';
+
+      g.years.forEach((yr, idx) => {
+        const val = g.totalsByYear[yr] || 0;
+        const bar = document.createElement('div');
+        bar.className = 'chart-bar';
+        bar.style.height = `${Math.max(4, Math.round((val / maxY) * 62))}px`;
+        bar.title = `${yr}: ${val.toLocaleString()}`;
+        bar.addEventListener('click', () => {
+          stopPlay();
+          showAllYears = false;
+          currentYearIdx = idx;
+          elSlider.value = idx;
+          render();
+        });
+        elChart.appendChild(bar);
+      });
+    }
+
+    function render() {
+      if (!mapData) return;
+      const g = mapData.groups[currentKey];
+      if (!g) return;
+
+      markersLayer.clearLayers();
+      const yr = g.years[currentYearIdx];
+      const span = g.years.length ? `${g.years[0]}–${g.years[g.years.length - 1]}` : '';
+      elHeading.textContent = showAllYears ? `${currentKey} (${span})` : `${currentKey} — ${yr}`;
+      elAllBtn.classList.toggle('active', showAllYears);
+
+      elPills.querySelectorAll('.pill-btn').forEach(btn => {
+        btn.classList.toggle('active', btn.dataset.key === currentKey);
+      });
+
+      const items = [];
+      let globalYearMax = 1;
+      let globalAllMax = 1;
+      for (const [idxStr, stats] of Object.entries(g.streets)) {
+        if (stats.t > globalAllMax) globalAllMax = stats.t;
+        for (const yVal of Object.values(stats.y)) {
+          if (yVal > globalYearMax) globalYearMax = yVal;
+        }
+        const count = showAllYears ? stats.t : (stats.y[yr] || 0);
+        if (count > 0) {
+          items.push({ st: mapData.streets[parseInt(idxStr, 10)], stats, count });
+        }
+      }
+      items.sort((a, b) => b.count - a.count);
+
+      const maxCount = showAllYears ? globalAllMax : globalYearMax;
+      const totalCount = showAllYears ? g.totalAll : (g.totalsByYear[yr] || 0);
+      elWorkers.textContent = totalCount.toLocaleString();
+      elWorkersLbl.textContent = showAllYears ? 'Total Mapped Entries' : `Entries in ${yr}`;
+      elStreets.textContent = items.length.toLocaleString();
+
+      elChart.querySelectorAll('.chart-bar').forEach((b, idx) => {
+        b.classList.toggle('active', !showAllYears && idx === currentYearIdx);
+      });
+
+      for (let i = items.length - 1; i >= 0; i--) {
+        const { st, stats, count } = items[i];
+        const color = getColor(count, maxCount);
+        const radius = getRadius(count, maxCount);
+        const marker = L.circleMarker([st.lat, st.lng], {
+          radius,
+          color,
+          weight: 1.5,
+          fillColor: color,
+          fillOpacity: 0.65
+        });
+
+        const peakEntry = Object.entries(stats.y).sort((a, b) => b[1] - a[1])[0];
+        const streetUrl = `index.html#street=${encodeURIComponent(st.s)}`;
+        marker.bindPopup(
+          `<div class="popup-title">${st.s}</div>` +
+          `<div class="popup-stat"><strong>${count.toLocaleString()}</strong> ${currentKey} ${showAllYears ? `(${span})` : `in ${yr}`}<br>` +
+          `Peak year: <strong>${peakEntry[0]}</strong> (${peakEntry[1]})</div>` +
+          `<a class="popup-link" href="${streetUrl}">Open Street Directory &rarr;</a>`
+        );
+        marker.addTo(markersLayer);
+      }
+
+      elList.innerHTML = '';
+      for (const { st, stats, count } of items.slice(0, 60)) {
+        const div = document.createElement('div');
+        div.className = 'street-item';
+        const peakEntry = Object.entries(stats.y).sort((a, b) => b[1] - a[1])[0];
+        div.innerHTML =
+          `<div><div class="street-name">${st.s}</div>` +
+          `<div class="street-meta">All-time: ${stats.t} &middot; Peak: ${peakEntry[0]} (${peakEntry[1]})</div></div>` +
+          `<span class="street-count">${count}</span>`;
+        div.addEventListener('click', () => {
+          map.flyTo([st.lat, st.lng], 16, { duration: 0.5 });
+        });
+        elList.appendChild(div);
+      }
+    }
+
+    function selectTrade(key) {
+      if (!mapData || !mapData.groups[key]) return;
+      stopPlay();
+      currentKey = key;
+      elSelect.value = key;
+      const g = mapData.groups[key];
+      currentYearIdx = Math.max(0, g.years.length - 1);
+      buildTimelineBars();
+      render();
+      const url = new URL(window.location.href);
+      url.searchParams.set('trade', key);
+      window.history.replaceState({}, '', url);
+    }
+
+    elSelect.addEventListener('change', () => selectTrade(elSelect.value));
+
+    elPlayBtn.addEventListener('click', () => {
+      if (playTimer) {
+        stopPlay();
+        return;
+      }
+      const g = mapData.groups[currentKey];
+      showAllYears = false;
+      if (currentYearIdx >= g.years.length - 1) currentYearIdx = 0;
+      elSlider.value = currentYearIdx;
+      render();
+      elPlayBtn.innerHTML = '<i class="ph ph-pause"></i> Pause';
+      playTimer = setInterval(() => {
+        if (currentYearIdx >= g.years.length - 1) {
+          stopPlay();
+          return;
+        }
+        currentYearIdx++;
+        elSlider.value = currentYearIdx;
+        render();
+      }, 650);
+    });
+
+    elAllBtn.addEventListener('click', () => {
+      stopPlay();
+      showAllYears = true;
+      render();
+    });
+
+    elSlider.addEventListener('input', () => {
+      stopPlay();
+      showAllYears = false;
+      currentYearIdx = parseInt(elSlider.value, 10);
+      render();
+    });
+
+    fetch('data/trade_maps.json')
+      .then(r => r.json())
+      .then(data => {
+        mapData = data;
+
+        const optTrades = document.createElement('optgroup');
+        optTrades.label = 'Top Individual Occupations';
+        const optSectors = document.createElement('optgroup');
+        optSectors.label = 'Occupational Sectors';
+
+        for (const key of data.order) {
+          const opt = document.createElement('option');
+          opt.value = key;
+          opt.textContent = `${key} (${data.groups[key].totalAll.toLocaleString()})`;
+          if (data.groups[key].kind === 'sector') optSectors.appendChild(opt);
+          else optTrades.appendChild(opt);
+        }
+        elSelect.appendChild(optTrades);
+        elSelect.appendChild(optSectors);
+
+        for (const key of QUICK_PRESETS) {
+          if (!data.groups[key]) continue;
+          const btn = document.createElement('button');
+          btn.type = 'button';
+          btn.className = 'pill-btn';
+          btn.dataset.key = key;
+          btn.textContent = key.replace('Sector: ', '');
+          btn.addEventListener('click', () => selectTrade(key));
+          elPills.appendChild(btn);
+        }
+
+        const paramTrade = new URLSearchParams(window.location.search).get('trade');
+        const initial = (paramTrade && data.groups[paramTrade]) ? paramTrade : 'Ironworker';
+        selectTrade(initial);
+      });
+  </script>
+</body>
+</html>

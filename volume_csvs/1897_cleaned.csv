@@ -187,7 +187,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Albert Avenue,70,,Marston,Chas,Gardener,newportpast_html
 1897,Albert Avenue,71,,Morgan,Mrs Margt,,newportpast_html
 1897,Albert Avenue,72,,Baker,Jas,greengrocer &c,newportpast_html
-1897,Albert Avenue,,,Gatehouse Crown Hotel,,Henry,newportpast_html
+1897,Albert Avenue,,,Gatehouse Crown Hotel,Henry,,newportpast_html
 1897,Albert Avenue,73,,Morgan,A,Greengrocer,newportpast_html
 1897,Albert Avenue,74,,Tuck,Henry,platelayer,newportpast_html
 1897,Albert Avenue,75,,Poole,Jacob,Mason,newportpast_html
@@ -529,13 +529,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Annesley Road,14,,Wall,Ald. W,cab proprietor,newportpast_html
 1897,Annesley Road,15,,White,Henry,,newportpast_html
 1897,Annesley Road,16,,Taylor,Arthur G,Carpenter,newportpast_html
-1897,Annesley Road,17,,Thomas,Edmund,Haulier,newportpast_html
+1897,Annesley Road,17,,Edmund,Thomas,Haulier,newportpast_html
 1897,Annesley Road,18,,Shelton,John,Gardener,newportpast_html
 1897,Annesley Road,19,,Marrett,Philip John,,newportpast_html
 1897,Annesley Road,20,,Turner,Nathaniel,Foreman,newportpast_html
 1897,Annesley Road,21,,Power,Wm,signal fitter,newportpast_html
 1897,Annesley Road,22,,Strickland,Wm,asphalter,newportpast_html
-1897,Annesley Road,23,,Thomas,Morgan,factory,newportpast_html
+1897,Annesley Road,23,,Morgan,Thomas,factory,newportpast_html
 1897,Annesley Road,24,,Milner,Clarence,Carpenter,newportpast_html
 1897,Annesley Road,25,Devon House,Daniels,Edwin,,newportpast_html
 1897,Annesley Road,26,,Richings,John,assistant,newportpast_html
@@ -729,7 +729,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Bailey Street,,,Lewis,Mrs J,Greengrocer,newportpast_html
 1897,Bailey Street,2,,Saysill,Wm,sawyer,newportpast_html
 1897,Bailey Street,3,,Jones,Albert,Labourer,newportpast_html
-1897,Bailey Street,4,,Francis,Matthew,Agent,newportpast_html
+1897,Bailey Street,4,,Matthew,Francis,Agent,newportpast_html
 1897,Bailey Street,5,,Capper,Mrs Elizth,,newportpast_html
 1897,Bailey Street,6,,Price,W,goods foreman,newportpast_html
 1897,Bailey Street,7,,Gibbs,Geo,Porter,newportpast_html
@@ -802,7 +802,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Baldwin Street,45,,Quarterly,John,Labourer,newportpast_html
 1897,Baldwin Street,47,,Hadden,Alfred,Labourer,newportpast_html
 1897,Baldwin Street,49,,Williams,Wm,coal trimmer,newportpast_html
-1897,Baldwin Street,,,Thomas,Tom,Moulder,newportpast_html
+1897,Baldwin Street,,,Tom,Thomas,Moulder,newportpast_html
 1897,Baldwin Street,51,,Lewis,Mrs Ann,,newportpast_html
 1897,Baldwin Street,53,,Hockey,F,"grocer, draper & baker",newportpast_html
 1897,Baldwin Street,55,,Essery,Jas,shipwright,newportpast_html
@@ -1158,7 +1158,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Blewitt Street,36,,Cook,Henry,collector,newportpast_html
 1897,Blewitt Street,37,,Glass,John,,newportpast_html
 1897,Blewitt Street,38,,Collier,Fredk J,Fitter,newportpast_html
-1897,Blewitt Street,39,,James,Noah,Foreman,newportpast_html
+1897,Blewitt Street,39,,Noah,James,Foreman,newportpast_html
 1897,Blewitt Street,40,,Partridge,David,Grocer,newportpast_html
 1897,Blewitt Street,,,Bennett,AG,brewery hand,newportpast_html
 1897,Blewitt Street,41,,Lewis,Lewis,Grocer,newportpast_html
@@ -1228,7 +1228,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Bolt Street,31,,Rees,Wm,Labourer,newportpast_html
 1897,Bolt Street,32,,Forster,Mrs Sarah,,newportpast_html
 1897,Bolt Street,33,,Roberts,Philip,engine driver,newportpast_html
-1897,Bolt Street,34,,David,Jenkin,smith,newportpast_html
+1897,Bolt Street,34,,Jenkin,David,smith,newportpast_html
 1897,Bolt Street,35,,Brown,Geo,rigger,newportpast_html
 1897,Bolt Street,36,,Jeffries,Wm Henry,Fitter,newportpast_html
 1897,Bolt Street,37,,Morgan,G,engine driver,newportpast_html
@@ -1495,7 +1495,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Brynglas Road,20,,Abbott,ES,Clerk,newportpast_html
 1897,Brynglas Road,22,,Hood,Walter,engine driver,newportpast_html
 1897,Brynglas Road,24,,Slade,John,Manager,newportpast_html
-1897,Brynglas Road,26,,John,Morris,Mariner,newportpast_html
+1897,Brynglas Road,26,,Morris,John,Mariner,newportpast_html
 1897,Brynglas Road,28,,Powell,Andrew,factory,newportpast_html
 1897,Brynglas Road,32,,Turner,Ernest,printer,newportpast_html
 1897,Brynglas Road,1,Morthoe House,Jones,John,,newportpast_html
@@ -1631,7 +1631,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Caerleon Road,,,Knight & Davis,,wheelwrights,newportpast_html
 1897,Caerleon Road,47,Carlisle Villa,Prosser,Thos,,newportpast_html
 1897,Caerleon Road,49,Brunswick House,Williams,W,,newportpast_html
-1897,Caerleon Road,51,Waverley House,Francis,Job,,newportpast_html
+1897,Caerleon Road,51,Waverley House,Job,Francis,,newportpast_html
 1897,Caerleon Road,53,Trafalgar House,Morgan,Geo,,newportpast_html
 1897,Caerleon Road,57,Prescot House,Clark,Val.,,newportpast_html
 1897,Caerleon Road,59,Emsworth,Waugh,Robt,,newportpast_html
@@ -2045,7 +2045,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Capel Crescent,77,,James,Robt,Carpenter,newportpast_html
 1897,Capel Crescent,,,Chick & Son,JW,Carpenter's Shop,newportpast_html
 1897,Capel Crescent,,,Thomas,David,pattern shop,newportpast_html
-1897,Capel Crescent,,Fern Cottage,Frank,Forster,,newportpast_html
+1897,Capel Crescent,,Fern Cottage,Forster,Frank,,newportpast_html
 1897,Capel Crescent,77a,,Lawrence,JH,carrier,newportpast_html
 1897,Capel Crescent,78,,Arr,WD,general shop,newportpast_html
 1897,Capel Street,1,,Taylor,Henry,Carpenter,newportpast_html
@@ -2651,7 +2651,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Christchurch Road,,,Southernwood Villa,Kerslake J.,,newportpast_html
 1897,Christchurch Road,,,Viburnum Villa,Davies,Mont.,newportpast_html
 1897,Christchurch Road,,,Hill Top,Hunter W.C.,,newportpast_html
-1897,Christchurch Road,,Overhill House,Harold,Cox,,newportpast_html
+1897,Christchurch Road,,Overhill House,Cox,Harold,,newportpast_html
 1897,Christchurch Road,,,Jobbins,Sidney,Mason,newportpast_html
 1897,Christchurch Road,,,Stephens,Wm,Gardener,newportpast_html
 1897,Christchurch Road,,,Tanner,Joseph,Labourer,newportpast_html
@@ -3039,7 +3039,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Clytha Square,22,Wenvoe House,Griffiths,Wm,,newportpast_html
 1897,Clytha Square,24,Labton House,Davies,Isaac,,newportpast_html
 1897,Clytha Square,25,Wrington House,Harse,ST,,newportpast_html
-1897,Clytha Square,26,Troy House,Frederick,Theophilus,,newportpast_html
+1897,Clytha Square,26,Troy House,Theophilus,Frederick,,newportpast_html
 1897,Clytha Square,28,,Pearce,E Victor,,newportpast_html
 1897,Clytha Square,29,,Richards,Thos,,newportpast_html
 1897,Clytha Square,30,,Phillips,Wolfe,,newportpast_html
@@ -3973,7 +3973,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Town Dock,,,Jones,John,"manager, Lancaster, Speir & Co Ltd",newportpast_html
 1897,Town Dock,,,Risca Wharf,Jones,"Benj, engineer & general smith",newportpast_html
 1897,Town Dock,,,T Ltd Spittle,,Cambrian Iron & Brass Foundry,newportpast_html
-1897,Town Dock,,Rhymney Wharf,John,Edwards,,newportpast_html
+1897,Town Dock,,Rhymney Wharf,Edwards,John,,newportpast_html
 1897,Town Dock,,,Phillips & Son,,maltings,newportpast_html
 1897,Town Dock,,Dock House,Pring,John,,newportpast_html
 1897,Town Dock,,,Wm & Sons Williams,,boat builders &c,newportpast_html
@@ -4046,7 +4046,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Dock Street,32,,Wood,E,yeast supply,newportpast_html
 1897,Dock Street,35,Borough Arms,McEnirey,E,,newportpast_html
 1897,Dock Street,36,,Vaux,Mrs,Hairdresser,newportpast_html
-1897,Dock Street,,,James,RT,Coal Merchant,newportpast_html
+1897,Dock Street,,,RT,James,Coal Merchant,newportpast_html
 1897,Dock Street,37,Neptune Inn,Cartwright,Harding,,newportpast_html
 1897,Dock Street,38,,Noonan,John W,sailor,newportpast_html
 1897,Dock Street,39,,Wade & Son,,Solicitors,newportpast_html
@@ -4096,7 +4096,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Dock Street,,,Smith & Co,JL,colliery proprietors & ship brokers,newportpast_html
 1897,Dock Street,,,Baddeley,HE,"shipping agent, Rhymney Iron Co Ltd",newportpast_html
 1897,Dock Street,,,Wilson & Co,JG,ship brokers,newportpast_html
-1897,Dock Street,72,Custom House Inn,Stanley,Rachael,,newportpast_html
+1897,Dock Street,72,Custom House Inn,Rachael,Stanley,,newportpast_html
 1897,Dock Street,73,,Frazer & Co,,bonded store merchants &c,newportpast_html
 1897,Dock Street,77,,Pickford & Co Ltd,,timber & slate merchants,newportpast_html
 1897,Dock Street,,,Pond,Christopher,colliery proprietor,newportpast_html
@@ -5024,7 +5024,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Fields Crescent Road,,,Rostrevor,Seymour W.B.,,newportpast_html
 1897,Fields Crescent Road,,,Fields Park House,Willey A.E.,,newportpast_html
 1897,Fields Crescent Road,,,Penderry,Newman,Albert A,newportpast_html
-1897,Fields Crescent Road,,The Fields,John,Pickford,,newportpast_html
+1897,Fields Crescent Road,,The Fields,Pickford,John,,newportpast_html
 1897,Fields Crescent Road,,,The Fields,Robjent F.P.,,newportpast_html
 1897,Fields Crescent Road,,,King's Acre,Mullock William,,newportpast_html
 1897,Fields Park Road,,,Clarke,Mrs EA,,newportpast_html
@@ -6512,7 +6512,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Lewis Street,106,,Leonard,Thos,pilotsman,newportpast_html
 1897,Lewis Street,107,,Watkins,Mrs Henry,,newportpast_html
 1897,Lewis Street,108,,Arundell,Michael,,newportpast_html
-1897,Lewis Street,109,,Thomas,Michael,,newportpast_html
+1897,Lewis Street,109,,Michael,Thomas,,newportpast_html
 1897,Lewis Street,110,,Gollop,Wm,,newportpast_html
 1897,Lewis Street,111,,Flanders,Jos.,Carpenter,newportpast_html
 1897,Lewis Street,112,,Ford,Chas,Labourer,newportpast_html
@@ -6530,7 +6530,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Lewis Street,124,,Barnes,Geo,shipwright,newportpast_html
 1897,Lewis Street,125,,Brooks,H,ship carpenter,newportpast_html
 1897,Lewis Street,126,,Ridler,Henry,Labourer,newportpast_html
-1897,Lewis Street,127,,Henry,Peter,cupola man,newportpast_html
+1897,Lewis Street,127,,Peter,Henry,cupola man,newportpast_html
 1897,Libeneth Road,1,,Gough,Wm Jas,quarryman,newportpast_html
 1897,Libeneth Road,2,,Edwards,Chas,engineman,newportpast_html
 1897,Libeneth Road,3,,Stocker,Wm,,newportpast_html
@@ -6727,7 +6727,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Llanthewy Road,,,Wycliffe,Collins,Sidney,newportpast_html
 1897,Llanthewy Road,,,Mackintosh,Rev WDI,,newportpast_html
 1897,Llanthewy Road,,,Eslaforde,Kettleborough,Rev GW,newportpast_html
-1897,Llanthewy Road,,Northenhay,Herbert,Flanders,,newportpast_html
+1897,Llanthewy Road,,Northenhay,Flanders,Herbert,,newportpast_html
 1897,Llanthewy Road,,,Hillside,Gunning Thomas W.,,newportpast_html
 1897,Llanthewy Road,,,Rosslyn,Hammer,Henry,newportpast_html
 1897,Llanthewy Road,,Strathmore,Bale,Edwin,,newportpast_html
@@ -6738,7 +6738,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Llanthewy Road,,,Owen,Wm,,newportpast_html
 1897,Llanthewy Road,,,Cranfield House,Alexander William J.,,newportpast_html
 1897,Llanthewy Road,,,Hillcrest,Bailey Mrs. Mary,,newportpast_html
-1897,Llanthewy Road,,Kingston House,John,Morris,,newportpast_html
+1897,Llanthewy Road,,Kingston House,Morris,John,,newportpast_html
 1897,Llanvair Street,2,,Witchard,Jas,Haulier,newportpast_html
 1897,Llanvair Street,4,,Fox,Thos,factory,newportpast_html
 1897,Llanvair Street,6,,Pocock,Jas,rubber works,newportpast_html
@@ -6764,7 +6764,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Lliswerry,,,Jones,Wm,Labourer,newportpast_html
 1897,Lliswerry,,,1 Vine Place,Hall Mrs.,,newportpast_html
 1897,Lliswerry,,,Matthews,Mrs AR,,newportpast_html
-1897,Lliswerry,,Orchard Dairy,John,Brown,,newportpast_html
+1897,Lliswerry,,Orchard Dairy,Brown,John,,newportpast_html
 1897,Lliswerry,,,Griffiths,W,Labourer,newportpast_html
 1897,Lliswerry,,,Fray,David,engineer,newportpast_html
 1897,Lliswerry,,,Mogford,Saml,G.W.R.,newportpast_html
@@ -8166,7 +8166,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Price Street,35,,Edwards,Edward,Labourer,newportpast_html
 1897,Price Street,36,,Noad,Wm,berthing master,newportpast_html
 1897,Price Street,37,,Murray,Jas,Haulier,newportpast_html
-1897,Price Street,38,,Thomas,Danl,trimmer,newportpast_html
+1897,Price Street,38,,Danl,Thomas,trimmer,newportpast_html
 1897,Price Street,39,,Brain,Geo,Labourer,newportpast_html
 1897,Price Street,40,,Thomas,Wm,engine driver,newportpast_html
 1897,Price Street,41,,Morse,Geo,engine driver,newportpast_html
@@ -8550,7 +8550,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Redland Street,59,,Hodgkinson,Jas O,,newportpast_html
 1897,Redland Street,61,,Moreton,AF,signalman,newportpast_html
 1897,Redland Street,63,,Hooper,Jos.,shop,newportpast_html
-1897,Redland Street,98,,Thomas,Lewis,Carpenter,newportpast_html
+1897,Redland Street,98,,Lewis,Thomas,Carpenter,newportpast_html
 1897,Redland Street,96,,Delaney,Hubert,Confectioner,newportpast_html
 1897,Redland Street,94,,Vawer,John,glass works,newportpast_html
 1897,Redland Street,92,,Evans,Saml,Labourer,newportpast_html
@@ -8719,7 +8719,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Robert Street,33,,Page,Chas,ship carpenter,newportpast_html
 1897,Robert Street,34,,Gosden,John,hoistman,newportpast_html
 1897,Robert Street,35,,Robbins,Joseph,Labourer,newportpast_html
-1897,Robert Street,36,,Thomas,Danl,Moulder,newportpast_html
+1897,Robert Street,36,,Danl,Thomas,Moulder,newportpast_html
 1897,Robert Street,37,,Pritchard,W,signalman,newportpast_html
 1897,Robert Street,38,,Gilmore,Saml,Pilot,newportpast_html
 1897,Robert Street,39,,Keyes,Aug.,engineman,newportpast_html
@@ -9089,7 +9089,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Somerset Road,,,Martin,Geo,Cabinet Maker,newportpast_html
 1897,Somerset Road,,,Carnbrea,Oates,Alfred,newportpast_html
 1897,Somerset Road,,,Symonds,GE,,newportpast_html
-1897,Somerset Road,,Glencorse,Isaac,Wyber,,newportpast_html
+1897,Somerset Road,,Glencorse,Wyber,Isaac,,newportpast_html
 1897,Somerset Road,,Sefton House,Edward,Cook,,newportpast_html
 1897,Somerset Road,,Hollis House,Alfred,Herbert,,newportpast_html
 1897,Somerton Road,,Somerton Cottage,Shorney,Henry,,newportpast_html
@@ -9471,7 +9471,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Stafford Road,17,,Griffiths,Edward,kiln setter,newportpast_html
 1897,Stafford Road,19,,Wannell,Walter,Butcher,newportpast_html
 1897,Stafford Road,21,,Prosser,Geo,Carpenter,newportpast_html
-1897,Stafford Road,23,,Thomas,Jesse,Fitter,newportpast_html
+1897,Stafford Road,23,,Jesse,Thomas,Fitter,newportpast_html
 1897,Stafford Road,25,,Milnar,Mrs Ellen,,newportpast_html
 1897,Stafford Road,14,,Slater,Edward,seaman,newportpast_html
 1897,Stafford Road,12,,Sayce,Thos,bricklayer,newportpast_html
@@ -9691,7 +9691,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Stow Park Road,2,Ellesmere House,Harrhy,Miss,,newportpast_html
 1897,Stow Park Road,3,Glenthorne,Pain,Wyndham C,,newportpast_html
 1897,Stow Park Road,4,Felstead,Colborne,GF,,newportpast_html
-1897,Stow Park Road,5,Brynglas Villa,Thomas,Wyndham,,newportpast_html
+1897,Stow Park Road,5,Brynglas Villa,Wyndham,Thomas,,newportpast_html
 1897,Stow Park Road,6,Hazlewood House,Garwood,AE,,newportpast_html
 1897,Stow Park Road,7,Stow Park House,Wallis,Mrs WR,,newportpast_html
 1897,Stow Park Road,8,Chesterholme,Wallis,CT,J.P.,newportpast_html
@@ -9865,7 +9865,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,The Wharfs,,,Pearce,Alfred R,Foreman,newportpast_html
 1897,The Wharfs,,,Harding,GF,iron & steel merchant,newportpast_html
 1897,The Wharfs,,,Tredegar Wharf,Morgan,"Fredk M, agent, Tredegar Iron & Coal Co Ltd",newportpast_html
-1897,The Wharfs,,,Henry,Nathan,,newportpast_html
+1897,The Wharfs,,,Nathan,Henry,,newportpast_html
 1897,The Wharfs,,,John,Lawrence,,newportpast_html
 1897,The Wharfs,,,Marsh & Son,T,shipwrights & boat builders,newportpast_html
 1897,The Wharfs,,,Davies,Danl,general smith,newportpast_html
@@ -10196,16 +10196,16 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1897,Victoria Crescent,28,,Fletcher,John,seaman,newportpast_html
 1897,Victoria Crescent,29,,Cronin,John,Labourer,newportpast_html
 1897,Victoria Crescent,30,,Partridge,Henry,Butcher,newportpast_html
-1897,Victoria Place,1,,Scott,Mrs Richd I,,newportpast_html
+1897,Victoria Place,1,,Scott,Mrs. Richard I.,,newportpast_html
 1897,Victoria Place,,,Gowring,BW,Surgeon,newportpast_html
-1897,Victoria Place,2,Solva House,Moon,Miss,,newportpast_html
+1897,Victoria Place,2,Solva House,Moon,Miss M. K.,,newportpast_html
 1897,Victoria Place,3,,Hunter,Robt,,newportpast_html
 1897,Victoria Place,4,,Dugan,Wm,,newportpast_html
 1897,Victoria Place,5,Alden House,Hallen,Mrs T,,newportpast_html
 1897,Victoria Place,6,,Garrett,Miss,,newportpast_html
 1897,Victoria Place,13,Ty Bryn,Skinner,Rev Edgar Waldron,,newportpast_html
 1897,Victoria Place,14,,Gardner,Wm,architect,newportpast_html
-1897,Victoria Place,7,,Brewer,REW,Surgeon,newportpast_html
+1897,Victoria Place,7,,Brewer,Reginald E. W.,Surgeon,newportpast_html
 1897,Victoria Place,8,,Dew,Henry,,newportpast_html
 1897,Victoria Place,9,Hilstowe House,Bezant,A,,newportpast_html
 1897,Victoria Place,10,Acland House,Duckham,Miss,Ladies School,newportpast_html

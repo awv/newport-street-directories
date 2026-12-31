@@ -768,7 +768,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Commercial Street,,,Daw,Llewellyn,"Painters, Plumbers And Glaziers",commercial_directory
 1844,Commercial Street,,,Harper,John,"Painters, Plumbers And Glaziers",commercial_directory
 1844,Cardiff Road,,,Hulin,Charles,"Painters, Plumbers And Glaziers",commercial_directory
-1844,Canal Parade,,,Nicholas Jacob Jenkins,"sen. & Jacob Jenkins, jun","Painters, Plumbers And Glaziers",commercial_directory
+1844,Canal Parade,,,"Nicholas Jacob Jenkins, Jun.",sen. & Jacob Jenkins,"Painters, Plumbers And Glaziers",commercial_directory
 1844,Charles Street,,,Rorke,Richd. (& steuculler,"Painters, Plumbers And Glaziers",commercial_directory
 1844,Canal Parade,,,Stephens,Robert,"Painters, Plumbers And Glaziers",commercial_directory
 1844,Cardiff Road,,,West,Joseph,"Painters, Plumbers And Glaziers",commercial_directory
@@ -786,7 +786,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Commercial Street,,,Mullock,Richard (and tobacco-pipe maker,Potters,commercial_directory
 1844,Commercial Street,,,Clapperton,Henry,Printers---Letter-Press,commercial_directory
 1844,High Street,,,Evans,Morgan,Printers---Letter-Press,commercial_directory
-1844,Commercial Street,,,Harry,Edmund,Printers---Letter-Press,commercial_directory
+1844,Commercial Street,,,Edmund,Harry,Printers---Letter-Press,commercial_directory
 1844,Corn Street,,,O'Dwyer,John,Printers---Letter-Press,commercial_directory
 1844,Union Street,,,Partridge,John,Printers---Letter-Press,commercial_directory
 1844,Skinner Street,,,Hellicars,& Leach,Provision Merchants,commercial_directory
@@ -803,7 +803,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,Llanarth Street,,,Daniel,Edward,Saddlers And Harness Makers,commercial_directory
 1844,High Street,,,Harris,Edward,Saddlers And Harness Makers,commercial_directory
 1844,Commercial Street,,,Powell,William,Saddlers And Harness Makers,commercial_directory
-1844,Griffin Street,,,Thomas,Matthew,Saddlers And Harness Makers,commercial_directory
+1844,Griffin Street,,,Matthew,Thomas,Saddlers And Harness Makers,commercial_directory
 1844,Canal Parade,,,Cook,& Turner,Sail Makers,commercial_directory
 1844,Corn Street,,,Kingston,& Co,Sail Makers,commercial_directory
 1844,Skinner Street,,,Stonehouse,Christopher Henry and Co,Sail Makers,commercial_directory
@@ -1328,8 +1328,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1844,,,,New,Inn John Lewis Red House James Morgan,Retailers Of Beer,commercial_directory
 1844,,,,Red,Lion John Jones,Retailers Of Beer,commercial_directory
 1844,,,,Ship,Inn Isaac James,Retailers Of Beer,commercial_directory
-1844,White,,,Philip,Davis,Retailers Of Beer,commercial_directory
-1844,White,,,John,Harwood,Retailers Of Beer,commercial_directory
+1844,White,,,Davis,Philip,Retailers Of Beer,commercial_directory
+1844,White,,,Harwood,John,Retailers Of Beer,commercial_directory
 1844,,,,Belcher,Thomas Masters William,Retailers Of Beer,commercial_directory
 1844,,,,Cullum,John Morgan James,Retailers Of Beer,commercial_directory
 1844,,,,Evans,Henry Rickett Thomas,Retailers Of Beer,commercial_directory

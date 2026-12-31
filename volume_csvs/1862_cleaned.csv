@@ -69,7 +69,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Cardiff Road,20,,"William, and Co.",Jones,"painter, plumber and glazier, cabinet makers ""Prince of Wales""",commercial_directory
 1862,Cardiff Road,95,,Hopkin,Hopkins,Baker,commercial_directory
 1862,Cardiff Road,96,,Davies,Stephen,Grocer,commercial_directory
-1862,Cardiff Road,98,,Eliza,Douglas,Butcher,commercial_directory
+1862,Cardiff Road,98,,Douglas,Eliza,Butcher,commercial_directory
 1862,Cardiff Road,99,,Harrison,William,Dyer,commercial_directory
 1862,Caroline Street,1,,Booth,Emma,Marine Store Dealer,commercial_directory
 1862,Caroline Street,9,,Phillips,Henry,Herbalist,commercial_directory
@@ -156,7 +156,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Road,37,,Francis,Thomas,Ballast Master,commercial_directory
 1862,Commercial Road,41,,Davies,M. F.,Photographic Artist,commercial_directory
 1862,Commercial Road,42,,Amelia,Pollock,Beer Retailer,commercial_directory
-1862,Commercial Road,44,,Jacob,Jones,Beer Retailer,commercial_directory
+1862,Commercial Road,44,,Jones,Jacob,Beer Retailer,commercial_directory
 1862,Commercial Road,46,,Wall,Thomas,Green Grocer,commercial_directory
 1862,Commercial Road,47,,Row,,Grocer and Beer Retailer,commercial_directory
 1862,Commercial Road,49,,Harse,George,Green Grocer,commercial_directory
@@ -165,7 +165,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Road,52,,Jones,John,Photographic Artist,commercial_directory
 1862,Commercial Road,53,,Smalldon,Wm.,Carpenter,commercial_directory
 1862,Commercial Road,54,,Newman,Alfred,stationer and bookbinder,commercial_directory
-1862,Commercial Road,56,,Ray,"Henry, sen.",Pilot,commercial_directory
+1862,Commercial Road,56,,"Ray, Sen.",Henry,Pilot,commercial_directory
 1862,Commercial Road,57,,Gratte,Henry,Chemist and Druggist,commercial_directory
 1862,Commercial Road,59,,Jones,Mrs. Martha,,commercial_directory
 1862,Commercial Road,60,,Marsh,Thomas,China and Earthenware Dealer,commercial_directory
@@ -232,7 +232,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Road,130,,Waddowson,Alfred,Coal Merchant,commercial_directory
 1862,Commercial Road,133,,Griffith,Thomas,"""King's Arms Inn,""",commercial_directory
 1862,Commercial Road,135,,Ebsworth,Mary,Beer Retailer,commercial_directory
-1862,Commercial Road,135,,Frank,Saunders,Grocer,commercial_directory
+1862,Commercial Road,135,,Saunders,Frank,Grocer,commercial_directory
 1862,Commercial Road,136,,Williams,Thomas,Beer Retailer,commercial_directory
 1862,Commercial Road,136,,Williams,T. C.,Surgeon,commercial_directory
 1862,Commercial Road,137,,Lister,Joseph,"foreman at locomotive department, Monmouth and canal Co",commercial_directory
@@ -326,7 +326,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Street,48,,Francis,David,"david, currier, &c",commercial_directory
 1862,Commercial Street,49,,Alger,Rowland,Ironmonger,commercial_directory
 1862,Commercial Street,50,,Morris,Goldstein,"pawnbroker, &c., Ruperra street",commercial_directory
-1862,Commercial Street,51,,Ewins,"James, jun.",cook and confectioner,commercial_directory
+1862,Commercial Street,51,,"Ewins, Jun.",James,cook and confectioner,commercial_directory
 1862,Commercial Street,53,,Walters,Eliza,eating house keeper,commercial_directory
 1862,Commercial Street,54,,Westcott,George,Pork Butcher,commercial_directory
 1862,Commercial Street,56,,Stacey,John,Baker and Confectioner,commercial_directory
@@ -453,7 +453,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Corn Street,27,,Harper,Mrs.,"Sarah Ann, milliner and straw-bonnet maker",commercial_directory
 1862,Corn Street,28,,Kick,Charles,Hairdresser,commercial_directory
 1862,Devon Place,1,,Orphan,John,Agent,commercial_directory
-1862,Devon Place,2,,Frederick,Whitehead,Accountant,commercial_directory
+1862,Devon Place,2,,Whitehead,Frederick,Accountant,commercial_directory
 1862,Devon Place,3,,Lewis,Price,Agent,commercial_directory
 1862,Devon Place,4,,Booth,Mrs. Sarah,,commercial_directory
 1862,Devon Place,5,,Bevan,"John, agent",,commercial_directory
@@ -504,7 +504,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Dolphin Street,36,,Harlow,Samuel,serjeant of police,commercial_directory
 1862,Dolphin Street,37,,Timothy,Davies,Carpenter,commercial_directory
 1862,Dolphin Street,39,,Hughes,Mr.,Greengrocer,commercial_directory
-1862,Dolphin Street,45,,Edward,Rees,Green Grocer,commercial_directory
+1862,Dolphin Street,45,,Rees,Edward,Green Grocer,commercial_directory
 1862,Dolphin Street,54,,Hockey,P.,Beer Retailer,commercial_directory
 1862,Dolphin Street,72,,Walker,Thomas,"""White Lion Inn,""",commercial_directory
 1862,Dolphin Street,72,,Walker,William,Shoemaker,commercial_directory
@@ -565,7 +565,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,High Street,7,,Davis,Henry John,"solicitor to the Tregardase estate, clerk to county magistrates, to Newport turnpike trust, to commissioners of taxes, solicitor to Tredegar iron co., to Tredegar Wharf company, and Sirhowy railway company",commercial_directory
 1862,High Street,7,,Justice,Frederick John,Solicitor,commercial_directory
 1862,High Street,10,,Edmund,Howard,Butcher,commercial_directory
-1862,High Street,11,,Edgar,Fennell,"fishmonger, fruiterer, game dealer, and poulterer",commercial_directory
+1862,High Street,11,,Fennell,Edgar,"fishmonger, fruiterer, game dealer, and poulterer",commercial_directory
 1862,High Street,12,,Bryant,William H.,clothier,commercial_directory
 1862,High Street,13,,Ewins,James,"sen., confectioner",commercial_directory
 1862,High Street,13,,Lewis,James & Son,"confectioners, fruiterers, &c",commercial_directory
@@ -586,7 +586,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,High Street,27,,Pritchard,Brothers,grocers and tea dealers,commercial_directory
 1862,High Street,30,,Evans,Richard B.,linen and woollen drapers,commercial_directory
 1862,High Street,31,,Kerr,George,"hosier and woollen draper, Cloth Hall",commercial_directory
-1862,High Street,32,,Edward,Ostler,"hairdresser and perfumer, and Skinner street",commercial_directory
+1862,High Street,32,,Ostler,Edward,"hairdresser and perfumer, and Skinner street",commercial_directory
 1862,High Street,32,,Porter,Samuel,clothier & general outfitter,commercial_directory
 1862,High Street,35,,Evans,Morgan,"printer, bookseller, stationer, &c",commercial_directory
 1862,High Street,36,,Gardner,Henry,Confectioner,commercial_directory
@@ -604,7 +604,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,High Street,48,,Smart,Jas.,Butcher,commercial_directory
 1862,High Street,49,,Davis,William,Beer Retailer,commercial_directory
 1862,High Street,50,,Hopkins,William,"hair dresser, perfumer, and jeweller",commercial_directory
-1862,High Street,52,,Jacob,Jones,Grocer and Provision Dealer,commercial_directory
+1862,High Street,52,,Jones,Jacob,Grocer and Provision Dealer,commercial_directory
 1862,High Street,53,,Moss,William,Cabinet Maker,commercial_directory
 1862,High Street,53,,Todd,Mrs.,Milliner and Dressmaker,commercial_directory
 1862,High Street,57,,Weaver,John,goods manager to the South Wales Railway Company,commercial_directory
@@ -849,7 +849,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Victoria Place,3,,Hall,Miss,ladies' boarding and day school,commercial_directory
 1862,Victoria Place,4,,Batchelor,Mr. Samuel,"timber merchant (firm of T. B., and S. Batchelor)",commercial_directory
 1862,Victoria Place,8,,Hurndall,Henry,Draper,commercial_directory
-1862,Victoria Place,9,,Latch,"Thomas, jun.",,commercial_directory
+1862,Victoria Place,9,,"Latch, Jun.",Thomas,,commercial_directory
 1862,Victoria Place,9,,Latch,Thomas,Coal Merchant,commercial_directory
 1862,Victoria Place,10,,Nicholas,T. W.,,commercial_directory
 1862,Victoria Place,11,,Williams,W. H.,agent to D. Hairby,commercial_directory

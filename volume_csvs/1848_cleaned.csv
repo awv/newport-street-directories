@@ -4,7 +4,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Canal Parade,19,,Tayler (Taylor),William,Block and Pump maker,newportpast_html
 1848,Canal Parade,21,,Clarke,Frederick,Butcher,newportpast_html
 1848,Canal Parade,21,,Clarke,William,Butcher,newportpast_html
-1848,Canal Parade,26,,Tombs,D. jun,"ior, Anchor and Ship smith and Chain cable Manufacturer, and Shipowner",newportpast_html
+1848,Canal Parade,26,,"Tombs, Jun.",D.,"ior, Anchor and Ship smith and Chain cable Manufacturer, and Shipowner",newportpast_html
 1848,Canal Parade,26,,Tombs,W.,Anchor and Ship smith and Chain cable Manufacturer and Shipowner,newportpast_html
 1848,Canal Parade,30,,Phillips,John,Mariner,newportpast_html
 1848,Canal Parade,34,,Burrows,Robert,Green Grocer,newportpast_html
@@ -110,7 +110,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,48,,Lewis,Daniel,Grocer,newportpast_html
 1848,Commercial Street,49,,Newman,Captain Thomas,Shipowner,newportpast_html
 1848,Commercial Street,49,,Newman,Mrs.,Dressmaker,newportpast_html
-1848,Commercial Street,50,,Duckham,Robert jun,"ior, Butcher",newportpast_html
+1848,Commercial Street,50,,"Duckham, Jun.",Robert,"ior, Butcher",newportpast_html
 1848,Commercial Street,51,,Lewis,John,Currier and Leather seller,newportpast_html
 1848,Commercial Street,52,,Renie,Charles,Tailor,newportpast_html
 1848,Commercial Street,52,,Renie,Mrs.,Milliner and Dressmaker,newportpast_html
@@ -137,7 +137,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,74,,Dole,Isaac,Traveller and Hardware Broker,newportpast_html
 1848,Commercial Street,75,,Shelley,F.,Tailor,newportpast_html
 1848,Commercial Street,76,,Greenland,J.,"Eating house, Bird in Hand",newportpast_html
-1848,Commercial Street,77,,Horner,James jun,"ior, Boot and Shoemaker and Agent for the sale of Gutta Percha",newportpast_html
+1848,Commercial Street,77,,"Horner, Jun.",James,"ior, Boot and Shoemaker and Agent for the sale of Gutta Percha",newportpast_html
 1848,Commercial Street,78,Masons' Arms,Williams,Samuel,,newportpast_html
 1848,Commercial Street,79,,Jones,Charles,Grocer and Agent for the sale of Ricketts's Beer,newportpast_html
 1848,Commercial Street,81,,Hopkins,James,,newportpast_html
@@ -401,7 +401,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Llanarth Street,22,,Hands,Mrs.,Lodging House Keeper,newportpast_html
 1848,Llanarth Street,23,,Black,Thomas,Coal Merchant,newportpast_html
 1848,Llanarth Street,23,,Hiscox,Thomas,Grocer and Ship owner,newportpast_html
-1848,Llanarth Street,26,,Lobbett,J. Jun,"ior, Corn and Flour Merchant",newportpast_html
+1848,Llanarth Street,26,,"Lobbett, Jun.",J.,"ior, Corn and Flour Merchant",newportpast_html
 1848,Llanarth Street,26,,Lobbett,J.,"Senior, Corn and Flour Merchant",newportpast_html
 1848,Llanarth Street,27,,Williams,Captain Peter,,newportpast_html
 1848,Llanarth Street,30,,Davies,Captain John,,newportpast_html
@@ -486,7 +486,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Skinner Street,14,,Blackwood,David,Beer and Spirit Dealer,newportpast_html
 1848,Skinner Street,15,,Allen,Mrs.,Old Noah's Ark,newportpast_html
 1848,Skinner Street,17,,Summers,Thomas,Tinman,newportpast_html
-1848,Stow Hill,3,,Daniel,Valentine,Plasterer,newportpast_html
+1848,Stow Hill,3,,Valentine,Daniel,Plasterer,newportpast_html
 1848,Stow Hill,5,,Phillips,Samuel,,newportpast_html
 1848,Stow Hill,7,,Scard,Simeon,Grocer,newportpast_html
 1848,Stow Hill,7,,Williams,Henry,Stone Mason,newportpast_html
@@ -499,7 +499,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Stow Hill,15,,Fry,Charles,,newportpast_html
 1848,Stow Hill,16,Britannia,Tooze,James,Carpenter,newportpast_html
 1848,Stow Hill,21,,Morris,Thomas,Land Surveyor &c.,newportpast_html
-1848,Stow Hill,21,,Morris,Thomas jun,"ior, Land Surveyor &c.",newportpast_html
+1848,Stow Hill,21,,"Morris, Jun.",Thomas,"ior, Land Surveyor &c.",newportpast_html
 1848,Stow Hill,22,,Pugh,Sarah,Shopkeeper,newportpast_html
 1848,Stow Hill,24,,Williams,John,,newportpast_html
 1848,Stow Hill,25,,Jones,Thomas,,newportpast_html
@@ -530,16 +530,16 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Thomas Street,8,,Venn,Mrs.,Clothes Dealer and Marine Store Dealer,newportpast_html
 1848,Thomas Street,10,,Llewellin,Eliza,Baker,newportpast_html
 1848,Union Street,1,,Williams,David,Tiler and Plasterer,newportpast_html
-1848,Victoria Place,2,,Owen,F. R.,"Shipowner &c., Assurance Agent",newportpast_html
+1848,Victoria Place,2,,Owen,F. R.,"Shipowner, Assurance Agent",newportpast_html
 1848,Victoria Place,2,,Owen,Godfrey,,newportpast_html
 1848,Victoria Place,2,,Owen,T.,Clerk in Post Office,newportpast_html
 1848,Victoria Place,3,,Lawrence,G.,Corn Merchant,newportpast_html
 1848,Victoria Place,4,,Yockney,S. A.,South Wales Railway Office,newportpast_html
-1848,Victoria Place,7,,"Young, M.D.",Ep.,and Surgeon,newportpast_html
+1848,Victoria Place,7,,"Young, M.D.",Ep.,Surgeon,newportpast_html
 1848,Victoria Place,9,,Monkhouse,Mrs. and Miss,Ladies' Boarding and Day School,newportpast_html
 1848,Victoria Place,9,,Monkhouse,W. J.,,newportpast_html
 1848,Victoria Place,10,,Williams,Henry,,newportpast_html
 1848,Victoria Place,11,,Fox,Ed.,,newportpast_html
 1848,Victoria Place,11,,Fox,F.,,newportpast_html
 1848,Victoria Place,11,,Kessick,Thomas,Deputy Clerk to Magistrates,newportpast_html
-1848,Victoria Place,12,,Renie,James,,newportpast_html
+1848,Victoria Place,12,,Rennie,James,,newportpast_html

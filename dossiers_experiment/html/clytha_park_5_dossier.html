@@ -1,0 +1,322 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>5 Clytha Park Road — Newport Street Directory</title>
+  <style>
+    :root {
+      --bg: #151b26;
+      --surface: #1f2736;
+      --ink: #eceef2;
+      --muted: #a6b0c3;
+      --accent: #7aa7e0;
+      --gold: #e0bd63;
+      --border: #2e384d;
+    }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--bg); color: var(--ink); font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, sans-serif; line-height: 1.45; }
+    .dossier { max-width: 920px; margin: 0 auto; padding: 1.75rem 1.5rem 2.5rem; }
+    .top-bar { display: flex; justify-content: space-between; align-items: flex-start; gap: 1rem; flex-wrap: wrap; margin-bottom: 1rem; }
+    .eyebrow { text-transform: uppercase; letter-spacing: 0.14em; font-size: 0.74rem; font-weight: 700; color: var(--accent); margin: 0 0 0.3rem; }
+    h1 { font-family: Georgia, "Times New Roman", serif; font-size: clamp(1.8rem, 3.5vw, 2.4rem); line-height: 1.15; margin: 0 0 0.25rem; }
+    .subtitle { color: var(--muted); font-size: 0.96rem; margin: 0; }
+    .btn { appearance: none; border: 1px solid var(--accent); background: var(--accent); color: #111622; border-radius: 6px; padding: 0.45rem 0.9rem; font-size: 0.85rem; font-weight: 600; cursor: pointer; }
+    .hero-frame { background: #10151f; border: 1px solid var(--border); border-radius: 8px; overflow: hidden; margin-bottom: 1rem; }
+    .hero-frame svg { display: block; width: 100%; height: auto; }
+    .dusk-sky { opacity: 1; }
+    .dusk-shade { opacity: 0.22; }
+    .room-light { opacity: 0.32; transition: opacity 0.28s ease; pointer-events: none; }
+    .room-light--soft { opacity: 0.12; }
+    .house-group:hover .room-light { opacity: 0.96; }
+    .house-group:hover .room-light--soft { opacity: 0.65; }
+
+    .stats-strip { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; margin-bottom: 1rem; }
+    @media (max-width: 680px) { .stats-strip { grid-template-columns: 1fr; } }
+    .stat-box { background: var(--surface); border: 1px solid var(--border); border-radius: 7px; padding: 0.65rem 0.85rem; }
+    .stat-label { display: block; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.08em; color: var(--muted); margin-bottom: 0.15rem; }
+    .stat-val { font-family: Georgia, serif; font-size: 0.96rem; font-weight: 700; color: var(--ink); }
+
+    .panel { background: var(--surface); border: 1px solid var(--border); border-top: 3px solid var(--accent); border-radius: 8px; padding: 0.95rem 1.15rem; margin-bottom: 1rem; }
+    .panel h2 { font-family: Georgia, "Times New Roman", serif; font-size: 1.04rem; margin: 0 0 0.5rem; color: var(--gold); }
+    .summary-text { margin: 0 0 0.7rem; font-size: 0.9rem; }
+
+    .era-bar { display: flex; height: 10px; border-radius: 999px; overflow: hidden; background: #141a24; border: 1px solid var(--border); }
+    .era-seg-res { width: 54%; background: #4a78b5; }
+    .era-seg-void { width: 4%; background: #646c7a; }
+    .era-seg-biz { width: 42%; background: #d4a64a; }
+    .era-legend { display: flex; gap: 1rem; flex-wrap: wrap; margin-top: 0.4rem; font-size: 0.75rem; color: var(--muted); }
+    .era-dot { display: inline-block; width: 8px; height: 8px; border-radius: 50%; margin-right: 4px; }
+
+    .dir-list { list-style: none; margin: 0; padding: 0; columns: 2; column-gap: 1.65rem; }
+    @media (max-width: 680px) { .dir-list { columns: 1; } }
+    .dir-list li { display: flex; gap: 0.5rem; align-items: baseline; font-size: 0.83rem; padding: 0.25rem 0; border-bottom: 1px solid rgba(255,255,255,0.06); break-inside: avoid; }
+    .d-era { flex: 0 0 82px; font-size: 0.75rem; font-weight: 700; color: var(--accent); font-variant-numeric: tabular-nums; }
+    .d-main { flex: 1; min-width: 0; }
+    .d-role { color: var(--muted); font-style: italic; }
+    .badge-fam { display: inline-block; margin-left: 4px; font-size: 0.68rem; font-weight: 700; color: #111622; background: var(--gold); padding: 0.05rem 0.35rem; border-radius: 3px; vertical-align: middle; }
+    .d-mig { display: block; font-size: 0.74rem; color: #8fb4e8; margin-top: 1px; }
+
+    .neigh-grid { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: 0.75rem; }
+    @media (max-width: 720px) { .neigh-grid { grid-template-columns: 1fr; } }
+    .neigh-card { background: rgba(15, 20, 30, 0.45); border: 1px solid var(--border); border-radius: 6px; padding: 0.55rem 0.75rem; font-size: 0.8rem; }
+    .neigh-yr { display: inline-block; font-size: 0.72rem; font-weight: 700; color: var(--accent); margin-bottom: 0.2rem; }
+
+    .site-footer { margin-top: 0.75rem; font-size: 0.82rem; color: var(--muted); display: flex; justify-content: space-between; align-items: center; gap: 1rem; }
+    .qr-wrap { display: flex; align-items: center; gap: 0.5rem; }
+    .qr-svg { width: 42px; height: 42px; background: #fff; padding: 2px; border-radius: 3px; }
+
+    @page { size: A4 portrait; margin: 8mm 11mm; }
+    @media print {
+      body { background: #ffffff !important; color: #1f1c18 !important; -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+      .dossier { max-width: 100%; padding: 0; }
+      .actions { display: none !important; }
+      .top-bar { margin-bottom: 5px; border-bottom: 1.5px solid #2b2825; padding-bottom: 4px; }
+      .eyebrow { color: #1e467a; font-size: 8pt; margin-bottom: 1px; }
+      h1 { font-size: 18pt; color: #1f1c18; }
+      .subtitle { color: #5a534c; font-size: 8.8pt; }
+      .hero-frame { background: transparent !important; border: 1px solid #c9c0b1; border-radius: 4px; margin-bottom: 6px; display: block; }
+      .hero-frame svg { display: block; width: 100%; max-width: 100%; max-height: 76mm; }
+      .dusk-sky, .dusk-shade, .room-light { opacity: 0 !important; }
+      .stats-strip { gap: 6px; margin-bottom: 6px; }
+      .stat-box { background: #fcfaf5 !important; border: 1px solid #d5ccb9; padding: 4px 7px; border-radius: 4px; }
+      .stat-label { font-size: 6.5pt; color: #5a534c; }
+      .stat-val { font-size: 8pt; color: #1f1c18; }
+      .panel { background: #fcfaf5 !important; border: 1px solid #d5ccb9; border-top: 2px solid #1e467a; border-radius: 4px; padding: 5px 8px; margin-bottom: 5px; }
+      .panel h2 { color: #1e467a; font-size: 9pt; margin-bottom: 3px; }
+      .summary-text { color: #2b2825; font-size: 7.7pt; line-height: 1.32; margin-bottom: 4px; }
+      .era-bar { height: 6px; border-color: #c9c0b1; }
+      .era-legend { font-size: 6.8pt; color: #5a534c; margin-top: 2px; }
+      .dir-list { columns: 2; column-gap: 12px; }
+      .dir-list li { font-size: 7pt; padding: 1px 0; border-bottom: 1px solid #e6dfd1; break-inside: avoid; }
+      .d-era { flex: 0 0 60px; font-size: 6.7pt; color: #1e467a; }
+      .d-role { color: #5a534c; }
+      .badge-fam { font-size: 6pt; padding: 0 3px; background: #e8c973; }
+      .d-mig { font-size: 6.4pt; color: #1e467a; }
+      .neigh-grid { gap: 6px; }
+      .neigh-card { background: #f5f2ea !important; border-color: #d5ccb9; padding: 3px 6px; font-size: 6.9pt; }
+      .neigh-yr { font-size: 6.7pt; color: #1e467a; margin-bottom: 1px; }
+      .site-footer { margin-top: 4px; font-size: 7.2pt; color: #5a534c; }
+      .qr-svg { width: 32px; height: 32px; border: 1px solid #d5ccb9; }
+    }
+  </style>
+</head>
+<body>
+  <main class="dossier">
+    <header class="top-bar">
+      <div>
+        <p class="eyebrow">NEWPORT STREET DIRECTORY</p>
+        <h1>5 Clytha Park Road</h1>
+        <p class="subtitle">A record of this property from 1876 to 1971</p>
+      </div>
+      <div class="actions">
+        <button class="btn" type="button" onclick="window.print()">Print / Save A4 PDF</button>
+      </div>
+    </header>
+
+    <div class="hero-frame">
+      <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 880 480" width="880" height="480" id="clytha-5-svg">
+  <defs>
+    <linearGradient id="c5-daySky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#E6EDF2"/>
+      <stop offset="100%" stop-color="#F6F3EC"/>
+    </linearGradient>
+    <linearGradient id="c5-duskSky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#192338"/>
+      <stop offset="65%" stop-color="#3B4566"/>
+      <stop offset="100%" stop-color="#8C6B6E"/>
+    </linearGradient>
+    <linearGradient id="c5-glass" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#6D8091"/>
+      <stop offset="100%" stop-color="#2B353F"/>
+    </linearGradient>
+    <radialGradient id="c5-warm" cx="50%" cy="55%" r="65%">
+      <stop offset="0%" stop-color="#FFF2BD"/>
+      <stop offset="55%" stop-color="#F7C45F"/>
+      <stop offset="100%" stop-color="#C97D2E"/>
+    </radialGradient>
+  </defs>
+<rect x="0" y="0" width="880" height="480" fill="url(#c5-daySky)"/>
+<rect class="dusk-sky" x="0" y="0" width="880" height="480" fill="url(#c5-duskSky)"/>
+<g opacity="0.65">
+  <rect x="0" y="54" width="245" height="394" fill="#E4E0D8" stroke="#252320" stroke-width="1"/>
+  <rect x="0" y="44" width="245" height="10" fill="#504C47" stroke="#252320" stroke-width="1"/>
+  <rect x="52" y="84" width="56" height="74" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="148" y="84" width="56" height="74" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="52" y="192" width="56" height="78" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="148" y="192" width="56" height="78" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="0" y="308" width="245" height="140" fill="#ECEAE4" stroke="#252320" stroke-width="1"/>
+  <rect x="0" y="308" width="245" height="22" fill="#D8D5CE" stroke="#252320" stroke-width="0.9"/>
+</g>
+<g opacity="0.65">
+  <rect x="635" y="24" width="245" height="424" fill="#E4E0D8" stroke="#252320" stroke-width="1"/>
+  <rect x="635" y="14" width="245" height="10" fill="#46423E" stroke="#252320" stroke-width="1"/>
+  <rect x="676" y="64" width="56" height="76" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="772" y="64" width="56" height="76" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="676" y="180" width="56" height="80" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="772" y="180" width="56" height="80" fill="#52606D" stroke="#252320" stroke-width="1"/>
+  <rect x="635" y="298" width="245" height="150" fill="#232826" stroke="#252320" stroke-width="1"/>
+  <rect x="645" y="308" width="225" height="22" fill="#182220" stroke="#36423E" stroke-width="0.9"/>
+</g>
+<g class="house-group">
+  <rect x="245" y="40" width="390" height="408" fill="#F4F2EC" stroke="#252320" stroke-width="1.6"/>
+  <polygon points="240,40 640,40 632,22 248,22" fill="#4B4743" stroke="#252320" stroke-width="1.3"/>
+  <rect x="240" y="38" width="400" height="9" fill="#2A2B2D" stroke="#252320" stroke-width="1.2"/>
+  <rect x="628" y="47" width="7" height="401" fill="#323437" stroke="#252320" stroke-width="0.9"/>
+  <rect x="306.0" y="61" width="84" height="87" fill="#ECE9E0" stroke="#252320" stroke-width="1.1"/>
+  <rect x="315.0" y="68" width="66" height="76" fill="url(#c5-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light room-light--soft" x="316.0" y="69" width="64" height="74" fill="url(#c5-warm)"/>
+  <rect x="317.0" y="70" width="62" height="72" fill="none" stroke="#F7F5F0" stroke-width="2.5"/>
+  <line x1="315.0" y1="106.0" x2="381.0" y2="106.0" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="336.78" y1="70" x2="336.78" y2="142" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="359.22" y1="70" x2="359.22" y2="142" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="317.0" y1="87.0" x2="379.0" y2="87.0" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="317.0" y1="125.0" x2="379.0" y2="125.0" stroke="#F7F5F0" stroke-width="1.5"/>
+  <rect x="317.0" y="131" width="62" height="11" fill="#181C20" opacity="0.88"/>
+  <rect x="304.0" y="146" width="88" height="7" fill="#2A2B2D" stroke="#252320" stroke-width="1.1"/>
+  <rect x="308.0" y="153" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="380.0" y="153" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="468.0" y="61" width="84" height="87" fill="#ECE9E0" stroke="#252320" stroke-width="1.1"/>
+  <rect x="477.0" y="68" width="66" height="76" fill="url(#c5-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light room-light--soft" x="478.0" y="69" width="64" height="74" fill="url(#c5-warm)"/>
+  <rect x="479.0" y="70" width="62" height="72" fill="none" stroke="#F7F5F0" stroke-width="2.5"/>
+  <line x1="477.0" y1="106.0" x2="543.0" y2="106.0" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="498.78" y1="70" x2="498.78" y2="142" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="521.22" y1="70" x2="521.22" y2="142" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="479.0" y1="87.0" x2="541.0" y2="87.0" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="479.0" y1="125.0" x2="541.0" y2="125.0" stroke="#F7F5F0" stroke-width="1.5"/>
+  <rect x="466.0" y="146" width="88" height="7" fill="#2A2B2D" stroke="#252320" stroke-width="1.1"/>
+  <rect x="470.0" y="153" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="542.0" y="153" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="303.0" y="171" width="90" height="93" fill="#ECE9E0" stroke="#252320" stroke-width="1.1"/>
+  <rect x="312.0" y="178" width="72" height="82" fill="url(#c5-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light" x="313.0" y="179" width="70" height="80" fill="url(#c5-warm)"/>
+  <rect x="314.0" y="180" width="68" height="78" fill="none" stroke="#F7F5F0" stroke-width="2.5"/>
+  <line x1="312.0" y1="219.0" x2="384.0" y2="219.0" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="335.76" y1="180" x2="335.76" y2="258" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="360.24" y1="180" x2="360.24" y2="258" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="314.0" y1="198.5" x2="382.0" y2="198.5" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="314.0" y1="239.5" x2="382.0" y2="239.5" stroke="#F7F5F0" stroke-width="1.5"/>
+  <rect x="301.0" y="262" width="94" height="7" fill="#2A2B2D" stroke="#252320" stroke-width="1.1"/>
+  <rect x="305.0" y="269" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="383.0" y="269" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="465.0" y="171" width="90" height="93" fill="#ECE9E0" stroke="#252320" stroke-width="1.1"/>
+  <rect x="474.0" y="178" width="72" height="82" fill="url(#c5-glass)" stroke="#252320" stroke-width="1.2"/>
+  <rect class="room-light" x="475.0" y="179" width="70" height="80" fill="url(#c5-warm)"/>
+  <rect x="476.0" y="180" width="68" height="78" fill="none" stroke="#F7F5F0" stroke-width="2.5"/>
+  <line x1="474.0" y1="219.0" x2="546.0" y2="219.0" stroke="#F7F5F0" stroke-width="3"/>
+  <line x1="497.76" y1="180" x2="497.76" y2="258" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="522.24" y1="180" x2="522.24" y2="258" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="476.0" y1="198.5" x2="544.0" y2="198.5" stroke="#F7F5F0" stroke-width="1.5"/>
+  <line x1="476.0" y1="239.5" x2="544.0" y2="239.5" stroke="#F7F5F0" stroke-width="1.5"/>
+  <rect x="463.0" y="262" width="94" height="7" fill="#2A2B2D" stroke="#252320" stroke-width="1.1"/>
+  <rect x="467.0" y="269" width="8" height="5" fill="#2A2B2D"/>
+  <rect x="545.0" y="269" width="8" height="5" fill="#2A2B2D"/>
+  <line x1="598" y1="218" x2="618" y2="218" stroke="#252320" stroke-width="2"/>
+  <rect x="604" y="207" width="14" height="22" fill="#DCD8CF" stroke="#252320" stroke-width="1"/>
+  <rect x="245" y="294" width="390" height="154" fill="#1E2022" stroke="#252320" stroke-width="1.4"/>
+  <rect x="241" y="286" width="398" height="10" fill="#2C2E30" stroke="#252320" stroke-width="1.2"/>
+  <rect x="247" y="296" width="18" height="28" fill="#2C2E30" stroke="#252320" stroke-width="1"/>
+  <rect x="615" y="296" width="18" height="28" fill="#2C2E30" stroke="#252320" stroke-width="1"/>
+  <rect x="268" y="299" width="344" height="25" fill="#181A1C" stroke="#3B3E42" stroke-width="1"/>
+  <text x="355" y="316" text-anchor="middle" font-family="Georgia, serif" font-size="14" font-weight="bold" fill="#7AB57D">The Cellar Door</text>
+  <text x="512" y="315" text-anchor="middle" font-family="Georgia, serif" font-size="10" fill="#7AB57D" opacity="0.92">Real Cider &amp; Ale House</text>
+  <rect x="268" y="330" width="66" height="118" fill="#181A1C" stroke="#35383C" stroke-width="1.2"/>
+  <rect x="275" y="336" width="52" height="13" fill="#232629" stroke="#111" stroke-width="0.8"/>
+  <rect x="277" y="356" width="21" height="38" fill="#202326" stroke="#111" stroke-width="0.8"/>
+  <rect x="304" y="356" width="21" height="38" fill="#202326" stroke="#111" stroke-width="0.8"/>
+  <rect x="277" y="401" width="21" height="34" fill="#202326" stroke="#111" stroke-width="0.8"/>
+  <rect x="304" y="401" width="21" height="34" fill="#202326" stroke="#111" stroke-width="0.8"/>
+  <rect x="340" y="330" width="58" height="118" fill="#181A1C" stroke="#35383C" stroke-width="1.2"/>
+  <rect x="347" y="337" width="44" height="17" fill="url(#c5-glass)" stroke="#111" stroke-width="1"/>
+  <rect class="room-light" x="348" y="338" width="42" height="15" fill="url(#c5-warm)"/>
+  <rect x="347" y="359" width="44" height="63" fill="url(#c5-glass)" stroke="#111" stroke-width="1"/>
+  <rect class="room-light" x="348" y="360" width="42" height="61" fill="url(#c5-warm)"/>
+  <rect x="406" y="330" width="206" height="100" fill="url(#c5-glass)" stroke="#35383C" stroke-width="1.4"/>
+  <rect class="room-light" x="408" y="332" width="202" height="96" fill="url(#c5-warm)"/>
+  <line x1="447.2" y1="330" x2="447.2" y2="430" stroke="#181A1C" stroke-width="2.5"/>
+  <line x1="488.4" y1="330" x2="488.4" y2="430" stroke="#181A1C" stroke-width="2.5"/>
+  <line x1="529.6" y1="330" x2="529.6" y2="430" stroke="#181A1C" stroke-width="2.5"/>
+  <line x1="570.8" y1="330" x2="570.8" y2="430" stroke="#181A1C" stroke-width="2.5"/>
+  <line x1="406" y1="355.0" x2="612" y2="355.0" stroke="#181A1C" stroke-width="2.5"/>
+  <line x1="406" y1="380.0" x2="612" y2="380.0" stroke="#181A1C" stroke-width="2.5"/>
+  <line x1="406" y1="405.0" x2="612" y2="405.0" stroke="#181A1C" stroke-width="2.5"/>
+  <rect x="406" y="430" width="206" height="18" fill="#2A2C2F" stroke="#252320" stroke-width="1"/>
+</g>
+<rect x="0" y="448" width="880" height="12" fill="#8A8279" stroke="#252320" stroke-width="1.1"/>
+<rect x="0" y="460" width="880" height="20" fill="#373432"/>
+<rect class="dusk-shade" x="0" y="0" width="880" height="480" fill="#141C2E" pointer-events="none"/>
+</svg>
+    </div>
+
+    <div class="stats-strip">
+      <div class="stat-box">
+        <span class="stat-label">Recorded Span</span>
+        <span class="stat-val">1876–1971 (33 entries)</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Longest-Standing Occupant</span>
+        <span class="stat-val">Dairy Mayfair (1938–1946)</span>
+      </div>
+      <div class="stat-box">
+        <span class="stat-label">Character Shift</span>
+        <span class="stat-val">Residential &rarr; Food &amp; Hospitality</span>
+      </div>
+    </div>
+
+    <section class="panel">
+      <h2>Directory Summary</h2>
+      <p class="summary-text">Recorded across 33 Newport street directory entries from 1876 to 1971, covering 19 distinct tenant and household periods. Early and mid-period occupants included private residents alongside trades and professions such as Gas Works, Teacher, and Accountant. Commercial and retail businesses later operated from the premises, including G. E. Direct Farm Supply-Waters (1936); Dairy Mayfair (Miss E. Reeks) (1938–1946); P Taylor (Grocer) (1950); Café Mayfair (1971).</p>
+      <div class="era-bar" aria-label="Property character timeline">
+        <span class="era-seg-res" title="Residential &amp; Professional (1876–1927)"></span>
+        <span class="era-seg-void" title="Void (1905)"></span>
+        <span class="era-seg-biz" title="Commercial, Dairy &amp; Café (1936–1971)"></span>
+      </div>
+      <div class="era-legend">
+        <span><i class="era-dot" style="background:#4a78b5"></i>1876–1927: Residential &amp; Professional</span>
+        <span><i class="era-dot" style="background:#d4a64a"></i>1936–1971: Farm Supply, Dairy, Grocer &amp; Caf&eacute;</span>
+      </div>
+    </section>
+
+    <section class="panel">
+      <h2>Chronological Tenant &amp; Occupant Record (1876 &ndash; 1971)</h2>
+      <ol class="dir-list">
+          <li><span class="d-era">1876 – 1878</span><span class="d-main"><strong>Nathaniel Turner</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1882</span><span class="d-main"><strong>James Evans</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1882</span><span class="d-main"><strong>Thomas A. Ballard</strong><span class="d-role"> &mdash; Monkleigh House</span></span></li>
+          <li><span class="d-era">1886 – 1887</span><span class="d-main"><strong>Alfred Lambert</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1890</span><span class="d-main"><strong>James Webb</strong><span class="d-role"> &mdash; Gas Works</span></span></li>
+          <li><span class="d-era">1892</span><span class="d-main"><strong>Henry Parry</strong><span class="d-role"> &mdash; Teacher</span></span></li>
+          <li><span class="d-era">1893 – 1899</span><span class="d-main"><strong>W. H. Gower</strong><span class="d-role"> &mdash; Accountant</span></span></li>
+          <li><span class="d-era">1900 – 1904</span><span class="d-main"><strong>Thomas Meredith</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1905</span><span class="d-main"><strong>Void</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1906</span><span class="d-main"><strong>William Partington</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1908</span><span class="d-main"><strong>Partington</strong><span class="d-role"> &mdash; Wm. Bolton</span></span></li>
+          <li><span class="d-era">1910</span><span class="d-main"><strong>E. F. Mayberry</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1917 – 1920</span><span class="d-main"><strong>Thomas Dalley</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1925 – 1927</span><span class="d-main"><strong>Miss Ada Dalley</strong><span class="d-role"></span> <span class="badge-fam">Family continuity</span></span></li>
+          <li><span class="d-era">1936</span><span class="d-main"><strong>G. E. Direct Farm Supply-Waters</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1938 – 1946</span><span class="d-main"><strong>Dairy Mayfair</strong><span class="d-role"> &mdash; Miss E. Reeks</span></span></li>
+          <li><span class="d-era">1950</span><span class="d-main"><strong>P Taylor</strong><span class="d-role"> &mdash; Grocer</span></span></li>
+          <li><span class="d-era">1971</span><span class="d-main"><strong>Café Mayfair</strong><span class="d-role"></span></span></li>
+          <li><span class="d-era">1971</span><span class="d-main"><strong>D. &amp; Family Evans</strong><span class="d-role"> &mdash; Hoare G. Wishart</span></span></li>
+      </ol>
+    </section>
+
+    <section class="panel">
+      <h2>Next-Door Neighbours (Nos. 3 &amp; 7 Clytha Park Road)</h2>
+      <div class="neigh-grid">
+        <div class="neigh-card"><span class="neigh-yr">1895</span><div><strong>No. 3:</strong> W. etc Edwards (Painter)<br/><strong>No. 7:</strong> Claud Gardner (Engineer)</div></div>
+        <div class="neigh-card"><span class="neigh-yr">1938</span><div><strong>No. 3:</strong> Dairies Devon<br/><strong>No. 7:</strong> Harold J. Wardley (Hairdresser)</div></div>
+        <div class="neigh-card"><span class="neigh-yr">1971</span><div><strong>No. 3:</strong> Choice Ultimate ((the), Delicatessen Store)<br/><strong>No. 7:</strong> —</div></div>
+      </div>
+    </section>
+
+    <footer class="site-footer">
+      <span>A Newport Cornucopia Project</span>
+      <span class="qr-wrap"><span>Scan for online directory</span><?xml version='1.0' encoding='UTF-8'?>
+<svg class="qr-svg" width="9.3mm" height="9.3mm" version="1.1" viewBox="0 0 9.3 9.3" xmlns="http://www.w3.org/2000/svg"><path d="M0.3,0.3H0.6V0.6H0.3zM0.6,0.3H0.9V0.6H0.6zM0.9,0.3H1.2V0.6H0.9zM1.2,0.3H1.5V0.6H1.2zM1.5,0.3H1.8V0.6H1.5zM1.8,0.3H2.1V0.6H1.8zM2.1,0.3H2.4V0.6H2.1zM3,0.3H3.3V0.6H3zM3.3,0.3H3.6V0.6H3.3zM4.5,0.3H4.8V0.6H4.5zM6,0.3H6.3V0.6H6zM6.9,0.3H7.2V0.6H6.9zM7.2,0.3H7.5V0.6H7.2zM7.5,0.3H7.8V0.6H7.5zM7.8,0.3H8.1V0.6H7.8zM8.1,0.3H8.4V0.6H8.1zM8.4,0.3H8.7V0.6H8.4zM8.7,0.3H9V0.6H8.7zM0.3,0.6H0.6V0.9H0.3zM2.1,0.6H2.4V0.9H2.1zM2.7,0.6H3V0.9H2.7zM3.3,0.6H3.6V0.9H3.3zM3.9,0.6H4.2V0.9H3.9zM4.2,0.6H4.5V0.9H4.2zM5.4,0.6H5.7V0.9H5.4zM6,0.6H6.3V0.9H6zM6.3,0.6H6.6V0.9H6.3zM6.9,0.6H7.2V0.9H6.9zM8.7,0.6H9V0.9H8.7zM0.3,0.9H0.6V1.2H0.3zM0.9,0.9H1.2V1.2H0.9zM1.2,0.9H1.5V1.2H1.2zM1.5,0.9H1.8V1.2H1.5zM2.1,0.9H2.4V1.2H2.1zM3.6,0.9H3.9V1.2H3.6zM3.9,0.9H4.2V1.2H3.9zM4.8,0.9H5.1V1.2H4.8zM5.7,0.9H6V1.2H5.7zM6,0.9H6.3V1.2H6zM6.9,0.9H7.2V1.2H6.9zM7.5,0.9H7.8V1.2H7.5zM7.8,0.9H8.1V1.2H7.8zM8.1,0.9H8.4V1.2H8.1zM8.7,0.9H9V1.2H8.7zM0.3,1.2H0.6V1.5H0.3zM0.9,1.2H1.2V1.5H0.9zM1.2,1.2H1.5V1.5H1.2zM1.5,1.2H1.8V1.5H1.5zM2.1,1.2H2.4V1.5H2.1zM3.3,1.2H3.6V1.5H3.3zM3.6,1.2H3.9V1.5H3.6zM4.2,1.2H4.5V1.5H4.2zM5.1,1.2H5.4V1.5H5.1zM5.7,1.2H6V1.5H5.7zM6.9,1.2H7.2V1.5H6.9zM7.5,1.2H7.8V1.5H7.5zM7.8,1.2H8.1V1.5H7.8zM8.1,1.2H8.4V1.5H8.1zM8.7,1.2H9V1.5H8.7zM0.3,1.5H0.6V1.8H0.3zM0.9,1.5H1.2V1.8H0.9zM1.2,1.5H1.5V1.8H1.2zM1.5,1.5H1.8V1.8H1.5zM2.1,1.5H2.4V1.8H2.1zM2.7,1.5H3V1.8H2.7zM3,1.5H3.3V1.8H3zM3.3,1.5H3.6V1.8H3.3zM3.9,1.5H4.2V1.8H3.9zM4.2,1.5H4.5V1.8H4.2zM5.1,1.5H5.4V1.8H5.1zM5.4,1.5H5.7V1.8H5.4zM5.7,1.5H6V1.8H5.7zM6,1.5H6.3V1.8H6zM6.9,1.5H7.2V1.8H6.9zM7.5,1.5H7.8V1.8H7.5zM7.8,1.5H8.1V1.8H7.8zM8.1,1.5H8.4V1.8H8.1zM8.7,1.5H9V1.8H8.7zM0.3,1.8H0.6V2.1H0.3zM2.1,1.8H2.4V2.1H2.1zM3,1.8H3.3V2.1H3zM3.9,1.8H4.2V2.1H3.9zM4.5,1.8H4.8V2.1H4.5zM4.8,1.8H5.1V2.1H4.8zM5.1,1.8H5.4V2.1H5.1zM5.4,1.8H5.7V2.1H5.4zM6,1.8H6.3V2.1H6zM6.3,1.8H6.6V2.1H6.3zM6.9,1.8H7.2V2.1H6.9zM8.7,1.8H9V2.1H8.7zM0.3,2.1H0.6V2.4H0.3zM0.6,2.1H0.9V2.4H0.6zM0.9,2.1H1.2V2.4H0.9zM1.2,2.1H1.5V2.4H1.2zM1.5,2.1H1.8V2.4H1.5zM1.8,2.1H2.1V2.4H1.8zM2.1,2.1H2.4V2.4H2.1zM2.7,2.1H3V2.4H2.7zM3.3,2.1H3.6V2.4H3.3zM3.9,2.1H4.2V2.4H3.9zM4.5,2.1H4.8V2.4H4.5zM5.1,2.1H5.4V2.4H5.1zM5.7,2.1H6V2.4H5.7zM6.3,2.1H6.6V2.4H6.3zM6.9,2.1H7.2V2.4H6.9zM7.2,2.1H7.5V2.4H7.2zM7.5,2.1H7.8V2.4H7.5zM7.8,2.1H8.1V2.4H7.8zM8.1,2.1H8.4V2.4H8.1zM8.4,2.1H8.7V2.4H8.4zM8.7,2.1H9V2.4H8.7zM3,2.4H3.3V2.7H3zM3.3,2.4H3.6V2.7H3.3zM3.9,2.4H4.2V2.7H3.9zM4.8,2.4H5.1V2.7H4.8zM5.4,2.4H5.7V2.7H5.4zM5.7,2.4H6V2.7H5.7zM0.3,2.7H0.6V3H0.3zM0.9,2.7H1.2V3H0.9zM1.5,2.7H1.8V3H1.5zM2.1,2.7H2.4V3H2.1zM3,2.7H3.3V3H3zM3.9,2.7H4.2V3H3.9zM5.1,2.7H5.4V3H5.1zM5.4,2.7H5.7V3H5.4zM6.3,2.7H6.6V3H6.3zM7.5,2.7H7.8V3H7.5zM8.4,2.7H8.7V3H8.4zM0.6,3H0.9V3.3H0.6zM1.2,3H1.5V3.3H1.2zM1.5,3H1.8V3.3H1.5zM1.8,3H2.1V3.3H1.8zM2.4,3H2.7V3.3H2.4zM3.3,3H3.6V3.3H3.3zM3.6,3H3.9V3.3H3.6zM4.2,3H4.5V3.3H4.2zM4.8,3H5.1V3.3H4.8zM5.1,3H5.4V3.3H5.1zM5.4,3H5.7V3.3H5.4zM6.3,3H6.6V3.3H6.3zM6.6,3H6.9V3.3H6.6zM6.9,3H7.2V3.3H6.9zM7.8,3H8.1V3.3H7.8zM8.7,3H9V3.3H8.7zM0.3,3.3H0.6V3.6H0.3zM0.9,3.3H1.2V3.6H0.9zM1.2,3.3H1.5V3.6H1.2zM1.5,3.3H1.8V3.6H1.5zM2.1,3.3H2.4V3.6H2.1zM2.7,3.3H3V3.6H2.7zM3.3,3.3H3.6V3.6H3.3zM3.9,3.3H4.2V3.6H3.9zM4.5,3.3H4.8V3.6H4.5zM4.8,3.3H5.1V3.6H4.8zM5.1,3.3H5.4V3.6H5.1zM5.7,3.3H6V3.6H5.7zM6.6,3.3H6.9V3.6H6.6zM7.5,3.3H7.8V3.6H7.5zM8.1,3.3H8.4V3.6H8.1zM8.4,3.3H8.7V3.6H8.4zM8.7,3.3H9V3.6H8.7zM0.9,3.6H1.2V3.9H0.9zM2.7,3.6H3V3.9H2.7zM3,3.6H3.3V3.9H3zM3.6,3.6H3.9V3.9H3.6zM3.9,3.6H4.2V3.9H3.9zM4.2,3.6H4.5V3.9H4.2zM4.5,3.6H4.8V3.9H4.5zM5.1,3.6H5.4V3.9H5.1zM5.4,3.6H5.7V3.9H5.4zM5.7,3.6H6V3.9H5.7zM6,3.6H6.3V3.9H6zM6.3,3.6H6.6V3.9H6.3zM6.9,3.6H7.2V3.9H6.9zM7.2,3.6H7.5V3.9H7.2zM8.4,3.6H8.7V3.9H8.4zM0.3,3.9H0.6V4.2H0.3zM0.6,3.9H0.9V4.2H0.6zM1.2,3.9H1.5V4.2H1.2zM1.5,3.9H1.8V4.2H1.5zM2.1,3.9H2.4V4.2H2.1zM2.7,3.9H3V4.2H2.7zM3,3.9H3.3V4.2H3zM3.6,3.9H3.9V4.2H3.6zM3.9,3.9H4.2V4.2H3.9zM4.5,3.9H4.8V4.2H4.5zM4.8,3.9H5.1V4.2H4.8zM5.4,3.9H5.7V4.2H5.4zM5.7,3.9H6V4.2H5.7zM6.6,3.9H6.9V4.2H6.6zM6.9,3.9H7.2V4.2H6.9zM7.2,3.9H7.5V4.2H7.2zM7.8,3.9H8.1V4.2H7.8zM8.4,3.9H8.7V4.2H8.4zM8.7,3.9H9V4.2H8.7zM0.3,4.2H0.6V4.5H0.3zM0.9,4.2H1.2V4.5H0.9zM1.2,4.2H1.5V4.5H1.2zM2.7,4.2H3V4.5H2.7zM4.5,4.2H4.8V4.5H4.5zM4.8,4.2H5.1V4.5H4.8zM6.3,4.2H6.6V4.5H6.3zM6.9,4.2H7.2V4.5H6.9zM7.8,4.2H8.1V4.5H7.8zM8.7,4.2H9V4.5H8.7zM0.3,4.5H0.6V4.8H0.3zM0.9,4.5H1.2V4.8H0.9zM1.5,4.5H1.8V4.8H1.5zM2.1,4.5H2.4V4.8H2.1zM2.4,4.5H2.7V4.8H2.4zM3.9,4.5H4.2V4.8H3.9zM4.2,4.5H4.5V4.8H4.2zM5.4,4.5H5.7V4.8H5.4zM6.3,4.5H6.6V4.8H6.3zM6.9,4.5H7.2V4.8H6.9zM7.2,4.5H7.5V4.8H7.2zM7.8,4.5H8.1V4.8H7.8zM8.4,4.5H8.7V4.8H8.4zM8.7,4.5H9V4.8H8.7zM0.3,4.8H0.6V5.1H0.3zM0.6,4.8H0.9V5.1H0.6zM1.8,4.8H2.1V5.1H1.8zM2.4,4.8H2.7V5.1H2.4zM3.3,4.8H3.6V5.1H3.3zM3.9,4.8H4.2V5.1H3.9zM4.8,4.8H5.1V5.1H4.8zM5.4,4.8H5.7V5.1H5.4zM6.3,4.8H6.6V5.1H6.3zM6.6,4.8H6.9V5.1H6.6zM6.9,4.8H7.2V5.1H6.9zM7.8,4.8H8.1V5.1H7.8zM8.4,4.8H8.7V5.1H8.4zM0.3,5.1H0.6V5.4H0.3zM0.6,5.1H0.9V5.4H0.6zM1.5,5.1H1.8V5.4H1.5zM2.1,5.1H2.4V5.4H2.1zM2.7,5.1H3V5.4H2.7zM3.3,5.1H3.6V5.4H3.3zM3.9,5.1H4.2V5.4H3.9zM5.1,5.1H5.4V5.4H5.1zM5.4,5.1H5.7V5.4H5.4zM6,5.1H6.3V5.4H6zM6.3,5.1H6.6V5.4H6.3zM6.6,5.1H6.9V5.4H6.6zM6.9,5.1H7.2V5.4H6.9zM7.2,5.1H7.5V5.4H7.2zM7.8,5.1H8.1V5.4H7.8zM8.4,5.1H8.7V5.4H8.4zM8.7,5.1H9V5.4H8.7zM1.5,5.4H1.8V5.7H1.5zM2.4,5.4H2.7V5.7H2.4zM3.3,5.4H3.6V5.7H3.3zM3.6,5.4H3.9V5.7H3.6zM3.9,5.4H4.2V5.7H3.9zM4.2,5.4H4.5V5.7H4.2zM4.8,5.4H5.1V5.7H4.8zM5.1,5.4H5.4V5.7H5.1zM5.4,5.4H5.7V5.7H5.4zM6.3,5.4H6.6V5.7H6.3zM6.9,5.4H7.2V5.7H6.9zM7.8,5.4H8.1V5.7H7.8zM8.1,5.4H8.4V5.7H8.1zM8.7,5.4H9V5.7H8.7zM0.3,5.7H0.6V6H0.3zM1.2,5.7H1.5V6H1.2zM1.5,5.7H1.8V6H1.5zM2.1,5.7H2.4V6H2.1zM3,5.7H3.3V6H3zM3.3,5.7H3.6V6H3.3zM4.5,5.7H4.8V6H4.5zM4.8,5.7H5.1V6H4.8zM5.1,5.7H5.4V6H5.1zM5.4,5.7H5.7V6H5.4zM5.7,5.7H6V6H5.7zM6.3,5.7H6.6V6H6.3zM6.6,5.7H6.9V6H6.6zM6.9,5.7H7.2V6H6.9zM7.2,5.7H7.5V6H7.2zM7.5,5.7H7.8V6H7.5zM8.4,5.7H8.7V6H8.4zM8.7,5.7H9V6H8.7zM0.6,6H0.9V6.3H0.6zM0.9,6H1.2V6.3H0.9zM1.5,6H1.8V6.3H1.5zM1.8,6H2.1V6.3H1.8zM2.4,6H2.7V6.3H2.4zM3.3,6H3.6V6.3H3.3zM4.2,6H4.5V6.3H4.2zM4.5,6H4.8V6.3H4.5zM5.1,6H5.4V6.3H5.1zM5.4,6H5.7V6.3H5.4zM5.7,6H6V6.3H5.7zM6.6,6H6.9V6.3H6.6zM7.8,6H8.1V6.3H7.8zM8.4,6H8.7V6.3H8.4zM0.3,6.3H0.6V6.6H0.3zM0.9,6.3H1.2V6.6H0.9zM1.2,6.3H1.5V6.6H1.2zM2.1,6.3H2.4V6.6H2.1zM2.7,6.3H3V6.6H2.7zM3,6.3H3.3V6.6H3zM4.5,6.3H4.8V6.6H4.5zM4.8,6.3H5.1V6.6H4.8zM5.1,6.3H5.4V6.6H5.1zM5.4,6.3H5.7V6.6H5.4zM6.3,6.3H6.6V6.6H6.3zM6.6,6.3H6.9V6.6H6.6zM6.9,6.3H7.2V6.6H6.9zM7.2,6.3H7.5V6.6H7.2zM7.5,6.3H7.8V6.6H7.5zM2.7,6.6H3V6.9H2.7zM3.3,6.6H3.6V6.9H3.3zM3.6,6.6H3.9V6.9H3.6zM4.5,6.6H4.8V6.9H4.5zM4.8,6.6H5.1V6.9H4.8zM6.3,6.6H6.6V6.9H6.3zM7.5,6.6H7.8V6.9H7.5zM8.1,6.6H8.4V6.9H8.1zM8.4,6.6H8.7V6.9H8.4zM8.7,6.6H9V6.9H8.7zM0.3,6.9H0.6V7.2H0.3zM0.6,6.9H0.9V7.2H0.6zM0.9,6.9H1.2V7.2H0.9zM1.2,6.9H1.5V7.2H1.2zM1.5,6.9H1.8V7.2H1.5zM1.8,6.9H2.1V7.2H1.8zM2.1,6.9H2.4V7.2H2.1zM3.3,6.9H3.6V7.2H3.3zM3.9,6.9H4.2V7.2H3.9zM4.2,6.9H4.5V7.2H4.2zM5.4,6.9H5.7V7.2H5.4zM6,6.9H6.3V7.2H6zM6.3,6.9H6.6V7.2H6.3zM6.9,6.9H7.2V7.2H6.9zM7.5,6.9H7.8V7.2H7.5zM7.8,6.9H8.1V7.2H7.8zM8.4,6.9H8.7V7.2H8.4zM8.7,6.9H9V7.2H8.7zM0.3,7.2H0.6V7.5H0.3zM2.1,7.2H2.4V7.5H2.1zM5.4,7.2H5.7V7.5H5.4zM5.7,7.2H6V7.5H5.7zM6.3,7.2H6.6V7.5H6.3zM7.5,7.2H7.8V7.5H7.5zM7.8,7.2H8.1V7.5H7.8zM8.7,7.2H9V7.5H8.7zM0.3,7.5H0.6V7.8H0.3zM0.9,7.5H1.2V7.8H0.9zM1.2,7.5H1.5V7.8H1.2zM1.5,7.5H1.8V7.8H1.5zM2.1,7.5H2.4V7.8H2.1zM2.7,7.5H3V7.8H2.7zM3.3,7.5H3.6V7.8H3.3zM4.8,7.5H5.1V7.8H4.8zM5.1,7.5H5.4V7.8H5.1zM5.4,7.5H5.7V7.8H5.4zM5.7,7.5H6V7.8H5.7zM6.3,7.5H6.6V7.8H6.3zM6.6,7.5H6.9V7.8H6.6zM6.9,7.5H7.2V7.8H6.9zM7.2,7.5H7.5V7.8H7.2zM7.5,7.5H7.8V7.8H7.5zM8.4,7.5H8.7V7.8H8.4zM0.3,7.8H0.6V8.1H0.3zM0.9,7.8H1.2V8.1H0.9zM1.2,7.8H1.5V8.1H1.2zM1.5,7.8H1.8V8.1H1.5zM2.1,7.8H2.4V8.1H2.1zM3,7.8H3.3V8.1H3zM3.9,7.8H4.2V8.1H3.9zM4.2,7.8H4.5V8.1H4.2zM5.1,7.8H5.4V8.1H5.1zM6.3,7.8H6.6V8.1H6.3zM7.2,7.8H7.5V8.1H7.2zM7.5,7.8H7.8V8.1H7.5zM8.1,7.8H8.4V8.1H8.1zM0.3,8.1H0.6V8.4H0.3zM0.9,8.1H1.2V8.4H0.9zM1.2,8.1H1.5V8.4H1.2zM1.5,8.1H1.8V8.4H1.5zM2.1,8.1H2.4V8.4H2.1zM2.7,8.1H3V8.4H2.7zM3.3,8.1H3.6V8.4H3.3zM3.9,8.1H4.2V8.4H3.9zM5.4,8.1H5.7V8.4H5.4zM6,8.1H6.3V8.4H6zM7.2,8.1H7.5V8.4H7.2zM7.5,8.1H7.8V8.4H7.5zM7.8,8.1H8.1V8.4H7.8zM8.7,8.1H9V8.4H8.7zM0.3,8.4H0.6V8.7H0.3zM2.1,8.4H2.4V8.7H2.1zM3,8.4H3.3V8.7H3zM3.3,8.4H3.6V8.7H3.3zM3.6,8.4H3.9V8.7H3.6zM3.9,8.4H4.2V8.7H3.9zM4.5,8.4H4.8V8.7H4.5zM4.8,8.4H5.1V8.7H4.8zM5.1,8.4H5.4V8.7H5.1zM5.4,8.4H5.7V8.7H5.4zM6,8.4H6.3V8.7H6zM6.3,8.4H6.6V8.7H6.3zM6.6,8.4H6.9V8.7H6.6zM7.2,8.4H7.5V8.7H7.2zM7.5,8.4H7.8V8.7H7.5zM8.4,8.4H8.7V8.7H8.4zM0.3,8.7H0.6V9H0.3zM0.6,8.7H0.9V9H0.6zM0.9,8.7H1.2V9H0.9zM1.2,8.7H1.5V9H1.2zM1.5,8.7H1.8V9H1.5zM1.8,8.7H2.1V9H1.8zM2.1,8.7H2.4V9H2.1zM2.7,8.7H3V9H2.7zM3.3,8.7H3.6V9H3.3zM3.6,8.7H3.9V9H3.6zM3.9,8.7H4.2V9H3.9zM5.4,8.7H5.7V9H5.4zM6,8.7H6.3V9H6zM6.3,8.7H6.6V9H6.3zM6.6,8.7H6.9V9H6.6zM7.2,8.7H7.5V9H7.2zM8.4,8.7H8.7V9H8.4zM8.7,8.7H9V9H8.7z" id="qr-path" fill="#000000" fill-opacity="1" fill-rule="nonzero" stroke="none" /></svg></span>
+    </footer>
+  </main>
+</body>
+</html>

@@ -209,7 +209,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Baneswell Road,20,,Porter,John,dyer &c.,newportpast_html
 1876,Baneswell Road,21,,Love,Mrs Ann,shopkeeper,newportpast_html
 1876,Baneswell Road,22,,Dugmore,Jeremiah,Tailor,newportpast_html
-1876,Baneswell Road,23,,Samuel,Morgan,Tailor,newportpast_html
+1876,Baneswell Road,23,,Morgan,Samuel,Tailor,newportpast_html
 1876,Baneswell Road,24,,Cremer J. master mariner,,,newportpast_html
 1876,Baneswell Road,25,,Brooks,William,sawyer,newportpast_html
 1876,Baneswell Road,26,,James,John,Mason,newportpast_html
@@ -349,7 +349,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Blewitt Street,36,,Miles,Mrs. Mary,,newportpast_html
 1876,Blewitt Street,37,,Garraway,Mrs. Ann,,newportpast_html
 1876,Blewitt Street,38,,Grass,John,colliery agent,newportpast_html
-1876,Blewitt Street,39,,James,Noah,mechanic,newportpast_html
+1876,Blewitt Street,39,,Noah,James,mechanic,newportpast_html
 1876,Blewitt Street,40,,Pike,James,mechanic,newportpast_html
 1876,Blewitt Street,41,,Saunders,James,W. grocer,newportpast_html
 1876,Blewitt Street,42,,Ware,James,Shoemaker,newportpast_html
@@ -443,7 +443,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Bridge Street,13,,Woodburn,Hugh,Travelling Draper,newportpast_html
 1876,Bridge Street,14,,Middleton,John,,newportpast_html
 1876,Bridge Street,18,Victoria brewery,Cross,John,,newportpast_html
-1876,Bridge Street,23,,Jones,Thomas junr.,,newportpast_html
+1876,Bridge Street,23,,"Jones, Jun.",Thomas,,newportpast_html
 1876,Bridge Street,24,,Bourdillon H. French v-consl,,,newportpast_html
 1876,Bridge Street,25,,Wells,Mrs.,,newportpast_html
 1876,Bridge Street,26,,Sheppard,Mrs.,,newportpast_html
@@ -491,7 +491,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Canal Parade,8,,Gibbons,Alfred,mechanic,newportpast_html
 1876,Canal Parade,12,,Thomas,Mrs. Blanche,,newportpast_html
 1876,Canal Parade,13,,Williams,Henry,inspector,newportpast_html
-1876,Canal Parade,14,,James,Soloman,,newportpast_html
+1876,Canal Parade,14,,Soloman,James,,newportpast_html
 1876,Canal Parade,14,,James,William,mechanic,newportpast_html
 1876,Canal Parade,15,,Harris,Edwin,general dealer,newportpast_html
 1876,Canal Parade,16,,Harris Ebenz. boot maker,,,newportpast_html
@@ -542,7 +542,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Canal Terrace,9,,Roberts,Mrs. beer retailer,,newportpast_html
 1876,Capel Street,,,(From 114,,Commercial road,newportpast_html
 1876,Capel Street,1,,Brownscombe J. (j) carpenter,,,newportpast_html
-1876,Capel Street,2,,Cock,Robert junr.,Builder,newportpast_html
+1876,Capel Street,2,,"Cock, Jun.",Robert,Builder,newportpast_html
 1876,Capel Street,3,,Francis,John,,newportpast_html
 1876,Capel Street,4,,James D. L. pilot,,,newportpast_html
 1876,Capel Street,5,,Thompson,Mrs,Lodgings,newportpast_html
@@ -1261,7 +1261,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Commercial Street,33,,Jacobs,Samuel,watchmaker. &c.,newportpast_html
 1876,Commercial Street,34,,Williams G. tobacconist,,,newportpast_html
 1876,Commercial Street,,,here are Friar's fields.,,,newportpast_html
-1876,Commercial Street,35 & 36,,Thomas,Rees,draper &c.,newportpast_html
+1876,Commercial Street,35 & 36,,Rees,Thomas,draper &c.,newportpast_html
 1876,Commercial Street,37,,Grove E. W. Hare & Greyhound,,,newportpast_html
 1876,Commercial Street,38,,Evans,Miss,fancy repositor,newportpast_html
 1876,Commercial Street,38,,Davies,Joseph,bootmaker,newportpast_html
@@ -1470,7 +1470,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Cross Street,19,,Motherway,Mrs. greengrocer,,newportpast_html
 1876,Cross Street,22,,Hurley,John,Greengrocer,newportpast_html
 1876,Cross Street,23,,Donovan,Mrs. wardrobe dealer,,newportpast_html
-1876,Cross Street,24,,James,Joshua,shopkeeper,newportpast_html
+1876,Cross Street,24,,Joshua,James,shopkeeper,newportpast_html
 1876,Cross Street,25,,Lewis,William,Greengrocer,newportpast_html
 1876,Cross Street,,,White and Challingsworth,,Emlyn foundry,newportpast_html
 1876,Crown Street,,,(From Albert avenue to Victoria avenue),,,newportpast_html
@@ -1552,7 +1552,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Dock Street,10 & 11,,Locke W. Commercial hotel,,,newportpast_html
 1876,Dock Street,12,,Evans H. R. stockbroker &c.,,,newportpast_html
 1876,Dock Street,13,,Llewellin T. M. solicitor &c.,,,newportpast_html
-1876,Dock Street,14,,O'Reilly William,,Christopher,newportpast_html
+1876,Dock Street,14,,O'Reilly William,Christopher,,newportpast_html
 1876,Dock Street,,,here is Union street.,,,newportpast_html
 1876,Dock Street,15,,Pitt,Edwin,upholsterer,newportpast_html
 1876,Dock Street,16,,Williams and Co. solicitors,,,newportpast_html
@@ -1612,7 +1612,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Dock Street,57,,Jukes E. B. ship chandler,,,newportpast_html
 1876,Dock Street,58,,Morgan,Edwd,Butcher,newportpast_html
 1876,Dock Street,60,,McMahon A. S. & Co. potato merchants,,,newportpast_html
-1876,Dock Street,61,,Thomas,Morgan,Grocer,newportpast_html
+1876,Dock Street,61,,Morgan,Thomas,Grocer,newportpast_html
 1876,Dock Street,62,,Davis,Miss S. J. refreshment house,,newportpast_html
 1876,Dock Street,63,,Brunt,Charles,Butcher,newportpast_html
 1876,Dock Street,64,,Renine,,"Wilkinson and Co., ship brokers",newportpast_html
@@ -2306,24 +2306,24 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Junction Street,8,,Fortune,John,(j) joiner,newportpast_html
 1876,Kensington Place,,,(In from the Chepstow Road),,,newportpast_html
 1876,Kensington Place,,,Graham W. B. Drayton villa,,,newportpast_html
-1876,Kensington Place,1,,John,Miles,,newportpast_html
-1876,Kensington Place,2,,John,Blaydon,,newportpast_html
+1876,Kensington Place,1,,Miles,John,,newportpast_html
+1876,Kensington Place,2,,Blaydon,John,,newportpast_html
 1876,Kensington Place,3,,Kessick,Thomas,,newportpast_html
-1876,Kensington Place,4,,Hall,,Frederick J.,newportpast_html
-1876,Kensington Place,6,,John,Lloyd,,newportpast_html
+1876,Kensington Place,4,,Hall,Frederick J.,,newportpast_html
+1876,Kensington Place,6,,Lloyd,John,,newportpast_html
 1876,Kensington Place,7,,Sayer,,Robert Cooke,newportpast_html
 1876,Kensington Place,8,,Handley,Alexander,Charles,newportpast_html
-1876,Kensington Place,9,,James,Salter,,newportpast_html
+1876,Kensington Place,9,,Salter,James,,newportpast_html
 1876,Kensington Place,,,Blunt,,Alexander laundry,newportpast_html
 1876,Kensington Place,,,Giddings,Thomas,Gardener,newportpast_html
-1876,Kensington Place,,,William,Twist,,newportpast_html
+1876,Kensington Place,,,Twist,William,,newportpast_html
 1876,Kensington Place,,,Jones,Daniel,Gaer wood,newportpast_html
-1876,Kensington Place,,,William,Pugsley,,newportpast_html
+1876,Kensington Place,,,Pugsley,William,,newportpast_html
 1876,Kensington Place,,,Lloyd,William J.,Oaklands,newportpast_html
 1876,Kensington Place,,,Hewertson,Nelson,Sunnybank,newportpast_html
 1876,Kensington Place,,Cambrian House,Spittle,"Thomas,",,newportpast_html
 1876,Kensington Place,,,St. John's Church,,,newportpast_html
-1876,Kensington Place,,,Batchelor,,Thomas Benjamin,newportpast_html
+1876,Kensington Place,,,Batchelor,Thomas Benjamin,,newportpast_html
 1876,Kensington Place,,,King's hill. (See Stow hill.),,,newportpast_html
 1876,Kings Parade,,,(From Portland street).,,,newportpast_html
 1876,Kings Parade,8,,Roach,Mark,Beer Retailer,newportpast_html
@@ -2503,7 +2503,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Malpas,,,Davies,Mrs Elizabeth,,newportpast_html
 1876,Malpas,,,Fox,Charles B.,,newportpast_html
 1876,Malpas,,,Francis,Mrs Jane,,newportpast_html
-1876,Malpas,,,Francis,Job,Farmer,newportpast_html
+1876,Malpas,,,Job,Francis,Farmer,newportpast_html
 1876,Malpas,,the Grove,Harrison,"George,",,newportpast_html
 1876,Malpas,,,Humphrey,L. A.,Woodlands.,newportpast_html
 1876,Malpas,,,Jay,George,Farmer,newportpast_html
@@ -2841,7 +2841,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Park Street,14,,Marsh,Alfred,,newportpast_html
 1876,Park Street,15,,Williams,William,,newportpast_html
 1876,Park Street,16,,Williams,Alfred,,newportpast_html
-1876,Park Street,17,,Williams,William junr.,,newportpast_html
+1876,Park Street,17,,"Williams, Jun.",William,,newportpast_html
 1876,Pentonville,,,(From Mill street to Gold Tops).,,,newportpast_html
 1876,Pentonville,4,,Parry,Francis,Shoemaker,newportpast_html
 1876,Pentonville,6,,Haskell,Mrs S. needlewoman,,newportpast_html
@@ -2929,7 +2929,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Quiet Womans Row,,,Gould,Richard,blockmaker,newportpast_html
 1876,Raglan Street,,,(From 160 Commercial road.),,,newportpast_html
 1876,Raglan Street,1,,Cole,Thomas,mechanic,newportpast_html
-1876,Raglan Street,2,,Thomas,Titus,Grocer,newportpast_html
+1876,Raglan Street,2,,Titus,Thomas,Grocer,newportpast_html
 1876,Raglan Street,3,,Mayo,John,P. customs officer,newportpast_html
 1876,Raglan Street,4,,Jones,John,mechanic,newportpast_html
 1876,Raglan Street,5,,Martin,Freeman,plumber,newportpast_html
@@ -3244,7 +3244,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,South Market Street,15,,Lewis,William John,Foreman,newportpast_html
 1876,South Market Street,16,,Evans,David,Labourer,newportpast_html
 1876,South Market Street,17,,Holland,Mrs H. general shop,,newportpast_html
-1876,South Market Street,18,,David,Jenkin,mechanic,newportpast_html
+1876,South Market Street,18,,Jenkin,David,mechanic,newportpast_html
 1876,South Market Street,19,,Davies,Edward,mechanic,newportpast_html
 1876,South Market Street,20,,Williams,Mrs Grace,,newportpast_html
 1876,South Market Street,21,,Early,John,Labourer,newportpast_html
@@ -3747,17 +3747,17 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Victoria Crescent,27,,Turner,James,Policeman,newportpast_html
 1876,Victoria Crescent,28,,Farrar,William,plumber & glazier,newportpast_html
 1876,Victoria Crescent,29,,Trace,Richard,mechanic,newportpast_html
-1876,Victoria Place,1,,Scottage,Richard,I. surgeon,newportpast_html
+1876,Victoria Place,1,,Scott,Richard I.,Surgeon,newportpast_html
 1876,Victoria Place,2,,Beynon,Henry,,newportpast_html
 1876,Victoria Place,3,,Williams,Hy L.,,newportpast_html
 1876,Victoria Place,5,,Green,James T.,,newportpast_html
 1876,Victoria Place,6,,Wilkins,Alfred,A.C.P. principal of Grammar school,newportpast_html
 1876,Victoria Place,7,,Cartwright,William G.,,newportpast_html
-1876,Victoria Place,8,,Beckingham,Edmond,Elmis,newportpast_html
+1876,Victoria Place,8,Elms,Beckingham,Edmond,,newportpast_html
 1876,Victoria Place,9,,Latch,Thos,,newportpast_html
 1876,Victoria Place,10,,Duckham,Miss,ladies' school,newportpast_html
 1876,Victoria Place,11,,Brewer,Hy M.,,newportpast_html
-1876,Victoria Place,12,,Spencer,Mrs. ladies' school,,newportpast_html
+1876,Victoria Place,12,,Spencer,Mrs.,Ladies' School,newportpast_html
 1876,Victoria Road,,,(From Hill street to Park place.),,,newportpast_html
 1876,Victoria Road,,,Congregational,Chapel,,newportpast_html
 1876,Waterloo Road,,,(From Friar's road to Stow Park).,,,newportpast_html

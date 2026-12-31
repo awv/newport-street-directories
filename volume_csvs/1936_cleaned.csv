@@ -340,7 +340,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Albert Avenue,56,,Griffiths,Henry,G.W.R.,vision_ocr
 1936,Albert Avenue,57,,White,Harry,hose maker,vision_ocr
 1936,Albert Avenue,58,,Gould,Horace E.,Steelworker,vision_ocr
-1936,Albert Avenue,59,,McHale,Francis T.,i.w.,vision_ocr
+1936,Albert Avenue,59,,McHale,Francis T.,Ironworker,vision_ocr
 1936,Albert Avenue,60,,Sanger,Jas. H.,steelwkr.,vision_ocr
 1936,Albert Avenue,,,,SUMMERHILL BAP. CHAPEL.,,vision_ocr
 1936,Albert Avenue,62,,Enos,John,,vision_ocr
@@ -422,7 +422,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Albert Terrace,22,,Hopkins,C. J.,eng cleaner,vision_ocr
 1936,Albert Terrace,23,,Buxton,Basil,G.W.R.,vision_ocr
 1936,Albert Terrace,24,Camley House,Roberts,Sidney,Store Keeper,vision_ocr
-1936,Albion Street,1,,Thomas,Alfd,shopkeeper,vision_ocr
+1936,Albion Street,1,,Alfd,Thomas,shopkeeper,vision_ocr
 1936,Albion Street,2,,Coughlan,James,trimmer,vision_ocr
 1936,Albion Street,3,,Cloud,Sidney,Labourer,vision_ocr
 1936,Albion Street,4,,Ross,Mrs. Emily,,vision_ocr
@@ -548,7 +548,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Alexandra Road,,,Morgan,F. J.,,vision_ocr
 1936,Alexandra Road,22,,,,Void,vision_ocr
 1936,Alexandra Road,24-26,,,,Public Asst. Relief Off'e,vision_ocr
-1936,Alexandra Road,28,,James,Levi,dairy,vision_ocr
+1936,Alexandra Road,28,,Levi,James,dairy,vision_ocr
 1936,Alexandra Road,30,,Bailey,Bertram H.,Draper,vision_ocr
 1936,Alexandra Road,32,,Thomas,Mrs. Olive,crn str,vision_ocr
 1936,Alexandra Road,34,,Bowen,Harry,Greengrocer,vision_ocr
@@ -2510,7 +2510,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Bishop Street,71,,Hooper,Mrs. Miriam,,vision_ocr
 1936,Bishop Street,73,,England,Mrs. Annie,,vision_ocr
 1936,Bishop Street,,,Sillay,Henry W.,Furnaceman,vision_ocr
-1936,Bishop Street,,,,,(return),vision_ocr
 1936,Bishop Street,74,,Lewis,Thomas,fishmonger,vision_ocr
 1936,Bishop Street,72,,Shinton,Wm. A.,Steelworker,vision_ocr
 1936,Bishop Street,70,,Gadd,John T.,millwright,vision_ocr
@@ -2569,7 +2568,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Blenheim Road,34,,Murphy,Reg. L.,customs,vision_ocr
 1936,Blenheim Road,36,,Lock,John L.,Clerk,vision_ocr
 1936,Blenheim Road,,,,,here is Balmoral Road.,vision_ocr
-1936,Blenheim Road,,,,,(return),vision_ocr
 1936,Blenheim Road,25,,Lewis,Ernest E.,pensioner,vision_ocr
 1936,Blenheim Road,23,,McDougall,Mrs. Alice M.,,vision_ocr
 1936,Blenheim Road,21,,Hall,Mrs. F. M.,,vision_ocr
@@ -2627,7 +2625,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Blewitt Street,38,,Smith,Geo. H.,G.W.R.,vision_ocr
 1936,Blewitt Street,39,,Nicholson,H. J. D.,pltlyr,vision_ocr
 1936,Blewitt Street,40,,Hudson,Mrs. Rose,shop,vision_ocr
-1936,Blewitt Street,,,,,(return),vision_ocr
 1936,Blewitt Street,41,,Baker,W. L.,Grocer,vision_ocr
 1936,Blewitt Street,,,Beer,Thos. C.,tram drvr,vision_ocr
 1936,Blewitt Street,42,,Jones,Fred,gasworker,vision_ocr
@@ -3131,7 +3128,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Brynglas Crescent,17,,Michael,G.,,vision_ocr
 1936,Brynglas Crescent,18,,Stanley,,Cook,vision_ocr
 1936,Brynglas Crescent,16,,Meyer,John,,vision_ocr
-1936,Brynglas Crescent,14,,Reg.,,Christopher,vision_ocr
+1936,Brynglas Crescent,14,,Reg.,Christopher,,vision_ocr
 1936,Brynglas Crescent,12,,Merrick,Mrs. Annie,,vision_ocr
 1936,Brynglas Crescent,10,,Tucker,Thomas,,vision_ocr
 1936,Brynglas Crescent,8,,Harries,Harry,,vision_ocr
@@ -3448,7 +3445,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Bryngwyn Road,,Thiepral,Head,Mrs. Elizabeth E.,,vision_ocr
 1936,Bryngwyn Road,,Pendrea,Evans,Alexander E.,,vision_ocr
 1936,Bryngwyn Road,,Glen-garth,Church,Cecil,,vision_ocr
-1936,Bryngwyn Road,,Southlands,Thomas,Granville,Clerk,vision_ocr
+1936,Bryngwyn Road,,Southlands,Granville,Thomas,Clerk,vision_ocr
 1936,Bryngwyn Road,,(LEFT HAND SIDE.),,,,vision_ocr
 1936,Bryngwyn Road,,St. Donats,Noot,Rev. Benjamin,,vision_ocr
 1936,Bryngwyn Road,,Wavertree,East,Reg.,police inspector,vision_ocr
@@ -3467,7 +3464,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Bryngwyn Road,,Fernleigh,Shaw,Mrs. S. Ann,,vision_ocr
 1936,Bryngwyn Road,,Eromillad,Dallimore,S. Thos.,,vision_ocr
 1936,Bryngwyn Road,2 Villas,,,,Void,vision_ocr
-1936,Bryngwyn Road,1,,Leonard,Michael,,vision_ocr
+1936,Bryngwyn Road,1,,Michael,Leonard,,vision_ocr
 1936,Bryngwyn Road,2,,Picton,Williams,,vision_ocr
 1936,Bryngwyn Road,,Gwynfa,Harris,William,,vision_ocr
 1936,Cae Brynton Road,1,The Beeches,Bath,Edward,Gardener,vision_ocr
@@ -4215,7 +4212,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Caerleon Road,,,,Telephone Kiosk,,vision_ocr
 1936,Caerleon Road,126,Eusemere,Hodgson,G. C.,,vision_ocr
 1936,Caerleon Road,,,Brooks,C.,tobacconists and newsagents,vision_ocr
-1936,Caerleon Road,124,,Edwards,,W. J.,vision_ocr
+1936,Caerleon Road,124,,Edwards,W. J.,,vision_ocr
 1936,Caerleon Road,122,merton Villa,Hillman,John,,vision_ocr
 1936,Caerleon Road,120,,Marley,Albert E.,Painter,vision_ocr
 1936,Caerleon Road,,,,here is Duckpool Road,,vision_ocr
@@ -4305,7 +4302,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Caldicot Street,21,,Pitt,Wm. A.,Ironworker,vision_ocr
 1936,Caldicot Street,23,,Kemp,George,Labourer,vision_ocr
 1936,Caldicot Street,25,,Plimmer,W. J.,Ironworker,vision_ocr
-1936,Caldicot Street,27,,James,Aubrey,Ironworker,vision_ocr
+1936,Caldicot Street,27,,Aubrey,James,Ironworker,vision_ocr
 1936,Caldicot Street,29,,Taylor,William,Ironworker,vision_ocr
 1936,Caldicot Street,,,,(return),,vision_ocr
 1936,Caldicot Street,12,,Goodger,Mark,Ironworker,vision_ocr
@@ -4489,7 +4486,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Canning Street,16,,Morgan,Thomas,Labourer,vision_ocr
 1936,Canning Street,17,,Bullen,Mrs. Nellie,,vision_ocr
 1936,Canning Street,18,,Fay,Alfred,,vision_ocr
-1936,Canning Street,,,,,(return),vision_ocr
 1936,Canning Street,20,,Wintle,Chas. Aug.,labr,vision_ocr
 1936,Canning Street,21,,Wilkins,W. J.,striker,vision_ocr
 1936,Canning Street,,,Howells,Ernest A.,labr,vision_ocr
@@ -4591,7 +4587,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Capel Crescent,,St. Cenydd,Davies,Thos.,,vision_ocr
 1936,Capel Crescent,,Belsay,Pero,F. W.,,vision_ocr
 1936,Capel Crescent,,,,,path to Cardiff-road,vision_ocr
-1936,Capel Crescent,,,,,(return),vision_ocr
 1936,Capel Crescent,,,,,here is Alma Street,vision_ocr
 1936,Capel Crescent,,,,Elliotts Transport,Garage,vision_ocr
 1936,Capel Crescent,68,,Griffiths,W.,bootmaker,vision_ocr
@@ -4653,7 +4648,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Capel Street,30,,Wood,Albert E.,Fitter,vision_ocr
 1936,Capel Street,,,Sullivan,Edward,seaman,vision_ocr
 1936,Capel Street,,,,,here is Charlotte Street,vision_ocr
-1936,Capel Street,,,,,(return),vision_ocr
 1936,Capel Street,31,,Marks,Mrs. M. E.,,vision_ocr
 1936,Capel Street,32,,Gabb,Mrs. Alcester,,vision_ocr
 1936,Capel Street,33,,Reid,John,transport wkr,vision_ocr
@@ -4963,7 +4957,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Carisbrooke Road,39,,Fleet,Ivor J.,bus condctr,vision_ocr
 1936,Carisbrooke Road,41,,Golledge,Edward,Painter,vision_ocr
 1936,Carisbrooke Road,43,,Williams,Albert E.,mtr dr,vision_ocr
-1936,Carisbrooke Road,,,,,(return),vision_ocr
 1936,Carisbrooke Road,,Vacant sites,,,,vision_ocr
 1936,Carisbrooke Road,40,,,Void,,vision_ocr
 1936,Carisbrooke Road,38,,Pritchard,Mrs. M. E.,,vision_ocr
@@ -4997,7 +4990,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Carlisle Street,7,,Evans,David,G.W.R.,vision_ocr
 1936,Carlisle Street,,,Bowen,Edward H.,Fitter,vision_ocr
 1936,Carlisle Street,8,,Boon,Miss Amelia,,vision_ocr
-1936,Carlisle Street,,,,,(return),vision_ocr
 1936,Carlisle Street,9,,Maddocks,Reginald H.,Hairdresser,vision_ocr
 1936,Carlisle Street,10,Hazeldene,Bird,Reginald,lorry dvr,vision_ocr
 1936,Carlisle Street,11,,Jones,John Rees,coal mer,vision_ocr
@@ -5010,7 +5002,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Carlton Road,,,Rocklands,C. L.,Culverwell,vision_ocr
 1936,Carlton Road,,,Cyril,The Nook,King,vision_ocr
 1936,Carlton Road,,,Ronald,Trelawney,Parry,vision_ocr
-1936,Carlton Road,,,Frederick,Norton,Griffiths,vision_ocr
+1936,Carlton Road,,,Norton,Frederick,Griffiths,vision_ocr
 1936,Carlton Road,,,Fredk.,Rozel,Everson,vision_ocr
 1936,Carlton Road,,,Wm.,Home Lea,Jones,vision_ocr
 1936,Carlton Road,,,A. G.,St. Aubins,Angell,vision_ocr
@@ -5023,7 +5015,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Carlton Road,,,Fredk.,Fitter,Haviland,vision_ocr
 1936,Carlton Road,,,Geo.,Cranford,Badham,vision_ocr
 1936,Carlton Road,,,Cross,Mrs. A. F.,,vision_ocr
-1936,Carlton Road,,,,,(return),vision_ocr
 1936,Carlton Road,,,E. S.,Beechcroft [Arosfa],Richards,vision_ocr
 1936,Carlton Road,,,Thomas,T. E.,,vision_ocr
 1936,Carlton Road,,,P. T.,Shanklin,Townsend,vision_ocr
@@ -6184,7 +6175,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Christchurch Road,2,PENYLAN TERRACE,Fennell,E. J.,G.W.R.,vision_ocr
 1936,Christchurch Road,1,PENYLAN TERRACE,Morgan,Mrs. Hilda,,vision_ocr
 1936,Christchurch Road,,PENYLAN BAPTIST HALL,,,,vision_ocr
-1936,Christchurch Road,,Wood View,Thomas,Oswald,,vision_ocr
+1936,Christchurch Road,,Wood View,Oswald,Thomas,,vision_ocr
 1936,Christchurch Road,,High View,Durrant,Robert,,vision_ocr
 1936,Christchurch Road,,Overhill House,Morris,Fred W.,printer,vision_ocr
 1936,Christchurch Road,,Oaklands,Beck,Chas.,,vision_ocr
@@ -6454,7 +6445,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clarence Place,20a,,wine and spirit merchants,Jones & Smith,,vision_ocr
 1936,Clarence Place,22,,dairy produce,Thomas of Swansea,,vision_ocr
 1936,Clarence Place,,,Joseph,Sid,Commercial Agent,vision_ocr
-1936,Clarence Place,,,Charles,Augustus,,vision_ocr
+1936,Clarence Place,,,Augustus,Charles,,vision_ocr
 1936,Clarence Place,24,,Perry,Douglas,bootmaker,vision_ocr
 1936,Clarence Place,,,Owen,Wm.,Lorry Driver,vision_ocr
 1936,Clarence Place,,,Harris,Mrs. A. E.,,vision_ocr
@@ -6494,7 +6485,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clarence Place,54,,Ashill,F. E.,Tobacconist,vision_ocr
 1936,Clarence Place,56,,Ewings,Hbt. T.,Draper,vision_ocr
 1936,Clarence Place,,,,Coliseum Picture Theatre,,vision_ocr
-1936,Clarence Place,,,,,(return),vision_ocr
 1936,Clarence Place,,,,,here are Corporation,vision_ocr
 1936,Clarence Place,,,,,here is East Usk Road,vision_ocr
 1936,Clarence Place,,Vacant site,,,,vision_ocr
@@ -6540,7 +6530,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clarence Street,12,,Roach,Lawrence,labr,vision_ocr
 1936,Clarence Street,,,,ST. MICHAEL'S INFANTS' SCHOOL,,vision_ocr
 1936,Clarence Street,,,,ST. MICHAEL'S CATHOLIC CHURCH,,vision_ocr
-1936,Clarence Street,,,,,(return),vision_ocr
 1936,Clarence Street,19,,Mansfield,Edgar,motor dvr,vision_ocr
 1936,Clarence Street,21,,Harley,Mrs. Sarah,,vision_ocr
 1936,Clarence Street,22,,Casey,Mrs. Mary Ann,,vision_ocr
@@ -6580,7 +6569,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clayton Street,19,,Jones,Alfred,G.W.R.,vision_ocr
 1936,Clayton Street,21,,West,Harry,guard,vision_ocr
 1936,Clayton Street,23,,Hart,F. Chas.,shunter,vision_ocr
-1936,Clayton Street,,,,,(return),vision_ocr
 1936,Clayton Street,,,Sansom,Ivor E.,caterer,vision_ocr
 1936,Clayton Street,18,,Taylor,Arnold R.,shunter,vision_ocr
 1936,Clayton Street,16,,Lawrence,Frank,Painter,vision_ocr
@@ -6610,7 +6598,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clevedon Road,5,Mayfield,Reed,F.,acctnt,vision_ocr
 1936,Clevedon Road,6,The Gables,Tovey,Percy J.,,vision_ocr
 1936,Clevedon Road,,Vacant sites,,,,vision_ocr
-1936,Clevedon Road,,,,,(return),vision_ocr
 1936,Clevedon Road,1,Wynds Point,Metcalfe,G. J.,,vision_ocr
 1936,Clevedon Road,2,,Owen,G. W.,,vision_ocr
 1936,Clevedon Road,3,,Long,Thomas E.,,vision_ocr
@@ -6703,7 +6690,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clifton Road,31,Bryn Caerau,Watkins,Miss Florence,,vision_ocr
 1936,Clifton Road,,,Thomas,Mrs. Sarah A.,,vision_ocr
 1936,Clifton Road,32,Caerau Villa,Lawrence,Mrs.,,vision_ocr
-1936,Clifton Road,,,,,(return),vision_ocr
 1936,Clifton Road,,,,,KINGSMILL GARDENS--,vision_ocr
 1936,Clifton Road,,Kingsmill Gardens,Coghlan,Edwd.,,vision_ocr
 1936,Clifton Road,,Kingsmill Gardens,Wallington,J. F.,,vision_ocr
@@ -6735,7 +6721,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clytha Crescent,13,,Morgan,Frederick John,,vision_ocr
 1936,Clytha Crescent,14,,Day,Harry,,vision_ocr
 1936,Clytha Crescent,15,,Purchase,Miss Esther,,vision_ocr
-1936,Clytha Crescent,,,,,(return),vision_ocr
 1936,Clytha Crescent,,Belle Isle,,Transport & General Workers Union dist office,,vision_ocr
 1936,Clytha Park Road,,,,,See Clytha Park-road Bryn-gwyn-road Llanthewy-road Parkfield-place Oakfield road and Westfield-road.,vision_ocr
 1936,Clytha Park Road,,,,,From Bridge-street,vision_ocr
@@ -6762,7 +6747,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clytha Park Road,15,The Norlands,Vickery,J. H.,,vision_ocr
 1936,Clytha Park Road,,,,,here is Westfield Road,vision_ocr
 1936,Clytha Park Road,16,Holmeswood,Tenbusch,W.,,vision_ocr
-1936,Clytha Park Road,,,,,(return),vision_ocr
 1936,Clytha Park Road,17,,Andrews,Richard,,vision_ocr
 1936,Clytha Park Road,17A,,Patterson,Miss Mabel M.,,vision_ocr
 1936,Clytha Park Road,18,Beckdale,Anning,J. H.,,vision_ocr
@@ -6775,7 +6759,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Clytha Park Road,25,Bryngwyn Nursing Institution,,,,vision_ocr
 1936,Clytha Park Road,26,,,Newport Education Com.,,vision_ocr
 1936,Clytha Park Road,27,,,Newport Health Com.,,vision_ocr
-1936,Clytha Park Road,27,,Young,,T. A. W.,vision_ocr
+1936,Clytha Park Road,27,,Young,T. A. W.,,vision_ocr
 1936,Clytha Park Road,28,Ferndale,Rees,Caleb,,vision_ocr
 1936,Clytha Park Road,,,Rees,Dr. Laura,M.D.,vision_ocr
 1936,Clytha Park Road,29,Rosedale,"Verner, M.B.",Dr. William,Physician and Surgeon,vision_ocr
@@ -6856,7 +6840,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Coldra Road,36,,Marks,Frank,,vision_ocr
 1936,Coldra Road,38,,John,Samuel,Small,vision_ocr
 1936,Coldra Road,40,,Silvey,Ernest,,vision_ocr
-1936,Coldra Road,42,,Percival G.,,James,vision_ocr
+1936,Coldra Road,42,,Percival G.,James,,vision_ocr
 1936,Coldra Road,44,Royston,Osborne,W. J. S.,,vision_ocr
 1936,Coldra Road,46,,Scrivens,Chas.,,vision_ocr
 1936,Coldra Road,48,,Gill,John R.,,vision_ocr
@@ -6923,7 +6907,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Collier Street,,,,(LEFT HAND SIDE),,vision_ocr
 1936,Collier Street,1,,Wiltshire,Fred W.,stoker,vision_ocr
 1936,Collier Street,3,,Tucker,William,Fitter,vision_ocr
-1936,Collier Street,5,,James,Tom,Fitter,vision_ocr
+1936,Collier Street,5,,Tom,James,Fitter,vision_ocr
 1936,Collier Street,7,,Riley,George H.,P.O.,vision_ocr
 1936,Collier Street,9,,Redmond,Hy. G.,bus dvr,vision_ocr
 1936,Collier Street,11,,Needham,John,Ironworker,vision_ocr
@@ -7568,7 +7552,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Commercial Street,,,Baynham,Wm. J.,,vision_ocr
 1936,Commercial Street,,,,Y.M.C.A. Institute,W. R. Watkins gen. sec.,vision_ocr
 1936,Commercial Street,,,Mills,A.,Steward,vision_ocr
-1936,Commercial Street,111,,Leon T.,,James,vision_ocr
+1936,Commercial Street,111,,Leon T.,James,,vision_ocr
 1936,Commercial Street,112,,Williams,Miss H.,,vision_ocr
 1936,Commercial Street,113a,,,Bolt St. School O.B.A. Inst.,,vision_ocr
 1936,Commercial Street,113,,,Ford Smith Ltd.,motor agents,vision_ocr
@@ -7774,7 +7758,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Constance Street,6,,Haggerty,John,,vision_ocr
 1936,Constance Street,4,,Deacon & Seer,,Garage,vision_ocr
 1936,Constance Street,2,,Dunstan,H. S.,,vision_ocr
-1936,Conway Croft,,,RIGHT HAND SIDE,,,vision_ocr
 1936,Conway Croft,2,,Williams,O.,,vision_ocr
 1936,Conway Croft,4,,Void,,,vision_ocr
 1936,Conway Croft,6,,Burns,Patrick,,vision_ocr
@@ -8014,7 +7997,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Conway Sac,,,Griffiths,Mrs. F. E.,,vision_ocr
 1936,Conway Sac,,,Price,Herbert,,vision_ocr
 1936,Conway Sac,,,Bryant,Edward A.,traveller,vision_ocr
-1936,Conway Sac,,,,,(return),vision_ocr
 1936,Conway Sac,,,Goddard,Wm. O.,salesman,vision_ocr
 1936,Conway Sac,,,Rothwell,R.,Clerk,vision_ocr
 1936,Conway Sac,,,Page,P.,Ironworker,vision_ocr
@@ -8036,7 +8018,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Coomassie Street,13,,Walters,Wm.,eng. dvr,vision_ocr
 1936,Coomassie Street,14,,Wren,Edwin J.,Labourer,vision_ocr
 1936,Coomassie Street,15,,Lynch,Edwd.,engineer,vision_ocr
-1936,Coomassie Street,,,,,(return),vision_ocr
 1936,Coomassie Street,17,,Bevan,Walter,Draper,vision_ocr
 1936,Coomassie Street,18,,Binding,Wm.,engine dvr,vision_ocr
 1936,Coomassie Street,19,,Wilkinson,Wm.,watchmn,vision_ocr
@@ -8094,7 +8075,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Corelli Street,61,,Drake,Harold,Carpenter,vision_ocr
 1936,Corelli Street,63,,Legge,Hy.,boiler attend't,vision_ocr
 1936,Corelli Street,65,,Campbell,Angus,Labourer,vision_ocr
-1936,Corelli Street,,,,,(return),vision_ocr
 1936,Corelli Street,,,,,here is Collier Street,vision_ocr
 1936,Corelli Street,42,,Chivers,Sidney,Slinger,vision_ocr
 1936,Corelli Street,40,,Nicholls,Chas.,Foreman,vision_ocr
@@ -8124,7 +8104,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Corn Street,8,Municipal Chambers,,,,vision_ocr
 1936,Corn Street,8,Municipal Chambers,,,,vision_ocr
 1936,Corn Street,,,,Capper & Co.,warehouse,vision_ocr
-1936,Corn Street,,,,,(return),vision_ocr
 1936,Corn Street,13,,Boots,Geo.,marine stores,vision_ocr
 1936,Cornwall Road,14,,,Void,,vision_ocr
 1936,Cornwall Road,15,,,Void,,vision_ocr
@@ -8587,7 +8566,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Corporation Road,,,,here is St. Vincent Road,,vision_ocr
 1936,Corporation Road,,,,Coliseum Picture Theatre,,vision_ocr
 1936,Corporation Road,,,,here is Clarence Place,,vision_ocr
-1936,Courtney Street,,,,RIGHT HAND SIDE,,vision_ocr
 1936,Courtney Street,,,,here is Crawford Street,,vision_ocr
 1936,Courtney Street,1,,Organ,D. H.,,vision_ocr
 1936,Courtney Street,2,,James,Hy. Thos.,Haulage Contractor,vision_ocr
@@ -9323,7 +9301,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Dewsland Park Road,34,,Void,,,vision_ocr
 1936,Dewsland Park Road,36,Pentyla,Adams,A.,Pilot,vision_ocr
 1936,Dewsland Park Road,38,,Rees,Mrs. Matilda,,vision_ocr
-1936,Dewsland Park Road,40,,Thompson,Geo. Wm. junr.,ship repairer,vision_ocr
+1936,Dewsland Park Road,40,,"Thompson, Jun.",Geo. Wm.,ship repairer,vision_ocr
 1936,Dewsland Park Road,42,Maes-y-mor,Jones,James,Pilot,vision_ocr
 1936,Dewsland Park Road,44,Rosedene,Harries,Mrs. Benson,,vision_ocr
 1936,Dewsland Park Road,46,,Bloom,Abraham,,vision_ocr
@@ -9472,7 +9450,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Dock Parade,10,,Geary,Wm.,Labourer,vision_ocr
 1936,Dock Parade,,,Wall,James,Labourer,vision_ocr
 1936,Dock Parade,11,,Thomas,Mrs. Emma,,vision_ocr
-1936,Dock Parade,,,Thomas,Cuthbert,tug,vision_ocr
+1936,Dock Parade,,,Cuthbert,Thomas,tug,vision_ocr
 1936,Dock Parade,,,Davies,Ben,dock wkr,vision_ocr
 1936,Dock Parade,12,,Willis,Ivor H.,wireman,vision_ocr
 1936,Dock Parade,13,,Baker,Fredk. J.,trimmer,vision_ocr
@@ -9608,7 +9586,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Dock Street,,,,here is Cross Lane,,vision_ocr
 1936,Dock Street,59,,H.Q. 83rd Welsh Field Bde. R.A. (T.A.) 329th Field Bty. R.A. (T.A.),,,vision_ocr
 1936,Dock Street,,,,here is Caroline Street,,vision_ocr
-1936,Dock Street,61,,Quatrini,Philip,mosaic wk,vision_ocr
+1936,Dock Street,61,,Quatrini,Philip,Mosaic Worker,vision_ocr
 1936,Dock Street,62,,Freeguard Bros.,,transport contractors,vision_ocr
 1936,Dock Street,63,,Newcombe Bros.,,corn mer,vision_ocr
 1936,Dock Street,64,,Barnes,S. L.,shopkeeper,vision_ocr
@@ -10072,7 +10050,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Downing Street,46,,Wood,Rd.,Ironworker,vision_ocr
 1936,Downing Street,48,,Hughes,Mrs. Rhoda,,vision_ocr
 1936,Downing Street,,,,,Vacant sites,vision_ocr
-1936,Downing Street,,,,,(return),vision_ocr
 1936,Downing Street,59,,Myers,Walter,Haulier,vision_ocr
 1936,Downing Street,57,,Smith,W.,Ironworker,vision_ocr
 1936,Downing Street,55,,Evans,James,Ironworker,vision_ocr
@@ -10107,7 +10084,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Downing Street,,,Kitson,Benj.,Ironworker,vision_ocr
 1936,Downing Street,,,Shore,Arthur,fireman,vision_ocr
 1936,Downing Street,,,Martin,John,Ironworker,vision_ocr
-1936,Downing Street,,,Malvern house,,A. E.,vision_ocr
+1936,Downing Street,,,Malvern house,A. E.,,vision_ocr
 1936,Downing Street,,,Masser,D. L.,salesman,vision_ocr
 1936,Downing Street,,,Proctor,Edward,Ironworker,vision_ocr
 1936,Downing Street,,,,,(LEFT HAND SIDE.),vision_ocr
@@ -10408,7 +10385,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Durham Road,111,,Clarke,George,Labourer,vision_ocr
 1936,Durham Road,113,,Field,Thos.,signalman,vision_ocr
 1936,Durham Road,115,,Birt,Edgar,Steelworker,vision_ocr
-1936,Durham Road,117,,Dowdall,Fred. junr.,Carpenter,vision_ocr
+1936,Durham Road,117,,"Dowdall, Jun.",Fred.,Carpenter,vision_ocr
 1936,Durham Road,119,,Jenkins,Robt. F.,,vision_ocr
 1936,Durham Road,121,,Williams,E.,ticket collctr,vision_ocr
 1936,Durham Road,123,,Gorvin,Francis W.,joiner,vision_ocr
@@ -10641,7 +10618,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,East Usk Road,17,,Morgan,John,Fitter's Helper,vision_ocr
 1936,East Usk Road,18,,Cork,William,Labourer,vision_ocr
 1936,East Usk Road,,,,NEW COTTAGES,,vision_ocr
-1936,East Usk Road,1,,James,Tom,Labourer,vision_ocr
+1936,East Usk Road,1,,Tom,James,Labourer,vision_ocr
 1936,East Usk Road,2,,Greaves,Bertie A.,driver,vision_ocr
 1936,East Usk Road,3,,Perry,H.,,vision_ocr
 1936,East Usk Road,19,,Purnell,Mrs. Henrietta,,vision_ocr
@@ -10757,7 +10734,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Edward VII Avenue,4,St. Ioans,Fudge,A. G. E. J.,,vision_ocr
 1936,Edward VII Avenue,2,Crossways,Phillips,Ernest E.,,vision_ocr
 1936,Edward VII Avenue,,Llandenny,Herbert,Miss E. J.,,vision_ocr
-1936,Edward Vii. Crescent,1,Fairhaven,Thomas,Lewis,,vision_ocr
+1936,Edward Vii. Crescent,1,Fairhaven,Lewis,Thomas,,vision_ocr
 1936,Edward Vii. Crescent,3,Ithiel,Lewis,Fred J.,,vision_ocr
 1936,Edward Vii. Crescent,5,,Richards,Arthur B.,,vision_ocr
 1936,Edward Vii. Crescent,7,,Matthias,F. D.,,vision_ocr
@@ -10768,7 +10745,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Edwin Street,1,,Grubb,William,,vision_ocr
 1936,Edwin Street,2,,Holtham,E. G.,Painter,vision_ocr
 1936,Edwin Street,3,,Chorley,Francis,Labourer,vision_ocr
-1936,Edwin Street,4,,Willis,Thomas junr.,,vision_ocr
+1936,Edwin Street,4,,"Willis, Jun.",Thomas,,vision_ocr
 1936,Edwin Street,5,,Morgan,Richard J.,G.W.R.,vision_ocr
 1936,Edwin Street,6,,Lampitt,Albert,plasterer,vision_ocr
 1936,Edwin Street,7,,Durbin,William,postman,vision_ocr
@@ -11026,7 +11003,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Exeter Street,3,Porth House,King,James,,vision_ocr
 1936,Exeter Street,5,,Hopton,William,G.W.R.,vision_ocr
 1936,Exeter Street,7,,Norvill,A. F.,plasterer,vision_ocr
-1936,Exeter Street,9,Exeter House,Stanley,Job,,vision_ocr
+1936,Exeter Street,9,Exeter House,Job,Stanley,,vision_ocr
 1936,Exeter Street,11,,Acterson,F. W.,G.W.R.,vision_ocr
 1936,Exeter Street,13,,Widows,Mrs. E.,,vision_ocr
 1936,Exeter Street,15,,Hart,Geo. J.,comsn agnt,vision_ocr
@@ -11263,7 +11240,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Feering Street,57,,Smith,G.,Labourer,vision_ocr
 1936,Feering Street,59,,Morris,P. M.,Ironworker,vision_ocr
 1936,Feering Street,,,,Vacant sites,,vision_ocr
-1936,Feering Street,,,,,(return),vision_ocr
 1936,Feering Street,,,,Vacant sites,,vision_ocr
 1936,Feering Street,60,,Ryan,Wm. H.,Labourer,vision_ocr
 1936,Feering Street,58,,Dowsell,Harry,Labourer,vision_ocr
@@ -11323,7 +11299,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Fields Park Avenue,45,The Knoll,Moses,Norman T. J.,,vision_ocr
 1936,Fields Park Avenue,47,Cartref,Braithwaite,R. G.,,vision_ocr
 1936,Fields Park Avenue,49,Fields Cottage,Willmett,Reg.,,vision_ocr
-1936,Fields Park Avenue,,,,,(return),vision_ocr
 1936,Fields Park Avenue,26,Westcroft,Mitchell,L. A.,,vision_ocr
 1936,Fields Park Avenue,24,,Davies,Arthur,,vision_ocr
 1936,Fields Park Avenue,22,,Laurie,Mrs. Mary E.,,vision_ocr
@@ -11403,7 +11378,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Fields Park Road,,Telephone Kiosk,,,,vision_ocr
 1936,Fields Park Road,,,,Vacant sites,,vision_ocr
 1936,Fields Park Road,,,here is Risca Road,,,vision_ocr
-1936,Fields Park Road,,,,,(return),vision_ocr
 1936,Fields Park Road,,Tennis Courts,,,,vision_ocr
 1936,Fields Park Road,,,here is Edward VII Avenue.,,,vision_ocr
 1936,Fields Park Road,,Ty-Cornel,Aiyar,R. D. F.R.C.S.,,vision_ocr
@@ -11493,7 +11467,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Fields Road,53,Chisworth,Pugh,Mrs. H. D.,,vision_ocr
 1936,Fields Road,,,,,here is Fields Park Crescent,vision_ocr
 1936,Fields Road,,,,,here is Edward VII.-avenue,vision_ocr
-1936,Fields Road,,,,,(return),vision_ocr
 1936,Fields Road,,,,,here is Clytha Park Road,vision_ocr
 1936,Fields Road,,St. Mary's Lodge,Watson,Miss A. B.,,vision_ocr
 1936,Fields Road,,,Wildy,Wm. A. P.,Gardener,vision_ocr
@@ -11509,7 +11482,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Filey Road,7,,Hurford,T.,,vision_ocr
 1936,Filey Road,9,,Victory,H. J.,,vision_ocr
 1936,Filey Road,11,,Edwards,Mrs. M. A.,,vision_ocr
-1936,Filey Road,,,,,(return),vision_ocr
 1936,Filey Road,3,Villas building,,,,vision_ocr
 1936,Filey Road,4,,Lewis,John H.,,vision_ocr
 1936,Filey Road,2,,Stead,Frederick,,vision_ocr
@@ -11519,7 +11491,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Ford Street,3,,Rossiter,I. S.,,vision_ocr
 1936,Ford Street,4,,Bryan,Wm.,,vision_ocr
 1936,Ford Street,5,,Hill,Walter P.,,vision_ocr
-1936,Ford Street,,,,,(return),vision_ocr
 1936,Ford Street,6,,Tovey,Daniel,,vision_ocr
 1936,Ford Street,7,,Shepphard,J. A.,,vision_ocr
 1936,Ford Street,8,,Alfred,,Smith,vision_ocr
@@ -11527,7 +11498,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Fothergill Street,,,,,(RIGHT HAND SIDE.),vision_ocr
 1936,Fothergill Street,,,J.D. & Son,,Jewitt,vision_ocr
 1936,Fothergill Street,,,,,Shepherds Ltd.,vision_ocr
-1936,Fothergill Street,,,,,(return),vision_ocr
 1936,Fothergill Street,25,,Bennett,George,,vision_ocr
 1936,Fotheringham Place,,,,,(LEFT HAND SIDE.),vision_ocr
 1936,Fotheringham Place,1,,Clements,Wm.,,vision_ocr
@@ -11539,7 +11509,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Fotheringham Place,11,,Sidney,Harry,,vision_ocr
 1936,Fotheringham Place,13,,Dark,Chas.,,vision_ocr
 1936,Fotheringham Place,,,Paget,Wm.,,vision_ocr
-1936,Fotheringham Place,,,,,(return),vision_ocr
 1936,Fotheringham Place,12,,Parnell,James,,vision_ocr
 1936,Fotheringham Place,10,,Lavender,George,,vision_ocr
 1936,Fotheringham Place,8,,Lee,Cornelius,,vision_ocr
@@ -11580,7 +11549,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Frederick Street,E 4,,,,From 80 Commercial-road,vision_ocr
 1936,Frederick Street,1,,Thomas,A. J.,seaman,vision_ocr
 1936,Frederick Street,2,,Lewis,Mrs. M.,dealer,vision_ocr
-1936,Frederick Street,3,,Thomas,Austin,Labourer,vision_ocr
+1936,Frederick Street,3,,Austin,Thomas,Labourer,vision_ocr
 1936,Frederick Street,4,,Salter,Mrs. Florence,,vision_ocr
 1936,Frederick Street,5,,Morgan,Richard,Labourer,vision_ocr
 1936,Frederick Street,6,,Richardson,W. E.,seaman,vision_ocr
@@ -11609,7 +11578,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Frederick Street,,,Williams,Robt.,transwkr,vision_ocr
 1936,Frederick Street,28,,Smith,H.,contractors yd,vision_ocr
 1936,Friars Road,D 5,,,,123 Stow-hill to Waterloo-rd,vision_ocr
-1936,Friars Road,,,,[LEFT HAND SIDE],,vision_ocr
 1936,Friars Road,1,Henbury,Burge,Sydney G.,Solicitor,vision_ocr
 1936,Friars Road,9,,Llewellyn,George T.,,vision_ocr
 1936,Friars Road,11,,Sims,Frederick,G.W.R.,vision_ocr
@@ -12086,7 +12054,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Gaer Park Road,66,,Harrhy,A. S.,chauffeur,vision_ocr
 1936,Gaer Park Road,64,,Taylor,John,shearer,vision_ocr
 1936,Gaer Park Road,62,,Elliott,George,G.W.R.,vision_ocr
-1936,Gaer Park Road,60,,Herbert,Melville,,vision_ocr
+1936,Gaer Park Road,60,,Melville,Herbert,,vision_ocr
 1936,Gaer Park Road,58,,Gibson,E.,rope maker,vision_ocr
 1936,Gaer Park Road,56,,Jakob,Ern. V.,grocer mgr,vision_ocr
 1936,Gaer Park Road,54,,Cankett,Mrs. Eva,,vision_ocr
@@ -12193,7 +12161,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,George Street,45,,James,G. C.,Labourer,vision_ocr
 1936,George Street,47,,,,Void,vision_ocr
 1936,George Street,48,,Lewis,William,Labourer,vision_ocr
-1936,George Street,,,,,(return),vision_ocr
 1936,George Street,,,Goods station,L.M. & S.R.,,vision_ocr
 1936,George Street,,,,,here is Dock Street,vision_ocr
 1936,George Street,49,,Whiston,John,G.W.R.,vision_ocr
@@ -12271,7 +12238,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Gibbs Road,,Rosemond,Daymond,S. W.,shopkeeper,vision_ocr
 1936,Gibbs Road,,Little Ballan,Hopkins,Herb. E.,eng'nr,vision_ocr
 1936,Gibbs Road,,Glengarra,Olsen,H. L. J.,,vision_ocr
-1936,Gibbs Road,,,,,(return),vision_ocr
 1936,Gibbs Road,,St. Clare,Bell,Stuart,Steelworker,vision_ocr
 1936,Gibbs Road,,Cantal,Griffiths,Mrs.,,vision_ocr
 1936,Gibbs Road,,Melrose,Wilcox,Mrs. A. E.,,vision_ocr
@@ -12553,7 +12519,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Goodrich Crescent,29,,Moyle,David R.,,vision_ocr
 1936,Goodrich Crescent,31,,Wallace,Mrs. May,,vision_ocr
 1936,Goodrich Crescent,33,,Lloyd,Mrs. Annie,,vision_ocr
-1936,Goodrich Crescent,35,,Leonard,Edmund,Clerk,vision_ocr
+1936,Goodrich Crescent,35,,Edmund,Leonard,Clerk,vision_ocr
 1936,Goodrich Crescent,37,,Williams,Noah J.,eng. dvr.,vision_ocr
 1936,Goodrich Crescent,39,,Dockings,Mrs. M. R.,,vision_ocr
 1936,Goodrich Crescent,41,,Rooke,Wm. J.,signalman,vision_ocr
@@ -12606,7 +12572,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Goodrich Crescent,133,,Evans,Stanley,Carpenter,vision_ocr
 1936,Goodrich Crescent,,,,Private garage,,vision_ocr
 1936,Goodrich Crescent,,,Cole & Evans,,shop fitter's yard,vision_ocr
-1936,Goodrich Crescent,,,,,(return),vision_ocr
 1936,Goodrich Crescent,,,warehouse,Baileys,,vision_ocr
 1936,Goodrich Crescent,,,Somers,Sidney,Boot Repairer,vision_ocr
 1936,Goodrich Crescent,,,,,here is Walford Street,vision_ocr
@@ -12667,7 +12632,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Gordon Street,33,,Baker,Arch. Fredk.,groom,vision_ocr
 1936,Gordon Street,34,,Underwood,Wm.,labr,vision_ocr
 1936,Gordon Street,35,,Jackson,Charles,Ironworker,vision_ocr
-1936,Gordon Street,,,,,(return),vision_ocr
 1936,Gordon Street,36,,,GORDON STREET MISSION,,vision_ocr
 1936,Gordon Street,37,,Pearce,Arthur,Ironworker,vision_ocr
 1936,Gordon Street,38,,Jones,Edward,Labourer,vision_ocr
@@ -12703,7 +12667,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Gore Street,11,,Garrett,Ben.,Wagon Repairer,vision_ocr
 1936,Gore Street,13,,Weeks,Herbt.,watchmkr,vision_ocr
 1936,Gore Street,15,,Robinson,Mrs. Annie,,vision_ocr
-1936,Gore Street,,,,,(return),vision_ocr
 1936,Gore Street,22,,Evans,Mrs. Sarah A.,,vision_ocr
 1936,Gore Street,20,,Morgan,Geo. E.,blacksmh,vision_ocr
 1936,Gore Street,18,,Bull,Mrs. E.,,vision_ocr
@@ -12739,7 +12702,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Grafton Road,2,,Hart,Chas. W.,uphlsterer,vision_ocr
 1936,Grafton Road,,,Burden,T.,Grafton Wine & Spirit stores,vision_ocr
 1936,Grafton Road,,,,,here is Corporation Road,vision_ocr
-1936,Grafton Road,,,,,(return),vision_ocr
 1936,Grafton Road,1,,Dimmack,Robert,electl engineer,vision_ocr
 1936,Grafton Road,3,Capston House,Jones,H. Chas.,,vision_ocr
 1936,Grafton Road,5,Strathmore,Gapper,Tom G.,,vision_ocr
@@ -12783,7 +12745,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Graig Park Avenue,29,,Seary,Wm. R.,fireman,vision_ocr
 1936,Graig Park Avenue,30,,Hathway,Albert A.,G.W.R.,vision_ocr
 1936,Graig Park Avenue,31,,Preston,Geo.,platelayer,vision_ocr
-1936,Graig Park Avenue,,,,,(return),vision_ocr
 1936,Graig Park Avenue,32,,Evans,Mrs. Ada,,vision_ocr
 1936,Graig Park Avenue,33,,Thomas,W. J.,tram dvr,vision_ocr
 1936,Graig Park Avenue,34,,Morrish,Samuel,Labourer,vision_ocr
@@ -12823,7 +12784,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Graig Park Avenue,26,,Preece,S. J.,G.W.R.,vision_ocr
 1936,Graig Park Avenue,28,,Davies,B. C.,G.W.R.,vision_ocr
 1936,Graig Park Avenue,,,,,here is Graig Park hill,vision_ocr
-1936,Graig Park Avenue,,,,,(return),vision_ocr
 1936,Graig Park Avenue,77,,Gurney,Edward G.,G.W.R.,vision_ocr
 1936,Graig Park Avenue,75,,Freeman,W. J. H.,blksmh,vision_ocr
 1936,Graig Park Avenue,73,,Evans,W. F.,seaman,vision_ocr
@@ -12921,7 +12881,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Graig Park Circle,116,,Chambers,Jas. E.,Clerk,vision_ocr
 1936,Graig Park Circle,118,,Williams,H. M.,civil srvt,vision_ocr
 1936,Graig Park Circle,120,,Schulze,F.,G.W.R.,vision_ocr
-1936,Graig Park Circle,,,,,(return),vision_ocr
 1936,Graig Park Circle,43,,,Void,,vision_ocr
 1936,Graig Park Circle,41,,Crabb,W. H. J.,G.W.R.,vision_ocr
 1936,Graig Park Circle,39,,Lewis,J. R. J.,civil servnt,vision_ocr
@@ -13094,7 +13053,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Graig Park Villas,24,,Crowther,H. N.,wiredrwr,vision_ocr
 1936,Graig Park Villas,26,,Hewinson,P. H.,window cleaner,vision_ocr
 1936,Graig Park Villas,28,,Brooks,A.,Labourer,vision_ocr
-1936,Graig Park Villas,,,,,(return),vision_ocr
 1936,Graig Park Villas,31,,Jones,Wm.,boilermaker,vision_ocr
 1936,Graig Park Villas,29,,Billett,A. N.,G.W.R.,vision_ocr
 1936,Graig Park Villas,27,,Pearce,John,tinsmith,vision_ocr
@@ -13160,7 +13118,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Granville Street,11,,Vick,Harry,Labourer,vision_ocr
 1936,Granville Street,12,,Hourihane,Jas. A.,labr,vision_ocr
 1936,Granville Street,13,,Richards,John C.,ambulce,vision_ocr
-1936,Granville Street,,,,,(return),vision_ocr
 1936,Granville Street,14A,,Snowball,Wm.,boilermkr,vision_ocr
 1936,Granville Street,14,,Power,Michael,Labourer,vision_ocr
 1936,Granville Street,15,,Lewis,A. E. J.,Fuelworker,vision_ocr
@@ -13192,7 +13149,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Greenmeadow Avenue,18,,Gane,Edmund,,vision_ocr
 1936,Greenmeadow Avenue,20,,,Void,,vision_ocr
 1936,Greenmeadow Avenue,22,,Davey,Geo.,works mangr,vision_ocr
-1936,Greenmeadow Avenue,,,,,(return),vision_ocr
 1936,Greenmeadow Avenue,29,,Harvey,Fredk.,watchman,vision_ocr
 1936,Greenmeadow Avenue,27,,Smith,Charles,Steelworker,vision_ocr
 1936,Greenmeadow Avenue,25,,Smith,Joseph,main layer,vision_ocr
@@ -13222,7 +13178,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Greenmeadow Road,18,,Davies,John Chas.,,vision_ocr
 1936,Greenmeadow Road,20,,Miller,A. H.,Labourer,vision_ocr
 1936,Greenmeadow Road,22,,Woodcock,D.,,vision_ocr
-1936,Greenmeadow Road,,,,,(return),vision_ocr
 1936,Greenmeadow Road,21,,Jones,Wm.,Ironworker,vision_ocr
 1936,Greenmeadow Road,19,,Pike,A.,Ironworker,vision_ocr
 1936,Greenmeadow Road,17,,Browning,E. G.,packer,vision_ocr
@@ -13241,7 +13196,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Griffin Street,,,Traffic dept. (tramways and omnibuses) offices,,,vision_ocr
 1936,Griffin Street,,,Wright,A. A.,wholesale fruit merchant,vision_ocr
 1936,Griffin Street,,,,,here is Dock Street,vision_ocr
-1936,Griffin Street,,,,,(return),vision_ocr
 1936,Griffin Street,2,,G. W. Armstead & Co.,,leather merchants,vision_ocr
 1936,Griffin Street,3,,Sheppard,Geo.,Fruiterer,vision_ocr
 1936,Griffin Street,4,,Bere,H. G.,Grocer,vision_ocr
@@ -13824,8 +13778,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Henson Street,2,,Richards,David,Ironworker,vision_ocr
 1936,Henson Street,2,,Houghton,Wm. C.,undertaker-Order office,vision_ocr
 1936,Henson Street,4,,Avery,Edward,Ironworker,vision_ocr
-1936,Henson Street,6,,Thorneycroft,T. E.,i.w.,vision_ocr
-1936,Henson Street,8,,Foy,Jabez Wm.,i.w.,vision_ocr
+1936,Henson Street,6,,Thorneycroft,T. E.,Ironworker,vision_ocr
+1936,Henson Street,8,,Foy,Jabez Wm.,Ironworker,vision_ocr
 1936,Henson Street,10,,Elwell,Thomas,Ironworker,vision_ocr
 1936,Henson Street,12,,Guilfoyle,W.,Ironworker,vision_ocr
 1936,Henson Street,14,,Sellick,Chris. J.,Ironworker,vision_ocr
@@ -14652,7 +14606,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jeddo Street,73,,Smith,Herbert,Labourer,vision_ocr
 1936,Jeddo Street,75,,Smith,Thomas,Labourer,vision_ocr
 1936,Jeddo Street,77,,Hobbs,Jas. A.,Labourer,vision_ocr
-1936,Jeddo Street,79,,Dacey,Dennis junr.,,vision_ocr
+1936,Jeddo Street,79,,"Dacey, Jun.",Dennis,,vision_ocr
 1936,Jeddo Street,81,,Daniels,Hugh,boilermkr,vision_ocr
 1936,Jeddo Street,83,,Williams,Thomas,storekeeper,vision_ocr
 1936,Jeddo Street,85,,England,Mrs. Florence,,vision_ocr
@@ -14667,7 +14621,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jeddo Street,100,,Glynn,Wm.,Docker,vision_ocr
 1936,Jeddo Street,98,,Bale,Herbert R.,stelwkr,vision_ocr
 1936,Jeddo Street,96,,Davies,Mrs. Jane,,vision_ocr
-1936,Jeddo Street,,,James,Levi,Labourer,vision_ocr
+1936,Jeddo Street,,,Levi,James,Labourer,vision_ocr
 1936,Jeddo Street,94,,Gough,Alfd.,trimmer,vision_ocr
 1936,Jeddo Street,92,,Plaister,Frank,Labourer,vision_ocr
 1936,Jeddo Street,90,,Wright,Wm. Geo.,labr,vision_ocr
@@ -14831,7 +14785,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jones Street,35,,Parsons,Thos. G.,,vision_ocr
 1936,Jones Street,36,,Howard,Thos. R.,,vision_ocr
 1936,Jones Street,37,,Vokins,W.,Grocer,vision_ocr
-1936,Jones Street,,,,,(return),vision_ocr
 1936,Jones Street,38,,Daymond,S. W.,Grocer,vision_ocr
 1936,Jones Street,39,,Robinson,Thos. E.,Labourer,vision_ocr
 1936,Jones Street,40,,Mitchell,W. H.,Labourer,vision_ocr
@@ -14886,7 +14839,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jones Street,9,,Walsh,John,shop,vision_ocr
 1936,Jones Street,,,,,here is Dean Street,vision_ocr
 1936,Jones Street,10,,Holbrook,Stanley,dairy,vision_ocr
-1936,Jones Street,,,,,(return),vision_ocr
 1936,Jones Street,11,,Saviger,William,Labourer,vision_ocr
 1936,Jones Street,12,,Welsh,Albert,miner,vision_ocr
 1936,Jones Street,,,,,Off Brynglas-road,vision_ocr
@@ -14904,7 +14856,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jones Street,17,,Beames,George,sawyer,vision_ocr
 1936,Jones Street,19,,Smith,James,gasworker,vision_ocr
 1936,Jones Street,21,,Vincent,Geo. L.,stoker,vision_ocr
-1936,Jones Street,,,,,(return),vision_ocr
 1936,Jones Street,10,,Edwards,John,boilermkr,vision_ocr
 1936,Jones Street,8,,Davies,Job,Ironworker,vision_ocr
 1936,Jones Street,6,,Davies,Alfred,Ironworker,vision_ocr
@@ -14918,7 +14869,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jones Street,8,,Sheehy,Christopher P.,Clerk,vision_ocr
 1936,Jones Street,10,,,,,vision_ocr
 1936,Jones Street,,Vacant sites,,,,vision_ocr
-1936,Jones Street,,,,,(return),vision_ocr
 1936,Jones Street,,,Burt,Ivor,mortar works,vision_ocr
 1936,Jones Street,9,,Parkin,George,Labourer,vision_ocr
 1936,Jones Street,7,,Whittington,H.,Ironworker,vision_ocr
@@ -14943,7 +14893,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jones Street,29,,Thomas,D. T.,,vision_ocr
 1936,Jones Street,31,,Rabett,Reginald C.,,vision_ocr
 1936,Jones Street,33,,Smith,Henry,electrician,vision_ocr
-1936,Jones Street,,,,,(return),vision_ocr
 1936,Jones Street,32,,Blatchly,C. I.,A.A. patrol,vision_ocr
 1936,Jones Street,30,,John,William,traveller,vision_ocr
 1936,Jones Street,28,,Randell,A. J.,Foreman,vision_ocr
@@ -14968,7 +14917,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Jones Street,7,,Whitmarsh,Miss Edith,,vision_ocr
 1936,Jones Street,9,,Firth,C. W.,,vision_ocr
 1936,Jones Street,11,Maindee Labour Hall Club and Institute,Wood,Clifford,Steward,vision_ocr
-1936,Jones Street,,,,,(return),vision_ocr
 1936,Jones Street,12,,Reid,F.,,vision_ocr
 1936,Jones Street,10,,Mason,Harold E.,stktaker,vision_ocr
 1936,Jones Street,8,,Corlett,Herbert,overlooker,vision_ocr
@@ -15747,7 +15695,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Liverpool Street,5,,Phelps,Wm. W.,bricklayer,vision_ocr
 1936,Liverpool Street,7,,Gumbrel,Arthur,Mason,vision_ocr
 1936,Liverpool Street,9,,Howe,Edgar,Porter,vision_ocr
-1936,Liverpool Street,,,,,(return),vision_ocr
 1936,Liverpool Street,16,,Mitchell,Mrs. Louisa,,vision_ocr
 1936,Liverpool Street,14,,Harris,Dd.,boilermaker,vision_ocr
 1936,Liverpool Street,12,,Chartensen,Mrs. Gwen M.,,vision_ocr
@@ -15798,7 +15745,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Livingstone Place,36,,Small,Chas. H.,Baker,vision_ocr
 1936,Livingstone Place,37,,Stream,Ben Wm.,accnt,vision_ocr
 1936,Livingstone Place,38,,Taylor,L. G.,fitters' helper,vision_ocr
-1936,Livingstone Place,,,,,(return),vision_ocr
 1936,Livingstone Place,39,,Clarke,Geo.,general dlr,vision_ocr
 1936,Livingstone Place,40,,Owen,Geo A.,pork butchr,vision_ocr
 1936,Livingstone Place,41,,Probert,Wm. J.,Blacksmith,vision_ocr
@@ -15830,7 +15776,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Llanarth Street,,,,Corporation Electricity Generating Station,,vision_ocr
 1936,Llanarth Street,22,,Gatfield,Miles J.,wagon bld,vision_ocr
 1936,Llanarth Street,,,,,here is Kingsway By Passage road,vision_ocr
-1936,Llanarth Street,,,,,(return),vision_ocr
 1936,Llanarth Street,23,,Lloyd,Wm.,Globe stores,vision_ocr
 1936,Llanarth Street,24,,Maclean,Wm.,shop,vision_ocr
 1936,Llanarth Street,25-31,,Howell Ltd.,Thos. H.,iron and steel merchants,vision_ocr
@@ -16212,7 +16157,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Llwynderi Road,13,,Davies,John M.,,vision_ocr
 1936,Llwynderi Road,15,Arfryn,Harries,David,,vision_ocr
 1936,Llwynderi Road,,,Harries,Miss L. M.,chiropodist M.L.I.CH.,vision_ocr
-1936,Llwynderi Road,,,,,(return),vision_ocr
 1936,Llwynderi Road,14,,Carter,Frank A.,,vision_ocr
 1936,Llwynderi Road,12,,Hunt,John C. S.,,vision_ocr
 1936,Llwynderi Road,10,Fairoak,Deacon,Frank F.,,vision_ocr
@@ -16227,7 +16171,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Locke Street,6,,Field,Mrs. G. T.,,vision_ocr
 1936,Locke Street,7,,Donovan,Mrs. T.,,vision_ocr
 1936,Locke Street,8,,Lee,Miss Olive E.,shop,vision_ocr
-1936,Locke Street,,,,,(return),vision_ocr
 1936,Locke Street,9,,Deakin,Bert,platelayer,vision_ocr
 1936,Locke Street,10,,Kirk,J. H.,inspector,vision_ocr
 1936,Locke Street,11,,Clarke,Edward Charles,,vision_ocr
@@ -16283,7 +16226,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,London Street,43,,Owen,Mrs. Mary J.,,vision_ocr
 1936,London Street,,,,,here is Manchester Street,vision_ocr
 1936,London Street,,,,,here is Bristol Street,vision_ocr
-1936,London Street,,,,,(return),vision_ocr
 1936,London Street,72,,Porter,Mrs. Mary Emma,,vision_ocr
 1936,London Street,70,,Haslett,Oliver E.,labr,vision_ocr
 1936,London Street,68,,Fothergill,Mrs. Maud,,vision_ocr
@@ -16374,8 +16316,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Lucas Street,33,,Trickey,R. W.,Moulder,vision_ocr
 1936,Lucas Street,34,,Allman,Walter,smith,vision_ocr
 1936,Lucas Street,35,,Warren,Walter F.,G.W.R.,vision_ocr
-1936,Lyndhurst Avenue,,,,LEFT HAND SIDE.,,vision_ocr
-1936,Lyndhurst Avenue,1,,Joseph,Godfrey,Fitter,vision_ocr
+1936,Lyndhurst Avenue,1,,Godfrey,Joseph,Fitter,vision_ocr
 1936,Lyndhurst Avenue,3,,Marshall,Wilfred A.,G.W.R,vision_ocr
 1936,Lyndhurst Avenue,5,,Scannell,J.,,vision_ocr
 1936,Lyndhurst Avenue,7,,Torrington,Percival,carp,vision_ocr
@@ -17178,7 +17119,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Malpas Road,93,,Thomas,Mrs. Harriett,,vision_ocr
 1936,Malpas Road,95,,Jacks,Henry,Labourer,vision_ocr
 1936,Malpas Road,97,,Young,Mrs. Ellen,,vision_ocr
-1936,Malpas Road,99,,Thomas,Absolom,Butcher,vision_ocr
+1936,Malpas Road,99,,Absolom,Thomas,Butcher,vision_ocr
 1936,Malpas Road,101,,Harris,Wm. John,Mason,vision_ocr
 1936,Malpas Road,103,,Irvine,Michael,ship chnd,vision_ocr
 1936,Malpas Road,105,,Hawes,Francis J.,,vision_ocr
@@ -17416,7 +17357,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Claremont Terrace,2,,Edward,,Workman,vision_ocr
 1936,Claremont Terrace,1,,Mrs. John,,Workman,vision_ocr
 1936,Claremont Terrace,,,Trelawney,A. T.,Price,vision_ocr
-1936,Malpas (main) Road,,,Mrs.,Whitegate,Watkins,vision_ocr
+1936,Malpas (main) Road,,,Whitegate,Mrs.,Watkins,vision_ocr
 1936,Malpas (main) Road,,,Mrs. A. A.,Greenlea,Simpson,vision_ocr
 1936,Malpas (main) Road,,,W. H.,Kia-ora,Locke,vision_ocr
 1936,Malpas (main) Road,,,Mrs. Sarah Ann,Rye-Croft,Thomas,vision_ocr
@@ -17437,7 +17378,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Mount Pleasant,,,Mrs. Emily Maud,Hortonville,Hodder,vision_ocr
 1936,Mount Pleasant,,,Wm. F.,Frankfort,Franklin,vision_ocr
 1936,Mount Pleasant,,,Parkdale,W. T.,Stephens,vision_ocr
-1936,Mount Pleasant,,,Henry,Horwood,Grainger,vision_ocr
+1936,Mount Pleasant,,,Horwood,Henry,Grainger,vision_ocr
 1936,Mount Pleasant,,,H.,Woodland Stores,Grainger,vision_ocr
 1936,Mount Pleasant,,,,,Roberts,vision_ocr
 1936,Mount Pleasant,,,Capnos,Peter,,vision_ocr
@@ -17455,7 +17396,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Mount Pleasant,3 Villas building,,Hopkins,Frank W.,fitter Fairview,vision_ocr
 1936,Mount Pleasant,,,Wm. Cyril,Heatherdene,Cavill,vision_ocr
 1936,Mount Pleasant,,,Conrad,Alfriston,Murphy,vision_ocr
-1936,Mount Pleasant,,,George,Sherwood,Trigg,vision_ocr
+1936,Mount Pleasant,,,Sherwood,George,Trigg,vision_ocr
 1936,Mount Pleasant,,,Fred. Wm.,Pendeen,Holyoake,vision_ocr
 1936,Malpas (main) Rd,,,Haggett,Frank,,vision_ocr
 1936,Malpas (main) Rd,,,Curly,Oliver,,vision_ocr
@@ -17466,7 +17407,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Malpas (main) Rd,,,Holland,Mrs. J.,,vision_ocr
 1936,Malpas (main) Rd,,,,Police Box,,vision_ocr
 1936,Malpas (main) Rd,,,here is Pillmawr Road,,,vision_ocr
-1936,Westview,10,,James,Davies,,vision_ocr
+1936,Westview,10,,Davies,James,,vision_ocr
 1936,Westview,9,,Hiley,Harold,schoolmstr,vision_ocr
 1936,Westview,8,,Marsh,Miss Gladys,,vision_ocr
 1936,Westview,7,,Phillips,Mrs.,,vision_ocr
@@ -17828,7 +17769,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Provision Market,49,,Smith,H. L.,Greengrocer,vision_ocr
 1936,Provision Market,50-51,,Price,Mrs. M.,Fruiterer,vision_ocr
 1936,Provision Market,52,,Gibb,A.,Fruiterer,vision_ocr
-1936,Provision Market,53-54,,Barrett,T. jr.,,vision_ocr
+1936,Provision Market,53-54,,"Barrett, Jun.",T.,,vision_ocr
 1936,Provision Market,55,,Hicks,P. A.,Fruiterer,vision_ocr
 1936,Provision Market,56,,Tovey,I. T.,Butcher,vision_ocr
 1936,Provision Market,57,,Collinbourne,C. P.,butchr,vision_ocr
@@ -17909,7 +17850,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Provision Market,11,,Anstie,F.,Market Gardener,vision_ocr
 1936,Provision Market,12,,Hicks,Thos.,Fruiterer,vision_ocr
 1936,Provision Market,13,,,Maddox & Sons,florists,vision_ocr
-1936,Provision Market,14,,Collingbourne,J. junr.,,vision_ocr
+1936,Provision Market,14,,"Collingbourne, Jun.",J.,,vision_ocr
 1936,Market Street,,,,,"C 4, From 22 High-street to Dock-st",vision_ocr
 1936,Market Street,,,(LEFT HAND SIDE.),,,vision_ocr
 1936,Market Street,4,Argus office,,,,vision_ocr
@@ -18120,7 +18061,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,May Street,9,,Miller,Wm. A.,tram dvr,vision_ocr
 1936,May Street,11,,Hughes,Mrs. Annie E.,,vision_ocr
 1936,May Street,13,,Rollinson,Hbt. A.,motor driver,vision_ocr
-1936,May Street,,,,,(return),vision_ocr
 1936,May Street,4,,Faulkner,Fredk. C.,iwkr,vision_ocr
 1936,May Street,2,,Wootton,Geo.,fish bar,vision_ocr
 1936,Melfort Road,,,,,(LEFT HAND SIDE),vision_ocr
@@ -18137,7 +18077,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Melfort Road,,Lorans,Anstice,Fredk.,bus condctr,vision_ocr
 1936,Melfort Road,,Lorans,Lord,Walter,insurance agent,vision_ocr
 1936,Melfort Road,2,,,,Houses building,vision_ocr
-1936,Melfort Road,,,,,(return),vision_ocr
 1936,Melfort Road,,Colintrave,Monday,H. R.,telegraph clrk,vision_ocr
 1936,Melfort Road,,Wentloog,French,Miss Agnes,,vision_ocr
 1936,Melfort Road,,,,,here is Burnfort Road,vision_ocr
@@ -18154,7 +18093,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Mellon Street,19,,Seaman,Fred.,Labourer,vision_ocr
 1936,Mellon Street,21,,Evans,Wm.,Labourer,vision_ocr
 1936,Mellon Street,,,,,Griffith's,vision_ocr
-1936,Mellon Street,,,,,(return),vision_ocr
 1936,Mellon Street,40,,Alonzo,Donato,Labourer,vision_ocr
 1936,Mellon Street,38,,Pearce,Frank,miller,vision_ocr
 1936,Mellon Street,,,,,here is Robbins Lane,vision_ocr
@@ -18251,7 +18189,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Mendalgief Road,,,,,here is Arthur Street,vision_ocr
 1936,Mendalgief Road,138,,Wm.,Rossmere,Arnold,vision_ocr
 1936,Mendalgief Road,140,,Hazeldene,W. E.,Carpenter,vision_ocr
-1936,Mendalgief Road,142,,Joseph,Sandhurst,Allum,vision_ocr
+1936,Mendalgief Road,142,,Sandhurst,Joseph,Allum,vision_ocr
 1936,Mendalgief Road,144,,William,Highmead,Ralph,vision_ocr
 1936,Mendalgief Road,146,,Berry,Reginald,,vision_ocr
 1936,Mendalgief Road,148,,P. H.,Bryn house,Collins,vision_ocr
@@ -18259,7 +18197,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Mendalgief Road,152,,G.,Locarno,Lane,vision_ocr
 1936,Mendalgief Road,154,,Reg. H.,Deloraine,Dunn,vision_ocr
 1936,Mendalgief Road,,,,,here is Courtybella Terrace,vision_ocr
-1936,Mendalgief Road,,,,,(return),vision_ocr
 1936,Merchant Street,20-23,,Void,,,vision_ocr
 1936,Merchant Street,24,,Banfield,H. E.,Carpenter,vision_ocr
 1936,Merchant Street,25,,Jones,Mrs. Hannah,,vision_ocr
@@ -18288,7 +18225,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Merlin Crescent,,The Laurels,Pitt,W. H.,,vision_ocr
 1936,Merlin Crescent,,Highclere,Kibblewhite,E.,outfitter,vision_ocr
 1936,Merlin Crescent,,Tir-Nant,Harris,Spencer,G.W.R.,vision_ocr
-1936,Merlin Crescent,,,,,(return),vision_ocr
 1936,Merlin Crescent,,,,Vacant sites,,vision_ocr
 1936,Merlin Crescent,,Tallard,Heighton,Gregory J.,Engineer,vision_ocr
 1936,Merlin Crescent,,Somerford,Barker,Clement J.,G.W.R.,vision_ocr
@@ -18342,7 +18278,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Methuen Road,33,,James,Capt. Bedford,,vision_ocr
 1936,Methuen Road,35,,Fowler,Alfred,Painter,vision_ocr
 1936,Methuen Road,37,Methuen stores,Hughes,Frank E.,,vision_ocr
-1936,Methuen Road,,,,,(return),vision_ocr
 1936,Methuen Road,12,,Hughes,Mrs. Alice,,vision_ocr
 1936,Methuen Road,10,,Foster,Wm. Jno.,Ironworker,vision_ocr
 1936,Methuen Road,8,,James,David G. L.,gas meter repairer,vision_ocr
@@ -18496,7 +18431,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Milman Street,21,,Hughes,Samuel,,vision_ocr
 1936,Milman Street,19,,R. J.,The Grange,Stevens,vision_ocr
 1936,Milman Street,17,,Davies,James P.,,vision_ocr
-1936,Milman Street,15,,Mrs.,Pen-y-lan,Nash,vision_ocr
+1936,Milman Street,15,,Pen-y-lan,Mrs.,Nash,vision_ocr
 1936,Milman Street,13,,Berry,Edgar,,vision_ocr
 1936,Milman Street,11,,Albert R.,Fernlea,Embrey,vision_ocr
 1936,Milman Street,9,,William,,Cook,vision_ocr
@@ -18720,7 +18655,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Morgan Street,18,,Westwood,Geo.,,vision_ocr
 1936,Morgan Street,16,,Antice,Wm. C.,,vision_ocr
 1936,Morgan Street,14,,Harold C.,,Stiley,vision_ocr
-1936,Morgan Street,12,,Leonard E.,,Francis,vision_ocr
+1936,Morgan Street,12,,Leonard E.,Francis,,vision_ocr
 1936,Morgan Street,10,,Boniface,Frederick,,vision_ocr
 1936,Morgan Street,8,,Madden,John,,vision_ocr
 1936,Morgan Street,6,,Moss,Geo. F.,,vision_ocr
@@ -19029,7 +18964,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,North Street,12,,Miles,George,Labourer,vision_ocr
 1936,North Street,13,,Roden,Robert,Labourer,vision_ocr
 1936,North Street,14,,Harper,Benjamin,,vision_ocr
-1936,North Street,15,Britannia Inn,William,Jenkins,,vision_ocr
+1936,North Street,15,Britannia Inn,Jenkins,William,,vision_ocr
 1936,North Street,,,,here is Wesley Place,,vision_ocr
 1936,North Street,,,,CORPORATION BATHS,,vision_ocr
 1936,North Street,16,,Prescott,Albert,repairer,vision_ocr
@@ -19905,7 +19840,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Portskewett Street,3,,Bishop,Albert,ironwrkr,vision_ocr
 1936,Portskewett Street,5,,Potts,J. P.,Ironworker,vision_ocr
 1936,Portskewett Street,7,,Stroud,W. A.,Labourer,vision_ocr
-1936,Portskewett Street,9,,Windsor,M. junr.,Ironworker,vision_ocr
+1936,Portskewett Street,9,,"Windsor, Jun.",M.,Ironworker,vision_ocr
 1936,Portskewett Street,11,,Callaghan,Mrs. Florence,,vision_ocr
 1936,Portskewett Street,13,,Gibson,Mrs. Sarah Ellen,,vision_ocr
 1936,Portskewett Street,15,,Tennant,Jos.,Ironworker,vision_ocr
@@ -19923,7 +19858,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Portskewett Street,35,,Lewis,Wm. H.,dk. Labourer,vision_ocr
 1936,Portskewett Street,37,,Edwards,Charles,,vision_ocr
 1936,Portskewett Street,39,,Berry,Jesse,,vision_ocr
-1936,Portskewett Street,,,,,(return),vision_ocr
 1936,Portskewett Street,22,,Amos,Abel John,cellarmn,vision_ocr
 1936,Portskewett Street,20,,Gould,G.,Labourer,vision_ocr
 1936,Portskewett Street,18,,Stokes,Stephen,Ironworker,vision_ocr
@@ -19970,7 +19904,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Potter Street,18a,,Holland,John,Labourer,vision_ocr
 1936,Potter Street,19a,,Weston,George,Labourer,vision_ocr
 1936,Potter Street,20a,,Harris,Wm. R.,Dairyman,vision_ocr
-1936,Potter Street,,,,,(return),vision_ocr
 1936,Potter Street,18,,Osmond,Enock,G.W.R.,vision_ocr
 1936,Potter Street,19,,McCarthy,Denis,trimmer,vision_ocr
 1936,Potter Street,20,,Lynch,Michael,Labourer,vision_ocr
@@ -20007,7 +19940,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Pottery Road,19,,Bradshaw,Robt.,Fitter,vision_ocr
 1936,Pottery Road,21,,Verrinder,Geo. H.,Fuelworker,vision_ocr
 1936,Pottery Road,21a,,Davies,A. H.,Garage,vision_ocr
-1936,Pottery Road,,,,,(return),vision_ocr
 1936,Pottery Road,14,,John,Sidney,Docker,vision_ocr
 1936,Pottery Road,12,,Walsh,Robert,Labourer,vision_ocr
 1936,Pottery Road,10,,Goodfellow,Geo.,G.W.R.,vision_ocr
@@ -20046,7 +19978,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Pottery Terrace,16,,Groves,W. H.,bootmaker,vision_ocr
 1936,Pottery Terrace,17,,Matthews,H. S.,bakehse,vision_ocr
 1936,Pottery Terrace,,,,PILLGWENLLY METHODIST MISSION CHURCH,,vision_ocr
-1936,Pottery Terrace,,,,,(return),vision_ocr
 1936,Pottery Terrace,18,,Parry,Charles & Sons,coal merchants,vision_ocr
 1936,Pottery Terrace,,,,,here is Lime Street,vision_ocr
 1936,Pottery Terrace,19,,Maloney,Wm.,signalman,vision_ocr
@@ -20391,7 +20322,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Prospect Street,5,,Smith,E.,Police Constable,vision_ocr
 1936,Prospect Street,6,,Sampson,John Jas.,stoker,vision_ocr
 1936,Prospect Street,7,,Robinson,Miss Charlotte,,vision_ocr
-1936,Prospect Street,,,,,(return),vision_ocr
 1936,Prospect Street,8,,Browning,Miss A.,,vision_ocr
 1936,Prospect Street,9,,Dunn,Wm. J.,fireman,vision_ocr
 1936,Prospect Street,10,,Bennett,Wm. J.,Bricklayer,vision_ocr
@@ -20447,7 +20377,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Pump Street,,Carlisle Cottage,Baldwin,Henry,,vision_ocr
 1936,Pump Street,,,Baldwin,A. S.,Ironworker,vision_ocr
 1936,Pump Street,,,James,Mrs.,Caretaker,vision_ocr
-1936,Pump Street,,,,,(return),vision_ocr
 1936,Pump Street,,,Evans,Tennyson,merchant stores,vision_ocr
 1936,Queen's Close,,,,,(LEFT HAND SIDE),vision_ocr
 1936,Queen's Close,1,Homestead,Burt,Ivor,haulage contctr,vision_ocr
@@ -20470,7 +20399,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Queen's Close,35,,Fortune,Mrs. Catherine,,vision_ocr
 1936,Queen's Close,37,,Price,Algernon,boiler attd,vision_ocr
 1936,Queen's Close,39,,,Void,,vision_ocr
-1936,Queen's Close,,,,,(return),vision_ocr
 1936,Queen's Close,34,,Watts,R. G.,marine officer,vision_ocr
 1936,Queen's Close,32,,David,Albert,insur agent,vision_ocr
 1936,Queen's Close,30,,Lea,John F.,postman,vision_ocr
@@ -20700,7 +20628,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Queen Street,,,Allsop,Wm. G.,Fitter,vision_ocr
 1936,Queen Street,15,,Gray,Calbert,Clerk,vision_ocr
 1936,Queen Street,17,,Humphry,A.,P.O.,vision_ocr
-1936,Queen Street,,,,,(return),vision_ocr
 1936,Queen Street,12,British Legion Club,,,,vision_ocr
 1936,Queen Street,,,Partridge,E. E.,Steward,vision_ocr
 1936,Queen Street,,,Edward,G. J.,sec.,vision_ocr
@@ -20716,7 +20643,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Radnor Road,7,,Whitson,W. S.,Carpenter,vision_ocr
 1936,Radnor Road,9,,Venn,Herbt.,Fitter,vision_ocr
 1936,Radnor Road,,,,Vacant sites,,vision_ocr
-1936,Radnor Road,,,,,(return),vision_ocr
 1936,Radnor Road,,,,Vacant sites,,vision_ocr
 1936,Radnor Road,10,,Smith,John,Clerk,vision_ocr
 1936,Radnor Road,8,,Bond,Mrs. Mary A.,,vision_ocr
@@ -20788,7 +20714,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Raglan Street,53,,Essery,Geo. H.,shipwright,vision_ocr
 1936,Raglan Street,54,,Davies,Thos.,machinist,vision_ocr
 1936,Raglan Street,55,,Mattson,Eric,seaman,vision_ocr
-1936,Raglan Street,,,,,(return),vision_ocr
 1936,Raglan Street,56,,Ball,John W.,eng driver,vision_ocr
 1936,Raglan Street,57,,Davies,Edgar,Fitter,vision_ocr
 1936,Raglan Street,,,Foley,Thos. J.,Labourer,vision_ocr
@@ -20877,7 +20802,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Railway Street,13,,Herbert,Frank H.,Ironworker,vision_ocr
 1936,Railway Street,,,James,Wilfred J.,Gasworker,vision_ocr
 1936,Railway Street,14,,Clark,Arnold,Fitter,vision_ocr
-1936,Railway Street,,,,,(return),vision_ocr
 1936,Railway Street,,Queen's garage,proprietors,F. Taylor and Sons,,vision_ocr
 1936,Railway Street,15,,Dormer,Geo.,G.W.R.,vision_ocr
 1936,Railway Street,16,,Brant,Wm.,carriage fitter,vision_ocr
@@ -20943,7 +20867,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Redland Street,87,,Sharpe,John William,,vision_ocr
 1936,Redland Street,,,,,here is Brynglas Crescent,vision_ocr
 1936,Redland Street,,,,,here is Brynglas Avenue,vision_ocr
-1936,Redland Street,,,,,(return),vision_ocr
 1936,Redland Street,114,,Jones,C. J.,miner,vision_ocr
 1936,Redland Street,112,,Power,William,Bricklayer,vision_ocr
 1936,Redland Street,110,,Warner,Wm.,hoistman,vision_ocr
@@ -21363,7 +21286,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Glasllwch Crescent,,Morville,Downs,A. Bromley,,vision_ocr
 1936,Glasllwch Crescent,,Pencoed,Pugh,Mrs. Edith,,vision_ocr
 1936,Glasllwch Crescent,,Kenross,Richards,Reg.,,vision_ocr
-1936,Glasllwch Crescent,,The Nest,Francis,Jenkin,ins agent,vision_ocr
+1936,Glasllwch Crescent,,The Nest,Jenkin,Francis,ins agent,vision_ocr
 1936,Glasllwch Crescent,,Mon-Abri,Rixon,Phillip,,vision_ocr
 1936,Glasllwch Crescent,,Porth Kerry,Jones,G. T. J.,Manager,vision_ocr
 1936,Glasllwch Crescent,,Samares,Davis,J. H.,,vision_ocr
@@ -21383,7 +21306,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Glasllwch Crescent,High Cross stores & Post office,H.,manager and sub-postmaster,John,,vision_ocr
 1936,Glasllwch Crescent,,H.,P.C. police stn,Moore,,vision_ocr
 1936,Glasllwch Crescent,,Telephone Kiosk,,,,vision_ocr
-1936,Glasllwch Crescent,,,,,(return),vision_ocr
 1936,Glasllwch Crescent,The Homestead,Richd.,,Ralph,,vision_ocr
 1936,Glasllwch Crescent,Vervain,Albert Chas.,,Powis,,vision_ocr
 1936,Glasllwch Crescent,Menai,,void,,,vision_ocr
@@ -22311,7 +22233,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,St. Julian's Avenue,2,The Lodge,Hobbs,Fred Charles,vet. surgeon,vision_ocr
 1936,St. Julian's Avenue,,The Lodge,Badman,Wilfred Francis,,vision_ocr
 1936,St. Julian's Avenue,,The Lodge,Hambury,John E.,,vision_ocr
-1936,St. Julian's Avenue,4,Hazelmere,Thomas,Gwilym,,vision_ocr
+1936,St. Julian's Avenue,4,Hazelmere,Gwilym,Thomas,,vision_ocr
 1936,St. Julian's Avenue,6,Sunnydale,,,,vision_ocr
 1936,St. Julian's Avenue,8,,Bayliss,John H.,salesman,vision_ocr
 1936,St. Julian's Avenue,10,Brook House,Thomas,Lt-Col. Gwynne,,vision_ocr
@@ -22622,7 +22544,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,St. Mary Street,48,,Price,W. H.,Labourer,vision_ocr
 1936,St. Mary Street,49,,Fishwick,Mrs. Elizabeth,,vision_ocr
 1936,St. Mary Street,50,,Tucker,John Albert,,vision_ocr
-1936,St. Mary Street,51,,Davies,Jonathan junr.,,vision_ocr
+1936,St. Mary Street,51,,"Davies, Jun.",Jonathan,,vision_ocr
 1936,St. Mary Street,52,,Rossiter,Herbt.,Brickburner,vision_ocr
 1936,St. Mary Street,53,,Harris,Mrs. S. A.,,vision_ocr
 1936,St. Mary Street,54,,Abbott,Mrs. Fanny,,vision_ocr
@@ -23213,7 +23135,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Somerset Road,26,Aber-gwaun,Rowland,Mrs. F.,,vision_ocr
 1936,Somerset Road,24,Bryngwyn,Rowland,G.,,vision_ocr
 1936,Somerset Road,22,Fair View,Jones,L. Wm.,,vision_ocr
-1936,Somerset Road,20,The Grove,Miss,James,,vision_ocr
+1936,Somerset Road,20,The Grove,James,Miss,,vision_ocr
 1936,Somerset Road,18,Roma,Evans,David,,vision_ocr
 1936,Somerset Road,16,Devon,Loveday,John,,vision_ocr
 1936,Somerset Road,14,,Gibson,,,vision_ocr
@@ -23270,7 +23192,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Somerton Road,,,Horton,Thomas,G.W.R.,vision_ocr
 1936,Somerton Road,,,,Newport County Football Ground,,vision_ocr
 1936,Somerton Road,,,Dix Mrs.,A. E.,,vision_ocr
-1936,Somerton Road,,Greystone Cottage,Long,Reg. junr.,,vision_ocr
+1936,Somerton Road,,Greystone Cottage,"Long, Jun.",Reg.,,vision_ocr
 1936,Somerton Road,,Greystone House,Bate,Edward R.,,vision_ocr
 1936,Somerton Road,,Vine Cottage,Long,Reg.,,vision_ocr
 1936,Somerton Lane,,,,Police Telephone Box,,vision_ocr
@@ -23377,7 +23299,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,South Market Street,10,,Hansen,Axel,seaman,vision_ocr
 1936,South Market Street,11,,Woods,Harold,roller,vision_ocr
 1936,South Market Street,12,,Axelson,Mrs. E.,,vision_ocr
-1936,South Market Street,,,,,(return),vision_ocr
 1936,South Market Street,15,,Bond,Wm. Jas.,Labourer,vision_ocr
 1936,South Market Street,16,,Bateman,Fredk.,eng dvr,vision_ocr
 1936,South Market Street,17,,Dowd,Cornelius,Labourer,vision_ocr
@@ -23423,7 +23344,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Southville Road,1,The Knoll,O'Brien,Miss Daisy,,vision_ocr
 1936,Southville Road,3,,Groves,Mrs. F. T.,,vision_ocr
 1936,Southville Road,5,Budleigh,Haines,T. A.,,vision_ocr
-1936,Southville Road,,,,,(return),vision_ocr
 1936,Southville Road,18,,Insell,Chas. Fredk.,,vision_ocr
 1936,Southville Road,16,Rothesay,Davies,Thos. J.,,vision_ocr
 1936,Southville Road,14,Ardlaw,Thomas,C. W.,,vision_ocr
@@ -23441,7 +23361,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Speke Street,4,,Child,Chas,plasterer,vision_ocr
 1936,Speke Street,5,,Bell,Geo. A.,Sewerman,vision_ocr
 1936,Speke Street,6,,Macey,Arthur E.,,vision_ocr
-1936,Speke Street,,,,,(return),vision_ocr
 1936,Speke Street,7,,Lloyd,George David,,vision_ocr
 1936,Spencer Road,,,,,(RIGHT HAND SIDE.),vision_ocr
 1936,Spencer Road,4,The Pandy,Lewis,Ivor,,vision_ocr
@@ -23461,7 +23380,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Spytty Lane,,,Fullwood,Joseph,Ironworker,vision_ocr
 1936,Spytty Lane,,,Whild,Mrs. A.,,vision_ocr
 1936,Spytty Lane,,,Rogers,Wm. Henry,Ironworker,vision_ocr
-1936,Spytty Lane,,,,,(return),vision_ocr
 1936,Spytty Lane,,,Bryant,John,Greengrocer,vision_ocr
 1936,Spytty Lane,,Spitty farm,Hogg,Edward,,vision_ocr
 1936,Spring Street,,,,,(LEFT HAND SIDE),vision_ocr
@@ -23470,7 +23388,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Spring Street,5,,Watkins,Arthur,G.W.R.,vision_ocr
 1936,Spring Street,7,,Bennett,Alfred,Steelworker,vision_ocr
 1936,Spring Street,9,,Latham,Arthur H.,Baker,vision_ocr
-1936,Spring Street,,,,,(return),vision_ocr
 1936,Spring Street,10,,Watkins,Edward,potter,vision_ocr
 1936,Spring Street,8,,Sweeney,Abraham,labr,vision_ocr
 1936,Spring Street,6,,North,Reginald,Pipe Fitter,vision_ocr
@@ -23508,9 +23425,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stafford Road,53,,Macey,Alfred,G.W.R.,vision_ocr
 1936,Stafford Road,55,,O'Dwyer,John,Manager,vision_ocr
 1936,Stafford Road,57,,Cumming,Robert,greaser,vision_ocr
-1936,Stafford Road,59,,Collier,,E. A.,vision_ocr
+1936,Stafford Road,59,,Collier,E. A.,,vision_ocr
 1936,Stafford Road,,,Scott's Engineering works,,general engineers and smiths electric and oxy-acetylene welders,vision_ocr
-1936,Stafford Road,,,,,(return),vision_ocr
 1936,Stafford Road,,,Hackett,Jno. H.,,vision_ocr
 1936,Stafford Road,20,,Matthews,Harold,,vision_ocr
 1936,Stafford Road,18,,William,,Mason,vision_ocr
@@ -23531,7 +23447,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stanley Road,3,,M.C.C. School Clinic,,,vision_ocr
 1936,Stanley Road,5,Walsham Villa,Perman,E.,,vision_ocr
 1936,Stanley Road,7,,Dickinson,George,,vision_ocr
-1936,Stanley Road,,,,,(return),vision_ocr
 1936,Stanley Road,2,,Taylor,Mrs. Lois,,vision_ocr
 1936,Stanley Road,,,Mrs. O. I.,The Bungalow,Richardson,vision_ocr
 1936,Stanley Road,4,The Bungalow,Manskell,Mrs.,,vision_ocr
@@ -23548,7 +23463,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Station Street,,,Evans,T.,,vision_ocr
 1936,Station Street,6,,J.,,Carver,vision_ocr
 1936,Station Street,,,T. M.,,Smith,vision_ocr
-1936,Station Street,,,,,(return),vision_ocr
 1936,Station Street,14,,E. J.,,Workman,vision_ocr
 1936,Station Street,15,,Stores,,,vision_ocr
 1936,Station Street,16,,Stores,,,vision_ocr
@@ -23620,7 +23534,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stockton Road,111,,Knowles,Edward,,vision_ocr
 1936,Stockton Road,113,,Ed.,,Cartmall,vision_ocr
 1936,Stockton Road,,,4 houses building,,,vision_ocr
-1936,Stockton Road,,,,,(return),vision_ocr
 1936,Stockton Road,,,4 houses building,,,vision_ocr
 1936,Stockton Road,101,,Stevenson,John,,vision_ocr
 1936,Stockton Road,99,,Sweeney,Mrs.,,vision_ocr
@@ -23640,7 +23553,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stockton Road,71,,Bannerman,Hugh,,vision_ocr
 1936,Stockton Road,69,,Simmons,Hy. C.,,vision_ocr
 1936,Stockton Road,67,,Taylor,Cecil,,vision_ocr
-1936,Stockton Road,65,,Thomas,Jesse,,vision_ocr
+1936,Stockton Road,65,,Jesse,Thomas,,vision_ocr
 1936,Stockton Road,63,,Frank,Henry,Couldrey,vision_ocr
 1936,Stockton Road,61,,Pritchard,John,,vision_ocr
 1936,Stockton Road,59,,Wood,Jas. T.,,vision_ocr
@@ -23799,7 +23712,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stow Hill,152,,Percy G.,,Dagger,vision_ocr
 1936,Stow Hill,154,Cranleigh,Ivor T.,,Coakham,vision_ocr
 1936,Stow Hill,156,,Worthington,Mrs. M. R.,,vision_ocr
-1936,Stow Hill,160,,Miss,Catherine,Downey,vision_ocr
+1936,Stow Hill,160,,Catherine,Miss,Downey,vision_ocr
 1936,Stow Hill,162,,Overstone,Lloyd,,vision_ocr
 1936,Stow Hill,164,,Oates,Mrs. Jane,,vision_ocr
 1936,Stow Hill,166,,Morgan,Edward,,vision_ocr
@@ -23829,7 +23742,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stow Hill,214,,Jones,W. T.,,vision_ocr
 1936,Stow Hill,216,,Flint,Philip,,vision_ocr
 1936,Stow Hill,,Stow Park Hairdressing saloon,White,Leslie,,vision_ocr
-1936,Stow Hill,,The Shrubbery,Colonel R. C.,,Thomas,vision_ocr
+1936,Stow Hill,,The Shrubbery,Colonel R. C.,Thomas,,vision_ocr
 1936,Stow Hill,216a,,Thomas,D. H.,,vision_ocr
 1936,Stow Hill,218a,,Popham,T. R.,,vision_ocr
 1936,Stow Hill,218b,,Harries,W. D.,,vision_ocr
@@ -24031,7 +23944,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Stow Park Crescent,6,Braeside,Ford,Mrs. R. S.,,vision_ocr
 1936,Stow Park Gardens,7,Villetta,Griggs,H. J.,,vision_ocr
 1936,Stow Park Gardens,8,Skelmorlie,Barnes,G. Franklyn,,vision_ocr
-1936,Stow Park Gardens,,,,,(return),vision_ocr
 1936,Stow Park Gardens,10,Menevia,Payne,The Misses,,vision_ocr
 1936,Stow Park Gardens,11,Woodside,Green,James,,vision_ocr
 1936,Stow Park Gardens,12,Dunmarklyn,Sheppard,George,,vision_ocr
@@ -24071,7 +23983,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Summerhill Avenue,42,,Ryan,Sidney,ins agent,vision_ocr
 1936,Summerhill Avenue,44,,Howells,E. J.,,vision_ocr
 1936,Summerhill Avenue,46,,Taylors,Ltd.,bakery,vision_ocr
-1936,Summerhill Avenue,,,,,(return),vision_ocr
 1936,Summerhill Avenue,37,,Wells,Arthur,Clerk,vision_ocr
 1936,Summerhill Avenue,,,Radford,Henry,,vision_ocr
 1936,Summerhill Avenue,35,,Mogford,A.,,vision_ocr
@@ -24104,7 +24015,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Surrey Place,11,,Lewis,Fredk. S.,civil srvnt,vision_ocr
 1936,Surrey Place,13,Cartref,Harman,Wm. H.,pattern maker,vision_ocr
 1936,Surrey Place,15,Trewyn,Morris,Cyril C.,stoker,vision_ocr
-1936,Surrey Place,,,,,(return),vision_ocr
 1936,Surrey Place,8,Durnley Dene,Parfitt,Reginald,Fitter,vision_ocr
 1936,Surrey Place,6,St. Davids,Wilkins,William,G.W.R.,vision_ocr
 1936,Surrey Place,4,Tan-y-fron,Lucas,Thomas,postman,vision_ocr
@@ -24162,7 +24072,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Sutton Road,97,,Clevely,Thos. Jas.,crpntr,vision_ocr
 1936,Sutton Road,99,,Perrett,F. J.,ironmoulder,vision_ocr
 1936,Sutton Road,101,,Eaton,Fred G.,oil mercht,vision_ocr
-1936,Sutton Road,,,,,(return),vision_ocr
 1936,Sutton Road,102,,Knight,Alfred J.,dcrtr,vision_ocr
 1936,Sutton Road,100,,Howard,Sidney,plastrer,vision_ocr
 1936,Sutton Road,98,,Howard,Thos.,plasterer,vision_ocr
@@ -24334,7 +24243,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Temple Street,11,,Cambray,Mrs. E.,shop,vision_ocr
 1936,Temple Street,12,,Elworthy,H.,ins agent,vision_ocr
 1936,Temple Street,13,,Taylor,James H.,carptr,vision_ocr
-1936,Temple Street,,,Thomas,Lyn,welder,vision_ocr
+1936,Temple Street,,,Lyn,Thomas,welder,vision_ocr
 1936,Temple Street,14,,Rout,Leslie W.,seaman,vision_ocr
 1936,Temple Street,15,,McNamara,John,transp worker,vision_ocr
 1936,Temple Street,16,,Hyden,John,tugboatman,vision_ocr
@@ -24531,7 +24440,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Tunnel Terrace,2,,Challenger,A. E.,G.W.R.,vision_ocr
 1936,Tunnel Terrace,3,,Hammett,Fdk. G.,garage foreman,vision_ocr
 1936,Tunnel Terrace,4,,Brown,Fredk.,watchmkr,vision_ocr
-1936,Tunnel Terrace,5,,Weight,Geo. S. A. junr.,,vision_ocr
+1936,Tunnel Terrace,5,,"Weight, Jun.",Geo. S. A.,,vision_ocr
 1936,Tunnel Terrace,6,,Bennett,John,bricklayer,vision_ocr
 1936,Tunnel Terrace,7,,Haines,Mrs. Jessie,,vision_ocr
 1936,Tunnel Terrace,8,,Coquerel,Eugen,,vision_ocr
@@ -24606,7 +24515,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Tyllwyd Road,10,,Arfryn,V. J. N.,Jesseman,vision_ocr
 1936,Tyllwyd Road,12,,D.,Craiglas,Rees,vision_ocr
 1936,Tyllwyd Road,14,,Wm. E.,Fairholme,Ellis,vision_ocr
-1936,Tyllwyd Road,,,,,(return),vision_ocr
 1936,Tyllwyd Road,5,,Jewell,C. E.,,vision_ocr
 1936,Tyllwyd Road,,,,,here is Southville Road,vision_ocr
 1936,Tyllwyd Road,3,,Matthews,W. E.,,vision_ocr
@@ -24625,7 +24533,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Union Street,,,Dickinson,Fred,,vision_ocr
 1936,Union Street,,,Cyril P.,,Dawes,vision_ocr
 1936,Union Street,,,Freeguard Bros.,,haulage contractors,vision_ocr
-1936,Union Street,,,,,(return),vision_ocr
 1936,Union Street,14,,John,,Le Clare,vision_ocr
 1936,Union Street,15,,Welsh,Thomas,,vision_ocr
 1936,Upton Road,,,,,(LEFT HAND SIDE.),vision_ocr
@@ -24644,7 +24551,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Upton Road,,,,,here is West Park Road,vision_ocr
 1936,Upton Road,56,,Martin,John,,vision_ocr
 1936,Upton Road,54,,Smale,Mrs. Emily,,vision_ocr
-1936,Upton Road,,,,,(return),vision_ocr
 1936,Upton Road,52,,Lewis,Geo.,,vision_ocr
 1936,Upton Road,50,,Claude E.,,Deer,vision_ocr
 1936,Upton Road,48,,Jenkins,Mrs. Emma,,vision_ocr
@@ -24695,7 +24601,6 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Usk Street,17,,Francis J.,,Perrett,vision_ocr
 1936,Usk Street,18,,Newman,Henry J.,,vision_ocr
 1936,Usk Street,19,,,,Walkley,vision_ocr
-1936,Usk Street,,,,,(return),vision_ocr
 1936,Usk Street,20,,Jones,Trevor,,vision_ocr
 1936,Usk Street,21,,Nethercott,Alfred,,vision_ocr
 1936,Usk Street,,,Rowe,Geo. S.,,vision_ocr
@@ -24913,36 +24818,36 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Victoria Lane,4,,Senior,Albert,,vision_ocr
 1936,Victoria Lane,,,J. W.,,Orley,vision_ocr
 1936,Victoria Lane,,,,Garage,,vision_ocr
-1936,Victoria Place,1,,Landers,Wm.,,vision_ocr
-1936,Victoria Place,,,Sidney,,Staton,vision_ocr
+1936,Victoria Place,1,,Landers,Wm.,Sawyer,vision_ocr
+1936,Victoria Place,,,Staton,Sidney,,vision_ocr
 1936,Victoria Place,2,,Edwards,Stephen,,vision_ocr
 1936,Victoria Place,3,,Rice,J.,,vision_ocr
 1936,Victoria Place,,,Haines,Mrs.,,vision_ocr
 1936,Victoria Place,,,Milnes,Mrs. M.,,vision_ocr
 1936,Victoria Place,,,White,Mrs.,,vision_ocr
-1936,Victoria Place,4,,Thomas,D. H.,,vision_ocr
+1936,Victoria Place,4,,Thomas,D. H.,Crane Driver,vision_ocr
 1936,Victoria Place,,,Wheeler,Fredk.,,vision_ocr
 1936,Victoria Place,5,,Fitzgerald,John C.,,vision_ocr
 1936,Victoria Place,,,Fisher,Mrs. Rose,,vision_ocr
-1936,Victoria Place,,,George,,Smith,vision_ocr
+1936,Victoria Place,,,Smith,George,,vision_ocr
 1936,Victoria Place,,,Cowley,Mrs.,,vision_ocr
 1936,Victoria Place,13,,Ponsford,Miss M. A.,,vision_ocr
 1936,Victoria Place,14,,Robins,Mrs. A. M.,,vision_ocr
 1936,Victoria Place,7,,Huxtable,Fred,,vision_ocr
-1936,Victoria Place,,,Madame Flora,,Huxtable,vision_ocr
-1936,Victoria Place,8,,,,James,vision_ocr
-1936,Victoria Place,,,Mathissen,Henrick,,vision_ocr
+1936,Victoria Place,,,Huxtable,Madame Flora,,vision_ocr
+1936,Victoria Place,8,,James,,,vision_ocr
+1936,Victoria Place,,,Mathissen,Henrick,Ship Steward,vision_ocr
 1936,Victoria Place,,,Stackhouse,James,,vision_ocr
-1936,Victoria Place,9,,Miss G. H.,Hillstowe house,Roberts,vision_ocr
+1936,Victoria Place,9,Hillstowe House,Roberts,Miss G. H.,,vision_ocr
 1936,Victoria Place,,,Morgan,Ivor,,vision_ocr
-1936,Victoria Place,10,,Moore,Walter,,vision_ocr
+1936,Victoria Place,10,,Moore,Walter,Labourer,vision_ocr
 1936,Victoria Place,,,Hyett,James,,vision_ocr
 1936,Victoria Place,,,Jones,Wm.,,vision_ocr
 1936,Victoria Place,,,Griffiths,Bertram,,vision_ocr
 1936,Victoria Place,11,,Roberts,Mrs. E.,,vision_ocr
 1936,Victoria Place,12,,Bryan,W.,,vision_ocr
 1936,Victoria Place,,,Morgan,Mrs. M.,,vision_ocr
-1936,Victoria Place,,,Stubbs,J.,,vision_ocr
+1936,Victoria Place,,,Stubbs,J.,Carpenter,vision_ocr
 1936,Victoria Road,,,,CONGREGATIONAL CHURCH,,vision_ocr
 1936,Victoria Square,,,John,TREDEGAR CONSTITUTIONAL CLUB,Price,vision_ocr
 1936,Victoria Square,7,,Foster,R. A.,,vision_ocr
@@ -25356,7 +25261,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,West Gaer Road,,,Alec,Rhiw-alva,Morris,vision_ocr
 1936,West Gaer Road,,,Robt.,Aubrietia,Webb,vision_ocr
 1936,West Gaer Road,,,Thos.,St. Jean,Young,vision_ocr
-1936,West Gaer Road,,,Arthur,Clytha,Clark,vision_ocr
+1936,West Gaer Road,,,Clytha,Arthur,Clark,vision_ocr
 1936,West Gaer Road,,,E. S.,Bryn-hyfryd,Chappell,vision_ocr
 1936,Western Avenue,,,,,Watkins,vision_ocr
 1936,Western Avenue,,,H.,Westerleigh,Worth,vision_ocr
@@ -25383,7 +25288,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Western Avenue,,,W. B.,Brunel,Nicholas,vision_ocr
 1936,Western Avenue,,,W.,Margam Glen,Evans,vision_ocr
 1936,Western Avenue,,,Simmonds,C.,,vision_ocr
-1936,Western Avenue,,,Alfred,Silverdale,Langley,vision_ocr
+1936,Western Avenue,,,Silverdale,Alfred,Langley,vision_ocr
 1936,Western Avenue,,,Thos. T.,Hawkwood,Walker,vision_ocr
 1936,Western Avenue,,,F.,Netherfield,Greenwood,vision_ocr
 1936,Western Avenue,,,Mrs. F. M.,Dullatur,Phillips,vision_ocr
@@ -25400,7 +25305,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Westfield Avenue,15,,Jeffery,F. G.,,vision_ocr
 1936,Westfield Avenue,17,,Void,,,vision_ocr
 1936,Westfield Avenue,19,,Arthur,,Smith,vision_ocr
-1936,Westfield Avenue,21,,Francis,Rees,,vision_ocr
+1936,Westfield Avenue,21,,Rees,Francis,,vision_ocr
 1936,Westfield Avenue,23,,Newman,Ernest,,vision_ocr
 1936,Westfield Avenue,25,,Burt,Ernest,,vision_ocr
 1936,Westfield Avenue,27,,Nicholls,Sam,,vision_ocr
@@ -25616,7 +25521,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Wharf Road,106,,Siviter,John T.,Ironworker,vision_ocr
 1936,Wharf Road,104,,James,Walter,rigger,vision_ocr
 1936,Wharf Road,102,,Gill,John W.,Steelworker,vision_ocr
-1936,Wharf Road,100,,Gill,John W. senr.,,vision_ocr
+1936,Wharf Road,100,,"Gill, Sen.",John W.,,vision_ocr
 1936,Wharf Road,98,,Bowen,Mrs.,,vision_ocr
 1936,Wharf Road,96,,Taylor,William,ironwrkr,vision_ocr
 1936,Wharf Road,94,,Griffiths,John,Ironworker,vision_ocr
@@ -26031,7 +25936,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Witham Street,73,,Collier,Ralph,Labourer,vision_ocr
 1936,Witham Street,75,,Chapman,Hy.,watchman,vision_ocr
 1936,Witham Street,77,,Shakesheff,Wm.,G.W.R.,vision_ocr
-1936,Witham Street,79,,Thomas,Christian,seaman,vision_ocr
+1936,Witham Street,79,,Christian,Thomas,seaman,vision_ocr
 1936,Witham Street,81,,Morgan,Joseph,Ironworker,vision_ocr
 1936,Witham Street,,,Burns,Mrs. Margaret,,vision_ocr
 1936,Witham Street,56,,Evans,Oliver,Labourer,vision_ocr
@@ -26151,7 +26056,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Woodland Road,13,,Loftus,Miss Florence,,vision_ocr
 1936,Woodland Road,,,,CLEVEDON TERRACE-,,vision_ocr
 1936,Woodland Road,14,,Richards,Mrs. L. M.,,vision_ocr
-1936,Woodland Road,15,,Thomas,Gwyn,salesman,vision_ocr
+1936,Woodland Road,15,,Gwyn,Thomas,salesman,vision_ocr
 1936,Woodland Road,16,,Alexander,H.,shop asst,vision_ocr
 1936,Woodland Road,17,,Birden,Alphonso D.,saddlr,vision_ocr
 1936,Woodland Road,18,,Jenkins,Andrew H. S.,,vision_ocr

@@ -49,7 +49,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Aberthaw Road,30,,Brodie,Mrs Olwen P,,newportpast_html
 1950,Aberthaw Road,32,,Kinnell,Robt,,newportpast_html
 1950,Aberthaw Road,34,,Hill,Desmond Thos,,newportpast_html
-1950,Aberthaw Road,36,Bryn Haul,Reginald,Devonald,,newportpast_html
+1950,Aberthaw Road,36,Bryn Haul,Devonald,Reginald,,newportpast_html
 1950,Aberthaw Road,38,,Clovelly,Dudley,Fredk Geo,newportpast_html
 1950,Aberthaw Road,40,,Powell,Wm,,newportpast_html
 1950,Aberthaw Road,42,,Furnham,Thos Chas,,newportpast_html
@@ -300,7 +300,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Albany Street,15,,Tucker,Wm,,newportpast_html
 1950,Albany Street,16,,Cook,Wm,,newportpast_html
 1950,Albany Street,17,,Phillips,Fredk S,,newportpast_html
-1950,Albany Street,18,,Thomas,Misses,,newportpast_html
+1950,Albany Street,18,,Misses,Thomas,,newportpast_html
 1950,Albany Street,19,,Hill,Arthur Davis,,newportpast_html
 1950,Albany Street,20,,Welfoot,Thos H,general store,newportpast_html
 1950,Albany Street,21,,Welfoot,Arthur W,,newportpast_html
@@ -728,7 +728,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-yr-yn Avenue,41,,Norcliff,Pritchard,Ernest J,newportpast_html
 1950,Allt-yr-yn Avenue,43,,Rees,Stephen Morris,,newportpast_html
 1950,Allt-yr-yn Avenue,45,,Ridgeway,King,Harold N,newportpast_html
-1950,Allt-yr-yn Avenue,47,,Hardy,Wm JR,,newportpast_html
+1950,Allt-yr-yn Avenue,47,,"Hardy, Jun.",Wm,,newportpast_html
 1950,Allt-yr-yn Avenue,49,,Gunn,Wm J,,newportpast_html
 1950,Allt-yr-yn Avenue,51,,Sherwood,Lewis,John,newportpast_html
 1950,Allt-yr-yn Avenue,53,,Ware,Bert,,newportpast_html
@@ -756,13 +756,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-yr-yn Avenue,99,,Brockweir,Dibdin George,"E, Justice of the Peace",newportpast_html
 1950,Allt-yr-yn Avenue,101,,Thorn Bridge,Bere,Herbert G,newportpast_html
 1950,Allt-yr-yn Avenue,103,Douglas House,Willifield,Hodson,,newportpast_html
-1950,Allt-yr-yn Avenue,105,Roclans,Harold,Latham,,newportpast_html
+1950,Allt-yr-yn Avenue,105,Roclans,Latham,Harold,,newportpast_html
 1950,Allt-yr-yn Avenue,106,Kingsmore,Meacock,Walter,,newportpast_html
 1950,Allt-yr-yn Avenue,104,,Carthmore,Phillips,Ivor,newportpast_html
 1950,Allt-yr-yn Avenue,102,,Broad View,Jordan Miss L,,newportpast_html
 1950,Allt-yr-yn Avenue,100,,At Anne's,Adey,Vivian O,newportpast_html
 1950,Allt-yr-yn Avenue,98,,Wyresdale,Forster George,House,newportpast_html
-1950,Allt-yr-yn Avenue,96,,Jordan Myrtle Bank,,Arthur,newportpast_html
+1950,Allt-yr-yn Avenue,96,,Jordan Myrtle Bank,Arthur,,newportpast_html
 1950,Allt-yr-yn Avenue,94,,Chellowdene,Freeguard Mrs. MA,,newportpast_html
 1950,Allt-yr-yn Avenue,92,,Hilton,Chas,,newportpast_html
 1950,Allt-yr-yn Avenue,90,Ivor House,Bryngwyn,Watson,,newportpast_html
@@ -774,7 +774,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-yr-yn Avenue,76,,Ty Ivor,Evans,Taliesin,newportpast_html
 1950,Allt-yr-yn Avenue,72,,Price,Albert,,newportpast_html
 1950,Allt-yr-yn Avenue,70,,Glenallen,Scott George E.,,newportpast_html
-1950,Allt-yr-yn Avenue,68,Brecknock,Horace,Palmer,,newportpast_html
+1950,Allt-yr-yn Avenue,68,Brecknock,Palmer,Horace,,newportpast_html
 1950,Allt-yr-yn Avenue,66,,Jones,Miss Violet G,,newportpast_html
 1950,Allt-yr-yn Avenue,64,,Highfield,Thomas Mrs. Florence J,,newportpast_html
 1950,Allt-yr-yn Avenue,62,,Beverley,Edmonds William J.,,newportpast_html
@@ -809,7 +809,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-yr-yn Avenue,4,,Valetta,Glover,Julius A,newportpast_html
 1950,Allt-yr-yn Avenue,2,,Honduras,Winter Mrs.,,newportpast_html
 1950,Allt-yr-yn Close,1,,Chaddesley,Antill Thomas,House,newportpast_html
-1950,Allt-yr-yn Close,1a,,Howells High Bank,,Trevor,newportpast_html
+1950,Allt-yr-yn Close,1a,,Howells High Bank,Trevor,,newportpast_html
 1950,Allt-yr-yn Close,3,,Dix,Francis V,,newportpast_html
 1950,Allt-yr-yn Close,5,,Highmead,Jeffreys James,,newportpast_html
 1950,Allt-yr-yn Close,7,,Sayer,Chas C,,newportpast_html
@@ -885,7 +885,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-Yr-Yn Rd,33,,Edwards,E Tudor,,newportpast_html
 1950,Allt-Yr-Yn Rd,35,,Williams,Wm H,,newportpast_html
 1950,Allt-Yr-Yn Rd,37,,Williams,Enoch C,,newportpast_html
-1950,Allt-Yr-Yn Rd,39,Trafford,Alfred,Payne,,newportpast_html
+1950,Allt-Yr-Yn Rd,39,Trafford,Payne,Alfred,,newportpast_html
 1950,Allt-Yr-Yn Rd,41,,Hicks,Wm P,,newportpast_html
 1950,Allt-Yr-Yn Rd,43,Lynus,Sweeting,Ernest,,newportpast_html
 1950,Allt-Yr-Yn Rd,45,,Powell,Harold,,newportpast_html
@@ -943,7 +943,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-Yr-Yn Rd,24,,Penylan,Stockwell,Francis L,newportpast_html
 1950,Allt-Yr-Yn Rd,22,,Edenhurst,Jones George M.,,newportpast_html
 1950,Allt-Yr-Yn Rd,20,,Nirvana,Davies William,Ernest,newportpast_html
-1950,Allt-Yr-Yn Rd,18,Coombe Dingle,Joseph,Lucey,,newportpast_html
+1950,Allt-Yr-Yn Rd,18,Coombe Dingle,Lucey,Joseph,,newportpast_html
 1950,Allt-Yr-Yn Rd,16,,Evans,Sydney,,newportpast_html
 1950,Allt-Yr-Yn Rd,14,,Rhyswg,Edwards Mrs. Mary,,newportpast_html
 1950,Allt-Yr-Yn Rd,12,,Jones,David J,,newportpast_html
@@ -975,7 +975,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Allt-yr-yn View,39,,Penallt,Evans John E.,,newportpast_html
 1950,Allt-yr-yn View,41,,Welsh,Thos,,newportpast_html
 1950,Allt-yr-yn View,43,,Overdale,Coles William,,newportpast_html
-1950,Allt-yr-yn View,45,Oldbury,Ernest,Curtis,,newportpast_html
+1950,Allt-yr-yn View,45,Oldbury,Curtis,Ernest,,newportpast_html
 1950,Allt-yr-yn View,47,,Mead,Archibald F,,newportpast_html
 1950,Allt-yr-yn View,49,,Richards,Percival O,,newportpast_html
 1950,Allt-yr-yn View,51,,Cadwgan,Davies Mrs. E,,newportpast_html
@@ -1256,7 +1256,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Annesley Road,46,,Lewis,Arthur,,newportpast_html
 1950,Annesley Road,47,,Reakes,Mrs M,,newportpast_html
 1950,Annesley Road,48,,Pocock,Edward J,decorator,newportpast_html
-1950,Aragon Street,,,Joseph,Rust,,newportpast_html
+1950,Aragon Street,,,Rust,Joseph,,newportpast_html
 1950,Aragon Street,1,,James,Wilfred John,,newportpast_html
 1950,Aragon Street,2,,Preece,Chas,,newportpast_html
 1950,Aragon Street,3,,Williams,Chas,,newportpast_html
@@ -1682,7 +1682,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Baldwin Street,74,,Hawkins,Wm Jas,,newportpast_html
 1950,Baldwin Street,72,,Shaw,Mrs Jane,,newportpast_html
 1950,Baldwin Street,70,,Thomas,Mrs WH,,newportpast_html
-1950,Baldwin Street,68,,James,Eric,,newportpast_html
+1950,Baldwin Street,68,,Eric,James,,newportpast_html
 1950,Baldwin Street,66,,Sturley,Geo,,newportpast_html
 1950,Baldwin Street,64,,Hadden,Alfred G,,newportpast_html
 1950,Baldwin Street,62,,Grandy,Mrs F,,newportpast_html
@@ -1933,7 +1933,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Barrack Hill,44,,Watkins,Mrs,,newportpast_html
 1950,Barrack Hill,42,,Millard,Thos Wm,,newportpast_html
 1950,Barrack Hill,40,,Evans,Ernest,,newportpast_html
-1950,Barrack Hill,38,,Thomas,Lewis,,newportpast_html
+1950,Barrack Hill,38,,Lewis,Thomas,,newportpast_html
 1950,Barrack Hill,36,,Chappell,Mrs Lily,,newportpast_html
 1950,Barrack Hill,34,,Woodside,Whitfield,Fredk Jas,newportpast_html
 1950,Barrack Hill,32,,Williams,Mrs MG,,newportpast_html
@@ -2010,7 +2010,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bassaleg Road,2,,Roberts,J,Handpost Hotel,newportpast_html
 1950,Bassaleg Road,4,,Brandon,Johns,Frank Liddington,newportpast_html
 1950,Bassaleg Road,6,,Wade,Fredk Geo,,newportpast_html
-1950,Bassaleg Road,,,Harry,Kerr,,newportpast_html
+1950,Bassaleg Road,,,Kerr,Harry,,newportpast_html
 1950,Bassaleg Road,8,,Ridgebourne,Jones,David Henry,newportpast_html
 1950,Bassaleg Road,10,,Johnson,Mrs Florence M,,newportpast_html
 1950,Bassaleg Road,12,,James,Mrs,,newportpast_html
@@ -2032,7 +2032,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bassaleg Road,42,,Brookdale,Tongue William,,newportpast_html
 1950,Bassaleg Road,44,,Roberts,Mrs C,,newportpast_html
 1950,Bassaleg Road,46,,English,John,,newportpast_html
-1950,Bassaleg Road,,Cemetery Lodge,Alfred,Rhodes,,newportpast_html
+1950,Bassaleg Road,,Cemetery Lodge,Rhodes,Alfred,,newportpast_html
 1950,Bassaleg Road,50,,Spooner,Edgar,,newportpast_html
 1950,Bassaleg Road,52,,Evans,Wm A,,newportpast_html
 1950,Bassaleg Road,54,,Bebb,Mrs Lucy,,newportpast_html
@@ -2131,7 +2131,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bassaleg Road,191,Bleak House,Cyril,Davies,,newportpast_html
 1950,Bassaleg Road,181,,Chez Nous,Arscott Edward,ward Chas,newportpast_html
 1950,Bassaleg Road,179,,St Columb,Reade,Frank,newportpast_html
-1950,Bassaleg Road,177,Ty Bryn,Philip,Berry,,newportpast_html
+1950,Bassaleg Road,177,Ty Bryn,Berry,Philip,,newportpast_html
 1950,Bassaleg Road,173,,Powell,Ivor,,newportpast_html
 1950,Bassaleg Road,171,,Hobbs,Melville,,newportpast_html
 1950,Bassaleg Road,169,,Shannon,Dennis,,newportpast_html
@@ -2728,7 +2728,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bishpool Lane,66,Bishpool Estate,Thomas,Ronald C,,newportpast_html
 1950,Bishpool Lane,67,Bishpool Estate,Cunningham,Mrs E,,newportpast_html
 1950,Bishpool Lane,69,Bishpool Estate,Rose,Victor Thos,,newportpast_html
-1950,Bishpool Lane,70,Bishpool Estate,Thomas,Oswald,,newportpast_html
+1950,Bishpool Lane,70,Bishpool Estate,Oswald,Thomas,,newportpast_html
 1950,Bishpool Lane,71,Bishpool Estate,Palmer,Mrs MG,,newportpast_html
 1950,Bishpool Lane,72,Bishpool Estate,Lawless,Jack,,newportpast_html
 1950,Bishpool Lane,73,Bishpool Estate,Beardmore,Fredk,,newportpast_html
@@ -2860,7 +2860,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bishpool Lane,66,Bishpool Estate,Thomas,Ronald C,,newportpast_html
 1950,Bishpool Lane,67,Bishpool Estate,Cunningham,Mrs E,,newportpast_html
 1950,Bishpool Lane,69,Bishpool Estate,Rose,Victor Thos,,newportpast_html
-1950,Bishpool Lane,70,Bishpool Estate,Thomas,Oswald,,newportpast_html
+1950,Bishpool Lane,70,Bishpool Estate,Oswald,Thomas,,newportpast_html
 1950,Bishpool Lane,71,Bishpool Estate,Palmer,Mrs MG,,newportpast_html
 1950,Bishpool Lane,72,Bishpool Estate,Lawless,Jack,,newportpast_html
 1950,Bishpool Lane,73,Bishpool Estate,Beardmore,Fredk,,newportpast_html
@@ -3595,7 +3595,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Brynglas Avenue,45,,Wright,Wm Henry,,newportpast_html
 1950,Brynglas Avenue,47,,Galt,John Ross,,newportpast_html
 1950,Brynglas Avenue,49,,Howarth,Wm,,newportpast_html
-1950,Brynglas Avenue,51,,Thomas,Lewis,,newportpast_html
+1950,Brynglas Avenue,51,,Lewis,Thomas,,newportpast_html
 1950,Brynglas Avenue,53,,James,John,,newportpast_html
 1950,Brynglas Avenue,55,,Jones,Thos Alan,,newportpast_html
 1950,Brynglas Avenue,57,,Rearden,Jas,,newportpast_html
@@ -3619,7 +3619,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Brynglas Avenue,123,,Sullen,Fredk,,newportpast_html
 1950,Brynglas Avenue,129,,Lynwood,Read,Benj Saml,newportpast_html
 1950,Brynglas Avenue,131,Bradley House,Eric,Smith,,newportpast_html
-1950,Brynglas Avenue,133,St Hilary,John,Plaister,,newportpast_html
+1950,Brynglas Avenue,133,St Hilary,Plaister,John,,newportpast_html
 1950,Brynglas Avenue,135,,Dalry,Smith,Herbert F,newportpast_html
 1950,Brynglas Avenue,137,,Lacey,Albert John,,newportpast_html
 1950,Brynglas Avenue,139,,Overdale,Colbourne Mrs.,,newportpast_html
@@ -3642,7 +3642,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Brynglas Avenue,152,,Mainstone,Wm,,newportpast_html
 1950,Brynglas Avenue,150,,Jarman,Albert Edward,,newportpast_html
 1950,Brynglas Avenue,148,,Lewis,Kenneth John,,newportpast_html
-1950,Brynglas Avenue,126,Glen Usk,Arthur,Hughes,,newportpast_html
+1950,Brynglas Avenue,126,Glen Usk,Hughes,Arthur,,newportpast_html
 1950,Brynglas Avenue,124,,Pentwyn,Monks,Harold,newportpast_html
 1950,Brynglas Avenue,22,,Franklin,Mrs,,newportpast_html
 1950,Brynglas Avenue,20,,Lilygreen,Aug L,,newportpast_html
@@ -3700,7 +3700,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Brynglas Road,47,,Brynawel,Phillips George,,newportpast_html
 1950,Brynglas Road,49,,Hilldene,Jefferis Mrs.,,newportpast_html
 1950,Brynglas Road,51,,Stanhurst,Matthews,Leslie Wyndham,newportpast_html
-1950,Brynglas Road,53,Brynhyfrydd,Harold,Moss,,newportpast_html
+1950,Brynglas Road,53,Brynhyfrydd,Moss,Harold,,newportpast_html
 1950,Brynglas Road,55,Miss,Brynderwen,Moss,,newportpast_html
 1950,Brynglas Road,57,Sunningdale,Joseph,George,,newportpast_html
 1950,Brynglas Road,59,,Jones,Percy Benj,,newportpast_html
@@ -3849,7 +3849,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bryngwyn Road,25,,Worth,Jas S,,newportpast_html
 1950,Bryngwyn Road,27,,Haverscroft,Hughes Mrs. Jeannette,,newportpast_html
 1950,Bryngwyn Road,29,,Chevington,Morse Mrs. M,,newportpast_html
-1950,Bryngwyn Road,31,Vallombrosa,Stanley,Jones,,newportpast_html
+1950,Bryngwyn Road,31,Vallombrosa,Jones,Stanley,,newportpast_html
 1950,Bryngwyn Road,33,,Greenland,Mrs AM,,newportpast_html
 1950,Bryngwyn Road,35,,Howard,John Edmund,,newportpast_html
 1950,Bryngwyn Road,37,,Pearse,Clifford R,,newportpast_html
@@ -3987,7 +3987,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Buckingham Crescent,7,,Head,Mrs Elizth E,,newportpast_html
 1950,Buckingham Crescent,8,,Evans,Alex EW,,newportpast_html
 1950,Buckingham Crescent,9,,Church,Cecil B,,newportpast_html
-1950,Buckingham Crescent,10,,Thomas,Granville,,newportpast_html
+1950,Buckingham Crescent,10,,Granville,Thomas,,newportpast_html
 1950,Buckingham Place,1,,Suter,Fredk HC,,newportpast_html
 1950,Buckingham Place,2,,Daymond,Herbert T,,newportpast_html
 1950,Buckingham Place,3,,Wright,Wm,,newportpast_html
@@ -4086,7 +4086,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Cae Brynton Road,,,Roclin Court,Harris,Arthur E,newportpast_html
 1950,Cae Brynton Road,,,Y Nyth,Ray,Reginald,newportpast_html
 1950,Cae Brynton Road,,,Lassington,Evenson William,,newportpast_html
-1950,Cae Brynton Road,,,Bickerstaff Ross Bank,,John,newportpast_html
+1950,Cae Brynton Road,,,Bickerstaff Ross Bank,John,,newportpast_html
 1950,Cae Brynton Road,,,Rougemont,Rowden,Leonard,newportpast_html
 1950,Cae Brynton Road,,,Verdala,Heard Mrs.,,newportpast_html
 1950,Cae Brynton Road,,,Alma Ville,Winstone,Ernest,newportpast_html
@@ -4162,7 +4162,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Cae Perllan Road,114,,Cranford,Taylor,Arthur,newportpast_html
 1950,Cae Perllan Road,112,,Brynderi,Parrington,Alfred W,newportpast_html
 1950,Cae Perllan Road,110,Ernest Cottage,Clion,Jenkins,,newportpast_html
-1950,Cae Perllan Road,108,St Helier,Henry,Prosser,,newportpast_html
+1950,Cae Perllan Road,108,St Helier,Prosser,Henry,,newportpast_html
 1950,Cae Perllan Road,106,,Dene Holt,Edwards William,,newportpast_html
 1950,Cae Perllan Road,104,,Haulfryn,Thomas John,House,newportpast_html
 1950,Cae Perllan Road,102,Trevone,Bartlett,Frank,,newportpast_html
@@ -4277,7 +4277,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Caerau Road,33,,Mont Caerau,Beavan,"Misses, ladies hairdressers",newportpast_html
 1950,Caerau Road,35,,Glen Cairn,Wring Miss IM,,newportpast_html
 1950,Caerau Road,35,,Boucher,Harry L,,newportpast_html
-1950,Caerau Road,36,Hudson Villa,John,Gunner,,newportpast_html
+1950,Caerau Road,36,Hudson Villa,Gunner,John,,newportpast_html
 1950,Caerau Road,36,,Hudson Villa,Nelson William H.,,newportpast_html
 1950,Caerau Road,37,,Clyro Villa,Ince Mrs. HM,,newportpast_html
 1950,Caerau Road,38,,St Fagen's,Tippins,John,newportpast_html
@@ -4379,7 +4379,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Caerleon Road,79,,Davison,Vernon,,newportpast_html
 1950,Caerleon Road,81,,Troy Villa,Parry Mrs.,,newportpast_html
 1950,Caerleon Road,83,,Bren Hilda,Sutton Mrs.,,newportpast_html
-1950,Caerleon Road,87,Melrose Villa,Stanley,Hale,,newportpast_html
+1950,Caerleon Road,87,Melrose Villa,Hale,Stanley,,newportpast_html
 1950,Caerleon Road,89,,Williams,Fred J,,newportpast_html
 1950,Caerleon Road,91,,Wilson,Moses W,,newportpast_html
 1950,Caerleon Road,93,,Bodman,Herbert E,,newportpast_html
@@ -4447,7 +4447,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Caerleon Road,203b,,Masters,Stanley,Blacksmith,newportpast_html
 1950,Caerleon Road,209,,Howell,Marrk,haulage & coach proprietor,newportpast_html
 1950,Caerleon Road,211,,Mark Ltd Howell,,coal factors,newportpast_html
-1950,Caerleon Road,213,Royston House,Stanley,Everson,,newportpast_html
+1950,Caerleon Road,213,Royston House,Everson,Stanley,,newportpast_html
 1950,Caerleon Road,215,,Berry,Wm,,newportpast_html
 1950,Caerleon Road,217,,Anderson,Fredk,,newportpast_html
 1950,Caerleon Road,219,,Fair View,Tilley,Henry John,newportpast_html
@@ -4581,7 +4581,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Caerleon Road,479,,Ilston,Couldwell,Wilfred,newportpast_html
 1950,Caerleon Road,481,,Gleneden,Thomas,Gordon Lloyd,newportpast_html
 1950,Caerleon Road,483,,Trelon,Tavell Mrs.,,newportpast_html
-1950,Caerleon Road,485,Brownlow,Harold,Lewis,,newportpast_html
+1950,Caerleon Road,485,Brownlow,Lewis,Harold,,newportpast_html
 1950,Caerleon Road,487,,Kush An Dor,Jones Mrs. A,,newportpast_html
 1950,Caerleon Road,489,,Florida,Gatehouse,W Carl,newportpast_html
 1950,Caerleon Road,,,491.,Belsize,"Fletcher, Mrs",newportpast_html
@@ -4680,7 +4680,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Caerleon Road,488,,St Donats,Hayes Mrs. M,,newportpast_html
 1950,Caerleon Road,486,,Tyldesley,Alfred Thos,,newportpast_html
 1950,Caerleon Road,484,,Hermione,Hartland,Reginald,newportpast_html
-1950,Caerleon Road,482,Lochinvar,Abraham,Jacobs,,newportpast_html
+1950,Caerleon Road,482,Lochinvar,Jacobs,Abraham,,newportpast_html
 1950,Caerleon Road,480,,Belvedere,Rendle,Arthur,newportpast_html
 1950,Caerleon Road,478,,Arthur Ltd Alsop,,motor engineers,newportpast_html
 1950,Caerleon Road,476,,Benderloch,Edwards Mrs. Cecil,,newportpast_html
@@ -5150,12 +5150,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Capel Crescent,49,,Smithurst,Sidney Harry,,newportpast_html
 1950,Capel Crescent,50,,Davies,Mrs,,newportpast_html
 1950,Capel Crescent,51,,Shepherd,Wm,,newportpast_html
-1950,Capel Crescent,52,Ferndale House,Harry,Prior,,newportpast_html
+1950,Capel Crescent,52,Ferndale House,Prior,Harry,,newportpast_html
 1950,Capel Crescent,53,,Shepherd,Albert,,newportpast_html
 1950,Capel Crescent,54,,Hodgson,Wm,general store,newportpast_html
 1950,Capel Crescent,55,,Bell,Geo,,newportpast_html
 1950,Capel Crescent,56,,Carter,Herbert,,newportpast_html
-1950,Capel Crescent,57,Bryn Ivor,Percy,Powell,,newportpast_html
+1950,Capel Crescent,57,Bryn Ivor,Powell,Percy,,newportpast_html
 1950,Capel Crescent,58,,Couppey,Henry W,,newportpast_html
 1950,Capel Crescent,59,,West Looe,Dunn,Bernard G,newportpast_html
 1950,Capel Crescent,60,,Hammond,Frank,,newportpast_html
@@ -5279,10 +5279,10 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Cardiff Road,13,,Davies,Alfred,,newportpast_html
 1950,Cardiff Road,14,,Brown,Mrs Elizth,,newportpast_html
 1950,Cardiff Road,15,,Montorgueil,Stewart E.,,newportpast_html
-1950,Cardiff Road,,Snaresbrook,John,Lewis,,newportpast_html
+1950,Cardiff Road,,Snaresbrook,Lewis,John,,newportpast_html
 1950,Cardiff Road,,,Ben Gairn,Vaughan William,,newportpast_html
 1950,Cardiff Road,14a,,Maryland,Rees William,french polisher,newportpast_html
-1950,Cardiff Road,,Langtree,John,Portal,,newportpast_html
+1950,Cardiff Road,,Langtree,Portal,John,,newportpast_html
 1950,Cardiff Road,,,Westonby,Taylor,Alfred Geo W,newportpast_html
 1950,Cardiff Road,,,Glenrosa,Woodman Mrs.,,newportpast_html
 1950,Cardiff Road,,,Belmont,Thomas Mrs. E,,newportpast_html
@@ -5290,7 +5290,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Cardiff Road,,,Ardington,Brown,C Stanley,newportpast_html
 1950,Cardiff Road,,,Kingsley,Jenkins Thomas E.,,newportpast_html
 1950,Cardiff Road,,,Trevarth,Jones Mrs. EM,,newportpast_html
-1950,Cardiff Road,,Trevarth,Edgar,Weeks,,newportpast_html
+1950,Cardiff Road,,Trevarth,Weeks,Edgar,,newportpast_html
 1950,Cardiff Road,,,Kingscroft,Trask D.A.,,newportpast_html
 1950,Cardiff Road,,,Kingscroft,Smith A.O.,,newportpast_html
 1950,Cardiff Road,,,Wearside,Austwick H.S.,,newportpast_html
@@ -5391,7 +5391,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Cardiff Road,,,Rosedale,Harris,Fred,newportpast_html
 1950,Cardiff Road,,,Malta,Buttigieg Mrs. Giovanna,,newportpast_html
 1950,Cardiff Road,,,Mostyn,Evans,Howard M,newportpast_html
-1950,Cardiff Road,,Mingary,Edward,Foster,,newportpast_html
+1950,Cardiff Road,,Mingary,Foster,Edward,,newportpast_html
 1950,Cardiff Road,,,Channel View,Marshall T.J.,,newportpast_html
 1950,Cardiff Road,,,Rosevean,Hobbs Mrs.,,newportpast_html
 1950,Cardiff Road,,,Llwyna,Whyman,Mrs Maud May,newportpast_html
@@ -5579,7 +5579,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Carlton Rd,8,,Deacon,Clifford,,newportpast_html
 1950,Carlton Rd,6,,Chez Nous,Haviland,Fredk,newportpast_html
 1950,Carlton Rd,4,,Cranford,Badham George,,newportpast_html
-1950,Carlton Rd,2,Penlan,John,Myers,,newportpast_html
+1950,Carlton Rd,2,Penlan,Myers,John,,newportpast_html
 1950,Carlton Rd,1,,Gibby,Geo,,newportpast_html
 1950,Carlton Rd,3,,Beechcroft,Prosser,Ernest B,newportpast_html
 1950,Carlton Rd,5,,Highley,Peter,,newportpast_html
@@ -5798,7 +5798,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chelston Place,4,,Maggs,Mrs,,newportpast_html
 1950,Chelston Place,5,,Sullivan,Stephen,,newportpast_html
 1950,Chelston Place,6,,Morgan,Mrs HG,,newportpast_html
-1950,Chelston Place,7,,Thomas,Ralph,,newportpast_html
+1950,Chelston Place,7,,Ralph,Thomas,,newportpast_html
 1950,Chelston Place,8,,John,John Phillip,,newportpast_html
 1950,Chepstow Road,1,,Albert E Ltd Hicks,,funeral directors,newportpast_html
 1950,Chepstow Road,1,,Pates,Thos Wm,,newportpast_html
@@ -6041,16 +6041,16 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,593,,Dawdon Dene,Tamlyn R.G.,,newportpast_html
 1950,Chepstow Road,595,,Glencoed,Anstee James Edward,gar E,newportpast_html
 1950,Chepstow Road,597,Hill Crest,Godfrey,Richards,,newportpast_html
-1950,Chepstow Road,599,Ardwyn,John,Price,,newportpast_html
+1950,Chepstow Road,599,Ardwyn,Price,John,,newportpast_html
 1950,Chepstow Road,601,,Penylan,Seabourne George,,newportpast_html
-1950,Chepstow Road,603,Llanreath,Walter,Bennett,,newportpast_html
+1950,Chepstow Road,603,Llanreath,Bennett,Walter,,newportpast_html
 1950,Chepstow Road,605,Southmead,Melville,Padget,,newportpast_html
 1950,Chepstow Road,607,,Dimmack,CF,,newportpast_html
 1950,Chepstow Road,609,,Warboys,Bert,,newportpast_html
 1950,Chepstow Road,611,,Clevedon,Hews Mrs. GA,,newportpast_html
 1950,Chepstow Road,613,Glyn Ebbw,Lloyd,Arthur,,newportpast_html
 1950,Chepstow Road,615,,The Myrtles,Davies Edward,ward S,newportpast_html
-1950,Chepstow Road,617,Brent Knoll,Frank,Partridge,,newportpast_html
+1950,Chepstow Road,617,Brent Knoll,Partridge,Frank,,newportpast_html
 1950,Chepstow Road,619,,The Retreat,Brown Mrs. M,,newportpast_html
 1950,Chepstow Road,621,,Underwood,Ware,Arthur E,newportpast_html
 1950,Chepstow Road,623,,Areta,Simmonds Charles W.,,newportpast_html
@@ -6088,7 +6088,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,,,Treberth Lodge,Hopkins,Wyndham,newportpast_html
 1950,Chepstow Road,,,Treberth Farm,Williams,Stanley,newportpast_html
 1950,Chepstow Road,,,Treberth Cottage,Smith,Joseph,newportpast_html
-1950,Chepstow Road,,Grove Cottage,Francis,Webb,,newportpast_html
+1950,Chepstow Road,,Grove Cottage,Webb,Francis,,newportpast_html
 1950,Chepstow Road,,,,Hughes,"WD & Son, shopkeepers & post office",newportpast_html
 1950,Chepstow Road,,,,Britton,"Mrs ML, Royal Oak Post Office",newportpast_html
 1950,Chepstow Road,,,,Llewellyn,"Mrs Florence, Royal Oak Inn",newportpast_html
@@ -6132,7 +6132,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,612,,Cheek,Mrs LM,Grocer,newportpast_html
 1950,Chepstow Road,612,,Drewitt,Mrs,,newportpast_html
 1950,Chepstow Road,612a,,Wilson,Robt S,,newportpast_html
-1950,Chepstow Road,610,Park View,Sidney,Dear,,newportpast_html
+1950,Chepstow Road,610,Park View,Dear,Sidney,,newportpast_html
 1950,Chepstow Road,610,,Dear & Co,S,builders & decorators,newportpast_html
 1950,Chepstow Road,608,,Beverley,Reynolds James D.,,newportpast_html
 1950,Chepstow Road,606,,St Breavels,Madley,Herbert G,newportpast_html
@@ -6175,7 +6175,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,532,,Cartref,Rixon,Edmund,newportpast_html
 1950,Chepstow Road,530,Alfred House,Claremont,Thickens,,newportpast_html
 1950,Chepstow Road,528,,Prosser,Miss ME,,newportpast_html
-1950,Chepstow Road,526,,Thomas,RD,,newportpast_html
+1950,Chepstow Road,526,,RD,Thomas,,newportpast_html
 1950,Chepstow Road,524,,Bryn Heulog,Dent,John,newportpast_html
 1950,Chepstow Road,522,,Glengariff,Wood,Stanley Victor,newportpast_html
 1950,Chepstow Road,520,,Sunnyside,Jones,Cyril Henry,newportpast_html
@@ -6245,7 +6245,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,414,,Hole,Arthur Edwin,,newportpast_html
 1950,Chepstow Road,412,,Miles,Mrs,,newportpast_html
 1950,Chepstow Road,408,,Arthur Ltd Alsop,,motor engineers,newportpast_html
-1950,Chepstow Road,370,,Davies,Lloyd JR,,newportpast_html
+1950,Chepstow Road,370,,"Davies, Jun.",Lloyd,,newportpast_html
 1950,Chepstow Road,370,,Marshall,WL,radio & electrical engineer,newportpast_html
 1950,Chepstow Road,368,,Fordee,EM,Cafe,newportpast_html
 1950,Chepstow Road,366,,James,DS,Grocer,newportpast_html
@@ -6391,7 +6391,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,102,,Nixon,JA,,newportpast_html
 1950,Chepstow Road,102,,Woodgate,JC,baby carriage dealer,newportpast_html
 1950,Chepstow Road,100,,WE & Co Ltd Evans,,quality shoe retailers,newportpast_html
-1950,Chepstow Road,,,John,Griffiths,,newportpast_html
+1950,Chepstow Road,,,Griffiths,John,,newportpast_html
 1950,Chepstow Road,98,,Jones,SE,"Joan's Flower Shop, florist",newportpast_html
 1950,Chepstow Road,98,,Hall,Reginald,,newportpast_html
 1950,Chepstow Road,98,,Morgan,Ivor Fredk,,newportpast_html
@@ -6717,7 +6717,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Christchurch Road,208,,Williams,Wm Jas,,newportpast_html
 1950,Christchurch Road,206,,Fennell,Edgar Jas,,newportpast_html
 1950,Christchurch Road,204,,Morgan,Mrs Hilda,,newportpast_html
-1950,Christchurch Road,200,,Thomas,Oswald,,newportpast_html
+1950,Christchurch Road,200,,Oswald,Thomas,,newportpast_html
 1950,Christchurch Road,198,,Durrant,Ernest,,newportpast_html
 1950,Christchurch Road,198,,Durrant,Victor,,newportpast_html
 1950,Christchurch Road,196,,Morris,Albert Chas,,newportpast_html
@@ -6813,14 +6813,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Christchurch Road,30,,Strawbridge,Wm,,newportpast_html
 1950,Christchurch Road,28,,Llewellyn,Miss,,newportpast_html
 1950,Christchurch Road,,,Holmdene,Morrish,Benj Geo,newportpast_html
-1950,Christchurch Road,,,Hughes High Bank,,Edgar,newportpast_html
+1950,Christchurch Road,,,Hughes High Bank,Edgar,,newportpast_html
 1950,Christchurch Road,26a,,Merriman,Sidney H,,newportpast_html
 1950,Christchurch Road,26a,,Bramwell,Trevor J,,newportpast_html
 1950,Christchurch Road,26,,Madden,Mrs Lily,,newportpast_html
 1950,Christchurch Road,24,,O'Boyle,John,,newportpast_html
 1950,Christchurch Road,22,,Booth,Miss,,newportpast_html
 1950,Christchurch Road,20,,Steed,Wilfred Leonard,,newportpast_html
-1950,Christchurch Road,18,,Harry,Gwyn,,newportpast_html
+1950,Christchurch Road,18,,Gwyn,Harry,,newportpast_html
 1950,Christchurch Road,16,,Price,Dennis H,,newportpast_html
 1950,Christchurch Road,14,,Vaughan,Mrs S,Dress Maker,newportpast_html
 1950,Christchurch Road,12,,Marley,Wm S,,newportpast_html
@@ -7036,7 +7036,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Church Road,208,,Williams,Wm Jas,,newportpast_html
 1950,Church Road,206,,Fennell,Edgar Jas,,newportpast_html
 1950,Church Road,204,,Morgan,Mrs Hilda,,newportpast_html
-1950,Church Road,200,,Thomas,Oswald,,newportpast_html
+1950,Church Road,200,,Oswald,Thomas,,newportpast_html
 1950,Church Road,198,,Durrant,Ernest,,newportpast_html
 1950,Church Road,198,,Durrant,Victor,,newportpast_html
 1950,Church Road,196,,Morris,Albert Chas,,newportpast_html
@@ -7132,14 +7132,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Church Road,30,,Strawbridge,Wm,,newportpast_html
 1950,Church Road,28,,Llewellyn,Miss,,newportpast_html
 1950,Church Road,,,Holmdene,Morrish,Benj Geo,newportpast_html
-1950,Church Road,,,Hughes High Bank,,Edgar,newportpast_html
+1950,Church Road,,,Hughes High Bank,Edgar,,newportpast_html
 1950,Church Road,26a,,Merriman,Sidney H,,newportpast_html
 1950,Church Road,26a,,Bramwell,Trevor J,,newportpast_html
 1950,Church Road,26,,Madden,Mrs Lily,,newportpast_html
 1950,Church Road,24,,O'Boyle,John,,newportpast_html
 1950,Church Road,22,,Booth,Miss,,newportpast_html
 1950,Church Road,20,,Steed,Wilfred Leonard,,newportpast_html
-1950,Church Road,18,,Harry,Gwyn,,newportpast_html
+1950,Church Road,18,,Gwyn,Harry,,newportpast_html
 1950,Church Road,16,,Price,Dennis H,,newportpast_html
 1950,Church Road,14,,Vaughan,Mrs S,Dress Maker,newportpast_html
 1950,Church Road,12,,Marley,Wm S,,newportpast_html
@@ -7224,7 +7224,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Church Road,72,,McFarlane,Alex J,credit draper,newportpast_html
 1950,Church Road,73 & 74,,Berry,Chas,wholesale confectioner,newportpast_html
 1950,Church Road,73,,Dean,Fred,,newportpast_html
-1950,Church Road,75,,George,Percival,,newportpast_html
+1950,Church Road,75,,Percival,George,,newportpast_html
 1950,Church Road,76,,Goverd,Arthur Henry,,newportpast_html
 1950,Church Road,77,,Gambell,Geo,,newportpast_html
 1950,Church Road,78,,Watts,Kenneth,,newportpast_html
@@ -7523,7 +7523,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Clyffard Crescent,,,Westbourne,Vaughan,Ivor,newportpast_html
 1950,Clyffard Crescent,33,,Davies,Jas E,,newportpast_html
 1950,Clyffard Crescent,34,,Baldwin,Robt H,,newportpast_html
-1950,Clyffard Crescent,35,,Williams Fern Bank,,Arthur,newportpast_html
+1950,Clyffard Crescent,35,,Williams Fern Bank,Arthur,,newportpast_html
 1950,Clytha Crescent,1,,Keating,Nicholas,,newportpast_html
 1950,Clytha Crescent,2,,Stevens,Mrs ME,,newportpast_html
 1950,Clytha Crescent,3,,Harries,Mrs D,,newportpast_html
@@ -7700,7 +7700,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Coleridge Road,2,,Davies,Thos V,,newportpast_html
 1950,Collier Street,1,,Wiltshire,Mrs,,newportpast_html
 1950,Collier Street,3,,Litsakos,Constantinos,,newportpast_html
-1950,Collier Street,5,,James,Tom,,newportpast_html
+1950,Collier Street,5,,Tom,James,,newportpast_html
 1950,Collier Street,7,,Riley,Geo H,,newportpast_html
 1950,Collier Street,9,,Murdoch,Hector,,newportpast_html
 1950,Collier Street,11,,Needham,John,,newportpast_html
@@ -8257,7 +8257,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Street,,,,Baynham Miss Ethel,,newportpast_html
 1950,Commercial Street,,,,Ewers,"RC, carpenter",newportpast_html
 1950,Commercial Street,,,,Oxley Mrs. House,,newportpast_html
-1950,Commercial Street,,,Albert,Mills,,newportpast_html
+1950,Commercial Street,,,Mills,Albert,,newportpast_html
 1950,Commercial Street,111,,James,Ivor,Tobacconist,newportpast_html
 1950,Commercial Street,112,,Ewings,Herbert J,Milliner,newportpast_html
 1950,Commercial Street,113,,Stanley,Francis John,,newportpast_html
@@ -9527,7 +9527,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Cross Lane,,,Benha,Moore,Alex,newportpast_html
 1950,Cross Lane,,,Green Gates,Devereux,Gough,newportpast_html
 1950,Cross Lane,,,Syracuse,Jones Mrs. FE,,newportpast_html
-1950,Cross Lane,,Bella Vista,Alfred,Sparrow,,newportpast_html
+1950,Cross Lane,,Bella Vista,Sparrow,Alfred,,newportpast_html
 1950,Crown Street,1,,Richards,Wm H,,newportpast_html
 1950,Crown Street,2,,Mogridge,Miss R,,newportpast_html
 1950,Crown Street,3,,Leigh,Tom,,newportpast_html
@@ -10660,7 +10660,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Duckpool Road,34,,Coward,Ernest H,,newportpast_html
 1950,Duckpool Road,34a,,Woods,Robt,,newportpast_html
 1950,Duckpool Road,35,,Rosser,Wm,Dairyman,newportpast_html
-1950,Duckpool Road,36,,Charles,Colin,motor car hire,newportpast_html
+1950,Duckpool Road,36,,Colin,Charles,motor car hire,newportpast_html
 1950,Duckpool Road,37,,Miller,Geo John,,newportpast_html
 1950,Duckpool Road,38,,Smalldon,Ernest W,,newportpast_html
 1950,Duckpool Road,39,,Boshier,Fred Jas,,newportpast_html
@@ -11581,7 +11581,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Eveswell Park Road,,,Sorrento,Cann Thomas A.,,newportpast_html
 1950,Eveswell Park Road,,Fredk Cottage,Seaforth,Phillips,,newportpast_html
 1950,Eveswell Park Road,,,Cecildene,Beer,Horace F,newportpast_html
-1950,Eveswell Park Road,,Sunny Mount,Albert,Woodfield,,newportpast_html
+1950,Eveswell Park Road,,Sunny Mount,Woodfield,Albert,,newportpast_html
 1950,Eveswell Park Road,,,Lawrenny,Baker Mrs. F,,newportpast_html
 1950,Eveswell Street,1,,Preece,John G,,newportpast_html
 1950,Eveswell Street,2,,Franklin,Fred,,newportpast_html
@@ -11618,7 +11618,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Exeter Street,3,,King,Jas,,newportpast_html
 1950,Exeter Street,5,,Hopton,Wm,,newportpast_html
 1950,Exeter Street,7,,Davies,Cyril,,newportpast_html
-1950,Exeter Street,9,,Stanley,Job,,newportpast_html
+1950,Exeter Street,9,,Job,Stanley,,newportpast_html
 1950,Exeter Street,11,,Acteson,FW,,newportpast_html
 1950,Exeter Street,13,,Hill,Victor,,newportpast_html
 1950,Exeter Street,15,,Morgan,Wm H,,newportpast_html
@@ -12065,7 +12065,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Firbank Avenue,19,,Steele,Reginald,,newportpast_html
 1950,Firbank Avenue,17,Harry House,Ty Gwyn,Brunt,,newportpast_html
 1950,Firbank Avenue,15,,Charrington,Fred,,newportpast_html
-1950,Firbank Avenue,13,Mount View,Henry,Neville,,newportpast_html
+1950,Firbank Avenue,13,Mount View,Neville,Henry,,newportpast_html
 1950,Firbank Avenue,11,,Ravensthorpe,Williams,Tom,newportpast_html
 1950,Firbank Avenue,9,,Curtis,Francis W,,newportpast_html
 1950,Firbank Avenue,7,,Hodges,Wm H,,newportpast_html
@@ -12182,7 +12182,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Ford Street,40,,Turner,Wm,,newportpast_html
 1950,Ford Street,41,,Beecham,Albert,,newportpast_html
 1950,Ford Street,42,,Reynolds,Arthur T,General Stores,newportpast_html
-1950,Ford Street,43,,Vowles,Mrs SR,,newportpast_html
+1950,Ford Street,43,,"Vowles, Sen.",Mrs,,newportpast_html
 1950,Ford Street,45,,Barton,Mrs,,newportpast_html
 1950,Ford Street,46,,Beddows,Mrs,,newportpast_html
 1950,Ford Street,47,,Allen,Arthur S,,newportpast_html
@@ -12811,7 +12811,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Gaer Park Road,66,,Harrhy,Arthur S,,newportpast_html
 1950,Gaer Park Road,64,,Taylor,John,,newportpast_html
 1950,Gaer Park Road,62,,Elliott,Geo,,newportpast_html
-1950,Gaer Park Road,60,,Herbert,Melville,,newportpast_html
+1950,Gaer Park Road,60,,Melville,Herbert,,newportpast_html
 1950,Gaer Park Road,58,,Wilson,Herbert,,newportpast_html
 1950,Gaer Park Road,56,,Jakob,Ernest V,,newportpast_html
 1950,Gaer Park Road,54,,Hyatt,Percy,,newportpast_html
@@ -13008,7 +13008,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Gibbs Road,93,,Gwenfra,Ayre Mrs. G,,newportpast_html
 1950,Gibbs Road,95,,Inverkip,McCarthy J.,,newportpast_html
 1950,Gibbs Road,97,,Rosemond,Daymond,Sidney W,newportpast_html
-1950,Gibbs Road,99,Little Ballan,Ernest,Hopkins,,newportpast_html
+1950,Gibbs Road,99,Little Ballan,Hopkins,Ernest,,newportpast_html
 1950,Gibbs Road,101,,Glengarra,Olsen,Hector LJ,newportpast_html
 1950,Gibbs Road,84,Cyril House,St Clare,Champion,,newportpast_html
 1950,Gibbs Road,82,,James,John,,newportpast_html
@@ -13016,7 +13016,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Gibbs Road,78,,The Tors,Frowen James,,newportpast_html
 1950,Gibbs Road,76,,Shambrook,Albert W,,newportpast_html
 1950,Gibbs Road,74,,Clift,Enoch,,newportpast_html
-1950,Gibbs Road,72,West View,Francis,Clayton,,newportpast_html
+1950,Gibbs Road,72,West View,Clayton,Francis,,newportpast_html
 1950,Gibbs Road,70,,Stead,Fredk,,newportpast_html
 1950,Gibbs Road,68,,Golightly,John H,Grocer,newportpast_html
 1950,Gibbs Road,66,,Mogridge,Mrs HM,,newportpast_html
@@ -13067,7 +13067,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glasllwch Crescent,,,Canwood,Baker,Stephen ES,newportpast_html
 1950,Glasllwch Crescent,,,Greylands,Arthur,Owen Tudor,newportpast_html
 1950,Glasllwch Crescent,,,The Hawthorns,Childs William,,newportpast_html
-1950,Glasllwch Crescent,,Tredegarville,John,Darters,,newportpast_html
+1950,Glasllwch Crescent,,Tredegarville,Darters,John,,newportpast_html
 1950,Glasllwch Crescent,,,Arlington,Pilikas Mrs. E,,newportpast_html
 1950,Glasllwch Crescent,,,Essex,Wilkinson Mrs. HS,,newportpast_html
 1950,Glasllwch Crescent,,,Tintern,Brace,Walter R,newportpast_html
@@ -13077,7 +13077,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glasllwch Crescent,,,The Dene,Tucker William,,newportpast_html
 1950,Glasllwch Crescent,,,Clawdd Du,Wesson John E.,,newportpast_html
 1950,Glasllwch Crescent,,,Fashoda,Turnbull,Bertie,newportpast_html
-1950,Glasllwch Crescent,,Oreston,Harry,Willson,,newportpast_html
+1950,Glasllwch Crescent,,Oreston,Willson,Harry,,newportpast_html
 1950,Glasllwch Crescent,,,Llangennith,Banfield,Noel,newportpast_html
 1950,Glasllwch Crescent,,,Northernhay,Davis,Walter,newportpast_html
 1950,Glasllwch Crescent,,,St Valerie,Watkins George,ffrey RC,newportpast_html
@@ -13089,10 +13089,10 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glasllwch Crescent,,,Glen Roy,Grundy Mrs. LJ,,newportpast_html
 1950,Glasllwch Crescent,,,Morville,Harrison,Archibald W,newportpast_html
 1950,Glasllwch Crescent,,,Kingcoed,Richards,Melville J,newportpast_html
-1950,Glasllwch Crescent,,Kenross,Reginald,Richards,,newportpast_html
+1950,Glasllwch Crescent,,Kenross,Richards,Reginald,,newportpast_html
 1950,Glasllwch Crescent,,The Nest,Jenkin,Francis,,newportpast_html
 1950,Glasllwch Crescent,,,Mon Abri,Rixon Mrs. M,,newportpast_html
-1950,Glasllwch Crescent,,Porth Kerry,John,Jones,,newportpast_html
+1950,Glasllwch Crescent,,Porth Kerry,Jones,John,,newportpast_html
 1950,Glasllwch Crescent,,,Samares,Venn,Wilfred J,newportpast_html
 1950,Glasllwch Crescent,,,Branksome,Lewis,John,newportpast_html
 1950,Glasllwch Crescent,91,,Stanway,Price,Ronald A,newportpast_html
@@ -13104,19 +13104,19 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glasllwch Crescent,,,St Annes,Artess,Albert,newportpast_html
 1950,Glasllwch Crescent,,,Flaxley,Harris Thomas E.,,newportpast_html
 1950,Glasllwch Crescent,,,Clonlee,Mattey,Rupert B,newportpast_html
-1950,Glasllwch Crescent,,,Diamond Rose Bank,,Gordon,newportpast_html
+1950,Glasllwch Crescent,,,Diamond Rose Bank,Gordon,,newportpast_html
 1950,Glasllwch Crescent,,,St Elmo,Moulder William,,newportpast_html
 1950,Glasllwch Crescent,,,,Davies,"JM, butchers",newportpast_html
 1950,Glasllwch Crescent,,,,Quinn John,"D, High Cross Stores, grocers",newportpast_html
 1950,Glasllwch Crescent,,,The Homestead,Ralph Richard,,newportpast_html
 1950,Glasllwch Crescent,,,St Albans,Harris Mrs. A,,newportpast_html
-1950,Glasllwch Crescent,,St Albans,Arthur,Lewis,,newportpast_html
+1950,Glasllwch Crescent,,St Albans,Lewis,Arthur,,newportpast_html
 1950,Glasllwch Crescent,,,Domus,Drewett,Wilfred,newportpast_html
 1950,Glasllwch Crescent,,,Finstall,Ingram Charles L.,,newportpast_html
 1950,Glasllwch Crescent,,,Bird Bush,Ley,Lionel J,newportpast_html
 1950,Glasllwch Crescent,,,The Chalet,Arscott,Raymond E,newportpast_html
 1950,Glasllwch Crescent,,,Castleton,Howard John M.,,newportpast_html
-1950,Glasllwch Crescent,,Oldbury,Herbert,Morrish,,newportpast_html
+1950,Glasllwch Crescent,,Oldbury,Morrish,Herbert,,newportpast_html
 1950,Glasllwch Crescent,,,Wentwood,Phillips Mrs. ME,,newportpast_html
 1950,Glasllwch Crescent,,,Lyn Vale,Long Thomas,Cottage,newportpast_html
 1950,Glasllwch Crescent,,,Tansy Howell,Biddiscombe,Raymond E,newportpast_html
@@ -13130,26 +13130,26 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glasllwch Crescent,,,High Friars,Morgan,Edmund,newportpast_html
 1950,Glasllwch Crescent,,,Wolverton,Kayll,Arthur A,newportpast_html
 1950,Glasllwch Crescent,,,Harp Tree,Dagger Thomas D.,,newportpast_html
-1950,Glasllwch Crescent,,Springburn,Harry,Rogers,,newportpast_html
+1950,Glasllwch Crescent,,Springburn,Rogers,Harry,,newportpast_html
 1950,Glasllwch Crescent,,,Wayside,Perks,Leonard Jas,newportpast_html
 1950,Glasllwch Crescent,,,Arley,Evans,Henry,newportpast_html
-1950,Glasllwch Crescent,,Maitland Villa,Herbert,Ravalde,,newportpast_html
+1950,Glasllwch Crescent,,Maitland Villa,Ravalde,Herbert,,newportpast_html
 1950,Glasllwch Crescent,,,Redlands,James,W Needham,newportpast_html
 1950,Glasllwch Crescent,,,St Meva,Ball Thomas,,newportpast_html
 1950,Glasllwch Crescent,,,Inglenook,Francis,Hugh J,newportpast_html
 1950,Glasllwch Crescent,,,Rosslyn,Nichol John A.,,newportpast_html
-1950,Glasllwch Crescent,,White Heather,Frank,West,,newportpast_html
+1950,Glasllwch Crescent,,White Heather,West,Frank,,newportpast_html
 1950,Glasllwch Crescent,,,Wallasey,Prosser,Reginald G,newportpast_html
 1950,Glasllwch Crescent,,,Roker,Handyside George R.,,newportpast_html
 1950,Glasllwch Crescent,,,Morelle,James John William,,newportpast_html
 1950,Glasllwch Crescent,,,Darnley,Cunnuck,Alfred J,newportpast_html
 1950,Glasllwch Crescent,,,Hazeldene,Burcher,Arthur E,newportpast_html
 1950,Glasllwch Crescent,,,Solva,Edwards,Danl J,newportpast_html
-1950,Glasllwch Crescent,,Southery,Frank,Dixey,,newportpast_html
+1950,Glasllwch Crescent,,Southery,Dixey,Frank,,newportpast_html
 1950,Glasllwch Crescent,,,Braemar,Minett Mrs. A,,newportpast_html
-1950,Glasllwch Crescent,,Ross Clare,Edgar,Cashmore,,newportpast_html
+1950,Glasllwch Crescent,,Ross Clare,Cashmore,Edgar,,newportpast_html
 1950,Glasllwch Crescent,,,Ty Saith,Fox,David B,newportpast_html
-1950,Glasllwch Crescent,,Lissarda,Edgar,Adams,,newportpast_html
+1950,Glasllwch Crescent,,Lissarda,Adams,Edgar,,newportpast_html
 1950,Glasllwch Crescent,,,Montana,Greenleaf James W.,,newportpast_html
 1950,Glasllwch Crescent,,,Cranford,Smith,Frank,newportpast_html
 1950,Glasllwch Crescent,,,Woodstock,Griffiths Mrs. R,,newportpast_html
@@ -13164,7 +13164,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glasllwch Crescent,,,Glen Esk,Edwards,Percy,newportpast_html
 1950,Glasllwch Crescent,,,Tyrol,Freeman Miss D,,newportpast_html
 1950,Glasllwch Crescent,,Percy Cottage,Glasllwch House,Jones,,newportpast_html
-1950,Glasllwch Crescent,,Linda Vista,Stephen,Basham,,newportpast_html
+1950,Glasllwch Crescent,,Linda Vista,Basham,Stephen,,newportpast_html
 1950,Glallwch Lane,,,The Nook,Potter Charles F.,,newportpast_html
 1950,Glallwch Lane,,,Rocklands,Williams Mrs.,,newportpast_html
 1950,Glallwch Lane,,,Dunmore,Alger,Roland,newportpast_html
@@ -13175,18 +13175,18 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glallwch Lane,,,Merrymeet,Sexty Mrs. A,,newportpast_html
 1950,Glallwch Lane,,,Redhill,James,Leslie W,newportpast_html
 1950,Glallwch Lane,,,Brent Knoll,King,Herbert W,newportpast_html
-1950,Glallwch Lane,,Dingleholme,Ernest,Orlidge,,newportpast_html
+1950,Glallwch Lane,,Dingleholme,Orlidge,Ernest,,newportpast_html
 1950,Glallwch Lane,,Heatherdene,Sydney,Smith,,newportpast_html
 1950,Glallwch Lane,,,Lane Side,Pangbourne,Gerald W,newportpast_html
 1950,Glallwch Lane,,Percival House,Naini Tal,Howell,,newportpast_html
 1950,Glallwch Lane,,,Hayescroft,Fraser,Alex,newportpast_html
-1950,Glallwch Lane,,White Lodge,Albert,Blackburn,,newportpast_html
+1950,Glallwch Lane,,White Lodge,Blackburn,Albert,,newportpast_html
 1950,Glallwch Lane,,,West Cottage,Stevens,Ronald,newportpast_html
 1950,Glallwch Lane,,,Treen,Maybury Miss Beatrice,,newportpast_html
 1950,Glallwch Lane,,,Glen View,Courtney,Leslie W,newportpast_html
 1950,Glallwch Lane,,,The Oaks,Evans,E Godfrey,newportpast_html
 1950,Glallwch Lane,,,Glasllwch House,Jenkins Thomas,,newportpast_html
-1950,Glallwch Lane,,,Jones Sunny Bank,,Arthur,newportpast_html
+1950,Glallwch Lane,,,Jones Sunny Bank,Arthur,,newportpast_html
 1950,Glallwch Lane,,Miss,Yew Tree,Jones,,newportpast_html
 1950,Glallwch Lane,,,Holm Wood,Hockley Mrs. E,,newportpast_html
 1950,Glallwch Lane,,,Home Side,Maddox,Ernest,newportpast_html
@@ -13207,7 +13207,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Glallwch Lane,,,Bramhall,Jones,Lionel Southwood,newportpast_html
 1950,Glallwch Lane,,,St Enodoc,Humphries,Neville,newportpast_html
 1950,Glallwch Lane,,,Longleat,Heybyrne,Garnet ES,newportpast_html
-1950,Glallwch Lane,,Thorn Falcon,Arthur,Dolman,,newportpast_html
+1950,Glallwch Lane,,Thorn Falcon,Dolman,Arthur,,newportpast_html
 1950,Glallwch Lane,,,Amroth,Brewer,Ernest,newportpast_html
 1950,Glallwch Lane,,,Stone Gate,Davison John,Justice of the Peace,newportpast_html
 1950,Glallwch Lane,,,Glasllwch Farm,Harris Mrs. L,,newportpast_html
@@ -13365,7 +13365,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Goodrich Crescent,29,,Moyle,David Richd,,newportpast_html
 1950,Goodrich Crescent,31,,Wallace,Mrs May,,newportpast_html
 1950,Goodrich Crescent,33,,Lloyd,Mrs Annie,,newportpast_html
-1950,Goodrich Crescent,35,,Leonard,Edmund,,newportpast_html
+1950,Goodrich Crescent,35,,Edmund,Leonard,,newportpast_html
 1950,Goodrich Crescent,37,,Franklyn,Arthur,,newportpast_html
 1950,Goodrich Crescent,39,,Dockings,Chas Florida,,newportpast_html
 1950,Goodrich Crescent,41,,Rooke,Wm Jas,,newportpast_html
@@ -14068,7 +14068,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Haldane Place,12,,Dart,Tom,,newportpast_html
 1950,Haldane Place,10,,Crockett,Geo J,,newportpast_html
 1950,Haldane Place,8,,Lewis,Sidney A,,newportpast_html
-1950,Haldane Place,6,,Thomas,Desmond,,newportpast_html
+1950,Haldane Place,6,,Desmond,Thomas,,newportpast_html
 1950,Haldane Place,4,,Williams,Geo,,newportpast_html
 1950,Haldane Place,2,,Channing,John,,newportpast_html
 1950,Halstead Street,3,,Shea,Wm,,newportpast_html
@@ -14799,7 +14799,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Hereford Street,40,,Turner,Wm,,newportpast_html
 1950,Hereford Street,41,,Beecham,Albert,,newportpast_html
 1950,Hereford Street,42,,Reynolds,Arthur T,General Stores,newportpast_html
-1950,Hereford Street,43,,Vowles,Mrs SR,,newportpast_html
+1950,Hereford Street,43,,"Vowles, Sen.",Mrs,,newportpast_html
 1950,Hereford Street,45,,Barton,Mrs,,newportpast_html
 1950,Hereford Street,46,,Beddows,Mrs,,newportpast_html
 1950,Hereford Street,47,,Allen,Arthur S,,newportpast_html
@@ -15027,7 +15027,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Highcross Lane,,,Benha,Moore,Alex,newportpast_html
 1950,Highcross Lane,,,Green Gates,Devereux,Gough,newportpast_html
 1950,Highcross Lane,,,Syracuse,Jones Mrs. FE,,newportpast_html
-1950,Highcross Lane,,Bella Vista,Alfred,Sparrow,,newportpast_html
+1950,Highcross Lane,,Bella Vista,Sparrow,Alfred,,newportpast_html
 1950,Highfield Rd,1,,Hallett,Harry Alfred,,newportpast_html
 1950,Highfield Rd,2,,Powell,Oliver,,newportpast_html
 1950,Highfield Rd,3,,Habberfield,Conway B,,newportpast_html
@@ -15837,7 +15837,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,King's Parade,7,,Head,Mrs Elizth E,,newportpast_html
 1950,King's Parade,8,,Evans,Alex EW,,newportpast_html
 1950,King's Parade,9,,Church,Cecil B,,newportpast_html
-1950,King's Parade,10,,Thomas,Granville,,newportpast_html
+1950,King's Parade,10,,Granville,Thomas,,newportpast_html
 1950,King's Parade,1,,Suter,Fredk HC,,newportpast_html
 1950,King's Parade,2,,Daymond,Herbert T,,newportpast_html
 1950,King's Parade,3,,Wright,Wm,,newportpast_html
@@ -16918,7 +16918,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lliswerry Road,9,,Millard,Sidney,,newportpast_html
 1950,Lliswerry Road,11,,Gallear,John,,newportpast_html
 1950,Lliswerry Road,13,,Killarney,Taylor William C.,,newportpast_html
-1950,Lliswerry Road,15,Fields View,Sidney,Hole,,newportpast_html
+1950,Lliswerry Road,15,Fields View,Hole,Sidney,,newportpast_html
 1950,Lliswerry Road,1,Escol Villa Site,Haslett,Mrs,,newportpast_html
 1950,Lliswerry Road,3,Escol Villa Site,Smith,John,,newportpast_html
 1950,Lliswerry Road,5,Escol Villa Site,Towhigg,Bernard,,newportpast_html
@@ -16935,7 +16935,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lliswerry Road,4,Escol Villa Site,Verrinder,Edwin,,newportpast_html
 1950,Lliswerry Road,2,Escol Villa Site,Sparry,Horace,,newportpast_html
 1950,Lliswerry Road,,,Eschol Villa,Preece,Stanley J,newportpast_html
-1950,Lliswerry Road,,Evergreen Cottage,Reginald,Binning,,newportpast_html
+1950,Lliswerry Road,,Evergreen Cottage,Binning,Reginald,,newportpast_html
 1950,Lliswerry Road,,,Elmfield,Maisey William J.,,newportpast_html
 1950,Lliswerry Road,,,Ingleside,Price Mrs.,,newportpast_html
 1950,Lliswerry Road,3,Peartree Cottages,Little,Chas,,newportpast_html
@@ -16945,7 +16945,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lliswerry Road,,,Rose Villa,Wilkinson William,,newportpast_html
 1950,Lliswerry Road,,,Holm Lea,Parsons,Alfred Wm,newportpast_html
 1950,Lliswerry Road,,,Rheims,Deidun,Frank,newportpast_html
-1950,Lliswerry Road,,Chez Nous,Francis,Hill,,newportpast_html
+1950,Lliswerry Road,,Chez Nous,Hill,Francis,,newportpast_html
 1950,Lliswerry Road,,,Denmere,Elwell,Dennis,newportpast_html
 1950,Lliswerry Road,,,Gwynfra,Allen,Alfred L,newportpast_html
 1950,Lliswerry Road,,,The Ferns,Bennett Mrs.,,newportpast_html
@@ -16983,7 +16983,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lliswerry Road,,,St Hughes,Lavin Edward,ward J,newportpast_html
 1950,Lliswerry Road,,,Francine,Nivison,Donald G,newportpast_html
 1950,Lliswerry Road,,,Croft,Thomas,Alfred L,newportpast_html
-1950,Lliswerry Road,,Rose Cottage,Henry,Williams,,newportpast_html
+1950,Lliswerry Road,,Rose Cottage,Williams,Henry,,newportpast_html
 1950,Lliswerry Road,,,,Ward John,general store,newportpast_html
 1950,Lliswerry Road,,,Rockfields,Jones,Francis,newportpast_html
 1950,Lliswerry Road,,,Great Lliswerry Farm,Thompson,"Ivor, farmer",newportpast_html
@@ -17130,7 +17130,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lloyd Street,30,,Jones,Wilfred,,newportpast_html
 1950,Lloyd Street,28,,McDonnell,Lewis J,,newportpast_html
 1950,Lloyd Street,26,,Curtis,Mrs Elizth,,newportpast_html
-1950,Lloyd Street,24,,Charles,Derrick,,newportpast_html
+1950,Lloyd Street,24,,Derrick,Charles,,newportpast_html
 1950,Lloyd Street,22,,Dixon,Ronald,,newportpast_html
 1950,Lloyd Street,20,,Collier,Fredk,,newportpast_html
 1950,Lloyd Street,18,,Edwards,Arthur,,newportpast_html
@@ -17213,7 +17213,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,London Street,68,,Fothergill,Mrs Maud,,newportpast_html
 1950,London Street,66,,Parfitt,Chas,,newportpast_html
 1950,London Street,64,,Haines,Hubert,,newportpast_html
-1950,London Street,62,,James,Aubrey,,newportpast_html
+1950,London Street,62,,Aubrey,James,,newportpast_html
 1950,London Street,60,,Bissell,Wm Jas,,newportpast_html
 1950,London Street,58,,Baise,Ernest,,newportpast_html
 1950,London Street,56,,Plaister,Wm,,newportpast_html
@@ -17287,7 +17287,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lucas Street,33,,Trickey,Robt W,,newportpast_html
 1950,Lucas Street,34,,Allman,Walter,,newportpast_html
 1950,Lucas Street,35,,Thomas,Trevor,,newportpast_html
-1950,Lyndhurst Avenue,1,,Joseph,Godfrey,,newportpast_html
+1950,Lyndhurst Avenue,1,,Godfrey,Joseph,,newportpast_html
 1950,Lyndhurst Avenue,3,,Marshall,Wilfred A,,newportpast_html
 1950,Lyndhurst Avenue,5,,Cromer,Scannell Mrs. Eleanor,,newportpast_html
 1950,Lyndhurst Avenue,7,,Valma,Torrington,Percival,newportpast_html
@@ -17335,7 +17335,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Lyndhurst Avenue,10,,Fountaine,John A,,newportpast_html
 1950,Lyndhurst Avenue,8,,Tillotson,Francis J,,newportpast_html
 1950,Lyndhurst Avenue,4,,Lyndhurst,Hobbs,Fred,newportpast_html
-1950,Lyndhurst Avenue,2,St David's,Edward,Pearce,,newportpast_html
+1950,Lyndhurst Avenue,2,St David's,Pearce,Edward,,newportpast_html
 1950,Lyne Road,1,,Jones,Wm Geo,,newportpast_html
 1950,Lyne Road,1a,,Jones,Wm,,newportpast_html
 1950,Lyne Road,2,,Roberts,Wm J,,newportpast_html
@@ -17547,7 +17547,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Maesglas Crescent,31,,Paskins,Richd H,,newportpast_html
 1950,Maesglas Crescent,33,,Mansfield,John,,newportpast_html
 1950,Maesglas Crescent,35,,Richards,Mervyn J,,newportpast_html
-1950,Maesglas Crescent,37,,Thomas,Bert,,newportpast_html
+1950,Maesglas Crescent,37,,Bert,Thomas,,newportpast_html
 1950,Maesglas Crescent,39,,Cousins,Edward,,newportpast_html
 1950,Maesglas Crescent,41,,Soan,Jas J,,newportpast_html
 1950,Maesglas Crescent,43,,Williams,Mrs F,,newportpast_html
@@ -17560,7 +17560,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Maesglas Crescent,57,,Mathias,Theo,,newportpast_html
 1950,Maesglas Crescent,59,,Thomas,Benj,,newportpast_html
 1950,Maesglas Crescent,61,,Tate,Ivor A,,newportpast_html
-1950,Maesglas Crescent,63,,Thomas,Danl,,newportpast_html
+1950,Maesglas Crescent,63,,Danl,Thomas,,newportpast_html
 1950,Maesglas Crescent,65,,Poltow,Henry J,,newportpast_html
 1950,Maesglas Crescent,67,,Chandler,Thos,,newportpast_html
 1950,Maesglas Crescent,69,,Joslin,Walter,,newportpast_html
@@ -18137,7 +18137,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Malpas (main) Rd,,,Bryn Athen,Hodgkinson Miss A,,newportpast_html
 1950,Malpas (main) Rd,,,Pentwyn,Dunk William,,newportpast_html
 1950,Malpas (main) Rd,,,Mount View,Gurney,Robt,newportpast_html
-1950,Malpas (main) Rd,,,Rees Sunny Bank,,David,newportpast_html
+1950,Malpas (main) Rd,,,Rees Sunny Bank,David,,newportpast_html
 1950,Malpas (main) Rd,,,Hillside,Woodruff Mrs. Florence G,,newportpast_html
 1950,Malpas (main) Rd,,,Coolgreany,Phillips,Colonel Walter LC,newportpast_html
 1950,Malpas (main) Rd,1,Hollybush Crescent,Fitzgerald,Richd,Hairdresser,newportpast_html
@@ -18214,7 +18214,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Malpas (main) Rd,,,Cherry Tree Cottage,Powell Thomas,Herbert,newportpast_html
 1950,Malpas (main) Rd,,,,Powell Thomas,"Herbert, proprietor, Cherry Tree Nursery",newportpast_html
 1950,Malpas (main) Rd,,,Oaklands Farm,Taylor William,"Owen, refreshment rooms",newportpast_html
-1950,Malpas (main) Rd,,,John,Conti,,newportpast_html
+1950,Malpas (main) Rd,,,Conti,John,,newportpast_html
 1950,Malpas (main) Rd,,,White Lodge,Davison Mrs. Enid,,newportpast_html
 1950,Malpas (main) Rd,,,Grey Stones,Lewis,Brinley,newportpast_html
 1950,Malpas (main) Rd,,,Hyfryd Le,Elliston William,Henry A,newportpast_html
@@ -18232,7 +18232,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Malpas (main) Rd,,"The Woodlands, Flats",,Wells,Alfred Gwyn,newportpast_html
 1950,Malpas (main) Rd,,"The Woodlands, Flats",,Cowell,Douglas Walter,newportpast_html
 1950,Malpas (main) Rd,,"The Woodlands, Flats",,Jenkins Mrs. FFB,,newportpast_html
-1950,Malpas (main) Rd,,"The Woodlands, Flats",Edwin,Quick,,newportpast_html
+1950,Malpas (main) Rd,,"The Woodlands, Flats",Quick,Edwin,,newportpast_html
 1950,Malpas (main) Rd,,"The Woodlands, Flats",,Woodliff Mrs. Mary,,newportpast_html
 1950,Malpas (main) Rd,,,South Woodlands,Lamont,John,newportpast_html
 1950,Malpas (main) Rd,,,Parc-y-Prior,Steer,Mrs E Pemberton,newportpast_html
@@ -18366,7 +18366,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Malpas Road,93,,Waggett,Mrs,,newportpast_html
 1950,Malpas Road,95,,Mogford,Alfred,,newportpast_html
 1950,Malpas Road,97,,Mogford,Ivor John,,newportpast_html
-1950,Malpas Road,99,,Thomas,Absolom,,newportpast_html
+1950,Malpas Road,99,,Absolom,Thomas,,newportpast_html
 1950,Malpas Road,101,,Harris,Thos John,,newportpast_html
 1950,Malpas Road,103,,Irvine,Mrs,,newportpast_html
 1950,Malpas Road,105,,Hawes,Mrs Lilian May,general store,newportpast_html
@@ -19266,7 +19266,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Melfort Road,21,,Gardner,Mrs,,newportpast_html
 1950,Melfort Road,23,,Gulley,Donald,,newportpast_html
 1950,Melfort Road,25,,The Gnoll,Strickland,Alfred Robt,newportpast_html
-1950,Melfort Road,27,Amberley,Leonard,Wilks,,newportpast_html
+1950,Melfort Road,27,Amberley,Wilks,Leonard,,newportpast_html
 1950,Melfort Road,29,,Fields View,Stone,Cecil A,newportpast_html
 1950,Melfort Road,31,Hill Crest,Kenneth,Rhodes,,newportpast_html
 1950,Melfort Road,33,,Price,Percival J,,newportpast_html
@@ -19487,8 +19487,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Mendalgief Road,140,,Hazeldene,Carpenter W.E.,,newportpast_html
 1950,Mendalgief Road,142,,Sandhurst,Allum Mrs.,,newportpast_html
 1950,Mendalgief Road,144,,Thomas,David R,,newportpast_html
-1950,Mendalgief Road,146,High Mead,Reginald,Berry,,newportpast_html
-1950,Mendalgief Road,148,Bryn House,Philip,Collins,,newportpast_html
+1950,Mendalgief Road,146,High Mead,Berry,Reginald,,newportpast_html
+1950,Mendalgief Road,148,Bryn House,Collins,Philip,,newportpast_html
 1950,Mendalgief Road,150,,Mosul,Flynn William,,newportpast_html
 1950,Mendalgief Road,152,,Locarno,Lane A.,,newportpast_html
 1950,Mendalgief Road,154,Reginald House,Deloraine,Dunn,,newportpast_html
@@ -19526,7 +19526,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Mendalgief Road,25,,Bird,FA,"FA & RF Bird, builder",newportpast_html
 1950,Mendalgief Road,23,,Jones,Ieuan,,newportpast_html
 1950,Mendalgief Road,21,,Bowdler,Arthur J,,newportpast_html
-1950,Merlin Crescent,1,The Mount,Horace,Ireland,,newportpast_html
+1950,Merlin Crescent,1,The Mount,Ireland,Horace,,newportpast_html
 1950,Merlin Crescent,3,,The Croft,Adams,Robt G,newportpast_html
 1950,Merlin Crescent,5,Ernest Cottage,Kempsey,Reynolds,,newportpast_html
 1950,Merlin Crescent,7,,Lenith,Hambly William T.,,newportpast_html
@@ -19779,7 +19779,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Milton Road,4,,Bertie,Jas,,newportpast_html
 1950,Milton Road,2,,Slocombe,Sidney,,newportpast_html
 1950,Morden Road,1a,,Morden House,Martin,Alex M,newportpast_html
-1950,Morden Road,1,The Glynn,Walter,Parry,,newportpast_html
+1950,Morden Road,1,The Glynn,Parry,Walter,,newportpast_html
 1950,Morden Road,2,,Calindo House,Holtham Charles,,newportpast_html
 1950,Morden Road,3,,Scannell,Nelson C,,newportpast_html
 1950,Morden Road,4,,Squires,Miss Minnie,,newportpast_html
@@ -19977,7 +19977,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Mountjoy Place,1,,Williams,Mrs EM,,newportpast_html
 1950,Mountjoy Place,1,,Warren,Mrs M,,newportpast_html
 1950,Mountjoy Place,2,,Berry,Frank,,newportpast_html
-1950,Mountjoy Place,3,,Thomas,Misses,,newportpast_html
+1950,Mountjoy Place,3,,Misses,Thomas,,newportpast_html
 1950,Mountjoy Place,4,,Thomas,Wm John,,newportpast_html
 1950,Mountjoy Place,5,,Ayland,Lionel,,newportpast_html
 1950,Mountjoy Place,5,,Morgan,John,,newportpast_html
@@ -20059,12 +20059,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Nash Road,38,,Silverdale,Hill William,,newportpast_html
 1950,Nash Road,,,40. Clyst Peveril,Cammies Thomas,,newportpast_html
 1950,Nash Road,42,,Rocklands,Bowen Charles,,newportpast_html
-1950,Nash Road,44,Blair Gowre,Abraham,Eaton,,newportpast_html
+1950,Nash Road,44,Blair Gowre,Eaton,Abraham,,newportpast_html
 1950,Nash Road,46,,Shirley,Walton Samuel,,newportpast_html
 1950,Nash Road,48,,Tipton,Dalton,Bernard,newportpast_html
-1950,Nash Road,50,Berwyn,Sidney,Stephens,,newportpast_html
+1950,Nash Road,50,Berwyn,Stephens,Sidney,,newportpast_html
 1950,Nash Road,52,,Walkley,North John R.,,newportpast_html
-1950,Nash Road,54,Tranmere,Albert,Underwood,,newportpast_html
+1950,Nash Road,54,Tranmere,Underwood,Albert,,newportpast_html
 1950,Nash Road,56,,Fields View,Edwards William T.,,newportpast_html
 1950,Nash Road,58,,Belvoir,Whittaker William A.,,newportpast_html
 1950,Nash Road,1,,Arnold,John DA,,newportpast_html
@@ -20214,7 +20214,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Nash Road,75,,St Nazaire,Henny George E.,,newportpast_html
 1950,Nash Road,73,St Ives,Cyril,Betteridge,,newportpast_html
 1950,Nash Road,71,,Melville,Morris,John,newportpast_html
-1950,Nash Road,69,Cordale,Frank,Beech,,newportpast_html
+1950,Nash Road,69,Cordale,Beech,Frank,,newportpast_html
 1950,Nash Road,67,,Edonsor,Clarke Mrs. K,,newportpast_html
 1950,Nash Road,65,Harold Cottage,Ladymoor,Jeavons,,newportpast_html
 1950,Nash Road,63,,Cotterill,Kenneth H,,newportpast_html
@@ -20251,7 +20251,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Nash Road,,,,Twiggs,"Ivor, secretary, Lliswerry & Nash Constitutional Club",newportpast_html
 1950,Neston Road,1,,Moss,Maurice,,newportpast_html
 1950,Neston Road,3,,Denewood,Morris William,,newportpast_html
-1950,Neston Road,5,The Gables,Edward,Elliott,,newportpast_html
+1950,Neston Road,5,The Gables,Elliott,Edward,,newportpast_html
 1950,Neston Road,7,,Tarkwa,Watts Thomas,,newportpast_html
 1950,Neston Road,9,,Montrose,Rogers Mrs. Cottage,,newportpast_html
 1950,Neston Road,11,,Nyeaidd,Meachen Thomas,,newportpast_html
@@ -20428,9 +20428,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Oakfield Road,2,,Mackay,Wm,"MB, Ch B, physician & surgeon (surgery)",newportpast_html
 1950,Oakfield Road,4,,Willmett,Miss LM,,newportpast_html
 1950,Oakfield Road,6,,Duckham,FA Brice,,newportpast_html
-1950,Oakfield Road,8,Ty Melyn,John,Townsend,,newportpast_html
+1950,Oakfield Road,8,Ty Melyn,Townsend,John,,newportpast_html
 1950,Oakfield Road,8,,Ty Melyn,Chapman Thomas,,newportpast_html
-1950,Oakfield Road,8,Ty Melyn,Reginald,Dent,,newportpast_html
+1950,Oakfield Road,8,Ty Melyn,Dent,Reginald,,newportpast_html
 1950,Oakfield Road,10,,Tynemouth,Cartwright,Geoffrey,newportpast_html
 1950,Oakfield Road,10,,Tynemouth,Alcock,Peter,newportpast_html
 1950,Oakfield Road,18,,Glen View,Fulton,Keith J,newportpast_html
@@ -20601,7 +20601,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Old Cardiff Road,,,Trevethin,Gale,Ernest,newportpast_html
 1950,Old Cardiff Road,,,Langley,Robins Mrs.,,newportpast_html
 1950,Old Cardiff Road,,,St Clears,Diddams Mrs.,,newportpast_html
-1950,Old Cardiff Road,,Halmore,John,Waite,,newportpast_html
+1950,Old Cardiff Road,,Halmore,Waite,John,,newportpast_html
 1950,Old Cardiff Road,,,Cartref,Francis T.,,newportpast_html
 1950,Old Cardiff Road,,,Fairmeade,Larcombe,Maurice,newportpast_html
 1950,Old Cardiff Road,,,Plas Isa,Emms William,insurance agent,newportpast_html
@@ -20746,7 +20746,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Orchard Street,56,,Chilcott,AE,,newportpast_html
 1950,Orchard Street,54,,Hurford,Geo,,newportpast_html
 1950,Orchard Street,52,,Egan,Mrs Rose,,newportpast_html
-1950,Orchard Street,50,,Francis,Tudor,,newportpast_html
+1950,Orchard Street,50,,Tudor,Francis,,newportpast_html
 1950,Orchard Street,48,,Hughes,Robt,,newportpast_html
 1950,Orchard Street,46,,Ashton,Raymond,,newportpast_html
 1950,Orchard Street,44,,Price,Wm Robt,,newportpast_html
@@ -21647,7 +21647,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Park Square,39,,Vacara,Jas,,newportpast_html
 1950,Park Square,40,,Wildy,Mrs Mary M,,newportpast_html
 1950,Parkfield Place,,,Coniston,Marsden William W.,,newportpast_html
-1950,Parkfield Place,,Lynmouth,Herbert,Richards,,newportpast_html
+1950,Parkfield Place,,Lynmouth,Richards,Herbert,,newportpast_html
 1950,Parry Drive,1,,Harvey,Chas,,newportpast_html
 1950,Parry Drive,3,,White,Alfred EH,,newportpast_html
 1950,Parry Drive,5,,Murison,Fred,,newportpast_html
@@ -21759,7 +21759,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Penylan Rd,3,,Sherwood,Watson Thomas,,newportpast_html
 1950,Penylan Rd,5,,Maritzburg,Brown,Leonard G,newportpast_html
 1950,Penylan Rd,7,,Morgan,Wm,,newportpast_html
-1950,Penylan Rd,9,Millmore,Walter,Codlin,,newportpast_html
+1950,Penylan Rd,9,Millmore,Codlin,Walter,,newportpast_html
 1950,Penylan Rd,11,,Larcombe,Kenneth,,newportpast_html
 1950,Penylan Rd,13,,Brown,Fredk,,newportpast_html
 1950,Penylan Rd,15,,Grubb,Leslie J,,newportpast_html
@@ -21767,7 +21767,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Penylan Rd,19,Vaynor,Raymond,Ashwin,,newportpast_html
 1950,Penylan Rd,21,,The Oaks,Smith,Norman T,newportpast_html
 1950,Penylan Rd,23,,The Crest,Bevan,Joseph W,newportpast_html
-1950,Penylan Rd,25,Wyndcliffe,Ernest,Halford,,newportpast_html
+1950,Penylan Rd,25,Wyndcliffe,Halford,Ernest,,newportpast_html
 1950,Penylan Rd,27,,Melita,Gray James W.,,newportpast_html
 1950,Penylan Rd,29,,Hughes,Wm J,,newportpast_html
 1950,Penylan Rd,31,,West Holme,Williams Thomas,,newportpast_html
@@ -21809,8 +21809,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Pill Mawr Rd,4,,Tingley,Robt John,,newportpast_html
 1950,Pill Mawr Rd,5,,Icke,Francis Fredk,,newportpast_html
 1950,Pill Mawr Rd,,,Berkeley House,Baker Mrs. F,,newportpast_html
-1950,Pill Mawr Rd,,Walnut Tree Cottage,Joseph,Lewis,,newportpast_html
-1950,Pill Mawr Rd,,Myrtle House,Henry,Dally,,newportpast_html
+1950,Pill Mawr Rd,,Walnut Tree Cottage,Lewis,Joseph,,newportpast_html
+1950,Pill Mawr Rd,,Myrtle House,Dally,Henry,,newportpast_html
 1950,Pill Mawr Rd,,,Chelfridge House,Parker Mrs. F,,newportpast_html
 1950,Pill Mawr Rd,,Myrtle Cottage,Arthur,Workman,,newportpast_html
 1950,Pill Mawr Rd,,,Fern Cottage,Farr Thomas,,newportpast_html
@@ -21922,7 +21922,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Bishpool Lane,66,Bishpool Estate,Thomas,Ronald C,,newportpast_html
 1950,Bishpool Lane,67,Bishpool Estate,Cunningham,Mrs E,,newportpast_html
 1950,Bishpool Lane,69,Bishpool Estate,Rose,Victor Thos,,newportpast_html
-1950,Bishpool Lane,70,Bishpool Estate,Thomas,Oswald,,newportpast_html
+1950,Bishpool Lane,70,Bishpool Estate,Oswald,Thomas,,newportpast_html
 1950,Bishpool Lane,71,Bishpool Estate,Palmer,Mrs MG,,newportpast_html
 1950,Bishpool Lane,72,Bishpool Estate,Lawless,Jack,,newportpast_html
 1950,Bishpool Lane,73,Bishpool Estate,Beardmore,Fredk,,newportpast_html
@@ -22013,7 +22013,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Portland Street,16,,Ryder,John,,newportpast_html
 1950,Portland Street,17,,Lowe,Geo,,newportpast_html
 1950,Portland Street,19,,White,Miss M,general store,newportpast_html
-1950,Portland Street,20,,Thomas,Eric,,newportpast_html
+1950,Portland Street,20,,Eric,Thomas,,newportpast_html
 1950,Portland Street,21,,Deakin,John S,,newportpast_html
 1950,Portland Street,22,,Lewis,Chas Henry,,newportpast_html
 1950,Portland Street,23,,Jenkins,Mrs SA,,newportpast_html
@@ -22660,7 +22660,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Queen's Close,23,,Highgrove,Thain Mrs.,,newportpast_html
 1950,Queen's Close,25,,Mogford,Ivor Jas,,newportpast_html
 1950,Queen's Close,27,,Norton,Drewett Mrs. EJ,,newportpast_html
-1950,Queen's Close,29,Eleanor House,Stanley,Jones,,newportpast_html
+1950,Queen's Close,29,Eleanor House,Jones,Stanley,,newportpast_html
 1950,Queen's Close,31,,Roche,J Leo,,newportpast_html
 1950,Queen's Close,33,,Bonar,Peter,,newportpast_html
 1950,Queen's Close,35,,Turberville,Wm Edmund,,newportpast_html
@@ -22685,7 +22685,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Queen's Close,2,,Springfield,Williams Mrs.,,newportpast_html
 1950,Queen's Close,1,,Aldridge,John Henry,,newportpast_html
 1950,Queen's Close,3,,Jones,Chas,,newportpast_html
-1950,Queen's Close,5,,Francis,Misses,,newportpast_html
+1950,Queen's Close,5,,Misses,Francis,,newportpast_html
 1950,Queen's Close,7,,Davies,Benj John,,newportpast_html
 1950,Queen's Close,9,,Thompson,David C,,newportpast_html
 1950,Queen's Close,11,,Weston,Victor Geo,,newportpast_html
@@ -23030,7 +23030,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Rankine Close,12,,Roberts,Herbert,,newportpast_html
 1950,Redbrook Road,1,,Shelsley,Elliott,Ernest,newportpast_html
 1950,Redbrook Road,3,,Hafod-y-Bryn,Edwards,Lewis,newportpast_html
-1950,Redbrook Road,5,Fair Oak,Harold,Deacon,,newportpast_html
+1950,Redbrook Road,5,Fair Oak,Deacon,Harold,,newportpast_html
 1950,Redbrook Road,7,,Woodcroft,Ray,Walter A,newportpast_html
 1950,Redbrook Road,9,,Pritchard,Norman D,,newportpast_html
 1950,Redbrook Road,11,,Lawton,Fred,,newportpast_html
@@ -23192,7 +23192,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Richmond Road,33,Alvington,Morris,Black,,newportpast_html
 1950,Richmond Road,35,,Williams,John,,newportpast_html
 1950,Richmond Road,37,,Hando,Frank K,,newportpast_html
-1950,Richmond Road,39,The Wake,John,Heward,,newportpast_html
+1950,Richmond Road,39,The Wake,Heward,John,,newportpast_html
 1950,Richmond Road,41,,Freeman,Mrs CE,,newportpast_html
 1950,Richmond Road,43,,Cliftonville,Jones,Wallis Spencer,newportpast_html
 1950,Richmond Road,45,,Pen Cefn,Evans Mrs.,,newportpast_html
@@ -23297,7 +23297,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Ridgeway,17,,Lyndhurst,Kerr,Kenneth B,newportpast_html
 1950,Ridgeway,19,,Martin,Wm F,,newportpast_html
 1950,Ridgeway,21,,Williams,Robt H,,newportpast_html
-1950,Ridgeway,23,Ravenstone,Reginald,Gunn,,newportpast_html
+1950,Ridgeway,23,Ravenstone,Gunn,Reginald,,newportpast_html
 1950,Ridgeway,25,,Haverford,Morris,Hubert,newportpast_html
 1950,Ridgeway,27,Archibald Cottage,Perivale,Bell,,newportpast_html
 1950,Ridgeway,29,,Avonleigh,Andrews,Ernest G,newportpast_html
@@ -23561,7 +23561,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Ridgeway Avenue,17,,Lyndhurst,Kerr,Kenneth B,newportpast_html
 1950,Ridgeway Avenue,19,,Martin,Wm F,,newportpast_html
 1950,Ridgeway Avenue,21,,Williams,Robt H,,newportpast_html
-1950,Ridgeway Avenue,23,Ravenstone,Reginald,Gunn,,newportpast_html
+1950,Ridgeway Avenue,23,Ravenstone,Gunn,Reginald,,newportpast_html
 1950,Ridgeway Avenue,25,,Haverford,Morris,Hubert,newportpast_html
 1950,Ridgeway Avenue,27,Archibald Cottage,Perivale,Bell,,newportpast_html
 1950,Ridgeway Avenue,29,,Avonleigh,Andrews,Ernest G,newportpast_html
@@ -23839,9 +23839,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Ringwood Avenue,19,,Milford,Attwood,Henry E,newportpast_html
 1950,Ringwood Avenue,17,,Kowloon,Hatton Mrs. MJ,,newportpast_html
 1950,Ringwood Avenue,15,,Iscoed,Jones John T.,,newportpast_html
-1950,Ringwood Avenue,13,Glen Rosa,Stanley,King,,newportpast_html
+1950,Ringwood Avenue,13,Glen Rosa,King,Stanley,,newportpast_html
 1950,Ringwood Avenue,11,,Wood View,Eaves R.,,newportpast_html
-1950,Ringwood Avenue,9,,Jones Ogwen Bank,,David,newportpast_html
+1950,Ringwood Avenue,9,,Jones Ogwen Bank,David,,newportpast_html
 1950,Ringwood Avenue,7,,Saunton,Bell,Gordon G,newportpast_html
 1950,Ringwood Avenue,5,,Tiverton,Brown,Wallace I,newportpast_html
 1950,Ringwood Avenue,3,,Coniston,Gorwood Thomas,Cottage,newportpast_html
@@ -23878,7 +23878,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Risca Road,65,,Cromwell,Ivor,,newportpast_html
 1950,Risca Road,67,,Linton,Clifford,,newportpast_html
 1950,Risca Road,69,,Scriven,Leonard,,newportpast_html
-1950,Risca Road,71,,Thomas,Alan,,newportpast_html
+1950,Risca Road,71,,Alan,Thomas,,newportpast_html
 1950,Risca Road,73,,Morgan,Mrs Isabella,,newportpast_html
 1950,Risca Road,75,,Dufner,Misses,,newportpast_html
 1950,Risca Road,77,,Yetholm,Fisher Mrs. E,,newportpast_html
@@ -24621,7 +24621,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,St. Anne's Crescent,1,,Keynsham,Townsend,Arthur,newportpast_html
 1950,St. Anne's Crescent,2,,Spring Dale,Hewinson,Cyril T,newportpast_html
 1950,St. Bride's Crescent,1,,Elms,Albert E,,newportpast_html
-1950,St. Bride's Crescent,2,Glen View,Alfred,Perkins,,newportpast_html
+1950,St. Bride's Crescent,2,Glen View,Perkins,Alfred,,newportpast_html
 1950,St. Bride's Crescent,3,,Ardington,Davies,Bertram G,newportpast_html
 1950,St. Bride's Crescent,4,,Ashperton,Stacey,Garrard,newportpast_html
 1950,St. Bride's Crescent,5,,Tryweryn,Granger,Robt O,newportpast_html
@@ -24859,7 +24859,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,St. Julian's Avenue,4,,Noad,Clarence W,,newportpast_html
 1950,St. Julian's Avenue,6,,Turberville,Mrs Mary,,newportpast_html
 1950,St. Julian's Avenue,8,,Melrose,Brown William T.,,newportpast_html
-1950,St. Julian's Avenue,10,East View,Walter,Waters,,newportpast_html
+1950,St. Julian's Avenue,10,East View,Waters,Walter,,newportpast_html
 1950,St. Julian's Avenue,12,,Lewis,Mrs Kathleen,,newportpast_html
 1950,St. Julian's Avenue,14,,Gwynfa,Wood Mrs. A,,newportpast_html
 1950,St. Julian's Avenue,16,Oswald House,Ramilies,Rich,,newportpast_html
@@ -24987,7 +24987,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,St. Julian's Avenue,29,Jesse House,White Friars,Smith,,newportpast_html
 1950,St. Julian's Avenue,27,Cyril House,Retreat,Bosley,,newportpast_html
 1950,St. Julian's Avenue,25,,Poole,Mrs,,newportpast_html
-1950,St. Julian's Avenue,23,,Hill,Phillip JR,,newportpast_html
+1950,St. Julian's Avenue,23,,"Hill, Jun.",Phillip,,newportpast_html
 1950,St. Julian's Avenue,21,,Jones,John,,newportpast_html
 1950,St. Julian's Avenue,19,,Inglenook,Brinkworth,Albert,newportpast_html
 1950,St. Julian's Avenue,17,,Angell,Thos,,newportpast_html
@@ -25006,7 +25006,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,St. Mark's Crescent,,,,Phillips,"& Sons Ltd, brewers (stores)",newportpast_html
 1950,St. Mark's Crescent,1,,Ciceri,Leo J,,newportpast_html
 1950,St. Mark's Crescent,3,,Davies,Geo,,newportpast_html
-1950,St. Mark's Crescent,5,Avallon,Arthur,Weeks,,newportpast_html
+1950,St. Mark's Crescent,5,Avallon,Weeks,Arthur,,newportpast_html
 1950,St. Mark's Crescent,7,,Stanton,Edwin A,,newportpast_html
 1950,St. Mark's Crescent,9,,Wadley,Alfred John,,newportpast_html
 1950,St. Mark's Crescent,11,,Barefoot,John Jacob,,newportpast_html
@@ -25296,9 +25296,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Scard Street,7,,Elworthy,Wm J,,newportpast_html
 1950,Scard Street,8,,Banks,David,,newportpast_html
 1950,Scard Street,9,,Bader,Clifford,,newportpast_html
-1950,School Lane,,School House,John,Childs,,newportpast_html
+1950,School Lane,,School House,Childs,John,,newportpast_html
 1950,Scott Close,1,,Travers,Christopher,,newportpast_html
-1950,Scott Close,2,,Thomas,Godfrey,,newportpast_html
+1950,Scott Close,2,,Godfrey,Thomas,,newportpast_html
 1950,Scott Close,3,,Pomroy,Geo,,newportpast_html
 1950,Scott Close,4,,Hennessey,John,,newportpast_html
 1950,Scott Close,5,,Jones,Arthur,,newportpast_html
@@ -25559,7 +25559,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Sims Square,8,,Hopkins,Phillip,,newportpast_html
 1950,Sims Square,6,,Wyllie,Jas,,newportpast_html
 1950,Sims Square,4,,Fowler,Jack,,newportpast_html
-1950,Sims Square,2,,Thomas,Eric,,newportpast_html
+1950,Sims Square,2,,Eric,Thomas,,newportpast_html
 1950,Skinner Lane,,,,Weston,"Arthur, Olympia Garage",newportpast_html
 1950,Skinner Street,2,,N Ltd Tovey,,tobacconists,newportpast_html
 1950,Skinner Street,3,,Albert Ltd Lonnon,,Tailors,newportpast_html
@@ -25780,7 +25780,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Somerton Road,74,,Weare,Arthur,,newportpast_html
 1950,Somerton Road,76,,Hughes,Arthur,The King Public House,newportpast_html
 1950,Somerton Road,,,Reen Cottages,Fullwood Thomas,,newportpast_html
-1950,Somerton Road,,Kia Ora,Frank,Taylor,,newportpast_html
+1950,Somerton Road,,Kia Ora,Taylor,Frank,,newportpast_html
 1950,Somerton Road,,,Reen Cottages,Johnson William,,newportpast_html
 1950,Somerton Road,,,Reen Cottages,Lewis,John,newportpast_html
 1950,Somerton Road,,,Cartref Melus,Miles William,,newportpast_html
@@ -26596,7 +26596,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Summerhill Avenue,36,,Davies,Joseph F,,newportpast_html
 1950,Summerhill Avenue,38,,Lloyd,Miss Olwen,,newportpast_html
 1950,Summerhill Avenue,40,,Sutton,Alfred M,,newportpast_html
-1950,Summerhill Avenue,42,,Thomas,Ralph,,newportpast_html
+1950,Summerhill Avenue,42,,Ralph,Thomas,,newportpast_html
 1950,Summerhill Avenue,44,,Howells,Mrs MJ,,newportpast_html
 1950,Summerhill Avenue,46,,Ltd Taylor,,bakers,newportpast_html
 1950,Summerhill Avenue,37,,Radford,Henry,,newportpast_html
@@ -26627,7 +26627,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Summerhill Avenue,,,Glencoe,Hunt Edward,win Arthur,newportpast_html
 1950,Summerhill Avenue,,,Anthony,Middlemiss William,,newportpast_html
 1950,Summerhill Avenue,,,Sixth House,Jenkins,Vivian,newportpast_html
-1950,Summerhill Avenue,,,Evans High Bank,,Trevor,newportpast_html
+1950,Summerhill Avenue,,,Evans High Bank,Trevor,,newportpast_html
 1950,Summerhill Avenue,,,Maryvale,Cankett,Roy,newportpast_html
 1950,Summerhill Avenue,,,Kingsley,Derham William R.,,newportpast_html
 1950,Summerhill Avenue,,Hill Crest,Winfield,Joseph,,newportpast_html
@@ -26902,7 +26902,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Tennyson Road,56,,Hampton,Harry,,newportpast_html
 1950,Tennyson Road,58,,John,Harald D,,newportpast_html
 1950,Tennyson Road,60,,Maryland,Hancock Mrs. E,,newportpast_html
-1950,Tennyson Road,62,Crohamhurst,Stanley,Laurence,,newportpast_html
+1950,Tennyson Road,62,Crohamhurst,Laurence,Stanley,,newportpast_html
 1950,Tennyson Road,64,,The Rest,Nelson John W.,,newportpast_html
 1950,Tennyson Road,66,,Jones,Jas Saml,,newportpast_html
 1950,Tennyson Road,68,,Condor,Smith Samuel,Cottage,newportpast_html
@@ -26995,7 +26995,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Thompson Avenue,102,,Medway,Carter,"Mrs N, SRN, SCM, midwife",newportpast_html
 1950,Thompson Avenue,100,,Edwards,Wm,,newportpast_html
 1950,Thompson Avenue,98,,Barton,Fredk,,newportpast_html
-1950,Thompson Avenue,96,Willowdene,Horace,Watkins,,newportpast_html
+1950,Thompson Avenue,96,Willowdene,Watkins,Horace,,newportpast_html
 1950,Thompson Avenue,94,,Colwell,Coldrick William C.,,newportpast_html
 1950,Thompson Avenue,92,,Elaine,Pearce,Leslie,newportpast_html
 1950,Thompson Avenue,90,,Tarnock,Cooper William,,newportpast_html
@@ -27024,7 +27024,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Thompson Avenue,44,,Baker,Harold V,window cleaner,newportpast_html
 1950,Thompson Avenue,42,,Regina,Southern,Reginald,newportpast_html
 1950,Thompson Avenue,40,Albert Cottage,Saham Toney,Mickleborough,,newportpast_html
-1950,Thompson Avenue,38,Lorna Doone,John,Davies,,newportpast_html
+1950,Thompson Avenue,38,Lorna Doone,Davies,John,,newportpast_html
 1950,Thompson Avenue,36,,Glenwood,Cox,Albert,newportpast_html
 1950,Thompson Avenue,34,,Thomas,David J,,newportpast_html
 1950,Thompson Avenue,24,,Cordale,Kenny,Alfred R,newportpast_html
@@ -27255,7 +27255,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Tredegar Street,,,,Price,"GL, wool merchants",newportpast_html
 1950,Tredegar Street,,,,Newcombe,"Brothers Ltd, agricultural merchants &c",newportpast_html
 1950,Tregare Street,,,,Tucker,"Brothers, builders",newportpast_html
-1950,Tregare Street,1,,Hockey,Mrs SR,,newportpast_html
+1950,Tregare Street,1,,"Hockey, Sen.",Mrs,,newportpast_html
 1950,Tregare Street,2,,Harrison,Vernon,,newportpast_html
 1950,Tregare Street,,,,Williams,"EJ, baker",newportpast_html
 1950,Tregare Street,3,,Shellard,Fred,,newportpast_html
@@ -27294,7 +27294,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Trostron Rd,47,,St Clement's,Farmer William,,newportpast_html
 1950,Trostron Rd,49,,Brynern,Homfray,Vincent,newportpast_html
 1950,Trostron Rd,51,,Carmingle,Jones,E Gordon,newportpast_html
-1950,Trostron Rd,53,Meadow View,Joseph,Edwards,,newportpast_html
+1950,Trostron Rd,53,Meadow View,Edwards,Joseph,,newportpast_html
 1950,Trostron Rd,1,Old Cottages,Wynn,WTG,,newportpast_html
 1950,Trostron Rd,2,Old Cottages,Griffin,Frank,,newportpast_html
 1950,Trostron Rd,4,Old Cottages,Griffin,Richd,,newportpast_html
@@ -28174,7 +28174,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Wednesbury Street,8,,Rogers,Geo,,newportpast_html
 1950,Wednesbury Street,6,,Lane,Mrs M,,newportpast_html
 1950,Wednesbury Street,4,,Cheadle,Stephen,,newportpast_html
-1950,Wednesbury Street,2,,James,Noah,,newportpast_html
+1950,Wednesbury Street,2,,Noah,James,,newportpast_html
 1950,Wells Close,2,,Pope,Jacob,,newportpast_html
 1950,Wells Close,4,,Inker,Herbert E,,newportpast_html
 1950,Wells Close,6,,Dyer,Chas,,newportpast_html
@@ -28424,7 +28424,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Westville Road,2,,Bell,Algar W,,newportpast_html
 1950,Westville Road,3,,Brown,Joseph S,,newportpast_html
 1950,Westville Road,4,,Ogbe,Gill Mrs. FE,,newportpast_html
-1950,Westville Road,5,Meldon,Joseph,Job,,newportpast_html
+1950,Westville Road,5,Meldon,Job,Joseph,,newportpast_html
 1950,Westville Road,6,Charnwood,Davis,Frank,,newportpast_html
 1950,Wharf Road,1,,Rose,Wilfred,,newportpast_html
 1950,Wharf Road,3,,Rose,Miss Amelia,,newportpast_html
@@ -28956,7 +28956,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Woodland Park Road,22,,Nancekievill,Wm A,,newportpast_html
 1950,Woodland Park Road,20,,Ogle,Saml Chas,,newportpast_html
 1950,Woodland Park Road,18,,Symonds,Stanley R,plumber,newportpast_html
-1950,Woodland Park Road,16,,James,Willie,,newportpast_html
+1950,Woodland Park Road,16,,Willie,James,,newportpast_html
 1950,Woodland Park Road,14,,Spicer,Herbert,,newportpast_html
 1950,Woodland Park Road,12,,Wyedene,Harding,Bertram S,newportpast_html
 1950,Woodland Park Road,10,,gammon,Hubert W,,newportpast_html
@@ -29005,7 +29005,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Woodland Road,51,,Watson,Michael,,newportpast_html
 1950,Woodland Road,52,,Poynton,Wm H,,newportpast_html
 1950,Woodland Road,53,,Hunt,Reginald CA,,newportpast_html
-1950,Woodland Road,54,,Thomas,Melville,,newportpast_html
+1950,Woodland Road,54,,Melville,Thomas,,newportpast_html
 1950,Woodland Road,55,,James,Edgar,,newportpast_html
 1950,Woodland Road,57,,Collins,Chas,,newportpast_html
 1950,Woodland Road,58,,Pullen,Fredk,,newportpast_html
