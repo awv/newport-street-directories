@@ -4121,7 +4121,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Christchurch Road,C 3,,J. C.,St. Elmo,Williams,vision_ocr
 1917,Christchurch Road,C 3,,James,South view,Dowen,vision_ocr
 1917,Christchurch Road,C 3,,Edward O.,Lessie,Heath,vision_ocr
-1917,Christchurch Road,C 3,,Alverstoke,Mrs.,Waters,vision_ocr
+1917,Christchurch Road,C 3,Alverstoke,Waters,Mrs.,,vision_ocr
 1917,Christchurch Road,C 3,,Samuel,Pen-y-Bryn,Hale,vision_ocr
 1917,Christchurch Road,C 3,,Alfred,Dundas,Parlo,vision_ocr
 1917,Christchurch Road,C 3,,R.,Wyndcliff,Williams,vision_ocr
@@ -17540,7 +17540,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Wharf Road,66,,Moore,Charles,,vision_ocr
 1917,Wharf Road,64,,Harris,Fredk.,,vision_ocr
 1917,Wharf Road,62,,Sheppard,Mrs. Elizabeth,,vision_ocr
-1917,Wharf Road,60,,Homfray,,Arthur Vincent,vision_ocr
+1917,Wharf Road,60,,Homfray,Arthur Vincent,,vision_ocr
 1917,Wharf Road,58,,Henry,Groom,,vision_ocr
 1917,Wharf Road,56,,Pewtner,Geo.,,vision_ocr
 1917,Wharf Road,54,,Richards,Wm. H.,,vision_ocr

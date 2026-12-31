@@ -2207,9 +2207,9 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 50416,tier2_cross_year_verified,1893,Dos Road,25,Thomas,John,Carpenter
 50436,tier2_cross_year_verified,1893,Dos Road,44,James,John,Shopkeeper
 50447,tier3_ambiguous,1893,Duckpool Road,11,Morgan,Thomas,Bootmaker
-50515,tier3_ambiguous,1893,Duke Street,74,Morgan,Frederick,Butcher
-50570,tier3_ambiguous,1893,Duke Street,126,Morgan,Richard,Assur. Agent
-50575,tier3_ambiguous,1893,Duke Street,132,Morgan,Henry,signalman
+50515,tier3_ambiguous,1893,Duckpool Road,74,Morgan,Frederick,Butcher
+50570,tier3_ambiguous,1893,Duckpool Road,126,Morgan,Richard,Assur. Agent
+50575,tier3_ambiguous,1893,Duckpool Road,132,Morgan,Henry,signalman
 50623,tier3_ambiguous,1893,Durham Road,51,Howell,William,Baller
 50646,tier3_ambiguous,1893,Durham Road,91,Thomas,William,Policeman
 50653,tier3_ambiguous,1893,Durham Road,98,Hughes,William,
@@ -3654,7 +3654,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 88086,tier2_cross_year_verified,1898,Victoria Avenue,46,James,Thomas,Tailor
 88088,tier3_ambiguous,1898,Victoria Avenue,50,Rees,John,
 88092,tier3_ambiguous,1898,Victoria Avenue,54,Herbert,David,
-88249,tier3_ambiguous,1898,Vivian Road,20,Thomas,John,Sawyer
+88249,tier2_cross_year_verified,1898,Vivian Road,20,Thomas,John,Sawyer
 88272,tier3_ambiguous,1898,Watchhouse Parade,8,James,William,Carpenter
 88284,tier3_ambiguous,1898,Watchhouse Parade,20,Thomas,Joseph,Painter
 88292,tier3_ambiguous,1898,Watchhouse Parade,28,Thomas,Henry,Boatman
@@ -4007,8 +4007,8 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 97789,tier3_ambiguous,1899,Portland Street,45,Rees,William,Tailor
 97796,tier3_ambiguous,1899,Potter's Parade,8,Lewis,James,Smith
 97908,tier3_ambiguous,1899,Power Street,45,Lewis,Frederick,Factory
-97920,tier3_ambiguous,1899,Powell's Place,69,Thomas,John,Mason
-97948,tier3_ambiguous,1899,Powell's Place,24,Morgan,Augustus,
+97920,tier3_ambiguous,1899,Power Street,69,Thomas,John,Mason
+97948,tier3_ambiguous,1899,Power Street,24,Morgan,Augustus,
 97990,tier3_ambiguous,1899,Price Street,3,Thomas,Frank,Tug Driver
 98026,tier2_cross_year_verified,1899,Price Street,38,Thomas,Daniel,Coal Trimmer
 98028,tier3_ambiguous,1899,Price Street,40,Thomas,William,Engine Driver
@@ -4513,7 +4513,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 112316,tier3_ambiguous,1900,Victoria Place,5,Rees,John,
 112327,tier3_ambiguous,1900,Vivian Road,1,Morgan,Mrs,
 112361,tier3_ambiguous,1900,Vivian Road,44,Rees,David,Doubler
-112374,tier3_ambiguous,1900,Vivian Road,18,Thomas,John,Sawyer
+112374,tier2_cross_year_verified,1900,Vivian Road,18,Thomas,John,Sawyer
 112387,tier3_ambiguous,1900,Walford Street,10,Thomas,Isaac,Mason
 112388,tier3_ambiguous,1900,Walford Street,12,Hughes,Edward,Carpenter
 112399,tier3_ambiguous,1900,Walford Street,34,Morgan,William,
@@ -5011,7 +5011,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 125120,tier3_ambiguous,1901,Victoria Place,,Lewis,Miss,Typist
 125122,tier3_ambiguous,1901,Victoria Place,5,Rees,John,
 125140,tier3_ambiguous,1901,Vivian Road,1,Morgan,Mrs,
-125187,tier3_ambiguous,1901,Vivian Road,18,Thomas,John,Sawyer
+125187,tier2_cross_year_verified,1901,Vivian Road,18,Thomas,John,Sawyer
 125200,tier3_ambiguous,1901,Walford Street,10,Thomas,Isaac,Mason
 125201,tier3_ambiguous,1901,Walford Street,12,Hughes,Edward,Carpénter
 125214,tier2_cross_year_verified,1901,Walford Street,38,Morgan,Augustus,Labourer
@@ -5456,7 +5456,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 137727,tier2_cross_year_verified,1902,Victoria Avenue,48,James,Thomas,Tailor
 137733,tier3_ambiguous,1902,Victoria Avenue,53,Rees,Alfred,Mason
 137755,tier3_ambiguous,1902,Victoria Avenue,79,Thomas,Frank,Engineer
-137825,tier3_ambiguous,1902,Vivian Road,18,Thomas,John,Sawyer
+137825,tier2_cross_year_verified,1902,Vivian Road,18,Thomas,John,Sawyer
 137831,tier2_cross_year_verified,1902,Vivian Road,6,Thomas,Thomas,Labourer
 137838,tier3_ambiguous,1902,Walford Street,10,Thomas,Isaac,Mason
 137839,tier3_ambiguous,1902,Walford Street,12,Hughes,Edward,Carpenter
@@ -6165,14 +6165,14 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 160572,tier3_ambiguous,1910,Harrow-road,17,Rees,John,
 160576,tier3_ambiguous,1910,Harrow-road,25,Rees,James,
 160592,tier3_ambiguous,1910,Henry Street,1,Morgan,Charles,Painter
-160606,tier3_ambiguous,1910,Havelock Street,14,James,William,Hawker
-160612,tier3_ambiguous,1910,Havelock Street,20,Thomas,Alfred,Engine Driver
-160635,tier3_ambiguous,1910,Havelock Street,43,James,David,Bricklayer
-160636,tier3_ambiguous,1910,Havelock Street,44,Thomas,Edwin,Labourer
-160640,tier3_ambiguous,1910,Havelock Street,48,Thomas,George,Gas Works
-160676,tier3_ambiguous,1910,Havelock Street,85,Rees,Edward,Puddler
-160679,tier3_ambiguous,1910,Havelock Street,88,Rees,Thomas,Engine Driver
-160686,tier3_ambiguous,1910,Havelock Street,95,Thomas,David,Painter
+160606,tier2_cross_year_verified,1910,Henry Street,14,James,William,Hawker
+160612,tier3_ambiguous,1910,Henry Street,20,Thomas,Alfred,Engine Driver
+160635,tier2_cross_year_verified,1910,Henry Street,43,James,David,Bricklayer
+160636,tier3_ambiguous,1910,Henry Street,44,Thomas,Edwin,Labourer
+160640,tier3_ambiguous,1910,Henry Street,48,Thomas,George,Gas Works
+160676,tier3_ambiguous,1910,Henry Street,85,Rees,Edward,Puddler
+160679,tier3_ambiguous,1910,Henry Street,88,Rees,Thomas,Engine Driver
+160686,tier2_cross_year_verified,1910,Henry Street,95,Thomas,David,Painter
 160742,tier2_cross_year_verified,1910,Hereford Street,14,Henry,Thomas,Grocer
 160855,tier3_ambiguous,1910,Hewertson Street,87,Morgan,David,
 160862,tier3_ambiguous,1910,Hewertson Street,94,Lewis,William,Haulier
@@ -6849,8 +6849,8 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 184228,tier2_cross_year_verified,1913,Victoria Crescent,21,Wm.,James,Labourer
 184242,tier3_ambiguous,1913,Victoria Lane,3,Thomas,William,
 184271,tier3_ambiguous,1913,Vine Place,2,Thomas,William,Mason
-184320,tier3_ambiguous,1913,Vivian Road,22,Thomas,John,Ironworker
-184322,tier3_ambiguous,1913,Vivian Road,18,Thomas,John,Sawyer
+184320,tier2_cross_year_verified,1913,Vivian Road,22,Thomas,John,Ironworker
+184322,tier2_cross_year_verified,1913,Vivian Road,18,Thomas,John,Sawyer
 184329,tier3_ambiguous,1913,Walford Street,4,Lewis,Alfred,Ironworker
 184351,tier3_ambiguous,1913,Walford Street,40,Thomas,John,Bootmaker
 184356,tier2_cross_year_verified,1913,Walford Street,50,Morgan,Augustus,
@@ -7324,8 +7324,8 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 201506,tier2_cross_year_verified,1915,Victoria Avenue,121,Thomas,Thomas,Traveller
 201534,tier3_ambiguous,1915,Victoria Crescent,20,James,William,Labourer
 201546,tier3_ambiguous,1915,Victoria Lane,3,Thomas,William,
-201625,tier3_ambiguous,1915,Vivian Road,22,Thomas,John,Ironworker
-201627,tier3_ambiguous,1915,Vivian Road,18,Thomas,John,Sawyer
+201625,tier2_cross_year_verified,1915,Vivian Road,22,Thomas,John,Ironworker
+201627,tier2_cross_year_verified,1915,Vivian Road,18,Thomas,John,Sawyer
 201634,tier3_ambiguous,1915,Vivian Road,4,Lewis,Alfred,Ironworker
 201661,tier2_cross_year_verified,1915,Walford Street,50,Morgan,Augustus,
 201719,tier2_cross_year_verified,1915,Walmer Road,7,Thomas,Frederick,Ironworker
@@ -7742,7 +7742,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 220536,tier3_ambiguous,1925,Victoria Lane,3,Thomas,William,Steward
 220600,tier3_ambiguous,1925,Vivian Road,55,Morgan,Charles,Labourer
 220617,tier3_ambiguous,1925,Vivian Road,28,Thomas,James,Crane Driver
-220622,tier3_ambiguous,1925,Vivian Road,18,Thomas,John,Sawyer
+220622,tier2_cross_year_verified,1925,Vivian Road,18,Thomas,John,Sawyer
 220656,tier2_cross_year_verified,1925,Vivian Road,50,Morgan,Augustus,
 220724,tier3_ambiguous,1925,Walmer Road,21,James,William,civil ser
 220728,tier2_cross_year_verified,1925,Walmer Road,27,Morgan,Evan,
@@ -8628,8 +8628,8 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 256577,tier3_ambiguous,1924,Vivian Road,121,Thomas,Thos,Traveller
 256589,tier3_ambiguous,1924,Vivian Road,55,Morgan,Charles,Labourer
 256606,tier3_ambiguous,1924,Vivian Road,28,Thomas,James,Crane Driver
-256609,tier3_ambiguous,1924,Vivian Road,22,Thomas,John,Ironworker
-256611,tier3_ambiguous,1924,Vivian Road,18,Thomas,John,Sawyer
+256609,tier2_cross_year_verified,1924,Vivian Road,22,Thomas,John,Ironworker
+256611,tier2_cross_year_verified,1924,Vivian Road,18,Thomas,John,Sawyer
 256645,tier2_cross_year_verified,1924,Vivian Road,50,Morgan,Augustus,
 256713,tier3_ambiguous,1924,Walmer Road,21,James,William,civil ser
 256716,tier2_cross_year_verified,1924,Walmer Road,27,Morgan,Evan,
@@ -9074,7 +9074,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 277565,tier3_ambiguous,1927,Victoria Lane,3,Thomas,William,Steward
 277643,tier3_ambiguous,1927,Vivian Road,55,Morgan,Charles,Labourer
 277663,tier3_ambiguous,1927,Vivian Road,28,Thomas,James,Crane Driver
-277668,tier3_ambiguous,1927,Vivian Road,18,Thomas,John,Sawyer
+277668,tier2_cross_year_verified,1927,Vivian Road,18,Thomas,John,Sawyer
 277707,tier2_cross_year_verified,1927,Walford Street,50,Morgan,Augustus,
 277723,tier3_ambiguous,1927,Walford Street,47,Charles,Edward,Carpenter
 277782,tier3_ambiguous,1927,Walmer Road,,Thomas,Benj,Butcher
@@ -9530,10 +9530,10 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 293236,tier3_ambiguous,1908,Victoria Avenue,79,Thomas,Frank,Engineer
 293291,tier3_ambiguous,1908,Victoria Avenue,16,Morgan,Frederick,Labourer
 293298,tier3_ambiguous,1908,Victoria Avenue,23,James,William,Labourer
-293343,tier3_ambiguous,1908,Victoria Road,36,Lewis,Frederick,Bootmaker
-293347,tier3_ambiguous,1908,Victoria Road,28,Wm.,James,Ironworker
-293352,tier3_ambiguous,1908,Victoria Road,18,John,Thomas,Sawyer
-293360,tier3_ambiguous,1908,Victoria Road,2,Lewis,Alfred,Ironworker
+293343,tier3_ambiguous,1908,Vivian Road,36,Lewis,Frederick,Bootmaker
+293347,tier2_cross_year_verified,1908,Vivian Road,28,Wm.,James,Ironworker
+293352,tier2_cross_year_verified,1908,Vivian Road,18,John,Thomas,Sawyer
+293360,tier3_ambiguous,1908,Vivian Road,2,Lewis,Alfred,Ironworker
 293363,tier3_ambiguous,1908,Victoria Square,6,Morgan,William,Labourer
 293369,tier2_cross_year_verified,1908,Victoria Square,12,George,James,Smith
 293448,tier2_cross_year_verified,1908,Vivian Road,3,Wm. J.,Thomas,Bricklyr.
@@ -9995,7 +9995,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 308237,tier3_ambiguous,1906,Victoria Avenue,79,Thomas,Frank,Engineer
 308296,tier3_ambiguous,1906,Victoria Crescent,16,Morgan,Frederick,Labourer
 308339,tier3_ambiguous,1906,Victoria Crescent,12,James,George,Smith
-308396,tier3_ambiguous,1906,Vivian Road,18,Thomas,John,Sawyer
+308396,tier2_cross_year_verified,1906,Vivian Road,18,Thomas,John,Sawyer
 308416,tier3_ambiguous,1906,Walford Street,22,Henry,William,Fitter
 308425,tier3_ambiguous,1906,Walford Street,40,Hughes,Charles,Plasterer
 308458,tier3_ambiguous,1906,Walford Street,23,Lewis,Edward,Assistant
@@ -11104,8 +11104,8 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 364356,tier2_cross_year_verified,1914,Union Street,3,Thomas,James,Labourer
 364550,tier3_ambiguous,1914,Victoria Avenue,103,Morgan,Arthur,Painter
 364604,tier3_ambiguous,1914,Victoria Lane,3,Thomas,William,
-364686,tier3_ambiguous,1914,Vivian Road,22,Thomas,John,Ironworker
-364688,tier3_ambiguous,1914,Vivian Road,18,Thomas,John,Sawyer
+364686,tier2_cross_year_verified,1914,Vivian Road,22,Thomas,John,Ironworker
+364688,tier2_cross_year_verified,1914,Vivian Road,18,Thomas,John,Sawyer
 364695,tier3_ambiguous,1914,Vivian Road,4,Lewis,Alfred,Ironworker
 364722,tier2_cross_year_verified,1914,Walford Street,50,Morgan,Augustus,
 364788,tier3_ambiguous,1914,Walmer Road,15,Thomas,Wilfred,Ironworker
@@ -11522,8 +11522,8 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 382794,tier3_ambiguous,1917,Victoria Avenue,103,Morgan,Arthur,Painter
 382847,tier3_ambiguous,1917,Victoria Lane,3,Thomas,William,
 382875,tier3_ambiguous,1917,Vine Place,2,Thomas,Arthur,
-382926,tier3_ambiguous,1917,Vivian Road,22,Thomas,John,Ironworker
-382928,tier3_ambiguous,1917,Vivian Road,18,Thomas,John,Sawyer
+382926,tier2_cross_year_verified,1917,Vivian Road,22,Thomas,John,Ironworker
+382928,tier2_cross_year_verified,1917,Vivian Road,18,Thomas,John,Sawyer
 382935,tier3_ambiguous,1917,Vivian Road,4,Lewis,Alfred,Ironworker
 382962,tier2_cross_year_verified,1917,Walford Street,50,Morgan,Augustus,
 383000,tier3_ambiguous,1917,Vivian Road,3,J.,William,Thomas
@@ -11977,7 +11977,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 408924,tier3_ambiguous,1936,Victoria Lane,3,Thomas,William,
 408949,tier3_ambiguous,1936,Victoria Place,,Morgan,Ivor,
 409021,tier3_ambiguous,1936,Vivian Road,28,Thomas,James,
-409027,tier3_ambiguous,1936,Vivian Road,18,Thomas,John,
+409027,tier2_cross_year_verified,1936,Vivian Road,18,Thomas,John,
 409060,tier3_ambiguous,1936,Walford Street,44,Morgan,Alfred,
 409063,tier2_cross_year_verified,1936,Walford Street,50,Morgan,Augustus,
 409084,tier3_ambiguous,1936,Walford Street,39,Thomas,Harry,G.W.R.
@@ -12500,7 +12500,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 432508,tier3_ambiguous,1933,Victoria Lane (church Path),3,Thomas,Wm,Steward
 432515,tier3_ambiguous,1933,Maindee Parade,20,Lewis,Thos,Coal Shipper
 432612,tier3_ambiguous,1933,Vivian Road,28,Thomas,Jas,Crane Driver
-432617,tier3_ambiguous,1933,Vivian Road,18,Thomas,John,Sawyer
+432617,tier2_cross_year_verified,1933,Vivian Road,18,Thomas,John,Sawyer
 432653,tier2_cross_year_verified,1933,Walford Street,50,Morgan,Augustus,
 432725,tier2_cross_year_verified,1933,Walmer Road,27,Morgan,Evan,
 432756,tier3_ambiguous,1933,Walmer Road,10,John,Hubert,Engineer
@@ -12895,7 +12895,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 459715,tier2_cross_year_verified,1938,Victoria Avenue,64,Lewis,Evan,Accountant
 459821,tier3_ambiguous,1938,Victoria Lane,3,Thomas,William,Steward
 459917,tier3_ambiguous,1938,Vivian Road,28,Thomas,James,Crane Driver
-459922,tier3_ambiguous,1938,Vivian Road,18,Thomas,John,Sawyer
+459922,tier2_cross_year_verified,1938,Vivian Road,18,Thomas,John,Sawyer
 459958,tier2_cross_year_verified,1938,Walford Street,50,Morgan,Augustus,
 459978,tier3_ambiguous,1938,Walford Street,39,Thomas,Harry,G.W.R.
 460074,tier3_ambiguous,1938,Walsall Street,10,Morgan,Joseph,Ironworker
@@ -13431,7 +13431,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 475256,tier3_ambiguous,1897,Usk Street,15,Hughes,Thos,Insurance Superintendent
 475279,tier3_ambiguous,1897,Victoria Avenue,2,Charles,Sidney,Painter
 475319,tier3_ambiguous,1897,Victoria Avenue,46,James,Thos,Tailor
-475443,tier3_ambiguous,1897,Vivian Road,20,Thomas,John,Sawyer
+475443,tier2_cross_year_verified,1897,Vivian Road,20,Thomas,John,Sawyer
 475466,tier3_ambiguous,1897,Watchhouse Parade,15,Lewis,Wm,Hobbler
 475471,tier3_ambiguous,1897,Watchhouse Parade,20,Thomas,Joseph,Painter
 475482,tier3_ambiguous,1897,Watchhouse Parade,31,Morgan,Wm,Mat & Bag Merchant
@@ -13815,7 +13815,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 489195,tier3_ambiguous,1904,Victoria Place,,Lewis,Miss,Typist
 489215,tier3_ambiguous,1904,Victoria Square,12,James,Geo,Smith
 489276,tier3_ambiguous,1904,Vivian Road,30,Hughes,Thos,Labourer
-489282,tier3_ambiguous,1904,Vivian Road,18,Thomas,John,Sawyer
+489282,tier2_cross_year_verified,1904,Vivian Road,18,Thomas,John,Sawyer
 489295,tier3_ambiguous,1904,Walford Street,10,Thomas,Isaac,Mason
 489301,tier3_ambiguous,1904,Walford Street,22,Henry,Wm,Fitter
 489360,tier3_ambiguous,1904,Walsall Street,14,Morgan,Herbert,Traveller
@@ -14171,7 +14171,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 504686,tier3_ambiguous,1905,Victoria Avenue,79,Thomas,Frank,Engineer
 504773,tier3_ambiguous,1905,Victoria Place,3,Lewis,Henry,
 504794,tier2_cross_year_verified,1905,Victoria Square,12,James,George,Smith
-504851,tier3_ambiguous,1905,Vivian Road,18,Thomas,John,Sawyer
+504851,tier2_cross_year_verified,1905,Vivian Road,18,Thomas,John,Sawyer
 504865,tier3_ambiguous,1905,Walford Street,10,Thomas,Isaac,Mason
 504871,tier3_ambiguous,1905,Walford Street,22,Henry,William,Fitter
 504911,tier3_ambiguous,1905,Walford Street,23,Lewis,Edward,Assistant
@@ -14504,7 +14504,7 @@ csv_line,tier,year,street,house_number,surname,forename,trade
 532934,tier3_ambiguous,1946,Victoria Lane,3,Thomas,William,
 532961,tier3_ambiguous,1946,Victoria Place,,Morgan,Alfred,Baker
 533034,tier3_ambiguous,1946,Vivian Road,28,Thomas,James,Crane Driver
-533039,tier3_ambiguous,1946,Vivian Road,18,Thomas,John,Sawyer
+533039,tier2_cross_year_verified,1946,Vivian Road,18,Thomas,John,Sawyer
 533095,tier3_ambiguous,1946,Walford Street,39,Thomas,Harry,G.W.R.
 533352,tier3_ambiguous,1946,Waters Lane,1,Thomas,Albert,Labourer
 533586,tier3_ambiguous,1946,Westfield Road,17,James,Albert,Steelworker

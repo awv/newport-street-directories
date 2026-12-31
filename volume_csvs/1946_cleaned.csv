@@ -65,7 +65,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Acacia Avenue,5,,Hill,Carl,Baker,newportpast_html
 1946,Acacia Avenue,7,,Martin,Enoch S.,taxi dvr,newportpast_html
 1946,Acacia Avenue,,,here is Acacia Square,,,newportpast_html
-1946,Acacia Avenue,9,,Griffiths,,Harry House stlwkr,newportpast_html
+1946,Acacia Avenue,9,,Griffiths,Harry,Steelworker,newportpast_html
 1946,Acacia Avenue,11,,Browning,Mrs. L. M.,,newportpast_html
 1946,Acacia Avenue,,,here is Myrtle Grove,,,newportpast_html
 1946,Acacia Avenue,,,Sansom,W.,Baker,newportpast_html
@@ -1878,7 +1878,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Baldwin Street,35,,Corton,Thos.,cargo wkr,newportpast_html
 1946,Baldwin Street,37,,Rogers,John E.,boilrmkr,newportpast_html
 1946,Baldwin Street,39,,Marshall,Albert E.,Clerk,newportpast_html
-1946,Baldwin Street,41,,Pratt,,"James House., labourer",newportpast_html
+1946,Baldwin Street,41,,Pratt,James,Labourer,newportpast_html
 1946,Baldwin Street,43,,Picton,Chas.,Docker,newportpast_html
 1946,Baldwin Street,45,,Reynolds,Mrs. Ellen M.,,newportpast_html
 1946,Baldwin Street,47,,Pring,Geo.,trimmer,newportpast_html
@@ -8113,7 +8113,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Collingwood Road,3,,Davies,Albert,Steelworker,newportpast_html
 1946,Collingwood Road,5,,Mogford,Thos.,plasterer,newportpast_html
 1946,Collingwood Road,7,,Parkes,Wm.,electrician,newportpast_html
-1946,Collingwood Road,9,,Jarman,,Robert G. carp'r.,newportpast_html
+1946,Collingwood Road,9,,Jarman,Robert G.,Carpenter,newportpast_html
 1946,Collingwood Road,11,,Drave,Ivor,stoker,newportpast_html
 1946,Collingwood Road,,,here is Collingwood close,,,newportpast_html
 1946,Collingwood Road,13,,Holbrook,Thos.,galvan'sr,newportpast_html
@@ -19043,7 +19043,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Malpas (main) Road,,,Pearce,Miss A.M.,domestic agency,newportpast_html
 1946,Malpas (main) Road,2,,Void,,,newportpast_html
 1946,Malpas (main) Road,,,Mogridge,R. G.,,newportpast_html
-1946,Malpas (main) Road,,,Unionist Club,,"Hollybush House, Colebrook G. A., steward",newportpast_html
+1946,Malpas (main) Road,,,Unionist Club,Hollybush,"Colebrook G. A., steward",newportpast_html
 1946,Malpas (main) Road,3,,Neal,J.,Fruiterer,newportpast_html
 1946,Malpas (main) Road,,,Harvey,,,newportpast_html
 1946,Malpas (main) Road,4,,Void,,,newportpast_html
@@ -27981,7 +27981,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Whitstone Road,15,,Wright,Bert.,Warehouseman,newportpast_html
 1946,Whitstone Road,13,,Watkins,Wm.,Clerk,newportpast_html
 1946,Whitstone Road,11,Pleasant View,Cox,C. E.,,newportpast_html
-1946,Whitstone Road,9,,Spillane,E.,2 The Firs,newportpast_html
+1946,Whitstone Road,9,2 The Firs,Spillane,E.,,newportpast_html
 1946,Whitstone Road,7,The Firs,Tucker,Bertie,p.c.,newportpast_html
 1946,Whitstone Road,5,The Bungalow,Brown,Harold,,newportpast_html
 1946,Whitstone Road,3,Fair View,Hood,Jos.,Coachman,newportpast_html

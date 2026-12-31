@@ -42,7 +42,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Acacia Avenue,5,,Oldfield,W.,Moulder,newportpast_html
 1938,Acacia Avenue,7,,Martin,Enoch S.,taxi dvr,newportpast_html
 1938,Acacia Avenue,,,here is Acacia Square,,,newportpast_html
-1938,Acacia Avenue,9,,Griffiths,,Harry House stlwkr,newportpast_html
+1938,Acacia Avenue,9,,Griffiths,Harry,Steelworker,newportpast_html
 1938,Acacia Avenue,11,,Browning,Mrs. L. M.,,newportpast_html
 1938,Acacia Avenue,,,here is Myrtle Grove,,,newportpast_html
 1938,Acacia Avenue,,,Sansom,W.,Baker,newportpast_html
@@ -249,7 +249,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Ailesbury Street,53,,Rowsel,Maurice,shop ast.,newportpast_html
 1938,Ailesbury Street,55,,Windsor,Edward,labr,newportpast_html
 1938,Ailesbury Street,57,,Windsor,Ivor,ryl marines,newportpast_html
-1938,Ailesbury Street,59,,Miles,,"Sydney Cottage., G.W.R.",newportpast_html
+1938,Ailesbury Street,59,,Miles,Sydney,G.W.R.,newportpast_html
 1938,Ailesbury Street,61,,Elliott,Henry E.,labr,newportpast_html
 1938,Ailesbury Street,63,,Venables,Samuel,Painter,newportpast_html
 1938,Ailesbury Street,65,,Void,,,newportpast_html
@@ -1829,7 +1829,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Baldwin Street,35,,Corton,Thos.,cargo wkr,newportpast_html
 1938,Baldwin Street,37,,Rogers,John E.,boilrmkr,newportpast_html
 1938,Baldwin Street,39,,Marshall,Albert E.,Clerk,newportpast_html
-1938,Baldwin Street,41,,Pratt,,"James House., labrer",newportpast_html
+1938,Baldwin Street,41,,Pratt,James,Labourer,newportpast_html
 1938,Baldwin Street,43,,Picton,George,Mason,newportpast_html
 1938,Baldwin Street,45,,Reynolds,B. T. E.,labr,newportpast_html
 1938,Baldwin Street,47,,Pring,Geo.,trimmer,newportpast_html
@@ -5683,7 +5683,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Caroline Street,8,,Ball,Wm.,G.W.R.,newportpast_html
 1938,Caroline Street,9,,James,W.,dock labourer,newportpast_html
 1938,Caroline Street,10,,Lenahan Edw. iron wkr,,,newportpast_html
-1938,Caroline Street,11,,Rogerson,,"Benj. V., Jabr.",newportpast_html
+1938,Caroline Street,11,,Rogerson,Benjamin V.,Labourer,newportpast_html
 1938,Caroline Street,12,,Dacey,Mathew,Labourer,newportpast_html
 1938,Caroline Street,13,,Coombs,W.,deal carrier,newportpast_html
 1938,Caroline Street,14,,Perkins,Mrs. Susan,,newportpast_html
@@ -7724,7 +7724,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Collingwood Road,13,,Holbrook,Thos.,galvan'sr,newportpast_html
 1938,Collingwood Road,,,here is Collingwood close,,,newportpast_html
 1938,Collingwood Road,11,,Drave,Ivor,stoker,newportpast_html
-1938,Collingwood Road,9,,Jarman,,Robert G. carp'r.,newportpast_html
+1938,Collingwood Road,9,,Jarman,Robert G.,Carpenter,newportpast_html
 1938,Collingwood Road,7,,Jones D. LI.,,electns hlpr,newportpast_html
 1938,Collingwood Road,5,,Mogford,Thos.,plasterer,newportpast_html
 1938,Collingwood Road,3,,Davies,Albert,Steelworker,newportpast_html
@@ -10627,7 +10627,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Dock Street,,,Faulks,Wm. P.,caretkr,newportpast_html
 1938,Dock Street,,,here is George street,,,newportpast_html
 1938,Dock Street,117,,Jesseman & Co.,W.,"India rubber, gutta percha, asbestos, and leather manufacturers, and merchants, steamship and colliery furnishers. 20 Watchhouse",newportpast_html
-1938,Dock Street,,,parade,,50 George street,newportpast_html
+1938,Dock Street,,,parade,,,newportpast_html
 1938,Dock Street,118,,"Cory Brothers & Co., Ltd.",,colliery proprietors and ship brokers.,newportpast_html
 1938,Dock Street,,,Lloyd & Co.,E.,shipbrokers and coal exptrs,newportpast_html
 1938,Dock Street,,,De,St. Dalmas,Vice consul for Finland,newportpast_html
@@ -18323,7 +18323,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Malpas (main) Road,,,Pearce,Miss A. M.,domestic agency,newportpast_html
 1938,Malpas (main) Road,2,,Sowdon's,,Drapers,newportpast_html
 1938,Malpas (main) Road,,,Mogridge,R. G.,,newportpast_html
-1938,Malpas (main) Road,,,Unionist Club,,"Hollybush House, H. G. Foster, steward",newportpast_html
+1938,Malpas (main) Road,,,Unionist Club,Hollybush,"H. G. Foster, steward",newportpast_html
 1938,Malpas (main) Road,3,,Neal,J.,Fruiterer,newportpast_html
 1938,Malpas (main) Road,4,,Harris,L.,cycle dealer,newportpast_html
 1938,Malpas (main) Road,,,Nelson,Chas. F.,furncmn,newportpast_html
@@ -24876,7 +24876,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Stow Hill,196,,"Robertson, M.D.",F. W.,ophthalmic surgeon,newportpast_html
 1938,Stow Hill,198,Pencrest,Catto,Dr. Henry W.,M.O.H.,newportpast_html
 1938,Stow Hill,,,here is Caerau road,,,newportpast_html
-1938,Stow Hill,,,The Home Nursing Assoc (Queen's Nurses),,"Arlington House, MissCarr, matron",newportpast_html
+1938,Stow Hill,,,The Home Nursing Assoc (Queen's Nurses),Arlington,"MissCarr, matron",newportpast_html
 1938,Stow Hill,200,,Barton The Misses E. A. & L. M.,,,newportpast_html
 1938,Stow Hill,202,,"Hastings, M.B.",Dr. W. H.,"D.M.R.E., radiologist",newportpast_html
 1938,Stow Hill,204,,Jones,Mrs. D. E.,,newportpast_html
@@ -26870,7 +26870,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Whitstone Road,15,,Wright,Bert.,Warehouseman,newportpast_html
 1938,Whitstone Road,13,,Watkins,Wm.,Clerk,newportpast_html
 1938,Whitstone Road,11,Pleasant View,Cox,C. E.,,newportpast_html
-1938,Whitstone Road,9,,Spillane,E.,2 The Firs,newportpast_html
+1938,Whitstone Road,9,2 The Firs,Spillane,E.,,newportpast_html
 1938,Whitstone Road,7,The Firs,Tucker,Bertie,P.C.,newportpast_html
 1938,Whitstone Road,5,The Bungalow,Brown,Harold,Clerk,newportpast_html
 1938,Whitstone Road,3,Fair View,Hood,Jos.,Coachman,newportpast_html

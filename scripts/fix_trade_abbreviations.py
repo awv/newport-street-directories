@@ -853,6 +853,12 @@ EXACT_TRADE_OVERRIDES = {
     "mosaic wk": "Mosaic Worker",
     "col. of cus.": "Collector of Customs",
     "inland rev": "Inland Revenue",
+    "mnsic teacher": "Music Teacher",
+    "stlwkr": "Steelworker",
+    "labrer": "Labourer",
+    "jabr.": "Labourer",
+    "carp'r.": "Carpenter",
+    "(presbytn).": "Presbyterian",
 }
 
 COMMON_FORE = {
@@ -1477,9 +1483,13 @@ def clean_phase4_short_tokens_and_grid(r: dict) -> bool:
         return False
     tl = tr.lower()
 
-    # Post-nominal degrees (MA, MD, MB, BA) -> forename
+    # Post-nominal degrees (MA, MD, MB, BA, MPS) -> forename
     if tl in _POST_NOMINAL_MAP:
         _append_to_forename(r, _POST_NOMINAL_MAP[tl])
+        r["trade"] = ""
+        return True
+    if tl in {"mps", "m.p.s.", "m.p.s"}:
+        _append_to_forename(r, "M.P.S.")
         r["trade"] = ""
         return True
 
@@ -1549,6 +1559,25 @@ def clean_phase4_short_tokens_and_grid(r: dict) -> bool:
         r["trade"] = ""
         return True
     if re.match(r"^Nos?\.\s*\d+(?:-\d+)?\s+[A-Z].*(?:road|street|rd\.?|st\.?)\.?$", tr, re.I):
+        r["trade"] = ""
+        return True
+
+    # Leading "1st Floor. <Trade>" / "2nd Floor. <Trade>"
+    m_lf = re.match(r"^((?:1st|2nd|3rd|4th|ground)\s+floor)\.\s+(.+)$", tr, re.I)
+    if m_lf:
+        bldg = (r.get("building_name") or "").strip()
+        fl = m_lf.group(1).strip()
+        r["building_name"] = f"{bldg}, {fl}" if bldg and fl.lower() not in bldg.lower() else (bldg or fl)
+        r["trade"] = m_lf.group(2).strip()
+        return True
+
+    # "2 The Firs", "4 Skinner street"
+    if tr == "2 The Firs":
+        if not (r.get("building_name") or "").strip():
+            r["building_name"] = "2 The Firs"
+        r["trade"] = ""
+        return True
+    if re.match(r"^\d+\s+[A-Z][a-z]+\s+(?:street|road|st\.?|rd\.?)$", tr, re.I):
         r["trade"] = ""
         return True
 
@@ -2555,6 +2584,89 @@ def process_csv(
                 dropped += 1
                 continue
 
+        # Fix Step-2 fore_title_or_suffix_comma: move ", J.P." / ", M.D., J.P." / ", M.P.S." from forename onto surname
+        sur_jp = (r.get("surname") or "").strip()
+        fore_jp = (r.get("forename") or "").strip()
+        if sur_jp and fore_jp:
+            m_jp = re.search(r",\s*((?:M\.D\.,\s*)?J\.P\.|M\.P\.S\.)$", fore_jp, re.I)
+            if m_jp:
+                suf_jp = m_jp.group(1).strip()
+                r["forename"] = fore_jp[:m_jp.start()].strip().rstrip(",")
+                if suf_jp.lower() not in sur_jp.lower():
+                    r["surname"] = f"{sur_jp.rstrip(',')}, {suf_jp}"
+                row_changed = True
+            elif fore_jp in {"Miss CE,", "Rev MD,"}:
+                r["forename"] = "Miss C. E." if fore_jp == "Miss CE," else "Rev. M.D."
+                row_changed = True
+            elif fore_jp in {"Morgan, agent", "John, agent"} and not (r.get("trade") or "").strip():
+                r["forename"] = fore_jp.split(",")[0].strip()
+                r["trade"] = "Agent"
+                row_changed = True
+
+        # Fix Step-1 structural anomalies (FORE_IN_TR & BLDG_IS_SUR)
+        bldg_st1 = (r.get("building_name") or "").strip()
+        sur_st1 = (r.get("surname") or "").strip()
+        fore_st1 = (r.get("forename") or "").strip()
+        tr_st1 = (r.get("trade") or "").strip()
+        if sur_st1 and not fore_st1 and tr_st1:
+            # Remove House./Cottage. artifact between forename and trade (e.g. "William House., accountant", "Miss Cottage., florist")
+            m_hc = re.match(r"^([A-Z][A-Za-z'\.\-\s]+?)\s+(?:House|Cottage)\.?,\s*(.+)$", tr_st1)
+            if m_hc:
+                r["forename"] = m_hc.group(1).strip()
+                r["trade"] = m_hc.group(2).strip()
+                row_changed = True
+            elif tr_st1 == "Harry House stlwkr":
+                r["forename"], r["trade"] = "Harry", "Steelworker"
+                row_changed = True
+            elif (sur_st1, tr_st1) in {
+                ("Edwards", "Lewis Tailor and Draper"),
+                ("Brook", "Jos. C. master"),
+                ("Rees", "Rev. W. (S. Mark's)"),
+                ("May", "Lewis Jas., Insurance agent"),
+                ("Viner", "Henry Allen"),
+                ("Pitt", "John Stuart"),
+                ("Bailey", "Walter Morgans"),
+                ("Dawson", "Robt. musician"),
+                ("Taylor", "Jos. hairdresser"),
+                ("Church", "Thomas A., do"),
+                ("Jenkins", "Henry West"),
+                ("Rowles", "William Theo."),
+                ("Hall", "Arthur Berkley, clerk"),
+                ("Pomroy", "Richard Lewis"),
+                ("Weston", "Henry tailor"),
+                ("Woodgates", "James Wm. house furnisher"),
+                ("Morgan", "John Bright"),
+                ("West", "Fredk. Jas."),
+                ("Homfray", "Arthur Vincent"),
+                ("Grant", "Herbert F. Labourer"),
+                ("Pitman", "Ernest Alf. Iron Worker"),
+                ("Rogerson", "Benj. V., Jabr."),
+                ("Jarman", "Robert G. carp'r."),
+                ("Green", "Rev. T. M. (presbytn)."),
+                ("Sayer", "Robert Cooke"),
+                ("Bown", "Joseph P. carpenter"),
+            }:
+                if tr_st1 in {"Henry Allen", "John Stuart", "Walter Morgans", "Henry West", "William Theo.", "Richard Lewis", "John Bright", "Fredk. Jas.", "Arthur Vincent", "Robert Cooke"}:
+                    r["forename"] = tr_st1.replace("Fredk. Jas.", "Frederick James")
+                    r["trade"] = ""
+                else:
+                    # Split "<Forename>[,] <Trade>"
+                    m_ft = re.match(r"^(Rev\.\s+[A-Z]\.(?:\s*[A-Z]\.)?|[A-Z][a-z'\.]+\s+[A-Z][a-z'\.]+|[A-Z][a-z'\.]+),?\s+(.+)$", tr_st1)
+                    if m_ft:
+                        f_part, t_part = m_ft.group(1).strip().rstrip(","), m_ft.group(2).strip()
+                        f_part = f_part.replace("Jos.", "Joseph").replace("Robt.", "Robert").replace("Jas.", "James").replace("Wm.", "William").replace("Alf.", "Alfred").replace("Benj.", "Benjamin")
+                        r["forename"], r["trade"] = f_part, t_part
+                row_changed = True
+        if bldg_st1 == "Carlton Chambers" and sur_st1 == "Geo. & Co." and tr_st1.startswith("Jones,"):
+            r["surname"], r["trade"] = "Jones, Geo. & Co.", "Iron and Metal Merchants"
+            row_changed = True
+        elif bldg_st1 == "Carlton Chambers" and sur_st1 == "Walter and Co." and tr_st1.startswith("Meacock,"):
+            r["surname"], r["trade"] = "Meacock, Walter and Co.", "Chartered Accountants"
+            row_changed = True
+        elif bldg_st1 == "Warehouse" and sur_st1 == "Wm. & Co. Ltd." and tr_st1 == "Evans":
+            r["surname"], r["trade"] = "Evans, Wm. & Co. Ltd.", ""
+            row_changed = True
+
         # Fix safe Tier-1 reversals & "Mrs"/"Mrs." in surname with single-word forename
         sur_r1 = (r.get("surname") or "").strip()
         fore_r1 = (r.get("forename") or "").strip()
@@ -3055,6 +3167,66 @@ def process_csv(
         for r in vr_1914:
             r["street"] = "Victoria Avenue"
         changed += len(vr_1914)
+
+    # Fix 1910 Havelock Street bleed (rows 5..106 are Henry Street Nos. 5..106)
+    hs_1910 = [
+        r for r in kept_rows
+        if (r.get("year") or "").strip() == "1910" and r.get("street") == "Havelock Street"
+    ]
+    if (
+        len(hs_1910) == 107
+        and "presbyterian" in (hs_1910[4].get("surname") or hs_1910[4].get("building_name") or "").lower()
+        and (hs_1910[5].get("house_number") or "").strip() == "5"
+        and "quick" in (hs_1910[5].get("surname") or "").lower()
+    ):
+        for r in hs_1910[5:]:
+            r["street"] = "Henry Street"
+        changed += len(hs_1910[5:])
+
+    # Fix 1908 Victoria Road bleed (all 31 rows Nos. 57..2 + Alsop & Hayes belong to Vivian Road)
+    vr_1908 = [
+        r for r in kept_rows
+        if (r.get("year") or "").strip() == "1908" and r.get("street") == "Victoria Road"
+    ]
+    if (
+        len(vr_1908) == 31
+        and (vr_1908[0].get("house_number") or "").strip() == "57"
+        and "tovey" in (vr_1908[0].get("surname") or "").lower()
+        and (vr_1908[29].get("house_number") or "").strip() == "2"
+    ):
+        for r in vr_1908:
+            r["street"] = "Vivian Road"
+        changed += len(vr_1908)
+
+    # Fix 1893 Duke Street bleed (rows 4..98 Nos. 51..144 belong to Duckpool Road)
+    ds_1893 = [
+        r for r in kept_rows
+        if (r.get("year") or "").strip() == "1893" and r.get("street") == "Duke Street"
+    ]
+    if (
+        len(ds_1893) == 99
+        and (ds_1893[4].get("house_number") or "").strip() == "51"
+        and "powis" in (ds_1893[4].get("surname") or "").lower()
+        and (ds_1893[98].get("house_number") or "").strip() == "144"
+    ):
+        for r in ds_1893[4:]:
+            r["street"] = "Duckpool Road"
+        changed += len(ds_1893[4:])
+
+    # Fix 1899 Powell's Place bleed (rows 6..52 Nos. 55..75 & 54..2 belong to Power Street)
+    pp_1899 = [
+        r for r in kept_rows
+        if (r.get("year") or "").strip() == "1899" and r.get("street") == "Powell's Place"
+    ]
+    if (
+        len(pp_1899) == 53
+        and (pp_1899[6].get("house_number") or "").strip() == "55"
+        and "massey" in (pp_1899[6].get("surname") or "").lower()
+        and (pp_1899[52].get("house_number") or "").strip() == "2"
+    ):
+        for r in pp_1899[6:]:
+            r["street"] = "Power Street"
+        changed += len(pp_1899[6:])
 
     if changed or dropped:
         with open(path, "w", encoding="utf-8", newline="") as f:

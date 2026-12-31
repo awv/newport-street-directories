@@ -44,7 +44,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Cambria Place,4,,Philip,John,Draper,commercial_directory
 1862,Cambria Place,5,Blaenavon Wharf,Murphy,Arthur John,agent to the Blaenavon Company,commercial_directory
 1862,Cambria Place,6,,Aitchison,William Rev. (Baptist),,commercial_directory
-1862,Cambria Place,7,,Williams,"Morgan, agent",,commercial_directory
+1862,Cambria Place,7,,Williams,Morgan,Agent,commercial_directory
 1862,Cambria Place,8,,Evans,Mrs. Rachael,,commercial_directory
 1862,Cambria Place,9,,Morse,Henry James,bonded and free stores,commercial_directory
 1862,Capel Street,1,,Parfitt,William,"pilot, Pill",commercial_directory
@@ -280,7 +280,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Road,203,,Willmett,Mrs. Mary,lodging-house keeper,commercial_directory
 1862,Commercial Street,1,,Newman,Edwin,"cabinet maker, upholsterer and music warehouse",commercial_directory
 1862,Commercial Street,2,,James,Benjamin,"grocer, tea and provision dealer",commercial_directory
-1862,Commercial Street,3,,Williams,"Henry, sen., M.P.S.",Chemist and Druggist,commercial_directory
+1862,Commercial Street,3,,"Williams, M.P.S.","Henry, sen.",Chemist and Druggist,commercial_directory
 1862,Commercial Street,4,,Wansbrough,Thomas Powell,"plumber, glazier, painter, paperhanger, and gas-fitter",commercial_directory
 1862,Commercial Street,5,,Wansbrough,Thomas Powell,"plumber, glazier, painter, paperhanger, and gas-fitter",commercial_directory
 1862,Commercial Street,6,,Jack,William Morris,"hatter, &c",commercial_directory
@@ -456,7 +456,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Devon Place,2,,Whitehead,Frederick,Accountant,commercial_directory
 1862,Devon Place,3,,Lewis,Price,Agent,commercial_directory
 1862,Devon Place,4,,Booth,Mrs. Sarah,,commercial_directory
-1862,Devon Place,5,,Bevan,"John, agent",,commercial_directory
+1862,Devon Place,5,,Bevan,John,Agent,commercial_directory
 1862,Devon Place,6,,Bodmer,Mr. Jno.,,commercial_directory
 1862,Devon Place,8,,Parkinson,C. P.,(agent to Henry Pooley and Son),commercial_directory
 1862,Devon Place,9,,Turner,John T.,schoolmaster,commercial_directory

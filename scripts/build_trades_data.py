@@ -139,7 +139,7 @@ def build():
                     "telephone", "tel.", "telephone call office", "telephone exchange",
                     "telephone office", "telephone co's office", "telephone call box",
                     "and", "or", "of", "in", "at", "for", "to", "st.", "rd.",
-                    "cox", "day", "dix", "fox", "fry", "guy", "o'neill", "mfs", "bt", "ho", "new", "ll.", "ray", "(3)",
+                    "cox", "day", "dix", "fox", "fry", "guy", "lee", "o'neill", "iv", "iv.", "mfs", "bt", "ho", "new", "ll.", "ray", "(3)",
                     "jones", "williams", "thomas", "evans", "davies", "james",
                     "mrs.", "mrs", "morgan", "phillips", "lewis", "price",
                     "jenkins", "richards", "rees", "taylor", "morris", "roberts",

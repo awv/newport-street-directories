@@ -21,17 +21,13 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1910,Canning Street,39,1.0,79,35,39.0,27,79
 1927,Barrack Lane,75,2,46,5.0,37.5,,
 1971,Nash Road,181,32.5,408,12,34.0,4,25
-1893,Duke Street,99,3,144,10.5,33.0,,144
 1878,Belle Vue Lane,32,1,41,41,32.0,12,41
-1908,Victoria Road,31,1,58,20,31.0,57,
 1895,Lliswerry,30,32.0,30,1.0,30.0,,18
 1915,Hampton Street,30,1.0,43,43,30.0,14,43
 1903,Westgate Chambers,29,1,175,172,29.0,,
 1901,Soho Street,27,1.0,68,68,27.0,68,6
 1917,Canning Street,27,1.0,35,35,27.0,9,35
-1910,Havelock Street,107,5.0,106,4,26.5,1,106
 1971,Woodville Road,15,28.5,476,18.0,26.44,| Map D 8.,476
-1899,Powell's Place,53,5,75,3.0,25.0,,2
 1876,Malpas,25,1,0,0,25.0,,
 1971,Windsor Terrace,29,20.0,474,19.0,24.95,2,19
 1971,Mountjoy Road,14,13,196,8,24.5,196,
@@ -46,7 +42,7 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1971,Serpentine Road,61,11.0,204,10,20.4,1,
 1933,Ford Street,181,9.0,74,9.0,20.11,,1
 1900,Salisbury Road,60,3.0,131,43,20.0,6,131
-1900,Powell's Place,25,5,60,3.0,20.0,,4
+1900,Powell's Place,25,5,60,3,20.0,,4
 1890,Brodawell Gardens,20,1.0,13,13,20.0,1,
 1950,Ford Street,176,9.0,74,9.0,19.56,2,1
 1971,Blaen-Y-Pant Crescent,106,15.5,95,5.0,19.0,1b,
@@ -57,6 +53,7 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1887,Baneswell,35,2,28,21,17.5,2A,
 1971,Leicester Road,215,22.0,376,22.0,17.09,1,2
 1902,Carey Road,51,3,45,3,17.0,14,3
+1971,Duke Street,9,3,152,9,16.89,Dolphin,
 1971,Charlotte Street,9,24.0,284,17.0,16.71,2,16
 1971,Friars Crescent,50,3,17,11.5,16.67,6,
 1971,Jackson Place,22,22,366,22,16.64,77,1
@@ -80,7 +77,6 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1971,Railway Street,17,29,426,29,14.69,3,426
 1920,Pump Street,58,4,46,46,14.5,6,
 1971,Victoria Lane,42,4.0,58,4.0,14.5,1,9
-1971,Duke Street,9,3,152,10.5,14.48,Dolphin,
 1894,Albert Street,68,7,100,7,14.29,23,5
 1950,Nash Road,212,32.5,168,12,14.0,,
 1946,Nash Road,144,32.5,168,12,14.0,,
@@ -119,7 +115,7 @@ year,street,row_count,median_rows,max_hn,median_max_hn,score,first_hn,last_hn
 1906,Havelock Street,8,5.0,43,4,10.75,39,
 1971,Ruperra Lane,21,2.0,31,17.5,10.5,,
 1971,Rosslyn Road,44,38,436,42,10.38,1,436
-1917,Duke Street,31,3,52,10.5,10.33,,
+1917,Duke Street,31,3,52,9,10.33,,
 1895,Carlisle Place,113,11,373,335.0,10.27,325,2
 1927,Buckingham Place,69,8.0,80,8,10.0,,
 1902,Salisbury Road,30,3.0,43,43,10.0,19,43

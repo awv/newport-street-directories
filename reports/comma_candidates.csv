@@ -11,14 +11,13 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 737,sur_comma_nonempty_fore,1858,Commercial Street,51,,"Ewins, Jun.",James,Confectioners
 844,fore_other_comma,1858,High Street,15,,Hall,"Thomas P. Clarke, OLD MASONIC",Agent for Hail And Cattle Insurance
 927,sur_comma_nonempty_fore,1858,Victoria Place,10,,"Williams, Esq.",Henry,
-973,fore_other_comma,1862,Cambria Place,7,,Williams,"Morgan, agent",
 1006,sur_comma_empty_fore,1862,Caxton Place,1,,"Star of Gwent, published every Friday, by James William Rees, printer, 1, Caxton place, Baneswell, Newport",,
 1019,sur_comma_nonempty_fore,1862,Charles Street,27,,"Sarah, shopkeeper",Dudley,shopkeeper
 1039,sur_comma_nonempty_fore,1862,Clifton Place,4,,"Pain, Esq.",John,
 1045,sur_comma_nonempty_fore,1862,Clifton Place,7,,"Cullum, Esq.",Robert,
 1094,sur_comma_nonempty_fore,1862,Commercial Road,56,,"Ray, Sen.",Henry,Pilot
 1192,sur_comma_nonempty_fore,1862,Commercial Road,185,,"Robert, Junr.",Gething,Clerk
-1209,fore_other_comma,1862,Commercial Street,3,,Williams,"Henry, sen., M.P.S.",Chemist and Druggist
+1209,sur_comma_nonempty_fore,1862,Commercial Street,3,,"Williams, M.P.S.","Henry, sen.",Chemist and Druggist
 1214,sur_comma_empty_fore,1862,Commercial Street,7,,"The Monmouthshire Merlin, published every Friday, by William Christophers, of 7, Commercial street, at the Merlin Office, 15, Commercial street",,
 1222,sur_comma_empty_fore,1862,Commercial Street,15,,"The Monmouthshire Merlin, published every Friday, by William Christophers, of 7, Commercial street, at the Merlin Office, 15, Commercial street",,
 1224,sur_comma_empty_fore,1862,Commercial Street,16,,"The Newport Advertiser, monthly, by Henry Mullock, 16, Commercial street",,
@@ -30,7 +29,6 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 1339,sur_comma_empty_fore,1862,Commercial Street,144,,"The Newport Gazette, (weekly) W. N. John's, 144, Commercial street, Newport, Editor and Publisher",,
 1345,sur_comma_nonempty_fore,1862,Commercial Street,150,,"Woollett, Esq.",Thos.,
 1347,sur_comma_nonempty_fore,1862,Commercial Street,153,,"Brewer, Esq.",Jehoida,
-1385,fore_other_comma,1862,Devon Place,5,,Bevan,"John, agent",
 1408,sur_comma_nonempty_fore,1862,Dock Street,10,,"Philpotts, Esq.",John,
 1444,sur_comma_nonempty_fore,1862,Dorset Place,2,,"Davis, Esq., M.D.",Benjamin,
 1499,sur_comma_empty_fore,1862,High Street,15,,"Tredegar Agricultural Society's Office, 15, High street.",,
@@ -69,10 +67,10 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 2565,sur_comma_nonempty_fore,1865,Mill Parade,3,,"Parry, Jun.",James,
 2568,fore_other_comma,1865,Morgan Street,4,,Williams,"Miss Sarah, milliner","4 Morgan street, Park place"
 2574,sur_comma_nonempty_fore,1865,Mountjoy Place,4,,"travelling draper, 4 Mountjoy pl.",Kerr,
-2594,fore_other_comma,1865,Park Street,3,,Williams,"JOHN ANDREW, commission and general merchant",4 Skinner street
+2594,fore_other_comma,1865,Park Street,3,,Williams,"JOHN ANDREW, commission and general merchant",
 2599,fore_other_comma,1865,Park Street,9,,Speary,"Mrs., Richard",
 2636,fore_other_comma,1865,Ruperra Street,18,,Seymour,"Mrs., Ann",
-2645,fore_other_comma,1865,Skinner Street,4,,Williams,"JOHN ANDREW, commission and general merchant",4 Skinner street
+2645,fore_other_comma,1865,Skinner Street,4,,Williams,"JOHN ANDREW, commission and general merchant",
 2663,sur_comma_nonempty_fore,1865,Stow Hill,10,,"Thomas, Esq.",Benjamin,
 2668,sur_comma_nonempty_fore,1865,Stow Hill,21,,"Warren, Esq., C.E.",John,
 2698,sur_comma_nonempty_fore,1865,Thomas Street,12,,"Edmonds, Jun.",Jas.,
@@ -245,15 +243,15 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 71980,sur_comma_nonempty_fore,1895,Hereford Street,8,,"Batty, Sen.",William,Moulder
 72031,sur_comma_nonempty_fore,1895,High Street,,,"Williams, Jun.",Lewis,
 72071,sur_comma_empty_fore,1895,Commercial Street,,,"Bland A., ""The Mikado""",,Hatters
-72526,fore_title_or_suffix_comma,1895,Kensington Road,,Loxhore House,Pugsley,"T., J.P.",
+72526,sur_comma_nonempty_fore,1895,Kensington Road,,Loxhore House,"Pugsley, J.P.",T.,
 72529,sur_comma_nonempty_fore,1895,Keyes's Buildings,2,,"Perkins, Jun.",William,Fuel Worker
 73669,sur_comma_nonempty_fore,1895,Mellon Street,31,,"Bennett, Jun.",George,
 74630,sur_comma_nonempty_fore,1895,Pugsley Street,2,,"Shewring, Jun.",Joseph,Sign Writer
-75749,fore_title_or_suffix_comma,1895,Stow Park Terrace,82,Tivoli,Davis,"Henry John, J.P.",
-75810,fore_title_or_suffix_comma,1895,Stow Park Road,8,Chester-Holme,Wallis,"C. T., J.P.",
+75749,sur_comma_nonempty_fore,1895,Stow Park Terrace,82,Tivoli,"Davis, J.P.",Henry John,
+75810,sur_comma_nonempty_fore,1895,Stow Park Road,8,Chester-Holme,"Wallis, J.P.",C. T.,
 75814,fore_other_comma,1895,Stow Park Gardens,12,Theknoll,Swash,"Alf., M.S.A.",
-75823,fore_title_or_suffix_comma,1895,Stow Park Gardens,22,,Stevens,"A. J., J.P.",
-75843,fore_title_or_suffix_comma,1895,Stow Park Circus,6,Jes-Mond,Mordey,"Mark, J.P.",
+75823,sur_comma_nonempty_fore,1895,Stow Park Gardens,22,,"Stevens, J.P.",A. J.,
+75843,sur_comma_nonempty_fore,1895,Stow Park Circus,6,Jes-Mond,"Mordey, J.P.",Mark,
 76238,sur_comma_nonempty_fore,1895,Watchhouse Parade,3,,"Gee, Jun.",George,Refreshments
 76473,fore_other_comma,1895,Wharves (The),,,Aberbeeg wharf Cambrian wharf,"T. Spittle Limited, engineers and iron and brass foundry, Cambrian foundry",
 77484,sur_comma_empty_fore,1898,Arcades,The (FENNELL'S),,"Jno. Johns, coal merchant",,
@@ -261,18 +259,18 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 78243,sur_comma_nonempty_fore,1898,Bolton Road,4,Thorr Cottage,"Young, Jun.",A.,
 78760,sur_comma_nonempty_fore,1898,Caerleon Road,193,Duckpool House,"Searle, Jun.",R.,
 78954,sur_comma_nonempty_fore,1898,Camelot Place,6,,"Crotty, Jun.",John,
-79482,fore_title_or_suffix_comma,1898,Chepstow Road,37,York Villa,Price,"J.W., J.P.",
+79482,sur_comma_nonempty_fore,1898,Chepstow Road,37,York Villa,"Price, J.P.",J.W.,
 79752,sur_comma_nonempty_fore,1898,Chepstow Road,,,"Greer, F.R.C.S.I.",W. J.,Surgeon
-80129,fore_title_or_suffix_comma,1898,St. Mary's Road,19,Aragon House,Canning,"T., J.P.",
-80130,fore_title_or_suffix_comma,1898,St. Mary's Road,20,Parkdale,Marsh,"O. E. B., J.P.",Physician & Surgeon
-80132,fore_title_or_suffix_comma,1898,St. Mary's Road,,St. Mary's Lodge,Watson,"Thomas E., J.P.",
-80137,fore_title_or_suffix_comma,1898,St. Mary's Road,25,Cardigan Villa,Thomas,"A. G., M.D., J.P.",
-80139,fore_title_or_suffix_comma,1898,St. Mary's Road,27,Glynderwen,Davies,"G. A., J.P.",Physician
-80152,fore_title_or_suffix_comma,1898,Westfield Road,6,Oakfield,Graham,"W., J.P.",
+80129,sur_comma_nonempty_fore,1898,St. Mary's Road,19,Aragon House,"Canning, J.P.",T.,
+80130,sur_comma_nonempty_fore,1898,St. Mary's Road,20,Parkdale,"Marsh, J.P.",O. E. B.,Physician & Surgeon
+80132,sur_comma_nonempty_fore,1898,St. Mary's Road,,St. Mary's Lodge,"Watson, J.P.",Thomas E.,
+80137,sur_comma_nonempty_fore,1898,St. Mary's Road,25,Cardigan Villa,"Thomas, M.D., J.P.",A. G.,
+80139,sur_comma_nonempty_fore,1898,St. Mary's Road,27,Glynderwen,"Davies, J.P.",G. A.,Physician
+80152,sur_comma_nonempty_fore,1898,Westfield Road,6,Oakfield,"Graham, J.P.",W.,
 80795,sur_comma_nonempty_fore,1898,Coomassie Street,25,,"Knapman, Sen.",T.,Haulier
 81504,sur_comma_empty_fore,1898,Dock Street,,,"Newport Chamber of Commerce, Incorporated",,
 81645,fore_other_comma,1898,Dock Street,164,,,"Phillips W., pawnbroker and",Outfitter
-82470,fore_title_or_suffix_comma,1898,Fair Oak Avenue,27,Dan-y-Rhiw,Vaughan,"D. A., J.P.",
+82470,sur_comma_nonempty_fore,1898,Fair Oak Avenue,27,Dan-y-Rhiw,"Vaughan, J.P.",D. A.,
 83103,sur_comma_nonempty_fore,1898,Halstead Street,57,,"Bambury, Jun.",J. W.,Builder
 83540,sur_comma_empty_fore,1898,High Street,35,,"Cordey Thos., Monmouthshire and South Wales Supply stores",,
 83786,sur_comma_nonempty_fore,1898,Jeddo Street,61,,"Davies, Jun.",Augustus H.,Lab'R
@@ -294,8 +292,8 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 95909,sur_comma_nonempty_fore,1899,Jeddo Street,61,,"Davies, Jun.",Augustus H.,Labourer
 96156,fore_other_comma,1899,Kensington Place,,,Nickless,"Mrs Jane, widow",
 96159,fore_other_comma,1899,Kensington Place,,,Richards,"Miss, ladies' sch",
-96169,fore_title_or_suffix_comma,1899,Kensington Place,,Loxhore House,Pugsley,"T., J.P.",
-96171,fore_title_or_suffix_comma,1899,Kensington Place,,Cefnpare,Davies,"Dr A., J.P.",
+96169,sur_comma_nonempty_fore,1899,Kensington Place,,Loxhore House,"Pugsley, J.P.",T.,
+96171,sur_comma_nonempty_fore,1899,Kensington Place,,Cefnpare,"Davies, J.P.",Dr A.,
 96174,sur_comma_nonempty_fore,1899,Keyes's Buildings,2,,"Perkins, Jun.",William,Fuel Wks
 96629,fore_other_comma,1899,Llanarth Street,,,Clissitt,"John, cabinetmkr",
 96630,fore_other_comma,1899,Llanarth Street,,Empire Arms,Grattan,"Mrs,",
@@ -317,7 +315,7 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 107027,sur_comma_nonempty_fore,1900,Halstead Street,57,,"Bambury, Jun.",J. W.,Builder
 107549,sur_comma_empty_fore,1900,Hill Street,,,"MOUNT ZION CHAPEL, Welsh",,
 107752,sur_comma_nonempty_fore,1900,Jeddo Street,61,,"Davies, Jun.",H.,Labourer
-108006,fore_title_or_suffix_comma,1900,Junction Road,,Cefnparc,Davies,"Dr A., J.P.",
+108006,sur_comma_nonempty_fore,1900,Junction Road,,Cefnparc,"Davies, J.P.",Dr A.,
 108010,sur_comma_nonempty_fore,1900,Keyes's Buildings,2,,"Perkins, Jun.",William,Fuel Wks
 108150,fore_other_comma,1900,Lennard Street,,,,"Albert, Evelyn House, Moore",
 111591,fore_other_comma,1900,Stow Hill,26,,Llewellyn,"J. C., M.A.",Solicitor
@@ -351,7 +349,7 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 112689,sur_comma_empty_fore,1900,Wharves (The),&c.,,"Cambrian wharf—T. Spittle, Limited, engineers, iron and brass founders",,
 114348,fore_other_comma,1901,Blewitt Street,,,Sheppard,"Henry John, Mrs S. A. Thomas",
 114974,sur_comma_nonempty_fore,1901,Caerleon Road,193,Duckpool House,"Searle, Jun.",E.,
-115508,fore_title_or_suffix_comma,1901,Cardiff Road,39,The Gaer,Phillips,"C. D., J.P.",
+115508,sur_comma_nonempty_fore,1901,Cardiff Road,39,The Gaer,"Phillips, J.P.",C. D.,
 115520,fore_other_comma,1901,Cardiff Road,16,Park House,Paton,"R. J., M.B.",Physician and Surgeon
 116020,sur_comma_nonempty_fore,1901,Chepstow Road,2,,"Greer, F.R.C.S.I.",W. J.,Surgeon
 116059,fore_other_comma,1901,Christchurch Road,,,Bedwell,"Arthur, .",G.W.R.
@@ -493,7 +491,7 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 192906,sur_comma_nonempty_fore,1915,Eveswell Park,,Gwenlyn,"Williams, Jun.",Lewis,
 193014,sur_comma_nonempty_fore,1915,Fair Oak Avenue,1 & 2,,"Popham, Jun.",H.,Shop
 193136,fore_other_comma,1915,Faulkner Road,,,Williams,"Alfred S., M.B., F.R.C.S.",
-193271,fore_title_or_suffix_comma,1915,Fields Road,,St. Mary's Lodge,Watson,"Thomas E., J.P.",
+193271,sur_comma_nonempty_fore,1915,Fields Road,,St. Mary's Lodge,"Watson, J.P.",Thomas E.,
 194184,sur_comma_nonempty_fore,1915,Havelock Street,,,"McGinn, M.D.",John,Surgery
 194268,sur_comma_nonempty_fore,1915,Hamilton Street,38,,"Sockett, Jun.",Jos.,Ironworker
 194360,sur_comma_nonempty_fore,1915,Henry Street,70,,"Sydney, Jun.",George,strikr
@@ -528,7 +526,7 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 205280,sur_comma_nonempty_fore,1925,Bryngwyn Road,36,,"Ingram, M.B.",P. C. P.,B.S. Lond.
 205549,sur_comma_nonempty_fore,1925,Caerleon Road,103-105,,"Arthur, M.B.",Alfred,Physician & Surgeon
 206362,fore_other_comma,1925,Charlotte Street,,,Woods,"J., stores",
-206383,fore_title_or_suffix_comma,1925,Chelston Place,,Crindau House,Griffith Jones,"J., J.P.",
+206383,sur_comma_nonempty_fore,1925,Chelston Place,,Crindau House,"Griffith Jones, J.P.",J.,
 206384,fore_other_comma,1925,Chelston Place,,Crindau House,Williams,"W. J.,",
 206408,fore_other_comma,1925,Chepstow Road,43,Usk Villa,Davies,"T., engr",
 206415,fore_other_comma,1925,Chepstow Road,55,Winslow House,Hodge,"E., horse",Dealer
@@ -1186,7 +1184,7 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 346629,fore_other_comma,1971,Wells Close,11,,Butler,"William H, G",
 346642,fore_other_comma,1971,West Street,,,Map,"D.7, E.7.",
 346795,fore_other_comma,1971,Westfield Road,1,,Richards,"R. D., B.Sc., M.B., B.Ch., F.R.C.S.",Consultant Surgn
-346798,fore_title_or_suffix_comma,1971,Westfield Road,5,,Lovell,"John F., O.B.E., J.P.",
+346798,sur_comma_nonempty_fore,1971,Westfield Road,5,,"Lovell, J.P.","John F., O.B.E.",
 346802,fore_other_comma,1971,Westfield Road,8,,Bowen,"John M., M.B., B.Ch., F.R.C.G.",Obstetrician (consulting Rooms)
 346854,fore_other_comma,1971,Westfield Way,5,,Lovell,"John F., O.B.E.",
 347025,fore_other_comma,1971,Williams Street,38,,Kuffler,"Arth, J",
@@ -2584,7 +2582,6 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 478855,fore_other_comma,1904,Chepstow Road,,,Brooke,"Geo,",
 478856,sur_comma_empty_fore,1904,Chepstow Road,179,,"Chesterfield Wilkinson Robt,",,
 478857,sur_comma_empty_fore,1904,Chepstow Road,181,,"Frwd Vale Phillips Ed,",,
-478858,fore_title_or_suffix_comma,1904,Chepstow Road,185,,Lewis,"Miss CE,",
 478861,sur_comma_empty_fore,1904,Chepstow Road,191,,"Boncath House Griffiths Mrs,",,
 478862,sur_comma_empty_fore,1904,Chepstow Road,193,,"Oswald House Bumstead CB,",,
 478863,fore_other_comma,1904,Chepstow Road,195,,Locke,"Wm J,",
@@ -3491,7 +3488,6 @@ csv_line,kind,year,street,house_number,building_name,surname,forename,trade
 482135,fore_other_comma,1904,Fothergill Street,3,,Sprudd,"Edward,",
 482137,fore_other_comma,1904,Fothergill Street,25,,Moore,"Jas,",
 482139,fore_other_comma,1904,Francis Street,,,Bennett,"Albert,",
-482143,fore_title_or_suffix_comma,1904,Francis Street,5,,Herschman,"Rev MD,",
 482145,fore_other_comma,1904,Francis Street,7,,Daties,"Mrs Jane,",
 482147,sur_comma_empty_fore,1904,Francis Street,9,,"Jones Miss,",,
 482168,fore_other_comma,1904,Frederick Street,7,,Pope,"Chas,",

@@ -232,7 +232,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1848,Commercial Street,167,,Pirie,Wm.,,newportpast_html
 1848,Commercial Street,168,,Johns,P.,"Linen and Woollen Draper, Hosier, Hatter, Glover, Laceman, Haberdasher, Undertaker &c.",newportpast_html
 1848,Commercial Street,170,,Bevan,Miss,Fancy Shop,newportpast_html
-1848,Commercial Street,172,,Edwards,,Lewis Tailor and Draper,newportpast_html
+1848,Commercial Street,172,,Edwards,Lewis Tailor,and Draper,newportpast_html
 1848,Commercial Street,173,,Edwards,William,Fruiterer and Newsvender,newportpast_html
 1848,Corn Street,2,,Stephens,Ann,,newportpast_html
 1848,Corn Street,3,,Ross,Alexander,Bookseller,newportpast_html
@@ -970,7 +970,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Cambria Place,4,,Philip,John,Draper,commercial_directory
 1862,Cambria Place,5,Blaenavon Wharf,Murphy,Arthur John,agent to the Blaenavon Company,commercial_directory
 1862,Cambria Place,6,,Aitchison,William Rev. (Baptist),,commercial_directory
-1862,Cambria Place,7,,Williams,"Morgan, agent",,commercial_directory
+1862,Cambria Place,7,,Williams,Morgan,Agent,commercial_directory
 1862,Cambria Place,8,,Evans,Mrs. Rachael,,commercial_directory
 1862,Cambria Place,9,,Morse,Henry James,bonded and free stores,commercial_directory
 1862,Capel Street,1,,Parfitt,William,"pilot, Pill",commercial_directory
@@ -1206,7 +1206,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Commercial Road,203,,Willmett,Mrs. Mary,lodging-house keeper,commercial_directory
 1862,Commercial Street,1,,Newman,Edwin,"cabinet maker, upholsterer and music warehouse",commercial_directory
 1862,Commercial Street,2,,James,Benjamin,"grocer, tea and provision dealer",commercial_directory
-1862,Commercial Street,3,,Williams,"Henry, sen., M.P.S.",Chemist and Druggist,commercial_directory
+1862,Commercial Street,3,,"Williams, M.P.S.","Henry, sen.",Chemist and Druggist,commercial_directory
 1862,Commercial Street,4,,Wansbrough,Thomas Powell,"plumber, glazier, painter, paperhanger, and gas-fitter",commercial_directory
 1862,Commercial Street,5,,Wansbrough,Thomas Powell,"plumber, glazier, painter, paperhanger, and gas-fitter",commercial_directory
 1862,Commercial Street,6,,Jack,William Morris,"hatter, &c",commercial_directory
@@ -1382,7 +1382,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1862,Devon Place,2,,Whitehead,Frederick,Accountant,commercial_directory
 1862,Devon Place,3,,Lewis,Price,Agent,commercial_directory
 1862,Devon Place,4,,Booth,Mrs. Sarah,,commercial_directory
-1862,Devon Place,5,,Bevan,"John, agent",,commercial_directory
+1862,Devon Place,5,,Bevan,John,Agent,commercial_directory
 1862,Devon Place,6,,Bodmer,Mr. Jno.,,commercial_directory
 1862,Devon Place,8,,Parkinson,C. P.,(agent to Henry Pooley and Son),commercial_directory
 1862,Devon Place,9,,Turner,John T.,schoolmaster,commercial_directory
@@ -2293,7 +2293,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Dock Street,4,,Knight,Mrs.,Straw Bonnet Maker,commercial_directory
 1865,Dock Street,5,,Watson,Rev. Edward (Wesleyan),,commercial_directory
 1865,Dock Street,5,,Williams,John,Mason,commercial_directory
-1865,Dock Street,6,,Finch,,"William House., accountant",commercial_directory
+1865,Dock Street,6,,Finch,William,Accountant,commercial_directory
 1865,Dock Street,6,,Harse,Samuel,district manager for the Briton Medical and General Life Association; agent for the Norwich and London Accidental Death Insurance Company,commercial_directory
 1865,Dock Street,6,,Watkins,Alfred Octavius,architect,commercial_directory
 1865,Dock Street,7,,"Derrett, Sen.",Wm.,,commercial_directory
@@ -2591,7 +2591,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Park Place,2,,Heard,William E.,Shipbroker,commercial_directory
 1865,Park Place,3,,Lewis,James,"manager for Wyndham Jones, and Co",commercial_directory
 1865,Park Street,2,,Bodmen,Rudolph (firm of Bodmer Brothers),"contractor and builder, steam sawing, planing, and moulding mills, Austin Friars, Commercial street",commercial_directory
-1865,Park Street,3,,Williams,"JOHN ANDREW, commission and general merchant",4 Skinner street,commercial_directory
+1865,Park Street,3,,Williams,"JOHN ANDREW, commission and general merchant",,commercial_directory
 1865,Park Street,4,,Michel,Richd.,"Bawden, engineer",commercial_directory
 1865,Park Street,5,,Lewis,David W.,Skinner street,commercial_directory
 1865,Park Street,6,,Bartholomew,Thomas,Commercial Traveller,commercial_directory
@@ -2642,7 +2642,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1865,Ruperra Street,25,,Jones,John,Coal Agent,commercial_directory
 1865,Ruperra Street,36,,Miles,David,Carpenter,commercial_directory
 1865,Ruperra Street,40,,Palmer,John,Dress and Mantle Maker,commercial_directory
-1865,Skinner Street,4,,Williams,"JOHN ANDREW, commission and general merchant",4 Skinner street,commercial_directory
+1865,Skinner Street,4,,Williams,"JOHN ANDREW, commission and general merchant",,commercial_directory
 1865,South Market Street,11,,Webb,Samson,Basket Maker,commercial_directory
 1865,South Market Street,22,,Richards,Lewis,chimney sweeper,commercial_directory
 1865,South Market Street,23,,Thomas,Robert,Grocer,commercial_directory
@@ -7653,7 +7653,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1882,Baldwin Street,24,,Kinselle,John,,
 1882,Baldwin Street,25,,Knight,Edward,Greengrocer,
 1882,Baldwin Street,,,,St. Woollos Schools:-,,
-1882,Baldwin Street,,,Brook,,Jos. C. master,
+1882,Baldwin Street,,,Brook,Joseph C.,Master,
 1882,Baldwin Street,,,Pitson,Miss,Mistress,
 1882,Baldwin Street,,,Moorshead,James,Smith,
 1882,Baldwin Street,26,,Gadd,Edward,Merchant Police,
@@ -14021,7 +14021,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1886,Caerau Road,29,,Mrs. Mary,Thomas,,
 1886,Caerau Road,30,,Witts,Mrs. Frank,,
 1886,Caerau Road,31,,Gall,John,,
-1886,Caerau Road,32,,Rees,,Rev. W. (S. Mark's),
+1886,Caerau Road,32,,Rees,Rev. W.,(S. Mark's),
 1886,Caerau Road,,,Smith,W. A. Fair view,,
 1886,Caerau Road,,Falkner Villa,Besley,Charles,,
 1886,Caerau Road,,Melrose Villa,Davies,F. W.,,
@@ -36693,7 +36693,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1890,"Wharves (The), &c",,,,Tillery wharf-Clapp & Co.,,
 1890,"Wharves (The), &c",,,Speir & Co. colliery proprietors,Russell's wharf-Lancaster,"Williams W. Edgar, colliery proprietor",
 1890,"Wharves (The), &c",,,,Risca wharf-London & S. Wales Coal Co.,,
-1890,"Wharves (The), &c",,,Jones & Co. Ltd.-Office,Commercial wf-Partridge,55 Dock street,
+1890,"Wharves (The), &c",,,Jones & Co. Ltd.-Office,Commercial wf-Partridge,,
 1890,"Wharves (The), &c",,,,Deri wharf,,
 1890,"Wharves (The), &c",,,engineers & iron & brass founders,Aberbeeg wharf) T. Spittle Limited,"Cambrian foundry, Cambrian Wharf)",
 1890,"Wharves (The), &c",,,agent,Rhymneywharf-Rhymney Iron Co. Limited-H. E. Baddeley,,
@@ -49114,7 +49114,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1893,Commercial Road,53,,Griffiths & Sons,H.,"Tailoring, Ready-Made Clothing, & Mechanics Department",
 1893,Commercial Road,54,,Griffiths & Sons,H.,"Boots And Shoes, Leathery And Grindery",
 1893,Commercial Road,55,,Gratte H. J. and Son,,Wholesale & Retail Chem'Ts,
-1893,Commercial Road,,,Ringer,F. A.,M.P.S.,
+1893,Commercial Road,,,Ringer,F. A. M.P.S.,,
 1893,Commercial Road,56,Windsor Castle,Anstee,Charles A.,,
 1893,Commercial Road,57,,Folk,Frederick,Tobacconist,
 1893,Commercial Road,58,,Lawrence,W.,Hosier,
@@ -50489,101 +50489,101 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1893,Duke Street,,Board School House,,,,
 1893,Duke Street,,,Girls' and Infants' schools,,,
 1893,Duke Street,,,Hockey's hay stores,,,
-1893,Duke Street,51,,Powis,James,Coach Builder,
-1893,Duke Street,52,,Browning,George,Carpenter,
-1893,Duke Street,53,,Griffiths,Charles,Postman,
-1893,Duke Street,54,,Brown,H.,Customs Officer,
-1893,Duke Street,55,,Howell & Co.,D.,Grocers,
-1893,Duke Street,56,,Phillips,John,Brightsmith,
-1893,Duke Street,57,,Cain,George,Tele. Inspector,
-1893,Duke Street,58,,Phelps,Charles,Plumber,
-1893,Duke Street,59,,Rowland,David,Policeman,
-1893,Duke Street,60,,Iles,Walter,Compositor,
-1893,Duke Street,61,,Gething,J. A. P.,Carpenter,
-1893,Duke Street,62,,Davies,James,,
-1893,Duke Street,63,,Maddicks,George,Compositor,
-1893,Duke Street,64,,Sweeting,H.,Wareh Semn,
-1893,Duke Street,65,,Cole,W. H.,Carpenter,
-1893,Duke Street,66,,Bate,John,Carpenter,
-1893,Duke Street,67,,Jones,Eb. William,Painter,
-1893,Duke Street,68,,Shattock,James,Storekeeper,
-1893,Duke Street,69,,Mitchell,Mrs Sarah,,
-1893,Duke Street,70,,Clissett,George,Chairmaker,
-1893,Duke Street,71,,Pearce,Mrs Susan,,
-1893,Duke Street,72,,Eddolls,James,Carpenter,
-1893,Duke Street,73,,Pickett,Frank,Clerk,
-1893,Duke Street,74,,Morgan,Frederick,Butcher,
-1893,Duke Street,75,DUCKPOOL TERRACE,Colombo,O.,Tailor,
-1893,Duke Street,76,,Roberts,T.,Inspector,
-1893,Duke Street,77,,Wood,Sidney,Guard,
-1893,Duke Street,78,,Fox,George N.,Porter,
-1893,Duke Street,79,,Steer,Richard G.,Clerk,
-1893,Duke Street,80,,White,Edward,Guard,
-1893,Duke Street,81,,Cole,Mrs Alma,,
-1893,Duke Street,82,,Amor,William,Seaman,
-1893,Duke Street,83,,Jones,John,Railwayforeman,
-1893,Duke Street,84,,Carpenter,John,Mason,
-1893,Duke Street,85,,Dicks,Charles,Smith,
-1893,Duke Street,86,MELTON TERRACE,Seary,Frank,Ironmonger,
-1893,Duke Street,87,,Edwards,W. H.,Carpenter,
-1893,Duke Street,88,,Brown,F. H.,Signalman,
-1893,Duke Street,89,,Richards,C. H.,Telegraphist,
-1893,Duke Street,90,,Knight,Charles,Carpenter,
-1893,Duke Street,91,,Flint,Mrs Rebecca,,
-1893,Duke Street,92,,Redmore,Richard,Engineer,
-1893,Duke Street,93,,Johnson,B.,Signal Fitter,
-1893,Duke Street,94,,Williams,Henry,Painter,
-1893,Duke Street,95,,Busby,Joseph,Switchman,
-1893,Duke Street,96,,Tate,Mrs Catherine,,
-1893,Duke Street,97,,Steer,Mrs Mary A.,,
-1893,Duke Street,91,,Tucker,James,Grocer,
-1893,Duke Street,99,AUCKLAND TERRACE,Camfield,Walter,Gardener,
-1893,Duke Street,,,Chambers,B.,"Agent, Insurance Agent",
-1893,Duke Street,100,,Clarke,Frederick,Insurance Agent,
-1893,Duke Street,101,,Littlejones,James,Painter,
-1893,Duke Street,102,,Baldwin,Alfred,Policeman,
-1893,Duke Street,103,,Attwood,W.,Painter,
-1893,Duke Street,104,,Greenly,Thomas,Labourer,
-1893,Duke Street,105,,Williams,J. H.,Mason,
-1893,Duke Street,106,,Garland,John,Carpenter,
-1893,Duke Street,107,,Herbert,A. J.,Engineer,
-1893,Duke Street,108,,Prevost,Walter,,
-1893,Duke Street,109,,Turner,Edwin,Grocer,
-1893,Duke Street,110,,Phillips & Co.,,Drapers,
-1893,Duke Street,,,Forward,W. C.,Builder,
-1893,Duke Street,111,RICHMOND TERRACE,Bowen,F.,Hairdresser,
-1893,Duke Street,,,Williams,,"confect'ner, M.",
-1893,Duke Street,112,,Morgan,A. W.,Butcher,
-1893,Duke Street,113,,Harris,C.,Gilder,
-1893,Duke Street,114,,Hunt,William,6d. Bazaar,
-1893,Duke Street,115,,Reynolds,James,Tiler,
-1893,Duke Street,116,,Griffiths,James,Carpenter,
-1893,Duke Street,117,,Rogers,Ar. T.,Plumber,
-1893,Duke Street,118,,Stephens,Miss M. A.,,
-1893,Duke Street,119,,James,Mrs Susan,,
-1893,Duke Street,120,,Strange,Frederick,,
-1893,Duke Street,121,,Granger,Edwin,Platelayer,
-1893,Duke Street,122,,Daymond,Herbert,Policeman,
-1893,Duke Street,123,,Bird,Alfred J.,Carpenter,
-1893,Duke Street,124,,Holder,William,Carpenter,
-1893,Duke Street,125,,Elliott,Clement,,
-1893,Duke Street,126,,Morgan,Richard,Assur. Agent,
-1893,Duke Street,127,,Turner,Mrs E.,,
-1893,Duke Street,128,,Jones,E.,Confectioner,
-1893,Duke Street,129,Oddfellows' Inn,Pocock,Mrs S.,,
-1893,Duke Street,130,The Star Inn,Eddolls,Charles,,
-1893,Duke Street,132,ORCHARD BUILDINGS,Morgan,Henry,signalman,
-1893,Duke Street,133,,Lacey,Charles,Cabman,
-1893,Duke Street,134,,Giddings,Charles,Mason,
-1893,Duke Street,135,,Jones,Thomas,Painter,
-1893,Duke Street,136,ORCHARD TERRACE,Watts,William,Labourer,
-1893,Duke Street,137,,,,Void,
-1893,Duke Street,138,,Hibberd,Mrs Ellen,,
-1893,Duke Street,129,,Parker,Thomas,Labourer,
-1893,Duke Street,140,,Holley,Thomas,Haulier,
-1893,Duke Street,141,,Clarke,William,Haulier,
-1893,Duke Street,143,,Senior,Edgar,Hay Merchant,
-1893,Duke Street,144,Myrtle Cottage,Jones,Lot T.,,
+1893,Duckpool Road,51,,Powis,James,Coach Builder,
+1893,Duckpool Road,52,,Browning,George,Carpenter,
+1893,Duckpool Road,53,,Griffiths,Charles,Postman,
+1893,Duckpool Road,54,,Brown,H.,Customs Officer,
+1893,Duckpool Road,55,,Howell & Co.,D.,Grocers,
+1893,Duckpool Road,56,,Phillips,John,Brightsmith,
+1893,Duckpool Road,57,,Cain,George,Tele. Inspector,
+1893,Duckpool Road,58,,Phelps,Charles,Plumber,
+1893,Duckpool Road,59,,Rowland,David,Policeman,
+1893,Duckpool Road,60,,Iles,Walter,Compositor,
+1893,Duckpool Road,61,,Gething,J. A. P.,Carpenter,
+1893,Duckpool Road,62,,Davies,James,,
+1893,Duckpool Road,63,,Maddicks,George,Compositor,
+1893,Duckpool Road,64,,Sweeting,H.,Wareh Semn,
+1893,Duckpool Road,65,,Cole,W. H.,Carpenter,
+1893,Duckpool Road,66,,Bate,John,Carpenter,
+1893,Duckpool Road,67,,Jones,Eb. William,Painter,
+1893,Duckpool Road,68,,Shattock,James,Storekeeper,
+1893,Duckpool Road,69,,Mitchell,Mrs Sarah,,
+1893,Duckpool Road,70,,Clissett,George,Chairmaker,
+1893,Duckpool Road,71,,Pearce,Mrs Susan,,
+1893,Duckpool Road,72,,Eddolls,James,Carpenter,
+1893,Duckpool Road,73,,Pickett,Frank,Clerk,
+1893,Duckpool Road,74,,Morgan,Frederick,Butcher,
+1893,Duckpool Road,75,DUCKPOOL TERRACE,Colombo,O.,Tailor,
+1893,Duckpool Road,76,,Roberts,T.,Inspector,
+1893,Duckpool Road,77,,Wood,Sidney,Guard,
+1893,Duckpool Road,78,,Fox,George N.,Porter,
+1893,Duckpool Road,79,,Steer,Richard G.,Clerk,
+1893,Duckpool Road,80,,White,Edward,Guard,
+1893,Duckpool Road,81,,Cole,Mrs Alma,,
+1893,Duckpool Road,82,,Amor,William,Seaman,
+1893,Duckpool Road,83,,Jones,John,Railwayforeman,
+1893,Duckpool Road,84,,Carpenter,John,Mason,
+1893,Duckpool Road,85,,Dicks,Charles,Smith,
+1893,Duckpool Road,86,MELTON TERRACE,Seary,Frank,Ironmonger,
+1893,Duckpool Road,87,,Edwards,W. H.,Carpenter,
+1893,Duckpool Road,88,,Brown,F. H.,Signalman,
+1893,Duckpool Road,89,,Richards,C. H.,Telegraphist,
+1893,Duckpool Road,90,,Knight,Charles,Carpenter,
+1893,Duckpool Road,91,,Flint,Mrs Rebecca,,
+1893,Duckpool Road,92,,Redmore,Richard,Engineer,
+1893,Duckpool Road,93,,Johnson,B.,Signal Fitter,
+1893,Duckpool Road,94,,Williams,Henry,Painter,
+1893,Duckpool Road,95,,Busby,Joseph,Switchman,
+1893,Duckpool Road,96,,Tate,Mrs Catherine,,
+1893,Duckpool Road,97,,Steer,Mrs Mary A.,,
+1893,Duckpool Road,91,,Tucker,James,Grocer,
+1893,Duckpool Road,99,AUCKLAND TERRACE,Camfield,Walter,Gardener,
+1893,Duckpool Road,,,Chambers,B.,"Agent, Insurance Agent",
+1893,Duckpool Road,100,,Clarke,Frederick,Insurance Agent,
+1893,Duckpool Road,101,,Littlejones,James,Painter,
+1893,Duckpool Road,102,,Baldwin,Alfred,Policeman,
+1893,Duckpool Road,103,,Attwood,W.,Painter,
+1893,Duckpool Road,104,,Greenly,Thomas,Labourer,
+1893,Duckpool Road,105,,Williams,J. H.,Mason,
+1893,Duckpool Road,106,,Garland,John,Carpenter,
+1893,Duckpool Road,107,,Herbert,A. J.,Engineer,
+1893,Duckpool Road,108,,Prevost,Walter,,
+1893,Duckpool Road,109,,Turner,Edwin,Grocer,
+1893,Duckpool Road,110,,Phillips & Co.,,Drapers,
+1893,Duckpool Road,,,Forward,W. C.,Builder,
+1893,Duckpool Road,111,RICHMOND TERRACE,Bowen,F.,Hairdresser,
+1893,Duckpool Road,,,Williams,,"confect'ner, M.",
+1893,Duckpool Road,112,,Morgan,A. W.,Butcher,
+1893,Duckpool Road,113,,Harris,C.,Gilder,
+1893,Duckpool Road,114,,Hunt,William,6d. Bazaar,
+1893,Duckpool Road,115,,Reynolds,James,Tiler,
+1893,Duckpool Road,116,,Griffiths,James,Carpenter,
+1893,Duckpool Road,117,,Rogers,Ar. T.,Plumber,
+1893,Duckpool Road,118,,Stephens,Miss M. A.,,
+1893,Duckpool Road,119,,James,Mrs Susan,,
+1893,Duckpool Road,120,,Strange,Frederick,,
+1893,Duckpool Road,121,,Granger,Edwin,Platelayer,
+1893,Duckpool Road,122,,Daymond,Herbert,Policeman,
+1893,Duckpool Road,123,,Bird,Alfred J.,Carpenter,
+1893,Duckpool Road,124,,Holder,William,Carpenter,
+1893,Duckpool Road,125,,Elliott,Clement,,
+1893,Duckpool Road,126,,Morgan,Richard,Assur. Agent,
+1893,Duckpool Road,127,,Turner,Mrs E.,,
+1893,Duckpool Road,128,,Jones,E.,Confectioner,
+1893,Duckpool Road,129,Oddfellows' Inn,Pocock,Mrs S.,,
+1893,Duckpool Road,130,The Star Inn,Eddolls,Charles,,
+1893,Duckpool Road,132,ORCHARD BUILDINGS,Morgan,Henry,signalman,
+1893,Duckpool Road,133,,Lacey,Charles,Cabman,
+1893,Duckpool Road,134,,Giddings,Charles,Mason,
+1893,Duckpool Road,135,,Jones,Thomas,Painter,
+1893,Duckpool Road,136,ORCHARD TERRACE,Watts,William,Labourer,
+1893,Duckpool Road,137,,,,Void,
+1893,Duckpool Road,138,,Hibberd,Mrs Ellen,,
+1893,Duckpool Road,129,,Parker,Thomas,Labourer,
+1893,Duckpool Road,140,,Holley,Thomas,Haulier,
+1893,Duckpool Road,141,,Clarke,William,Haulier,
+1893,Duckpool Road,143,,Senior,Edgar,Hay Merchant,
+1893,Duckpool Road,144,Myrtle Cottage,Jones,Lot T.,,
 1893,Dumfries Place,1,,Morgan,T. J.,Storeman,
 1893,Dumfries Place,2,,Brown,Henry,Labourer,
 1893,Dumfries Place,3,,Wilton,Albert,Warehouseman,
@@ -54691,7 +54691,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1893,Somerset Road,25,,Dinan,Wm. J.,Clerk,
 1893,Somerset Road,26,,Vanderplank,W.,Coachm'N,
 1893,Somerset Road,27,,Davies,Mrs Mary,,
-1893,Somerset Road,28,,May,,"Lewis Jas., Insurance agent",
+1893,Somerset Road,28,,May,Lewis James,Insurance agent,
 1893,Somerset Road,29,,Innis,Leonard,plate layer,
 1893,Somerset Road,30,,Partridge,Fredk.,Mason,
 1893,Somerset Road,31,,Collard,W.,Joiner,
@@ -72523,7 +72523,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1895,Kensington Road,,Rockleigh,Muxworthy,George,,
 1895,Kensington Road,,High View,Wilson,T. B. R.,,
 1895,Kensington Road,,Gaerwood,Evans,William,,
-1895,Kensington Road,,Loxhore House,Pugsley,"T., J.P.",,
+1895,Kensington Road,,Loxhore House,"Pugsley, J.P.",T.,,
 1895,Kensington Road,,,Pugsley,Henry,,
 1895,Keyes's Buildings,1,,Price,George,Labourer,
 1895,Keyes's Buildings,2,,"Perkins, Jun.",William,Fuel Worker,
@@ -75746,7 +75746,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1895,Stow Park Terrace,79,,Dearle,Joseph,Police,
 1895,Stow Park Terrace,80,,Smith,William,Fitter,
 1895,Stow Park Terrace,81,,Stevens,James,Labourer,
-1895,Stow Park Terrace,82,Tivoli,Davis,"Henry John, J.P.",,
+1895,Stow Park Terrace,82,Tivoli,"Davis, J.P.",Henry John,,
 1895,Stow Park Terrace,83,King's Hill Lodge,Price,J.,,
 1895,Stow Park Terrace,84-6,,Sisters of St. Joseph boarding & day school,,,
 1895,Stow Park Terrace,87,Loraine,Garrett,T. P.,,
@@ -75807,7 +75807,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1895,Stow Park Road,5,Bryn-Glas Villa,Henshaw,A.,,
 1895,Stow Park Road,6,Hazle-Wood House,Garwood,A. E.,,
 1895,Stow Park Road,7,Stow Park House,Wallis,Mrs W. R.,,
-1895,Stow Park Road,8,Chester-Holme,Wallis,"C. T., J.P.",,
+1895,Stow Park Road,8,Chester-Holme,"Wallis, J.P.",C. T.,,
 1895,Stow Park Road,9,Brendon [View,Grove,E. J. P.,,
 1895,Stow Park Road,10,Holme Lea,Bear,A. R. J.P.,,
 1895,Stow Park Road,11,Woolmer,Limbery,Thomas,,
@@ -75820,7 +75820,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1895,Stow Park Gardens,,,Andrews,Benjamin,,
 1895,Stow Park Gardens,20,,Baker,Henry D.,,
 1895,Stow Park Gardens,21,,Hunter,Walter,,
-1895,Stow Park Gardens,22,,Stevens,"A. J., J.P.",,
+1895,Stow Park Gardens,22,,"Stevens, J.P.",A. J.,,
 1895,Stow Park Gardens,23,,Coward,W. O.,,
 1895,Stow Park Gardens,24,,Griffiths,John,,
 1895,Stow Park Gardens,25,Eversley,Jenkin,Rev R.,,
@@ -75840,7 +75840,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1895,Stow Park Circus,3,Lynwood,Oliver,A. H.,,
 1895,Stow Park Circus,4,Rosetta,Vaughan,Fred,,
 1895,Stow Park Circus,5,Brynholme,Goss,A. J. T.,,
-1895,Stow Park Circus,6,Jes-Mond,Mordey,"Mark, J.P.",,
+1895,Stow Park Circus,6,Jes-Mond,"Mordey, J.P.",Mark,,
 1895,Stow Park Circus,6,,Sullivan,Michael,Tailor,
 1895,Stow Park Circus,7,Craig-Hafren,Llewellyn,J. C.,,
 1895,Stow Park Circus,7,,Mayne,Mrs Minnie,,
@@ -76468,7 +76468,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1895,Wharves (The),,,Weston,George,,
 1895,Wharves (The),,,Weston,William,,
 1895,Wharves (The),,,Ward & Co.,Risca wf.-Watts,,
-1895,Wharves (The),,,Jones and Co. Ltd.-Office,Commercial wf.-Partridge,93 Dock street,
+1895,Wharves (The),,,Jones and Co. Ltd.-Office,Commercial wf.-Partridge,,
 1895,Wharves (The),,,Deri wharf,,,
 1895,Wharves (The),,,Aberbeeg wharf Cambrian wharf,"T. Spittle Limited, engineers and iron and brass foundry, Cambrian foundry",,
 1895,Wharves (The),,,Rhymney wf.-Rhymney Co. Devonshire wharf,,,
@@ -79479,7 +79479,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1898,Chepstow Road,31,Glenbrook Villa,Willmett,H.,,
 1898,Chepstow Road,33,St. David's,Spiers,John,,
 1898,Chepstow Road,35,Grantham Villa,Hince,A.,,
-1898,Chepstow Road,37,York Villa,Price,"J.W., J.P.",,
+1898,Chepstow Road,37,York Villa,"Price, J.P.",J.W.,,
 1898,Chepstow Road,39,Clarence Villa,Serjeant,J. B.,,
 1898,Chepstow Road,41,Rochfort Villa,Cordery,E. H.,,
 1898,Chepstow Road,43,Usk Villa,Allen,Edwin,,
@@ -80126,17 +80126,17 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1898,Clytha Park Road,16,Holmeswood,Stone,J. K.,,
 1898,Clytha Park Road,17,,Williams,Walter,Coachman,
 1898,Clytha Park Road,18,Les Eaux,Lewis,Edward,,
-1898,St. Mary's Road,19,Aragon House,Canning,"T., J.P.",,
-1898,St. Mary's Road,20,Parkdale,Marsh,"O. E. B., J.P.",Physician & Surgeon,
+1898,St. Mary's Road,19,Aragon House,"Canning, J.P.",T.,,
+1898,St. Mary's Road,20,Parkdale,"Marsh, J.P.",O. E. B.,Physician & Surgeon,
 1898,St. Mary's Road,21,Portugal House,Kelly Mrs,E.,,
-1898,St. Mary's Road,,St. Mary's Lodge,Watson,"Thomas E., J.P.",,
+1898,St. Mary's Road,,St. Mary's Lodge,"Watson, J.P.",Thomas E.,,
 1898,St. Mary's Road,22,The Retreat,Phillips,W. Clifford,,
 1898,St. Mary's Road,23,Fernside,Morris,Henry,,
 1898,St. Mary's Road,24,Ivybank,Ellis,Miss,,
 1898,St. Mary's Road,,,Ellis,T. F.,,
-1898,St. Mary's Road,25,Cardigan Villa,Thomas,"A. G., M.D., J.P.",,
+1898,St. Mary's Road,25,Cardigan Villa,"Thomas, M.D., J.P.",A. G.,,
 1898,St. Mary's Road,26,Avishays,Baker,W. A.,,
-1898,St. Mary's Road,27,Glynderwen,Davies,"G. A., J.P.",Physician,
+1898,St. Mary's Road,27,Glynderwen,"Davies, J.P.",G. A.,Physician,
 1898,St. Mary's Road,28,Ferndale,Jeffreys,William,,
 1898,St. Mary's Road,29,Rosedale,Williams Mrs,M.,,
 1898,St. Mary's Road,30,,Edwards Mrs,Maria,,
@@ -80149,7 +80149,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1898,Westfield Road,3,Cae Derwen,Martin,R. T.,,
 1898,Westfield Road,4,Ty-Gwyn,Jones,Jacob,,
 1898,Westfield Road,5,Broughton,Hitchcock,W.,,
-1898,Westfield Road,6,Oakfield,Graham,"W., J.P.",,
+1898,Westfield Road,6,Oakfield,"Graham, J.P.",W.,,
 1898,Westfield Road,7,Rosemont,Davies,E. F.,,
 1898,Westfield Road,8,Westfield,Davies,H. E.,,
 1898,Westfield Road,9,Llanarthney House,Jenkin,Charles Frewin,,
@@ -82467,7 +82467,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1898,Fair Oak Avenue,24,Seaton House,Happerfield,D.,,
 1898,Fair Oak Avenue,25,Lynton Villa,Hopgood,Richard J.,,
 1898,Fair Oak Avenue,26,Clyde Villa,Sainsbury,W. J.,,
-1898,Fair Oak Avenue,27,Dan-y-Rhiw,Vaughan,"D. A., J.P.",,
+1898,Fair Oak Avenue,27,Dan-y-Rhiw,"Vaughan, J.P.",D. A.,,
 1898,Fair Oak Avenue,28,,Keefe,Dennis,Tailor,
 1898,Fair Oak Avenue,29,,Kendall,George,,
 1898,Fair Oak Avenue,30,,Holder,Fred J.,Painter,
@@ -86958,7 +86958,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1898,St. Mary Street,8A,,Davies,Arthur,Painter,
 1898,St. Mary Street,9,,Jenkins,Lewis,striker,
 1898,St. Mary Street,9A,,McCarthy,,Matthew,
-1898,St. Mary Street,10,,Viner,,Henry Allen,
+1898,St. Mary Street,10,,Viner,Henry Allen,,
 1898,St. Mary Street,10A,,Gill,John,Shoemaker,
 1898,St. Mary Street,11,,Hopkins,William,Painter,
 1898,St. Mary Street,12,,Gay,William,Foreman,
@@ -87004,7 +87004,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1898,St. Mary Street,51,,Chevers,Ernest,G.W.R.,
 1898,St. Mary Street,52,,Snell,William,signalman,
 1898,St. Mary Street,53,,Norman,Edwd.,Labourer,
-1898,St. Mary Street,54,,Pitt,,John Stuart,
+1898,St. Mary Street,54,,Pitt,John Stuart,,
 1898,St. Mary Street,55,,Simmonds,Hy.,Cabman,
 1898,St. Mary Street,56,,Chalker,Henry,,
 1898,St. Mary Street,57,,Everett,James,Labourer,
@@ -96166,9 +96166,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1899,Kensington Place,,Rockleigh,Price,John,,
 1899,Kensington Place,,High View,Gale,P. G.,,
 1899,Kensington Place,,Gaerwood,Evans,William,,
-1899,Kensington Place,,Loxhore House,Pugsley,"T., J.P.",,
+1899,Kensington Place,,Loxhore House,"Pugsley, J.P.",T.,,
 1899,Kensington Place,,Oaklands,Lloyd,W. J.,,
-1899,Kensington Place,,Cefnpare,Davies,"Dr A., J.P.",,
+1899,Kensington Place,,Cefnpare,"Davies, J.P.",Dr A.,,
 1899,Kensington Place,,Cambrian House,Spittle,Thomas,,
 1899,Keyes's Buildings,1,,Price,George,Labourer,
 1899,Keyes's Buildings,2,,"Perkins, Jun.",William,Fuel Wks,
@@ -97910,53 +97910,53 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1899,Power Street,49,,Bristow,H. S.,Labourer,
 1899,Power Street,51,,Page,Charles Albert,Labourer,
 1899,Power Street,53,,Ryan,Frank,Labourer,
-1899,Powell's Place,55,,Massey,Wallace,Carpenter,
-1899,Powell's Place,57,,Greenway,William,Printer,
-1899,Powell's Place,59,,,,Void,
-1899,Powell's Place,61,,Morris,Charles,Nail Cutter,
-1899,Powell's Place,63,,Nargrove,Jacob,,
-1899,Powell's Place,65,,Puddle,John,Labourer,
-1899,Powell's Place,67,,Taylor,Sidney,Smith,
-1899,Powell's Place,69,,Thomas,John,Mason,
-1899,Powell's Place,71,,Powell,John,Shoemaker,
-1899,Powell's Place,73,,Scott,George,Clerk,
-1899,Powell's Place,75,,Miller,William,Glass Blower,
-1899,Powell's Place,72,,Watts,Mrs Mary Ann,,
-1899,Powell's Place,70,,,,Void,
-1899,Powell's Place,68,,,do,,
-1899,Powell's Place,66,,,do,,
-1899,Powell's Place,64,,,do,,
-1899,Powell's Place,62,,,do,,
-1899,Powell's Place,60,,Desmond,Thomas,,
-1899,Powell's Place,58,,Llewellin,William P.,Labourer,
-1899,Powell's Place,56,,,,Void,
-1899,Powell's Place,54,,Maisey,William,Labourer,
-1899,Powell's Place,52,,Brooks,William,Labourer,
-1899,Powell's Place,50,,Knight,Henry,Labourer,
-1899,Powell's Place,48,,Baston,William,Labourer,
-1899,Powell's Place,46,,Williams,William,Labourer,
-1899,Powell's Place,44,,Silcox,George,Mason,
-1899,Powell's Place,42,,Vickery,John,Labourer,
-1899,Powell's Place,40,,Davies,Jacob,G.W.R.,
-1899,Powell's Place,38,,Hendy,George,Labourer,
-1899,Powell's Place,36,,Moyle,Thomas,Painter,
-1899,Powell's Place,34,,,,Void,
-1899,Powell's Place,32,,,do,,
-1899,Powell's Place,30,,Smith,James,Labourer,
-1899,Powell's Place,28,,Bond,George,Labourer,
-1899,Powell's Place,26,,Griffiths,William,Gardener,
-1899,Powell's Place,24,,Morgan,Augustus,,
-1899,Powell's Place,22,,Hoskins,James,Plasterer,
-1899,Powell's Place,20,,Young,Thomas,Labourer,
-1899,Powell's Place,18,,Reardon,Edward,Labourer,
-1899,Powell's Place,16,,Pope,Frank,Shopman,
-1899,Powell's Place,14,,Paul,Andrew,Labourer,
-1899,Powell's Place,12,,Powell,William,Porter,
-1899,Powell's Place,10,,Davey,Albert,Wireman,
-1899,Powell's Place,8,,Locke,William,Labourer,
-1899,Powell's Place,6,,Thomas,George Alfred,Striker,
-1899,Powell's Place,4,,Dickenson,Joseph,Glass Blower,
-1899,Powell's Place,2,,Matthews,Samuel,Mason,
+1899,Power Street,55,,Massey,Wallace,Carpenter,
+1899,Power Street,57,,Greenway,William,Printer,
+1899,Power Street,59,,,,Void,
+1899,Power Street,61,,Morris,Charles,Nail Cutter,
+1899,Power Street,63,,Nargrove,Jacob,,
+1899,Power Street,65,,Puddle,John,Labourer,
+1899,Power Street,67,,Taylor,Sidney,Smith,
+1899,Power Street,69,,Thomas,John,Mason,
+1899,Power Street,71,,Powell,John,Shoemaker,
+1899,Power Street,73,,Scott,George,Clerk,
+1899,Power Street,75,,Miller,William,Glass Blower,
+1899,Power Street,72,,Watts,Mrs Mary Ann,,
+1899,Power Street,70,,,,Void,
+1899,Power Street,68,,,do,,
+1899,Power Street,66,,,do,,
+1899,Power Street,64,,,do,,
+1899,Power Street,62,,,do,,
+1899,Power Street,60,,Desmond,Thomas,,
+1899,Power Street,58,,Llewellin,William P.,Labourer,
+1899,Power Street,56,,,,Void,
+1899,Power Street,54,,Maisey,William,Labourer,
+1899,Power Street,52,,Brooks,William,Labourer,
+1899,Power Street,50,,Knight,Henry,Labourer,
+1899,Power Street,48,,Baston,William,Labourer,
+1899,Power Street,46,,Williams,William,Labourer,
+1899,Power Street,44,,Silcox,George,Mason,
+1899,Power Street,42,,Vickery,John,Labourer,
+1899,Power Street,40,,Davies,Jacob,G.W.R.,
+1899,Power Street,38,,Hendy,George,Labourer,
+1899,Power Street,36,,Moyle,Thomas,Painter,
+1899,Power Street,34,,,,Void,
+1899,Power Street,32,,,do,,
+1899,Power Street,30,,Smith,James,Labourer,
+1899,Power Street,28,,Bond,George,Labourer,
+1899,Power Street,26,,Griffiths,William,Gardener,
+1899,Power Street,24,,Morgan,Augustus,,
+1899,Power Street,22,,Hoskins,James,Plasterer,
+1899,Power Street,20,,Young,Thomas,Labourer,
+1899,Power Street,18,,Reardon,Edward,Labourer,
+1899,Power Street,16,,Pope,Frank,Shopman,
+1899,Power Street,14,,Paul,Andrew,Labourer,
+1899,Power Street,12,,Powell,William,Porter,
+1899,Power Street,10,,Davey,Albert,Wireman,
+1899,Power Street,8,,Locke,William,Labourer,
+1899,Power Street,6,,Thomas,George Alfred,Striker,
+1899,Power Street,4,,Dickenson,Joseph,Glass Blower,
+1899,Power Street,2,,Matthews,Samuel,Mason,
 1899,Preston Avenue,1,,Smith,James Ashford,,
 1899,Preston Avenue,3,,,,Void,
 1899,Preston Avenue,5,,,do,,
@@ -101273,7 +101273,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1900,Alma Street,114,,Fred,,"carpenter, Bowen",
 1900,Alma Street,115,,,Edward,"coal Trimmer, Morgan",
 1900,Alma Street,116,,,George,"oil dealer, Budden",
-1900,Allt-yr-yn,,,Charles,,"Alteryu House, Gaskell",
+1900,Allt-yr-yn,,,Charles,Alteryu,Gaskell,
 1900,Allt-yr-yn,,,Corporation Hospital—,,,
 1900,Allt-yr-yn,,,Miss,B.,"matron, Greenlaw",
 1900,Allt-yr-yn,,,Colwell,Albert,Porter,
@@ -108003,7 +108003,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1900,Junction Road,,Gaerwood,Evans,William,,
 1900,Junction Road,,Loxhore House,Pugsley,T.,Justice of the Peace,
 1900,Junction Road,,Oaklands,Lloyd,W. J.,,
-1900,Junction Road,,Cefnparc,Davies,"Dr A., J.P.",,
+1900,Junction Road,,Cefnparc,"Davies, J.P.",Dr A.,,
 1900,Junction Road,,,S. John Evangelist Church,,,
 1900,Junction Road,,Cambrian House,Spittle,Thomas,,
 1900,Keyes's Buildings,1,,Price,George,Labourer,
@@ -115505,7 +115505,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1901,Cardiff Road,,Courtybella Frm,Scott,J. H.,,
 1901,Cardiff Road,,,Bishop,Henry,Platelayer,
 1901,Cardiff Road,,,Thomas,Henry,Labourer,
-1901,Cardiff Road,39,The Gaer,Phillips,"C. D., J.P.",,
+1901,Cardiff Road,39,The Gaer,"Phillips, J.P.",C. D.,,
 1901,Cardiff Road,40,Gaer Fach,Duckham,Henry,,
 1901,Cardiff Road,,,Bale,Walter,Gardener,
 1901,Cardiff Road,,The Oaks,Smith,C. H.,,
@@ -120139,8 +120139,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1901,High Street,,Carlton Chambers,Henry & Co.,J.,"Pillinger, stock and share brokers",
 1901,High Street,,Carlton Chambers,Barfoot,C. L.,Auctioneer and Accountant,
 1901,High Street,,Carlton Chambers,Co-operative People's Bnk,,,
-1901,High Street,11-2,Carlton Chambers,Geo. & Co.,,"Jones, iron and metal merchants",
-1901,High Street,,Carlton Chambers,Walter and Co.,,"Meacock, chartered accountants",
+1901,High Street,11-2,Carlton Chambers,"Jones, Geo. & Co.",,Iron and Metal Merchants,
+1901,High Street,,Carlton Chambers,"Meacock, Walter and Co.",,Chartered Accountants,
 1901,High Street,,Carlton Chambers,Inland Revenue offices—,,,
 1901,High Street,,Carlton Chambers,of Taxes (13-4),,Surveyor,
 1901,High Street,,Carlton Chambers,Supervisor &c. (19 & 22),,,
@@ -123357,7 +123357,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1901,Risca Road,54,St. Albans,Irvine,Michael,,
 1901,Risca Road,52,,,,Void,
 1901,Risca Road,50,,Williams,William,,
-1901,Risca Road,48,Picton House,Young,F. G.,M.P.S.,
+1901,Risca Road,48,Picton House,Young,F. G. M.P.S.,,
 1901,Risca Road,46,Normanhrust,,,Void,
 1901,Risca Road,44,Huntley A. House,,Ferndale,,
 1901,Risca Road,42,Parkdale,Morris,Tom,,
@@ -133905,7 +133905,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1902,Llanarth Street,21,,,,Void,
 1902,Llanarth Street,,Corporation Electricity Works,,,,
 1902,Llanarth Street,22,,Trump,Robert,Labourer,
-1902,Llanarth Street,23,Globe Lodging House,Bailey,,Walter Morgans,
+1902,Llanarth Street,23,Globe Lodging House,Bailey,Walter Morgans,,
 1902,Llanarth Street,24,,Lovell,C.,Furniture Broker,
 1902,Llanarth Street,25,,,Howell's warehouse,,
 1902,Llanarth Street,26,,Morris,George,Moulder,
@@ -135578,7 +135578,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1902,Pottery Terrace,15,,Richards,Albt.E.,Milkman,
 1902,Preston Avenue,1,,Chambers,Charles L.,,
 1902,Preston Avenue,3,,Williams,John,Accountant,
-1902,Preston Avenue,5,,Young,Frederick G.,M.P.S.,
+1902,Preston Avenue,5,,Young,Frederick G. M.P.S.,,
 1902,Preston Avenue,7,,Marshall,Mrs Edna,,
 1902,Preston Avenue,9,,Lazenby,Walter H.,Accountant,
 1902,Preston Avenue,11,The Woodland,Young,A.,,
@@ -142387,7 +142387,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1903,Commercial Street,,Albany Chambers,W. J. Everett,,deputy-coroner for South Monmouthshire,
 1903,Commercial Street,,Albany Chambers,E. H. Davies,,Solicitor,
 1903,Commercial Street,,Albany Chambers,Bottomley,Miss,Studio,
-1903,Commercial Street,,Albany Chambers,Mrs A. Morris,,Mnsic Teacher,
+1903,Commercial Street,,Albany Chambers,Mrs A. Morris,,Music Teacher,
 1903,Commercial Street,1,,Newman & Sons,,Music Warehouse,
 1903,Commercial Street,2,,Lovell & Co.,,Confectioners,
 1903,Commercial Street,3,,Evans,D. Roger,Solicitor,
@@ -148946,7 +148946,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1903,Preston Avenue,2,,Rees,Rees,Labourer,
 1903,Preston Avenue,1,,Chambers,Charles L.,,
 1903,Preston Avenue,3,,Williams,John,Accountant,
-1903,Preston Avenue,5,,Young,Frederick G.,M.P.S.,
+1903,Preston Avenue,5,,Young,Frederick G. M.P.S.,,
 1903,Preston Avenue,7,,Walters,Henry,,
 1903,Preston Avenue,9,,Lazenby,W. H.,Accountant,
 1903,Preston Avenue,11,The Woodland,Young,A.,,
@@ -150229,8 +150229,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1903,Shaftesbury Street,133-5,Rising Sun,Mann,R. T.,,
 1903,Shaftesbury Street,137,,Greenhaf,George,,
 1903,Shaftesbury Street,139,,Withers,Alfred,Haulier,
-1903,Shaftesbury Street,141,,Dawson,,Robt. musician,
-1903,Shaftesbury Street,143,,Taylor,,Jos. hairdresser,
+1903,Shaftesbury Street,141,,Dawson,Robert,musician,
+1903,Shaftesbury Street,143,,Taylor,Joseph,Hairdresser,
 1903,Shaftesbury Street,145,,Rudall,Thomas,Labourer,
 1903,Shaftesbury Street,147,,Mathlin,Charles,wareho'man,
 1903,Shaftesbury Street,149,,Williams,,Fdk. J. lab'rer,
@@ -160529,8 +160529,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1910,Handsworth Street,4,,Steventon,Thomas,Ironworker,
 1910,Handsworth Street,5,,Whiteutt,Albert,Ironworker,
 1910,Handsworth Street,6,,,,Void,
-1910,Harry Street,,Crown Chambers,,Inland Revenue Offices,1st Floor. Surveyor of Taxes; Supervisor of Taxes and officers,
-1910,Harry Street,,Crown Chambers,The General Accident (Fire and Life) Assurance Corporation Ltd.,,2nd Floor. Newport & District Branch Office,
+1910,Harry Street,,"Crown Chambers, 1st Floor",,Inland Revenue Offices,Surveyor of Taxes; Supervisor of Taxes and officers,
+1910,Harry Street,,"Crown Chambers, 2nd Floor",The General Accident (Fire and Life) Assurance Corporation Ltd.,,Newport & District Branch Office,
 1910,Harry Street,,Crown Chambers,Beeston,W. J.,(10-11) Collector of Government Taxes for Maindee and Christchurch; assistant overseer for Christchurch and St. Woolos; clerk to Christchurch and St. Woolos Parish Councils,
 1910,Harry Street,,Crown Chambers,Page,A. C. & Lister,(Ernest) architects surveyors & valuers,
 1910,Harry Street,,Crown Chambers,Ernest & Co. Ltd.,,"Joyce, stationers",
@@ -160593,108 +160593,108 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1910,Henry Street,2,,Marney,Dennis,Haulier,
 1910,Henry Street,3,,Taylor,Mrs. Lavinia,,
 1910,Henry Street,4,,Hemmings,John,,
-1910,Havelock Street,5,,Quick,Mrs. Mary,,
-1910,Havelock Street,6,,Jones,William,Labourer,
-1910,Havelock Street,7,,Kelly,Mrs. Charlotte,,
-1910,Havelock Street,8,,Williams,Thomas,Haulier,
-1910,Havelock Street,9,,Carter,Richard J.,Fireman,
-1910,Havelock Street,10,,Donovan,William,,
-1910,Havelock Street,11,,Williams,John,Butcher,
-1910,Havelock Street,12,,Hopkins,Mrs. Emma,,
-1910,Havelock Street,13,,Williams,Henry,Labourer,
-1910,Havelock Street,,,Horlock,Albert,Signalman,
-1910,Havelock Street,14,,James,William,Hawker,
-1910,Havelock Street,15,,Whittaker,A. T.,Haulier,
-1910,Havelock Street,16,,Johnstone,Miss Mary J.,,
-1910,Havelock Street,17,,Hawkins,Robert,Painter,
-1910,Havelock Street,18,,Forbes,William,Seaman,
-1910,Havelock Street,19,,Morgan,Mrs. Emma,,
-1910,Havelock Street,20,,Thomas,Alfred,Engine Driver,
-1910,Havelock Street,21,,Hallett,Mrs.,,
-1910,Havelock Street,22,,Robbins,J. C.,Insurance Agent,
-1910,Havelock Street,23,,Bees,Miss Louisa,,
-1910,Havelock Street,24,,Hogan,R. J.,Labourer,
-1910,Havelock Street,25,,Jarvis,Edward J.,Carpenter,
-1910,Havelock Street,26,,Derrick,Henry,Haulier,
-1910,Havelock Street,27,,Phillips,,,
-1910,Havelock Street,28,,Pinnell,Albert,Labourer,
-1910,Havelock Street,29,,Bush,Francis,Moulder,
-1910,Havelock Street,30,,Cromwell,Mrs. Sydney,,
-1910,Havelock Street,31,,Chapman,Richard,Sweep,
-1910,Havelock Street,32,,Fidler,Edwin,Photogra'R,
-1910,Havelock Street,33,,Simmonds,Mrs. H.,,
-1910,Havelock Street,34,,Jennings,William,Labourer,
-1910,Havelock Street,35,,Phelps,William,,
-1910,Havelock Street,36,,Coleman,William,Gasfitter,
-1910,Havelock Street,37,,Creswell,George,G.W.R.,
-1910,Havelock Street,38,,Doyle,Thomas,Gas Works,
-1910,Havelock Street,39,,Clarke,George,Engine Driver,
-1910,Havelock Street,40,,Stack,Michael,Labourer,
-1910,Havelock Street,41,,Townsend,Ernest,Labourer,
-1910,Havelock Street,42,,Thomas,Jonothan,Butcher,
-1910,Havelock Street,43,,James,David,Bricklayer,
-1910,Havelock Street,44,,Thomas,Edwin,Labourer,
-1910,Havelock Street,45,,Morton,George,,
-1910,Havelock Street,46,,Cox,Mrs. Mary,,
-1910,Havelock Street,47,,Porter,Charles,Gardener,
-1910,Havelock Street,48,,Thomas,George,Gas Works,
-1910,Havelock Street,49,,Livermore,Roy,,
-1910,Havelock Street,50,,Rogers,Arthur,Pipe Maker,
-1910,Havelock Street,51,,Perkins,J.,Grease Maker,
-1910,Havelock Street,52,,Lloyd,Thomas,Brewery Hand,
-1910,Havelock Street,53,,Jukes,William,,
-1910,Havelock Street,54,,Smith,Charles W.,,
-1910,Havelock Street,55,,Evans,William,Labourer,
-1910,Havelock Street,56,,Williams,William Henry,Groom,
-1910,Havelock Street,57,,Francis,Hezekiah,Carpenter,
-1910,Havelock Street,59,,Lyons,Hy. Jas,Haulier,
-1910,Havelock Street,60,,Fincher,Joseph,W. labourer,
-1910,Havelock Street,61,,Rossiter,Frank,Labourer,
-1910,Havelock Street,62,,Lee,Anthony,Labourer,
-1910,Havelock Street,63,,Blakemore,William,Labourer,
-1910,Havelock Street,64,,Mulholland,John,Labourer,
-1910,Havelock Street,65,,Davies,Morgan,Plasterer,
-1910,Havelock Street,66,,Cox,William James,Labourer,
-1910,Havelock Street,67,,Sydney,George,Stoker,
-1910,Havelock Street,68,,Evans,William,Labourer,
-1910,Havelock Street,69,,Rushmore,Joseph W.,,
-1910,Havelock Street,70,,Sydney,George,Stoker,
-1910,Havelock Street,71,,Bartlett,Walter,Smith,
-1910,Havelock Street,72,,King,Joseph,Carter,
-1910,Havelock Street,73,,Payne,John,Smith,
-1910,Havelock Street,74,,Williams,Edward,Mason,
-1910,Havelock Street,75,,Church,George,Labourer,
-1910,Havelock Street,76,,Finnigan,Richard,Mason,
-1910,Havelock Street,77,,Doggett,F. J.,Printer,
-1910,Havelock Street,78,,Norvill,Albert J.,Labourer,
-1910,Havelock Street,79,,Holley,Elizabeth,,
-1910,Havelock Street,80,,Larcombe,J. D.,Glass Works,
-1910,Havelock Street,81,,Hersey,William,Labourer,
-1910,Havelock Street,82,,Hopkins,Orestes,,
-1910,Havelock Street,83,,Rowe,Albert,Mechanic,
-1910,Havelock Street,84,,Coombs,Henry,Carpenter,
-1910,Havelock Street,85,,Rees,Edward,Puddler,
-1910,Havelock Street,86,,Wonfor,George E.,,
-1910,Havelock Street,87,,Jones,Thomas J.,Smith,
-1910,Havelock Street,88,,Rees,Thomas,Engine Driver,
-1910,Havelock Street,89,,Knight,William Henry,Plasterer,
-1910,Havelock Street,90,,Wetter,Alfred,Shop,
-1910,Havelock Street,91,,Niblett,Mrs. Elizabeth,,
-1910,Havelock Street,92,,Wall,Charles,Labourer,
-1910,Havelock Street,93,,Ellaway,Thomas N.,Labourer,
-1910,Havelock Street,94,,Martin,W. W.,Plasterer,
-1910,Havelock Street,95,,Thomas,David,Painter,
-1910,Havelock Street,96,,Roach,William Charles,Comv.,
-1910,Havelock Street,97,,Couch,Joseph,Labourer,
-1910,Havelock Street,98,,Longville,Samuel,,
-1910,Havelock Street,99,,Coombes,Robert,Labourer,
-1910,Havelock Street,100,,Wainwright,John,Labourer,
-1910,Havelock Street,101,,Gilbert,E. L.,Tinman,
-1910,Havelock Street,102,,Smith,Collins Henry George,,
-1910,Havelock Street,103,,Parker,Robert,Linesman,
-1910,Havelock Street,104,,Sheaf,William,Labourer,
-1910,Havelock Street,105,,Baldwin,H. K.,Moulder,
-1910,Havelock Street,106,,Grant,Miss M.,Shop,
+1910,Henry Street,5,,Quick,Mrs. Mary,,
+1910,Henry Street,6,,Jones,William,Labourer,
+1910,Henry Street,7,,Kelly,Mrs. Charlotte,,
+1910,Henry Street,8,,Williams,Thomas,Haulier,
+1910,Henry Street,9,,Carter,Richard J.,Fireman,
+1910,Henry Street,10,,Donovan,William,,
+1910,Henry Street,11,,Williams,John,Butcher,
+1910,Henry Street,12,,Hopkins,Mrs. Emma,,
+1910,Henry Street,13,,Williams,Henry,Labourer,
+1910,Henry Street,,,Horlock,Albert,Signalman,
+1910,Henry Street,14,,James,William,Hawker,
+1910,Henry Street,15,,Whittaker,A. T.,Haulier,
+1910,Henry Street,16,,Johnstone,Miss Mary J.,,
+1910,Henry Street,17,,Hawkins,Robert,Painter,
+1910,Henry Street,18,,Forbes,William,Seaman,
+1910,Henry Street,19,,Morgan,Mrs. Emma,,
+1910,Henry Street,20,,Thomas,Alfred,Engine Driver,
+1910,Henry Street,21,,Hallett,Mrs.,,
+1910,Henry Street,22,,Robbins,J. C.,Insurance Agent,
+1910,Henry Street,23,,Bees,Miss Louisa,,
+1910,Henry Street,24,,Hogan,R. J.,Labourer,
+1910,Henry Street,25,,Jarvis,Edward J.,Carpenter,
+1910,Henry Street,26,,Derrick,Henry,Haulier,
+1910,Henry Street,27,,Phillips,,,
+1910,Henry Street,28,,Pinnell,Albert,Labourer,
+1910,Henry Street,29,,Bush,Francis,Moulder,
+1910,Henry Street,30,,Cromwell,Mrs. Sydney,,
+1910,Henry Street,31,,Chapman,Richard,Sweep,
+1910,Henry Street,32,,Fidler,Edwin,Photogra'R,
+1910,Henry Street,33,,Simmonds,Mrs. H.,,
+1910,Henry Street,34,,Jennings,William,Labourer,
+1910,Henry Street,35,,Phelps,William,,
+1910,Henry Street,36,,Coleman,William,Gasfitter,
+1910,Henry Street,37,,Creswell,George,G.W.R.,
+1910,Henry Street,38,,Doyle,Thomas,Gas Works,
+1910,Henry Street,39,,Clarke,George,Engine Driver,
+1910,Henry Street,40,,Stack,Michael,Labourer,
+1910,Henry Street,41,,Townsend,Ernest,Labourer,
+1910,Henry Street,42,,Thomas,Jonothan,Butcher,
+1910,Henry Street,43,,James,David,Bricklayer,
+1910,Henry Street,44,,Thomas,Edwin,Labourer,
+1910,Henry Street,45,,Morton,George,,
+1910,Henry Street,46,,Cox,Mrs. Mary,,
+1910,Henry Street,47,,Porter,Charles,Gardener,
+1910,Henry Street,48,,Thomas,George,Gas Works,
+1910,Henry Street,49,,Livermore,Roy,,
+1910,Henry Street,50,,Rogers,Arthur,Pipe Maker,
+1910,Henry Street,51,,Perkins,J.,Grease Maker,
+1910,Henry Street,52,,Lloyd,Thomas,Brewery Hand,
+1910,Henry Street,53,,Jukes,William,,
+1910,Henry Street,54,,Smith,Charles W.,,
+1910,Henry Street,55,,Evans,William,Labourer,
+1910,Henry Street,56,,Williams,William Henry,Groom,
+1910,Henry Street,57,,Francis,Hezekiah,Carpenter,
+1910,Henry Street,59,,Lyons,Hy. Jas,Haulier,
+1910,Henry Street,60,,Fincher,Joseph,W. labourer,
+1910,Henry Street,61,,Rossiter,Frank,Labourer,
+1910,Henry Street,62,,Lee,Anthony,Labourer,
+1910,Henry Street,63,,Blakemore,William,Labourer,
+1910,Henry Street,64,,Mulholland,John,Labourer,
+1910,Henry Street,65,,Davies,Morgan,Plasterer,
+1910,Henry Street,66,,Cox,William James,Labourer,
+1910,Henry Street,67,,Sydney,George,Stoker,
+1910,Henry Street,68,,Evans,William,Labourer,
+1910,Henry Street,69,,Rushmore,Joseph W.,,
+1910,Henry Street,70,,Sydney,George,Stoker,
+1910,Henry Street,71,,Bartlett,Walter,Smith,
+1910,Henry Street,72,,King,Joseph,Carter,
+1910,Henry Street,73,,Payne,John,Smith,
+1910,Henry Street,74,,Williams,Edward,Mason,
+1910,Henry Street,75,,Church,George,Labourer,
+1910,Henry Street,76,,Finnigan,Richard,Mason,
+1910,Henry Street,77,,Doggett,F. J.,Printer,
+1910,Henry Street,78,,Norvill,Albert J.,Labourer,
+1910,Henry Street,79,,Holley,Elizabeth,,
+1910,Henry Street,80,,Larcombe,J. D.,Glass Works,
+1910,Henry Street,81,,Hersey,William,Labourer,
+1910,Henry Street,82,,Hopkins,Orestes,,
+1910,Henry Street,83,,Rowe,Albert,Mechanic,
+1910,Henry Street,84,,Coombs,Henry,Carpenter,
+1910,Henry Street,85,,Rees,Edward,Puddler,
+1910,Henry Street,86,,Wonfor,George E.,,
+1910,Henry Street,87,,Jones,Thomas J.,Smith,
+1910,Henry Street,88,,Rees,Thomas,Engine Driver,
+1910,Henry Street,89,,Knight,William Henry,Plasterer,
+1910,Henry Street,90,,Wetter,Alfred,Shop,
+1910,Henry Street,91,,Niblett,Mrs. Elizabeth,,
+1910,Henry Street,92,,Wall,Charles,Labourer,
+1910,Henry Street,93,,Ellaway,Thomas N.,Labourer,
+1910,Henry Street,94,,Martin,W. W.,Plasterer,
+1910,Henry Street,95,,Thomas,David,Painter,
+1910,Henry Street,96,,Roach,William Charles,Comv.,
+1910,Henry Street,97,,Couch,Joseph,Labourer,
+1910,Henry Street,98,,Longville,Samuel,,
+1910,Henry Street,99,,Coombes,Robert,Labourer,
+1910,Henry Street,100,,Wainwright,John,Labourer,
+1910,Henry Street,101,,Gilbert,E. L.,Tinman,
+1910,Henry Street,102,,Smith,Collins Henry George,,
+1910,Henry Street,103,,Parker,Robert,Linesman,
+1910,Henry Street,104,,Sheaf,William,Labourer,
+1910,Henry Street,105,,Baldwin,H. K.,Moulder,
+1910,Henry Street,106,,Grant,Miss M.,Shop,
 1910,Herbert Street,1,,Walters,John P.,,
 1910,Herbert Street,2,,Ferris,Dennis,Engine Driver,
 1910,Herbert Street,3,,Dunn,Mrs. A. L.,,
@@ -187335,7 +187335,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,Bridge Street,11,,Harris,L. L.,motor and cycle agent,
 1915,Bridge Street,12,,Townsend & Sons,,Ironmongers,
 1915,Bridge Street,13,,manager,NEWPORT & COUNTY LIBERAL CLUB—Conley Edward,,
-1915,Bridge Street,14,,Brown,,"Miss Cottage., florist",
+1915,Bridge Street,14,,Brown,Miss,florist,
 1915,Bridge Street,15,,Davies,A. W.,Hairdresser,
 1915,Bridge Street,16,,Hovey,Mrs. M.,Tobacconist,
 1915,Bridge Street,17,,Griffiths,Thomas,,
@@ -193268,7 +193268,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,Fields Park Road,1,Devonfield,Brace,W. M.P.,,
 1915,Fields Road,,Enville House,Patterson,Miss I.,,
 1915,Fields Road,,The Drayton High School,,,,
-1915,Fields Road,,St. Mary's Lodge,Watson,"Thomas E., J.P.",,
+1915,Fields Road,,St. Mary's Lodge,"Watson, J.P.",Thomas E.,,
 1915,Fields Road,,,,,COUNTY COUNCIL OFFICES Girls' entrance to Intermediate School,
 1915,Fields Road,1,Solar Lodge,Wagstaff,John Henry,,
 1915,Fields Road,2,Ty-Cefn,Thomas,Alfred W.,,
@@ -194272,7 +194272,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,Hamilton Street,30,,Bourne,Bert,Ironworker,
 1915,Hamilton Street,28,,Bourne,George,Ironworker,
 1915,Hamilton Street,26,,Gough,Wm. James,Ironworker,
-1915,Hamilton Street,24,,Church,,"Thomas A., do",
+1915,Hamilton Street,24,,Church,Thomas A.,Ironworker,
 1915,Hamilton Street,22,,Henwood,Wm.,Ironworker,
 1915,Hamilton Street,20,,Lowe,Wm. James,Ironworker,
 1915,Hamilton Street,18,,Hales,John,Ironworker,
@@ -194280,7 +194280,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,Hamilton Street,14,,Pitt,Samuel,Ironworker,
 1915,Hamilton Street,12,,Miles,William,Ironworker,
 1915,Hamilton Street,10,,Cleaton,,Baker,
-1915,Hamilton Street,8,,Phillips,,"Arthur Cottage., Ironworker",
+1915,Hamilton Street,8,,Phillips,Arthur,Ironworker,
 1915,Hamilton Street,6,,Adams,Hy. Saml.,"Arthur Cottage., Ironworker",
 1915,Hamilton Street,4,,Everson,Trevor,"Arthur Cottage., Ironworker",
 1915,Hamilton Street,2,,Ashford,Edward,,
@@ -199904,7 +199904,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,St. Woolos Road,10,,Gale,Mrs. Mary Jane,,
 1915,St. Woolos Road,11,,Dally,Thomas William,,
 1915,St. Woolos Road,12,,Cooper,Samuel,Carpenter,
-1915,St. Woolos Road,13,,Jenkins,,Henry West,
+1915,St. Woolos Road,13,,Jenkins,Henry West,,
 1915,St. Woolos Road,14,,Tooze,John,,
 1915,St. Woolos Road,15,,Bamford,F. E.,Grocer,
 1915,St. Woolos Road,16,,Stacey,G.,Berthing Master,
@@ -199959,7 +199959,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,St. Vincent Road,23,,Morris,Mrs. Mary,,
 1915,St. Vincent Road,25,,Mark,Simon,,
 1915,St. Vincent Road,27,,Wood,Mrs. W. J.,,
-1915,St. Vincent Road,29,,Rowles,,William Theo.,
+1915,St. Vincent Road,29,,Rowles,William Theo.,,
 1915,St. Vincent Road,31,,Williams,John,,
 1915,St. Vincent Road,33,,Mann,Mrs. Charlotte,,
 1915,St. Vincent Road,35,,Boore,Mrs. Eliza C.,,
@@ -199974,7 +199974,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1915,St. Vincent Road,28,,Taylor,William Edwin,,
 1915,St. Vincent Road,26,,Noad,Walter I.,,
 1915,St. Vincent Road,24,,Vowles,Miss Louisa J.,,
-1915,St. Vincent Road,22,,Hall,,"Arthur Berkley, clerk",
+1915,St. Vincent Road,22,,Hall,Arthur Berkley,Clerk,
 1915,St. Vincent Road,20,,Wilfred,Swales,,
 1915,St. Vincent Road,18,,Lloyd,,"Eben. W., ironmongr",
 1915,St. Vincent Road,16,,Broadhouse,Thomas James,,
@@ -206380,7 +206380,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1925,Chelston Place,6,,Luke,William Thomas,,
 1925,Chelston Place,7,,Halliday,W. C.,Foreman G.W.R.,
 1925,Chelston Place,8,,Olsens,Mrs. Elenor,,
-1925,Chelston Place,,Crindau House,Griffith Jones,"J., J.P.",,
+1925,Chelston Place,,Crindau House,"Griffith Jones, J.P.",J.,,
 1925,Chelston Place,,Crindau House,Williams,"W. J.,",,
 1925,Chepstow Road,1,Eastgate Villa,Hicks Ltd.,Albert E.,(late Burleigh & Jones) undertakers,
 1925,Chepstow Road,3,Lyncombe,Comerford,William W,Baker,
@@ -207663,7 +207663,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1925,Collingwood Road,3,,Williams,William Henry,,
 1925,Collingwood Road,5,,Mogford,Thomas,Plasterer,
 1925,Collingwood Road,7,,Davies,Alfred,,
-1925,Collingwood Road,9,,Jarman,Robert G.,Carp'R.,
+1925,Collingwood Road,9,,Jarman,Robert G.,Carpenter,
 1925,Collingwood Road,11,,Anstee,George,Mason,
 1925,Collingwood Road,21,,Francis,Edward,Dairyman,
 1925,Collingwood Road,23,,Granville,Thomas,Engineer,
@@ -221207,7 +221207,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1925,Whitstone-road,,,Rowe,Mrs. Sarah,,
 1925,Whitstone-road,,Pleasant View,Cox,C. E.,,
 1925,Whitstone-road,,1 The Firs,Ball,T.,Engine Driver,
-1925,Whitstone-road,,,Spillane,E.,2 The Firs,
+1925,Whitstone-road,,2 The Firs,Spillane,E.,,
 1925,Whitstone-road,,Fair View,Hood,Joseph,Coachman,
 1925,Whitstone-road,,Claremont,Hunter,Frank C.,,
 1925,Williams Street,1,,Daley,John,Labourer,
@@ -243962,7 +243962,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1924,Collingwood Road,3,,Williams,William Henry,,
 1924,Collingwood Road,5,,Mogford,Thomas,Plasterer,
 1924,Collingwood Road,7,,Davies,Alfred,,
-1924,Collingwood Road,9,,Jarman,Robert G.,Carp'R.,
+1924,Collingwood Road,9,,Jarman,Robert G.,Carpenter,
 1924,Collingwood Road,11,,Anstee,George,Mason,
 1924,Collingwood Road,,,Vacant sites,,,
 1924,Collingwood Road,21,,Francis,Edward,Dairyman,
@@ -254224,7 +254224,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1924,Rugby Road,26,,Oliver,Fisher,,
 1924,Rugby Road,24,,Bancroft,Miss Alice,,
 1924,Rugby Road,22,,Morrison,Chas.,,
-1924,Rugby Road,20,,Pomroy,,Richard Lewis,
+1924,Rugby Road,20,,Pomroy,Richard Lewis,,
 1924,Rugby Road,18,,Walters,Albert William,,
 1924,Rugby Road,16,,Kimber,Alfred,,
 1924,Rugby Road,14,,Miller,Geo. T.,,
@@ -263575,7 +263575,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1927,Collingwood Road,3,,Lewis,Sidney E.,Decortr,
 1927,Collingwood Road,5,,Mogford,Thomas,Plasterer,
 1927,Collingwood Road,7,,Davies,Alfred,Ironworker,
-1927,Collingwood Road,9,,Jarman,Robert G.,Carp'R.,
+1927,Collingwood Road,9,,Jarman,Robert G.,Carpenter,
 1927,Collingwood Road,11,,Anstee,George,Mason,
 1927,Collingwood Road,,,Vacant sites,,,
 1927,Collingwood Road,21,,Niblett,Fred,Ironworker,
@@ -275736,7 +275736,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1927,Shaftesbury Street,,,Guest,Bert,G.W.R.,
 1927,Shaftesbury Street,67,Moulders' Arms,Woodward,William E.,,
 1927,Shaftesbury Street,69,,Simmonds,Mrs. Hannah,,
-1927,Shaftesbury Street,,Warehouse,Wm. & Co. Ltd.,,Evans,
+1927,Shaftesbury Street,,Warehouse,"Evans, Wm. & Co. Ltd.",,,
 1927,Shaftesbury Street,85,,Stephenson,James D.,,
 1927,Shaftesbury Street,87,,Robinson,Herbert,G.W.R.,
 1927,Shaftesbury Street,89,,Davies,Thomas,Basket Maker,
@@ -278257,7 +278257,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1927,Whitby Place,,,Rowe,Mrs. Sarah,,
 1927,Whitby Place,,Pleasant View,Cox,C. E.,,
 1927,Whitby Place,,1 The Firs,Ball,T.,Engine Driver,
-1927,Whitby Place,,,Spillane,E.,2 The Firs,
+1927,Whitby Place,,2 The Firs,Spillane,E.,,
 1927,Whitby Place,,Fair View,Hood,Joseph,Coachman,
 1927,Whitby Place,,Claremont,Hunter,Frank C.,,
 1927,White Lion Court,1,,Edwards,James,Haulier,
@@ -278948,7 +278948,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1927,York Road,,,,,From 179 Caerleon-road to Durham-road,
 1927,York Road,1,,Horton,Edward,sheet whr,
 1927,York Road,3,,Sturley,Mrs. S.,,
-1927,York Road,5,,Martin,,"Thomas House., fitter",
+1927,York Road,5,,Martin,Thomas,Fitter,
 1927,York Road,,,Simpson,Violet A.,,
 1927,York Road,7,,,,Void,
 1927,York Road,,,Dicks,T.,Carpenter's Shop,
@@ -282388,11 +282388,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1908,Chepstow Road,198,Dunedin House,Prust,Chs. A.,,
 1908,Chepstow Road,196,,Stephens,,T. H. bootmaker,
 1908,Chepstow Road,194,,Habberfield,,R. F. butcher,
-1908,Chepstow Road,192,,Weston,,Henry tailor,
+1908,Chepstow Road,192,,Weston,Henry,Tailor,
 1908,Chepstow Road,190,,Hawkes,,E. L. Tobacconist,
 1908,Chepstow Road,188,,Farley,,F. E. grocer,
 1908,Chepstow Road,186,,Summers,F. J.,Boot Dealer,
-1908,Chepstow Road,184,,Woodgates,,James Wm. house furnisher,
+1908,Chepstow Road,184,,Woodgates,James William,house furnisher,
 1908,Chepstow Road,182,,Sindry Bros.,,Florists,
 1908,Chepstow Road,180,,Howarth,Charles,grngrer,
 1908,Chepstow Road,178,,Fry,,S. bootmaker,
@@ -283259,7 +283259,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1908,Commercial Street,15,,Smith & Sons,W. H.,"news agents, stationers, etc.—F. Woodgate, manager",
 1908,Commercial Street,16,,Municipal Rates office,,Water Works Department,
 1908,Commercial Street,,,,,Electricity & Tramways department—H. C. Bishop manager; J. G. Ellis secretary,
-1908,Commercial Street,,,,Town Hall,Ground floor. Town Clerk's office; Commercial News room; Police Court; No. 2 Committee Room; Council Chamber; Magistrates' Clerk's office; First floor. Assembly Rooms; No. 1 Committee Room; Borough Engineer's office,
+1908,Commercial Street,,Ground floor,,Town Hall,Town Clerk's office; Commercial News room; Police Court; No. 2 Committee Room; Council Chamber; Magistrates' Clerk's office; First floor. Assembly Rooms; No. 1 Committee Room; Borough Engineer's office,
 1908,Commercial Street,19,,Fitwell,Fitwell,Bootmakers,
 1908,Commercial Street,,,Davis & Hunt,Newland,Auctioneers & Surveyors,
 1908,Commercial Street,20,,Collins,A. M.,Tobacconist,
@@ -286822,8 +286822,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1908,Handsworth Street,4,,,,Void,
 1908,Handsworth Street,5,,,,Void,
 1908,Handsworth Street,6,,Turner,William,Ironworker,
-1908,Harrhy Street,,Crown Chambers,,Inland Revenue Offices,1st Floor. Surveyor of Taxes; Supervisor of Taxes and officers,
-1908,Harrhy Street,,Crown Chambers,,The General Accident (Fire and Life) Assurance Corporation Ld.,2nd Floor. Newport & District Branch Office,
+1908,Harrhy Street,,"Crown Chambers, 1st Floor",,Inland Revenue Offices,Surveyor of Taxes; Supervisor of Taxes and officers,
+1908,Harrhy Street,,"Crown Chambers, 2nd Floor",,The General Accident (Fire and Life) Assurance Corporation Ld.,Newport & District Branch Office,
 1908,Harrhy Street,,Crown Chambers,Beeston,W. J. (10-11),Col-lector of Government Taxes for Maindee and Christchurch ; assistant overseer for Christchurch and St. Woolos ; clerk to Christchurch and St. Woolos Parish Councils,
 1908,Harrhy Street,,Crown Chambers,Ernest & Co. Ltd.,,"Joyce, stationers",
 1908,Harrhy Street,,Co.'s Yard,Baker & Co.,W. A.,,
@@ -293328,37 +293328,37 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1908,Victoria Crescent,4,C. 10,Littlejohns,Alexander,,
 1908,Victoria Crescent,5,,Woodhouse,John,,
 1908,Victoria Crescent,6,,Barton,Mrs.,,
-1908,Victoria Road,57,,Tovey,Mrs. Ada,,
-1908,Victoria Road,58,,Evans,Daniel,,
-1908,Victoria Road,56,,Richards,Thomas William,,
-1908,Victoria Road,54,,White,B.,General Shop,
-1908,Victoria Road,52,,Ford,Alfred George,Labourer,
-1908,Victoria Road,50,,Redman,Henry George,Labourer,
-1908,Victoria Road,48,,Walkley,James,Labourer,
-1908,Victoria Road,46,,Dyer,James,Labourer,
-1908,Victoria Road,44,,Creed,Frank,Labourer,
-1908,Victoria Road,42,,Webber,Richard G.,Carpenter,
-1908,Victoria Road,40,,Reardon,J.,"Junr., Ironrwkr",
-1908,Victoria Road,38,,Dodd,Edward,Ironworker,
-1908,Victoria Road,36,,Lewis,Frederick,Bootmaker,
-1908,Victoria Road,34,,Bird,James Henry,,
-1908,Victoria Road,32,,Emmanuel,Halford,Driver,
-1908,Victoria Road,30,,Reed,Edward T.,Moulder,
-1908,Victoria Road,28,,Wm.,James,Ironworker,
-1908,Victoria Road,26,,J. senr.,Reardon,Gas Works,
-1908,Victoria Road,24,,Brunt,Samuel,Clerk,
-1908,Victoria Road,22,,Dowsell,Henry C.,Bricklayer,
-1908,Victoria Road,20,,Davies,Henry,Ironworker,
-1908,Victoria Road,18,,John,Thomas,Sawyer,
-1908,Victoria Road,16,,Warry,Benjamin,Butcher,
-1908,Victoria Road,14,,Mark,Windsor,Ironworker,
-1908,Victoria Road,12,,Woodman,Robert,Labourer,
-1908,Victoria Road,10,,Webb,William,Labourer,
-1908,Victoria Road,8,,Parker,Henry,,
-1908,Victoria Road,6,,Croston,Thomas,,
-1908,Victoria Road,4,,Overton,William,Ironworker,
-1908,Victoria Road,2,,Lewis,Alfred,Ironworker,
-1908,Victoria Road,,,,Alsop & Hayes,Carriage Works,
+1908,Vivian Road,57,,Tovey,Mrs. Ada,,
+1908,Vivian Road,58,,Evans,Daniel,,
+1908,Vivian Road,56,,Richards,Thomas William,,
+1908,Vivian Road,54,,White,B.,General Shop,
+1908,Vivian Road,52,,Ford,Alfred George,Labourer,
+1908,Vivian Road,50,,Redman,Henry George,Labourer,
+1908,Vivian Road,48,,Walkley,James,Labourer,
+1908,Vivian Road,46,,Dyer,James,Labourer,
+1908,Vivian Road,44,,Creed,Frank,Labourer,
+1908,Vivian Road,42,,Webber,Richard G.,Carpenter,
+1908,Vivian Road,40,,Reardon,J.,"Junr., Ironrwkr",
+1908,Vivian Road,38,,Dodd,Edward,Ironworker,
+1908,Vivian Road,36,,Lewis,Frederick,Bootmaker,
+1908,Vivian Road,34,,Bird,James Henry,,
+1908,Vivian Road,32,,Emmanuel,Halford,Driver,
+1908,Vivian Road,30,,Reed,Edward T.,Moulder,
+1908,Vivian Road,28,,Wm.,James,Ironworker,
+1908,Vivian Road,26,,J. senr.,Reardon,Gas Works,
+1908,Vivian Road,24,,Brunt,Samuel,Clerk,
+1908,Vivian Road,22,,Dowsell,Henry C.,Bricklayer,
+1908,Vivian Road,20,,Davies,Henry,Ironworker,
+1908,Vivian Road,18,,John,Thomas,Sawyer,
+1908,Vivian Road,16,,Warry,Benjamin,Butcher,
+1908,Vivian Road,14,,Mark,Windsor,Ironworker,
+1908,Vivian Road,12,,Woodman,Robert,Labourer,
+1908,Vivian Road,10,,Webb,William,Labourer,
+1908,Vivian Road,8,,Parker,Henry,,
+1908,Vivian Road,6,,Croston,Thomas,,
+1908,Vivian Road,4,,Overton,William,Ironworker,
+1908,Vivian Road,2,,Lewis,Alfred,Ironworker,
+1908,Vivian Road,,,,Alsop & Hayes,Carriage Works,
 1908,Victoria Square,5,,Morgan,Mrs. Priscilla,,
 1908,Victoria Square,6,,Morgan,William,Labourer,
 1908,Victoria Square,7,,Saysill,George,Guard,
@@ -293941,7 +293941,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1908,Williams Street,46,,Williams,Watkin,Trimmer,
 1908,Williams Street,47,,Davies,James,Guard G.W.R.,
 1908,Williams Street,48,,Fontaine,John,Labourer,
-1908,Williams Street,49,,Morgan,,John Bright,
+1908,Williams Street,49,,Morgan,John Bright,,
 1908,Williams Street,50,,Dean,John,Mason,
 1908,Williams Street,51,,Gibbons,Edwd.,Moulder,
 1908,Williams Street,52,,Davey,Thomas James,,
@@ -293951,7 +293951,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1908,Williams Street,55,,Trew,,"Digby F., Insurance agent",
 1908,Williams Street,56,,Clarke,Mrs. Sarah,,
 1908,Williams Street,57,,Langmaid,Miss M.,,
-1908,Williams Street,58,,West,,Fredk. Jas.,
+1908,Williams Street,58,,West,Frederick James,,
 1908,Williams Street,59,,Manly & Son,,Brassfounders,
 1908,Williams Street,60,,Thomas,John,,
 1908,Williams Street,61,,Kelly,George,Mason,
@@ -298498,7 +298498,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1906,Commercial Street,,,,,Health department-Dr. Howard Jones,
 1906,Commercial Street,,,,,Port Sanitary office,
 1906,Commercial Street,,,,,"Electricity & Tramways department.-H. C. Bishop, manager; J. G. Ellis, secretary",
-1906,Commercial Street,,,,,Ground floor. Town Clerk's office,
+1906,Commercial Street,,Ground floor,,,Town Clerk's office,
 1906,Commercial Street,,,,,Commercial News room,
 1906,Commercial Street,,Police Court,,,,
 1906,Commercial Street,,No. 2 Committee Room,,,,
@@ -302353,7 +302353,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1906,High Street,43,,,,"Taylor & Gait, drapers and milliners",
 1906,High Street,6-7-9,Carlton Chambers,Henry J. & Co.,(First floor),"Pillinger, stock and share brokers",
 1906,High Street,20,Carlton Chambers,(First floor),R.,"Richards, secretary Newport Master Builders' Associat'n",
-1906,High Street,11-2,Carlton Chambers,Geo. & Co.,(First floor),"Jones, iron and metal merchants",
+1906,High Street,11-2,Carlton Chambers,"Jones, Geo. & Co.",(First floor),Iron and Metal Merchants,
 1906,High Street,15,Carlton Chambers,(First floor),C. F.,"Farr, accountant",
 1906,High Street,,Carlton Chambers,Walter & Co.,(First floor),"Meacock, chartered accountants, 23",
 1906,High Street,13-14,Carlton Chambers,(First floor),G. H.,"Llewellyn, offices",
@@ -346795,7 +346795,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1971,Westfield Road,1,,Richards,"R. D., B.Sc., M.B., B.Ch., F.R.C.S.",Consultant Surgn,
 1971,Westfield Road,3,Cae Der-Wen,Trew,G. H.,,
 1971,Westfield Road,4,,Common,Marjorie E,,
-1971,Westfield Road,5,,Lovell,"John F., O.B.E., J.P.",,
+1971,Westfield Road,5,,"Lovell, J.P.","John F., O.B.E.",,
 1971,Westfield Road,6,,Boshier-Jones,Cecil,,
 1971,Westfield Road,,The Stables,Northrop,Rd. W.,,
 1971,Westfield Road,7,,Rose,Peter C,,
@@ -369953,7 +369953,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Christchurch Road,C 3,,J. C.,St. Elmo,Williams,vision_ocr
 1917,Christchurch Road,C 3,,James,South view,Dowen,vision_ocr
 1917,Christchurch Road,C 3,,Edward O.,Lessie,Heath,vision_ocr
-1917,Christchurch Road,C 3,,Alverstoke,Mrs.,Waters,vision_ocr
+1917,Christchurch Road,C 3,Alverstoke,Waters,Mrs.,,vision_ocr
 1917,Christchurch Road,C 3,,Samuel,Pen-y-Bryn,Hale,vision_ocr
 1917,Christchurch Road,C 3,,Alfred,Dundas,Parlo,vision_ocr
 1917,Christchurch Road,C 3,,R.,Wyndcliff,Williams,vision_ocr
@@ -383372,7 +383372,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Wharf Road,66,,Moore,Charles,,vision_ocr
 1917,Wharf Road,64,,Harris,Fredk.,,vision_ocr
 1917,Wharf Road,62,,Sheppard,Mrs. Elizabeth,,vision_ocr
-1917,Wharf Road,60,,Homfray,,Arthur Vincent,vision_ocr
+1917,Wharf Road,60,,Homfray,Arthur Vincent,,vision_ocr
 1917,Wharf Road,58,,Henry,Groom,,vision_ocr
 1917,Wharf Road,56,,Pewtner,Geo.,,vision_ocr
 1917,Wharf Road,54,,Richards,Wm. H.,,vision_ocr
@@ -391052,7 +391052,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Collingwood Road,15,,Close,Wm.,Labourer,vision_ocr
 1936,Collingwood Road,13,,Holbrook,Thos.,galvan'sr,vision_ocr
 1936,Collingwood Road,11,,Drave,Ivor,Stoker,vision_ocr
-1936,Collingwood Road,9,,Jarman,Robert G.,Carp'R.,vision_ocr
+1936,Collingwood Road,9,,Jarman,Robert G.,Carpenter,vision_ocr
 1936,Collingwood Road,7,,Day,W. C.,G.W.R.,vision_ocr
 1936,Collingwood Road,5,,Mogford,Thos.,Plasterer,vision_ocr
 1936,Collingwood Road,3,,Davies,Albert,Steelworker,vision_ocr
@@ -402538,7 +402538,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1936,Milman Street,21,,Hughes,Samuel,,vision_ocr
 1936,Milman Street,19,,R. J.,The Grange,Stevens,vision_ocr
 1936,Milman Street,17,,Davies,James P.,,vision_ocr
-1936,Milman Street,15,,Pen-y-lan,Mrs.,Nash,vision_ocr
+1936,Milman Street,15,Pen-y-lan,Nash,Mrs.,,vision_ocr
 1936,Milman Street,13,,Berry,Edgar,,vision_ocr
 1936,Milman Street,11,,Albert R.,Fernlea,Embrey,vision_ocr
 1936,Milman Street,9,,William,,Cook,vision_ocr
@@ -431984,7 +431984,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Tennyson Road,24,Sea View,Fry,Alfred H,Insurance Agent,newportpast_html
 1933,Tennyson Road,26,Csrn Brea,Toghill,Edward G,,newportpast_html
 1933,Tennyson Road,28,Blean Cefn,Sheppard,Albert,,newportpast_html
-1933,Tennyson Road,30,Kewstoke,Nyblad,CA,MPS,newportpast_html
+1933,Tennyson Road,30,Kewstoke,Nyblad,CA M.P.S.,,newportpast_html
 1933,Tennyson Road,32,Westward Ho,Dyer,Clifford John,Great Western Railway,newportpast_html
 1933,Tennyson Road,34,Le Chalet,Stockwell,Leslie,,newportpast_html
 1933,Tennyson Road,36,Anchorge,Lewis,Thos W,Pilot's Assistant,newportpast_html
@@ -433880,7 +433880,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Acacia Avenue,5,,Oldfield,W.,Moulder,newportpast_html
 1938,Acacia Avenue,7,,Martin,Enoch S.,Taxi Driver,newportpast_html
 1938,Acacia Avenue,,,here is Acacia Square,,,newportpast_html
-1938,Acacia Avenue,9,,Griffiths,,Harry House stlwkr,newportpast_html
+1938,Acacia Avenue,9,,Griffiths,Harry,Steelworker,newportpast_html
 1938,Acacia Avenue,11,,Browning,Mrs. L. M.,,newportpast_html
 1938,Acacia Avenue,,,here is Myrtle Grove,,,newportpast_html
 1938,Acacia Avenue,,,Sansom,W.,Baker,newportpast_html
@@ -434082,12 +434082,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Ailesbury Street,43,,Windsor,Mrs. E.,,newportpast_html
 1938,Ailesbury Street,45,,Thomas,Geo. Hy. labr,,newportpast_html
 1938,Ailesbury Street,47,,McCarthy Phillip,,cl Trimmer,newportpast_html
-1938,Ailesbury Street,49,,Grant,,Herbert F. Labourer,newportpast_html
+1938,Ailesbury Street,49,,Grant,Herbert F.,Labourer,newportpast_html
 1938,Ailesbury Street,51,,Parton,Ben.,mtr mech,newportpast_html
 1938,Ailesbury Street,53,,Rowsel,Maurice,shop ast.,newportpast_html
 1938,Ailesbury Street,55,,Windsor,Edward,Labourer,newportpast_html
 1938,Ailesbury Street,57,,Windsor,Ivor,ryl marines,newportpast_html
-1938,Ailesbury Street,59,,Miles,,"Sydney Cottage., G.W.R.",newportpast_html
+1938,Ailesbury Street,59,,Miles,Sydney,G.W.R.,newportpast_html
 1938,Ailesbury Street,61,,Elliott,Henry E.,Labourer,newportpast_html
 1938,Ailesbury Street,63,,Venables,Samuel,Painter,newportpast_html
 1938,Ailesbury Street,65,,Void,,,newportpast_html
@@ -434243,7 +434243,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Albert Avenue,39,,Tanner,Wm. G.,Fireman,newportpast_html
 1938,Albert Avenue,,,Jones,Stanley C.,Window Cleaner,newportpast_html
 1938,Albert Avenue,,,Norvill,Albert Jas.,,newportpast_html
-1938,Albert Avenue,,,Pitman,,Ernest Alf. Iron Worker,newportpast_html
+1938,Albert Avenue,,,Pitman,Ernest Alfred,Iron Worker,newportpast_html
 1938,Albert Avenue,52,Pen-Rhiw,Taylor,Mrs. E.,,newportpast_html
 1938,Albert Avenue,53,,York,Percy,Police,newportpast_html
 1938,Albert Avenue,54,,Probert,W. Fred,"building contractor, Greenlawn",newportpast_html
@@ -435667,7 +435667,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Baldwin Street,35,,Corton,Thos.,Cargo Worker,newportpast_html
 1938,Baldwin Street,37,,Rogers,John E.,Boilermaker,newportpast_html
 1938,Baldwin Street,39,,Marshall,Albert E.,Clerk,newportpast_html
-1938,Baldwin Street,41,,Pratt,,"James House., labrer",newportpast_html
+1938,Baldwin Street,41,,Pratt,James,Labourer,newportpast_html
 1938,Baldwin Street,43,,Picton,George,Mason,newportpast_html
 1938,Baldwin Street,45,,Reynolds,B. T. E.,Labourer,newportpast_html
 1938,Baldwin Street,47,,Pring,Geo.,Trimmer,newportpast_html
@@ -439521,7 +439521,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Caroline Street,8,,Ball,Wm.,G.W.R.,newportpast_html
 1938,Caroline Street,9,,James,W.,Dock Labourer,newportpast_html
 1938,Caroline Street,10,,Lenahan Edw. iron wkr,,,newportpast_html
-1938,Caroline Street,11,,Rogerson,,"Benj. V., Jabr.",newportpast_html
+1938,Caroline Street,11,,Rogerson,Benjamin V.,Labourer,newportpast_html
 1938,Caroline Street,12,,Dacey,Mathew,Labourer,newportpast_html
 1938,Caroline Street,13,,Coombs,W.,Deal Carrier,newportpast_html
 1938,Caroline Street,14,,Perkins,Mrs. Susan,,newportpast_html
@@ -441562,7 +441562,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Collingwood Road,13,,Holbrook,Thos.,galvan'sr,newportpast_html
 1938,Collingwood Road,,,here is Collingwood close,,,newportpast_html
 1938,Collingwood Road,11,,Drave,Ivor,Stoker,newportpast_html
-1938,Collingwood Road,9,,Jarman,,Robert G. carp'r.,newportpast_html
+1938,Collingwood Road,9,,Jarman,Robert G.,Carpenter,newportpast_html
 1938,Collingwood Road,7,,Jones D. LI.,,electns Helper,newportpast_html
 1938,Collingwood Road,5,,Mogford,Thos.,Plasterer,newportpast_html
 1938,Collingwood Road,3,,Davies,Albert,Steelworker,newportpast_html
@@ -444465,7 +444465,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Dock Street,,,Faulks,Wm. P.,Caretaker,newportpast_html
 1938,Dock Street,,,here is George street,,,newportpast_html
 1938,Dock Street,117,,Jesseman & Co.,W.,"India rubber, gutta percha, asbestos, and leather manufacturers, and merchants, steamship and colliery furnishers. 20 Watchhouse",newportpast_html
-1938,Dock Street,,,parade,,50 George street,newportpast_html
+1938,Dock Street,,,parade,,,newportpast_html
 1938,Dock Street,118,,"Cory Brothers & Co., Ltd.",,colliery proprietors and ship brokers.,newportpast_html
 1938,Dock Street,,,Lloyd & Co.,E.,shipbrokers and coal exptrs,newportpast_html
 1938,Dock Street,,,De,St. Dalmas,Vice consul for Finland,newportpast_html
@@ -452161,7 +452161,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Malpas (main) Road,,,Pearce,Miss A. M.,domestic agency,newportpast_html
 1938,Malpas (main) Road,2,,Sowdon's,,Drapers,newportpast_html
 1938,Malpas (main) Road,,,Mogridge,R. G.,,newportpast_html
-1938,Malpas (main) Road,,,Unionist Club,,"Hollybush House, H. G. Foster, steward",newportpast_html
+1938,Malpas (main) Road,,,Unionist Club,Hollybush,"H. G. Foster, steward",newportpast_html
 1938,Malpas (main) Road,3,,Neal,J.,Fruiterer,newportpast_html
 1938,Malpas (main) Road,4,,Harris,L.,Cycle Dealer,newportpast_html
 1938,Malpas (main) Road,,,Nelson,Chas. F.,furncman,newportpast_html
@@ -458714,7 +458714,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Stow Hill,196,,"Robertson, M.D.",F. W.,ophthalmic surgeon,newportpast_html
 1938,Stow Hill,198,Pencrest,Catto,Dr. Henry W.,M.O.H.,newportpast_html
 1938,Stow Hill,,,here is Caerau road,,,newportpast_html
-1938,Stow Hill,,,The Home Nursing Assoc (Queen's Nurses),,"Arlington House, MissCarr, matron",newportpast_html
+1938,Stow Hill,,,The Home Nursing Assoc (Queen's Nurses),Arlington,"MissCarr, matron",newportpast_html
 1938,Stow Hill,200,,Barton The Misses E. A. & L. M.,,,newportpast_html
 1938,Stow Hill,202,,"Hastings, M.B.",Dr. W. H.,"D.M.R.E., radiologist",newportpast_html
 1938,Stow Hill,204,,Jones,Mrs. D. E.,,newportpast_html
@@ -460708,7 +460708,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Whitstone Road,15,,Wright,Bert.,Warehouseman,newportpast_html
 1938,Whitstone Road,13,,Watkins,Wm.,Clerk,newportpast_html
 1938,Whitstone Road,11,Pleasant View,Cox,C. E.,,newportpast_html
-1938,Whitstone Road,9,,Spillane,E.,2 The Firs,newportpast_html
+1938,Whitstone Road,9,2 The Firs,Spillane,E.,,newportpast_html
 1938,Whitstone Road,7,The Firs,Tucker,Bertie,P.C.,newportpast_html
 1938,Whitstone Road,5,The Bungalow,Brown,Harold,Clerk,newportpast_html
 1938,Whitstone Road,3,Fair View,Hood,Jos.,Coachman,newportpast_html
@@ -462241,7 +462241,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Clytha Crescent,2,,Brown,James,Travelling Draper,newportpast_html
 1876,Clytha Crescent,3,,Peters,Robert,Commercial Traveller,newportpast_html
 1876,Clytha Crescent,4,,Railton,Lancelot,,newportpast_html
-1876,Clytha Crescent,5,,Green,,Rev. T. M. (presbytn).,newportpast_html
+1876,Clytha Crescent,5,,Green,Rev. T. M.,Presbyterian,newportpast_html
 1876,Clytha Crescent,6,,Derrett,"Robert,",,newportpast_html
 1876,Clytha Crescent,7,,Haynes,Alfred,Edward,newportpast_html
 1876,Clytha Crescent,8,,Williams,John,,newportpast_html
@@ -463614,7 +463614,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1876,Kensington Place,3,,Kessick,Thomas,,newportpast_html
 1876,Kensington Place,4,,Hall,Frederick J.,,newportpast_html
 1876,Kensington Place,6,,Lloyd,John,,newportpast_html
-1876,Kensington Place,7,,Sayer,,Robert Cooke,newportpast_html
+1876,Kensington Place,7,,Sayer,Robert Cooke,,newportpast_html
 1876,Kensington Place,8,,Handley,Alexander,Charles,newportpast_html
 1876,Kensington Place,9,,Salter,James,,newportpast_html
 1876,Kensington Place,,,Blunt,,Alexander laundry,newportpast_html
@@ -478855,7 +478855,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Chepstow Road,,,Brooke,"Geo,",,newportpast_html
 1904,Chepstow Road,179,,"Chesterfield Wilkinson Robt,",,,newportpast_html
 1904,Chepstow Road,181,,"Frwd Vale Phillips Ed,",,,newportpast_html
-1904,Chepstow Road,185,,Lewis,"Miss CE,",,newportpast_html
+1904,Chepstow Road,185,,Lewis,Miss C. E.,,newportpast_html
 1904,Chepstow Road,187,,Dando,Herbert G,Clerk,newportpast_html
 1904,Chepstow Road,189,,Strang,Wm,Auditor,newportpast_html
 1904,Chepstow Road,191,,"Boncath House Griffiths Mrs,",,,newportpast_html
@@ -482140,7 +482140,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Francis Street,2,,Davies,Wm,Pilot,newportpast_html
 1904,Francis Street,3,,Collins,Nicholas,w3eighman,newportpast_html
 1904,Francis Street,4,,James,David,Boilermaker,newportpast_html
-1904,Francis Street,5,,Herschman,"Rev MD,",,newportpast_html
+1904,Francis Street,5,,Herschman,Rev. M.D.,,newportpast_html
 1904,Francis Street,6,,Bowen,Frank,Fitter,newportpast_html
 1904,Francis Street,7,,Daties,"Mrs Jane,",,newportpast_html
 1904,Francis Street,8,,Knight,Geo H,Coal Merchant,newportpast_html
@@ -486532,7 +486532,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Power Street,2,,Pope,Frank,Platelayer,newportpast_html
 1904,Preston Avenue,1,,Chamber,"Chas L,",,newportpast_html
 1904,Preston Avenue,3,,Williams,John,Accountant,newportpast_html
-1904,Preston Avenue,5,,Young,Gred G,MPS,newportpast_html
+1904,Preston Avenue,5,,Young,Gred G M.P.S.,,newportpast_html
 1904,Preston Avenue,7,,Walters,"Henry,",,newportpast_html
 1904,Preston Avenue,9,,Lazenby WH,,Accountant,newportpast_html
 1904,Preston Avenue,11,,"The Woodland Walker TE,",,,newportpast_html
@@ -494345,7 +494345,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Commercial Road,95,,Robertson W. fish shop,,,newportpast_html
 1905,Commercial Road,,,Howells,Chas. coal trimr,,newportpast_html
 1905,Commercial Road,95A,,Atwell,Alf. Greengrocer,,newportpast_html
-1905,Commercial Road,96,,97 & 98 Jacobs A. J.& Sons,,"Liverpool House, Universal outfitters, boot dealers, house furnishers",newportpast_html
+1905,Commercial Road,96,,97 & 98 Jacobs A. J.& Sons,Liverpool,"Universal outfitters, boot dealers, house furnishers",newportpast_html
 1905,Commercial Road,99A,,Betts G. E. watchmaker,,,newportpast_html
 1905,Commercial Road,99,,Betts M. A. confectioner,,,newportpast_html
 1905,Commercial Road,100,,Void,,,newportpast_html
@@ -496641,7 +496641,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,East Street,10,,Powell,Edward,G.W.R.,newportpast_html
 1905,East Street,11,,Edwards,Absalom,Labour,newportpast_html
 1905,East Street,12,,Morris,W. John,Erector,newportpast_html
-1905,East Street,13,,Bown,,Joseph P. carpenter,newportpast_html
+1905,East Street,13,,Bown,Joseph P.,Carpenter,newportpast_html
 1905,East Street,14,,Adams,Josph,Shoemaker,newportpast_html
 1905,East Street,15,,Jones,Thomas,Painter,newportpast_html
 1905,East Street,16,,Bell,Robert,Fitter,newportpast_html
@@ -505909,7 +505909,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Acacia Avenue,5,,Hill,Carl,Baker,newportpast_html
 1946,Acacia Avenue,7,,Martin,Enoch S.,Taxi Driver,newportpast_html
 1946,Acacia Avenue,,,here is Acacia Square,,,newportpast_html
-1946,Acacia Avenue,9,,Griffiths,,Harry House stlwkr,newportpast_html
+1946,Acacia Avenue,9,,Griffiths,Harry,Steelworker,newportpast_html
 1946,Acacia Avenue,11,,Browning,Mrs. L. M.,,newportpast_html
 1946,Acacia Avenue,,,here is Myrtle Grove,,,newportpast_html
 1946,Acacia Avenue,,,Sansom,W.,Baker,newportpast_html
@@ -507722,7 +507722,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Baldwin Street,35,,Corton,Thos.,Cargo Worker,newportpast_html
 1946,Baldwin Street,37,,Rogers,John E.,Boilermaker,newportpast_html
 1946,Baldwin Street,39,,Marshall,Albert E.,Clerk,newportpast_html
-1946,Baldwin Street,41,,Pratt,,"James House., labourer",newportpast_html
+1946,Baldwin Street,41,,Pratt,James,Labourer,newportpast_html
 1946,Baldwin Street,43,,Picton,Chas.,Docker,newportpast_html
 1946,Baldwin Street,45,,Reynolds,Mrs. Ellen M.,,newportpast_html
 1946,Baldwin Street,47,,Pring,Geo.,Trimmer,newportpast_html
@@ -513957,7 +513957,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Collingwood Road,3,,Davies,Albert,Steelworker,newportpast_html
 1946,Collingwood Road,5,,Mogford,Thos.,Plasterer,newportpast_html
 1946,Collingwood Road,7,,Parkes,Wm.,Electrician,newportpast_html
-1946,Collingwood Road,9,,Jarman,,Robert G. carp'r.,newportpast_html
+1946,Collingwood Road,9,,Jarman,Robert G.,Carpenter,newportpast_html
 1946,Collingwood Road,11,,Drave,Ivor,Stoker,newportpast_html
 1946,Collingwood Road,,,here is Collingwood close,,,newportpast_html
 1946,Collingwood Road,13,,Holbrook,Thos.,galvan'sr,newportpast_html
@@ -524887,7 +524887,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Malpas (main) Road,,,Pearce,Miss A.M.,domestic agency,newportpast_html
 1946,Malpas (main) Road,2,,Void,,,newportpast_html
 1946,Malpas (main) Road,,,Mogridge,R. G.,,newportpast_html
-1946,Malpas (main) Road,,,Unionist Club,,"Hollybush House, Colebrook G. A., steward",newportpast_html
+1946,Malpas (main) Road,,,Unionist Club,Hollybush,"Colebrook G. A., steward",newportpast_html
 1946,Malpas (main) Road,3,,Neal,J.,Fruiterer,newportpast_html
 1946,Malpas (main) Road,,,Harvey,,,newportpast_html
 1946,Malpas (main) Road,4,,Void,,,newportpast_html
@@ -533825,7 +533825,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Whitstone Road,15,,Wright,Bert.,Warehouseman,newportpast_html
 1946,Whitstone Road,13,,Watkins,Wm.,Clerk,newportpast_html
 1946,Whitstone Road,11,Pleasant View,Cox,C. E.,,newportpast_html
-1946,Whitstone Road,9,,Spillane,E.,2 The Firs,newportpast_html
+1946,Whitstone Road,9,2 The Firs,Spillane,E.,,newportpast_html
 1946,Whitstone Road,7,The Firs,Tucker,Bertie,P.C.,newportpast_html
 1946,Whitstone Road,5,The Bungalow,Brown,Harold,,newportpast_html
 1946,Whitstone Road,3,Fair View,Hood,Jos.,Coachman,newportpast_html
