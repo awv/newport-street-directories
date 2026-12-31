@@ -61,7 +61,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Adeline Street,56,,Davies,Albert,Labourer,vision_ocr
 1917,Adeline Street,58,,Hogel,Gustave,,vision_ocr
 1917,Adeline Street,60,,Small,Saml. John,Pilot,vision_ocr
-1917,Adeline Street,62,,Trigg,Oliver G.,cabinetmkr,vision_ocr
+1917,Adeline Street,62,,Trigg,Oliver G.,Cabinetmaker,vision_ocr
 1917,Adeline Street,77,,Bigerstaff,John,Mariner,vision_ocr
 1917,Adeline Street,75,,Powell,Edmund,boatman,vision_ocr
 1917,Adeline Street,73,,Thomas,Philip,weigher,vision_ocr
@@ -897,7 +897,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Newport Arcade,,,Kimpton,F. J.,outfitter,vision_ocr
 1917,Newport Arcade,1,,J. H. Wagstaff,,Hairdresser,vision_ocr
 1917,Newport Arcade,2,,Mrs. A. L. Salisbury,,fancy goods & china dealer,vision_ocr
-1917,Newport Arcade,3-4,,H. S. Williams,,bootmkr,vision_ocr
+1917,Newport Arcade,3-4,,H. S. Williams,,Bootmaker,vision_ocr
 1917,Newport Arcade,5,,& Co. Pritchard,,milliners & fancy drapers,vision_ocr
 1917,Newport Arcade,6,,Stanley Jones,,stationer book & music warehse,vision_ocr
 1917,Newport Arcade,7,,Stanley Jones,,Music Warehouse,vision_ocr
@@ -1105,7 +1105,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Aston Crescent,39,,Workman,W. J.,ins. agent,vision_ocr
 1917,Aston Crescent,41,,Jones,Morgan,boilermkr,vision_ocr
 1917,Aston Crescent,43,,Dawson,George,Butcher,vision_ocr
-1917,Aston Crescent,45,,Ford,Albert J.,ins. supt,vision_ocr
+1917,Aston Crescent,45,,Ford,Albert J.,Insurance Superintendent,vision_ocr
 1917,Aston Crescent,47,,Smart,William,G.W.R.,vision_ocr
 1917,Aston Crescent,49,,Williams,J. Jas.,Fitter,vision_ocr
 1917,Aston Crescent,51,,Parker,G.,Engineer,vision_ocr
@@ -1200,7 +1200,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bailey Street,26,,White,Harry,printer,vision_ocr
 1917,Bailey Street,27,,Ingleson,Walter,boiler-maker,vision_ocr
 1917,Bailey Street,28,,Coles,Wilfrid,tipper,vision_ocr
-1917,Bailey Street,29,,James,Alfred W.,bootmkr,vision_ocr
+1917,Bailey Street,29,,James,Alfred W.,Bootmaker,vision_ocr
 1917,Bailey Street,30,,Browning,Mrs. Caroline,,vision_ocr
 1917,Bailey Street,31,,Merchant,Edward,labr,vision_ocr
 1917,Bailey Street,32,,Carter,William Edward,,vision_ocr
@@ -1948,7 +1948,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bridge Street,,MIDLAND BANK CHAMBERS,,,,vision_ocr
 1917,Bridge Street,,,Crawford,W. Slade & Co.,accountants,vision_ocr
 1917,Bridge Street,,,,Lloyd's Register of Shipping,,vision_ocr
-1917,Bridge Street,,,,Graham (W.) Hitchcox & Co.,"land agents, surveyors, auctioneers, &c.",vision_ocr
+1917,Bridge Street,,,,Graham (W.) Hitchcox & Co.,"land agents, surveyors, auctioneers",vision_ocr
 1917,Bridge Street,,,Corfield & Co.,L. C.,"iron merchants, agents British Mannesmann Tube Co.",vision_ocr
 1917,Bridge Street,,,,Reliance Coal Co. Ltd.,,vision_ocr
 1917,Bridge Street,,,Swash,Alfred,F.R.I.B.A. architect & surveyor; architect to the Fields estate,vision_ocr
@@ -2012,10 +2012,10 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bridge Street,48,,Trace Ltd.,,glass & moulding importers,vision_ocr
 1917,Bridge Street,49,,Williams,Miss H.,Dairy,vision_ocr
 1917,Bridge Street,,,Williams,Mrs. Catherine,,vision_ocr
-1917,Bridge Street,50,,Taylor,Mrs.,"newsagent, &c",vision_ocr
+1917,Bridge Street,50,,Taylor,Mrs.,newsagent,vision_ocr
 1917,Bridge Street,51,New Bridge Inn,Featherstone,A. J.,,vision_ocr
 1917,Bridge Street,,here is Depot Street,,,,vision_ocr
-1917,Bridge Street,52,,Guy,Mrs. S. Z.,"confectr, &c",vision_ocr
+1917,Bridge Street,52,,Guy,Mrs. S. Z.,confectr,vision_ocr
 1917,Bridge Street,,H. C. S.,,Guy,,vision_ocr
 1917,Bridge Street,53,,Anderson,C.,"L.R.C.S.I., L.R.C.P.I., & L.D.S.I., surgeon dentist",vision_ocr
 1917,Bridge Street,,John,clerk,Tobin,,vision_ocr
@@ -2032,11 +2032,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bridge Street,,here is Station Street,,,,vision_ocr
 1917,Bridge Street,,TREDEGAR PLACE,,,,vision_ocr
 1917,Bridge Street,67,,Pullen,C.,Fruiterer,vision_ocr
-1917,Bridge Street,68,,Davies,John,"dealer in musical instruments, &c.",vision_ocr
+1917,Bridge Street,68,,Davies,John,dealer in musical instruments,vision_ocr
 1917,Bridge Street,69,,Evans & Deakin,,milliners,vision_ocr
 1917,Bridge Street,70,,Young,John & Son,"auctioneers & accountants, valuers & passenger shipping agents",vision_ocr
 1917,Bridge Street,71,,Davies,J. M.,Butcher,vision_ocr
-1917,Bridge Street,72,,Ingleton,A. J.,"hosier, &c.",vision_ocr
+1917,Bridge Street,72,,Ingleton,A. J.,Hosier,vision_ocr
 1917,Bridge Street,,W. Bath,"South Wales Plate Glass Ins. Co., Ltd.",Cleaver,,vision_ocr
 1917,Bridge Street,,Tredegar Toilet Saloon,,,,vision_ocr
 1917,Bridge Street,,W. D. G.,"accountant, house & estate agent",Wilson,,vision_ocr
@@ -2050,7 +2050,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Bridge Street,78,Tredegar Chambers,Adams,W. & Vachell,Civil and Mining Engineers,vision_ocr
 1917,Bridge Street,78,Tredegar Chambers,Brecon & Merthyr Railway Co.,,"H. R. Price, mangr",vision_ocr
 1917,Bridge Street,,Canada Life Assurance Co.,Davies,W. Homfry,District manager,vision_ocr
-1917,Bridge Street,79-80,,Morgan,T. C.,"draper, milliner, &c.",vision_ocr
+1917,Bridge Street,79-80,,Morgan,T. C.,"draper, milliner",vision_ocr
 1917,Bridge Street,81,,Williams,J. (Newport) Ltd.,"gilders, photographers, & antique dealers",vision_ocr
 1917,Bridge Street,,here is Cambrian Road,,,,vision_ocr
 1917,Bridge Street,84,,Isaacs,John,messenger,vision_ocr
@@ -2194,7 +2194,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Brynderwen Road,31,,Morgan,Albert N.,Mason,vision_ocr
 1917,Brynderwen Road,32,,Hackett,R. J.,,vision_ocr
 1917,Brynderwen Road,33,,Drummond,Charles,Dyer,vision_ocr
-1917,Brynderwen Road,34,,Jordan,Robt.,cabinetmkr,vision_ocr
+1917,Brynderwen Road,34,,Jordan,Robt.,Cabinetmaker,vision_ocr
 1917,Brynderwen Road,35,,Wyatt,Hammond,comp.,vision_ocr
 1917,Brynderwen Road,36,Sea View,Howells,H. H.,,vision_ocr
 1917,Brynglas Avenue,2,,Iggulden,H.,Steward,vision_ocr
@@ -5023,7 +5023,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Road,151,,Harris,J. H.,fishmonger,vision_ocr
 1917,Commercial Road,152,,Lawrence,J. W.,tobacnst,vision_ocr
 1917,Commercial Road,,,,here is Williams Street,,vision_ocr
-1917,Commercial Road,153,,Chave,W.,"fruiterer, fishmonger, etc.",vision_ocr
+1917,Commercial Road,153,,Chave,W.,"fruiterer, fishmonger",vision_ocr
 1917,Commercial Road,154,,Tamplin,Edward T.,clothier & tailor,vision_ocr
 1917,Commercial Road,155,,Co-operative Branch strs,,F. Lewis manager,vision_ocr
 1917,Commercial Road,156,,Sprod,Albert,furniture dealer,vision_ocr
@@ -5038,13 +5038,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Road,163,,Ince,W. E.,Fruiterer,vision_ocr
 1917,Commercial Road,164,,Piper's Penny Bazaar,,,vision_ocr
 1917,Commercial Road,165,,Keepin,F. W.,Oyster bar,vision_ocr
-1917,Commercial Road,166,,Vaughan & Co.,C. P.,"drapers, dressmkrs, etc.",vision_ocr
+1917,Commercial Road,166,,Vaughan & Co.,C. P.,"drapers, dressmkrs",vision_ocr
 1917,Commercial Road,167,,Pegram's Stores,,,vision_ocr
 1917,Commercial Road,168,,Griffiths,Herbt. E.,Newsagent and Wholesale and Retail Tobacconist,vision_ocr
 1917,Commercial Road,169,,Price,Joshua,Butcher,vision_ocr
 1917,Commercial Road,,,,here is Lewis Street,,vision_ocr
 1917,Commercial Road,170,,Griffiths,& Sons,Ready-made Clothing,vision_ocr
-1917,Commercial Road,171,,Griffiths,& Sons,"hosiery, hats, shirts, bags, portmanteaus, etc.",vision_ocr
+1917,Commercial Road,171,,Griffiths,& Sons,"hosiery, hats, shirts, bags, portmanteaus",vision_ocr
 1917,Commercial Road,172,,Griffiths,& Sons,boots & shoes,vision_ocr
 1917,Commercial Road,173,,Griffiths,& Sons,Tailors,vision_ocr
 1917,Commercial Road,,,Hayman,Geo. Philip,,vision_ocr
@@ -5117,7 +5117,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Commercial Street,13,,Boots Ltd.,,cash chemists,vision_ocr
 1917,Commercial Street,,,,here is Corn Street,,vision_ocr
 1917,Commercial Street,14,Bank House,London & Provincial Bank Limited,W. Davies Jones,Manager,vision_ocr
-1917,Commercial Street,15,,W. H. Smith & Sons,H. J. Mizon,"newsagents, stationers, &c.",vision_ocr
+1917,Commercial Street,15,,W. H. Smith & Sons,H. J. Mizon,"newsagents, stationers",vision_ocr
 1917,Commercial Street,16,,Municipal Rates Office,T. W. Griffiths,collector,vision_ocr
 1917,Commercial Street,16,,Waterworks department,N. J. Young,,vision_ocr
 1917,Commercial Street,16,,Electricity & Tramways department,N. J. Young,,vision_ocr
@@ -5410,7 +5410,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Constance Street,47,,Betts,G.,Clements,vision_ocr
 1917,Constance Street,49,,Dowden,J. Gilbert,,vision_ocr
 1917,Constance Street,,,Sowdon,Wm.,,vision_ocr
-1917,Constance Street,58,,McCullough,J.,cabinetmkr,vision_ocr
+1917,Constance Street,58,,McCullough,J.,Cabinetmaker,vision_ocr
 1917,Constance Street,56,,Daniels,Thomas Henry,,vision_ocr
 1917,Constance Street,54,,Llewellyn,Lewis J.,carpntr,vision_ocr
 1917,Constance Street,52,,McDougall,H.,linesman,vision_ocr
@@ -5542,7 +5542,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Coomassie Street,23,,Rogers,Lewis,Labourer,vision_ocr
 1917,Coomassie Street,24,,Nelson,Mrs. E. J.,,vision_ocr
 1917,Coomassie Street,25,,Harris,John,Foreman,vision_ocr
-1917,Coomassie Street,,Newcastle engine works,Arthur & Son,R.,"engineers, &c.",vision_ocr
+1917,Coomassie Street,,Newcastle engine works,Arthur & Son,R.,Engineers,vision_ocr
 1917,Coomassie Street,27,,Mapstone,John,Machinist,vision_ocr
 1917,Coomassie Street,28,,Ponsford,Thos. Hy.,labr,vision_ocr
 1917,Coomassie Street,29,,Price,Michael,Labourer,vision_ocr
@@ -6076,8 +6076,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Crescent Road,30,,Morgan,William,,vision_ocr
 1917,Crescent Road,31,,Baker,Geo. Fredk.,Draper,vision_ocr
 1917,Crescent Road,32,,Hale,William,fireman,vision_ocr
-1917,Crescent Road,33,,Wade,Ed. N.,cabinetmkr,vision_ocr
-1917,Crescent Road,34,,Brewer,Jas. S.,cabinetmkr,vision_ocr
+1917,Crescent Road,33,,Wade,Ed. N.,Cabinetmaker,vision_ocr
+1917,Crescent Road,34,,Brewer,Jas. S.,Cabinetmaker,vision_ocr
 1917,Crescent Road,35,,Paget,Harry,Bricklayer,vision_ocr
 1917,Crescent Road,36,,Studley,Mrs. Mary,,vision_ocr
 1917,Crescent Road,37,,Berry,George,Bricklayer,vision_ocr
@@ -6913,7 +6913,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Dock Street,164-5,,Phillips,Wolfe & Sons,pawnbrokers & outfitters,vision_ocr
 1917,Dock Street,167 to 172,,Ltd.,Co-operative Industrial Society,,vision_ocr
 1917,Dock Street,,FRIARS CHAMBERS,,,,vision_ocr
-1917,Dock Street,,,,Heybyrne & Brown,"insur brokers, house agts, &c.",vision_ocr
+1917,Dock Street,,,,Heybyrne & Brown,"insur brokers, house agts",vision_ocr
 1917,Dock Street,,,,Peglers' Stores Ltd.,gro-cery & provision merchants,vision_ocr
 1917,Dock Street,,,,Post Office Engineering department,,vision_ocr
 1917,Dock Street,,,Ltd.,Mullock & Sons,printers,vision_ocr
@@ -9570,7 +9570,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Herbert Street,10,,Littlejohns,Wm.,Mason,vision_ocr
 1917,Herbert Street,11,,Reed,Albert E. E.,,vision_ocr
 1917,Herbert Street,12,,Hodman,Edwd.,,vision_ocr
-1917,Herbert Street,13,,Clissett,John,cabinetmkr,vision_ocr
+1917,Herbert Street,13,,Clissett,John,Cabinetmaker,vision_ocr
 1917,Herbert Street,14,,Jones,Mrs. Mary,,vision_ocr
 1917,Herbert Street,15,Scrope Cottage,Rosser,Thos.,coach builder,vision_ocr
 1917,Herbert Street,16,,,Oddfellows' Hall,,vision_ocr
@@ -9902,7 +9902,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,High Street,,COUNTY CHAMBERS-Second Floor,King,H. N.,"collector of taxes for Newport, Maindee, Christchurch, Caerleon, Llangattock, Llanhennock, Malpas & Nash",vision_ocr
 1917,High Street,,COUNTY CHAMBERS-First Floor,Parlo,A.,ladies' tailor & furrier,vision_ocr
 1917,High Street,,COUNTY CHAMBERS-First Floor,Harding & Co.,,business,vision_ocr
-1917,High Street,66-7,,Ltd.,Davies & Sons (Newport),"ladies' & gents' tailors, hosiers, etc.",vision_ocr
+1917,High Street,66-7,,Ltd.,Davies & Sons (Newport),"ladies' & gents' tailors, hosiers",vision_ocr
 1917,High Street,,,Haskins,E. I.,A.M.C. School of Art,vision_ocr
 1917,High Street,,KING'S CHAMBERS-(First Floor),,,Francis,vision_ocr
 1917,High Street,,KING'S CHAMBERS-(First Floor),,,Ifton Limestone Co. Ltd. lime & stone merchts,vision_ocr
@@ -9921,7 +9921,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,High Street,,,Dutfield & Frost,,the agricultural stores,vision_ocr
 1917,High Street,,,Monmouthshire Evening Post,Edward,itorial & Publishing Departments,vision_ocr
 1917,High Street,,,,here is Shaftesbury Street,,vision_ocr
-1917,High Street,71 & 73,,Griffiths,& Sons,"tailors, clothiers, etc.",vision_ocr
+1917,High Street,71 & 73,,Griffiths,& Sons,"tailors, clothiers",vision_ocr
 1917,High Street,72,Shaftesbury Temperance Hotel,Davies,H. Mrs.,,vision_ocr
 1917,High Street,74,,Lawrence,Bros.,hosiers,vision_ocr
 1917,High Street,75,,,Void,,vision_ocr
@@ -9951,7 +9951,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Hill Street,16,,Rees,Dd. Wm.,ins. agent,vision_ocr
 1917,Hill Street,,,Howell,Mrs. Martha C.,,vision_ocr
 1917,Hill Street,17,,Leng,Herbert,dispenser,vision_ocr
-1917,Hill Street,18,,Dunn,A. S.,cabinetmaker,vision_ocr
+1917,Hill Street,18,,Dunn,A. S.,Cabinetmaker,vision_ocr
 1917,Hill Street,19,,Derrett,Tom,Engineer,vision_ocr
 1917,Hill Street,20,,Pitman,Henry Charles,,vision_ocr
 1917,Hill Street,21,,Jenkins,Ben. Thomas,,vision_ocr
@@ -10857,7 +10857,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Lewis Street,91,,Coles,Frederick,Carpenter,vision_ocr
 1917,Lewis Street,92,,Stanton,Edward,Builder,vision_ocr
 1917,Lewis Street,93,,Aston,Edwin,signalman,vision_ocr
-1917,Lewis Street,94,,Cusk,Hy.,cabinetmaker,vision_ocr
+1917,Lewis Street,94,,Cusk,Hy.,Cabinetmaker,vision_ocr
 1917,Lewis Street,95,,Howells,Arthur,G.W.R.,vision_ocr
 1917,Lewis Street,96,,Redman,John,crane drivr,vision_ocr
 1917,Lewis Street,97,,Groves,John,Mason,vision_ocr
@@ -12290,7 +12290,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Market Street,7-8,,Flook & Co.,H.,wholesale fishmongers & fruiterers,vision_ocr
 1917,Market Street,9,Cross Keys,Lewis,A. Ll.,,vision_ocr
 1917,Market Street,10-11,Flook & Co.'s stores,,,,vision_ocr
-1917,Market Street,12,,Tamplin,William,bootmkr,vision_ocr
+1917,Market Street,12,,Tamplin,William,Bootmaker,vision_ocr
 1917,Market Street,,MARKET House,,,,vision_ocr
 1917,Market Street,13,Trout Inn,Davies,Mrs. R.,,vision_ocr
 1917,Market Street,14,,Stoneman,G. J.,Watchmaker,vision_ocr
@@ -13418,7 +13418,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Pentonville,,Louie & Co.,,,milliners & art needlework,vision_ocr
 1917,Pentonville,11,,James,Wm.,Greengrocer,vision_ocr
 1917,Pentonville,12,Thomas' Registry Agency,,,,vision_ocr
-1917,Pentonville,13,,Tamplin,T. W. J.,bootmkr,vision_ocr
+1917,Pentonville,13,,Tamplin,T. W. J.,Bootmaker,vision_ocr
 1917,Pentonville,14,,Gwyther,G. E.,Newsagent and Tobacconist,vision_ocr
 1917,Pentonville,15,,Jones,Richard,seaman,vision_ocr
 1917,Pentonville,16,,Edwards,Daniel O.,,vision_ocr
@@ -13777,7 +13777,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Prince Street,7,,Phillips,William,,vision_ocr
 1917,Prince Street,8,,Sawyer,James,P.O.,vision_ocr
 1917,Prince Street,9,,Corfield,Francis J.,labr,vision_ocr
-1917,Prince Street,,,Day,A. H.,"plumber, &c.",vision_ocr
+1917,Prince Street,,,Day,A. H.,Plumber,vision_ocr
 1917,Prince Street,10,,Hodkisson,L.,cycle fitter,vision_ocr
 1917,Prince Street,11,,Hill,Albert H.,Ironworker,vision_ocr
 1917,Prince Street,12,,Green,Walter,slate mason,vision_ocr
@@ -13957,7 +13957,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,Raglan Street,1,,Eklof,Mrs. Mercy,,vision_ocr
 1917,Raglan Street,2,,Lamey,Mrs. Daisy,,vision_ocr
 1917,Raglan Street,3,,Worthy,Mrs. Jane,,vision_ocr
-1917,Raglan Street,4,,Jones & Sons,J.,"sign-writers, painters, etc.",vision_ocr
+1917,Raglan Street,4,,Jones & Sons,J.,"sign-writers, painters",vision_ocr
 1917,Raglan Street,4,,Jones,Harry,,vision_ocr
 1917,Raglan Street,5,,Oldfield,Thomas,,vision_ocr
 1917,Raglan Street,6,,,,,vision_ocr
@@ -17435,7 +17435,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1917,West Street,16,,Davies,Fredk.,Assistant,vision_ocr
 1917,West Street,17,,Shellard,William,Haulier,vision_ocr
 1917,West Street,18,,Welsh,Arthur,checker,vision_ocr
-1917,West Street,19,,Farrow,Bros.,"plumbers, &c",vision_ocr
+1917,West Street,19,,Farrow,Bros.,plumbers,vision_ocr
 1917,West Street,,BANESWELL POST OFFICE,,,,vision_ocr
 1917,West Street,1,,Eynon,Wm. R.,Carpenter,vision_ocr
 1917,West Street,1,,Huelin,P.,music teacher,vision_ocr

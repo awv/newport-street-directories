@@ -696,10 +696,10 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Stow Hill,,,Page,Edward (music,Professors & Teachers,commercial_directory
 1850,Stow Hill,,,Partridge,Ann (dancing,Professors & Teachers,commercial_directory
 1850,,,,Simonnet,Julius Augustus (languages,Professors & Teachers,commercial_directory
-1850,,,,Cairns,Edward & Co. Pillgwenly,"See Also Grocers, &C",commercial_directory
-1850,Skinner Street,,,Hellicars,John,"See Also Grocers, &C",commercial_directory
-1850,Llanarth Street,,,Lobbett,James & Son,"See Also Grocers, &C",commercial_directory
-1850,Griffin Street,,,Townsend,William,"See Also Grocers, &C",commercial_directory
+1850,,,,Cairns,Edward & Co. Pillgwenly,See Also Grocers,commercial_directory
+1850,Skinner Street,,,Hellicars,John,See Also Grocers,commercial_directory
+1850,Llanarth Street,,,Lobbett,James & Son,See Also Grocers,commercial_directory
+1850,Griffin Street,,,Townsend,William,See Also Grocers,commercial_directory
 1850,,,,Uskside,Iron Co. Pillgwenly,Railway & Tram Wagon Manufacturers,commercial_directory
 1850,Canal Parade,,,Cook,& Turner,Rope & Twine Merchants,commercial_directory
 1850,Corn Street,,,Edwards,Rogers & Co,Rope & Twine Merchants,commercial_directory
@@ -888,7 +888,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1850,Commercial Road,,,Williams James Old Ship,Mary Adams,Surgeons,commercial_directory
 1850,Dock Street,,,Wollett Robert Parrot,"Henry & Edward Day, Com",Surgeons,commercial_directory
 1850,,,,mercial,street,Surgeons,commercial_directory
-1850,Corn Street,,,Pilot,James Coleman,"Surveyors-Land, &C",commercial_directory
+1850,Corn Street,,,Pilot,James Coleman,Surveyors-Land,commercial_directory
 1850,Corn Street,,,Barber Edmund Scott,Palmvra pl,"Potters' Arms, Elijah Farmilo, Corn St",commercial_directory
 1850,Dock Street,,,Barfoot John Railway Hotel,Wm. Morgan,"Potters' Arms, Elijah Farmilo, Corn St",commercial_directory
 1850,Charles Street,,,Davies John (house),Llautarh st,"Potters' Arms, Elijah Farmilo, Corn St",commercial_directory

@@ -1000,7 +1000,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Allt-yr-yn Road,,,Moore,Reg. B.,Ridgegate,newportpast_html
 1938,Allt-yr-yn Road,,,here is Allt-yr-yn avenue,,,newportpast_html
 1938,Allt-yr-yn Road,1,,Spray,Mrs. Linda M.,,newportpast_html
-1938,Allt-yr-yn Road,3,,Roberts,J. Hugh,Angorfa,newportpast_html
+1938,Allt-yr-yn Road,3,Angorfa,Roberts,J. Hugh,,newportpast_html
 1938,Allt-yr-yn Road,5,Glyn Garth,Knowles,Mrs. Emma J.,,newportpast_html
 1938,Allt-yr-yn Road,7,,McDonald John,,,newportpast_html
 1938,Allt-yr-yn Road,9,,Price,T. Bert,Trewen,newportpast_html
@@ -1336,7 +1336,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Annesley Road,7,,Charrington,F.,Coachbuilder,newportpast_html
 1938,Annesley Road,8,,Bailey,Frederick W.,Confectioner,newportpast_html
 1938,Annesley Road,9,,Worrall,James,comp.,newportpast_html
-1938,Annesley Road,10,,Bowen,Thomas,bootmkr,newportpast_html
+1938,Annesley Road,10,,Bowen,Thomas,Bootmaker,newportpast_html
 1938,Annesley Road,11,,Bulley,Victor,Decorator,newportpast_html
 1938,Annesley Road,12,,Edwards,Geo. Hy.,smith,newportpast_html
 1938,Annesley Road,13,,Malmoff,William,Ironworker,newportpast_html
@@ -3228,7 +3228,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Bridge Street,,Midland Bank Chambers,Caerwent Quarries Ltd.,,"Crawford W. Slade, & Co., managers",newportpast_html
 1938,Bridge Street,,Midland Bank Chambers,Slade (Crawford W.) & Co. accountants,,,newportpast_html
 1938,Bridge Street,,Midland Bank Chambers,Lloyd's Register of Shipping,,Surveyors D. McFarlane & W. F. Chapman,newportpast_html
-1938,Bridge Street,,Midland Bank Chambers,Graham (W.) & Co.,,"land agts, surveyors, auctioneers, etc.",newportpast_html
+1938,Bridge Street,,Midland Bank Chambers,Graham (W.) & Co.,,"land agts, surveyors, auctioneers",newportpast_html
 1938,Bridge Street,,Midland Bank Chambers,Goddard,W. Cory,"M. INST.C.E, civ. eng.",newportpast_html
 1938,Bridge Street,,Midland Bank Chambers,Reliance Coal Co. Ltd.,John,"Blower & R. C. Slade, directors",newportpast_html
 1938,Bridge Street,,Midland Bank Chambers,Turner Edwards & Co. Ltd.,,shipowners & shipbrokers,newportpast_html
@@ -3374,7 +3374,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Bridge Street,,,Chepstow Farmers Ltd.,,"W. Homfray Davies, sec.",newportpast_html
 1938,Bridge Street,,,"Newport (Mon.) Cattle Markets Co., Ltd.",,"W. Homfray Davies, sec.",newportpast_html
 1938,Bridge Street,,,Chivers,W. G.,Caretaker,newportpast_html
-1938,Bridge Street,79-80-81,,Fearis,L. H.,"cafe, grocer, butcher, etc.",newportpast_html
+1938,Bridge Street,79-80-81,,Fearis,L. H.,"cafe, grocer, butcher",newportpast_html
 1938,Bridge Street,,,here is Cambrian road,,,newportpast_html
 1938,Bridge Street,,Bank Chambers,Gustard (W. S.) & Evans,,solctrs. & commis. of oaths,newportpast_html
 1938,Bridge Street,,Bank Chambers,Mon. Commiss. of Sewers,,,newportpast_html
@@ -3535,7 +3535,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Brynderwen Road,31,,Morgan,Albert N.,Mason,newportpast_html
 1938,Brynderwen Road,32,,Wall,H. M.,Chauffeur,newportpast_html
 1938,Brynderwen Road,33,,Drummond,Charles,Dyer,newportpast_html
-1938,Brynderwen Road,34,,Jordan,Robt.,cabinetmkr,newportpast_html
+1938,Brynderwen Road,34,,Jordan,Robt.,Cabinetmaker,newportpast_html
 1938,Brynderwen Road,35,,Wyatt,Mrs. Florence,,newportpast_html
 1938,Brynderwen Road,36,Seaview,Dunning,Mrs. A. M.,,newportpast_html
 1938,Brynglas Avenue,2,,Craze,Steven,Traveller,newportpast_html
@@ -3553,7 +3553,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Brynglas Avenue,,Bradley House,Smith,E.,G.w.R.,newportpast_html
 1938,Brynglas Avenue,,,Davies,Archibald,"clerk, St. Hilary",newportpast_html
 1938,Brynglas Avenue,,,Smith,F. H.,"clk, Dairy",newportpast_html
-1938,Brynglas Avenue,,,Linton,W.,Cranleigh,newportpast_html
+1938,Brynglas Avenue,,Cranleigh,Linton,W.,,newportpast_html
 1938,Brynglas Avenue,,,Colbourne,F. H.,"hairdsr, Overdale",newportpast_html
 1938,Brynglas Avenue,,,Parry,Thomas,Josedene,newportpast_html
 1938,Brynglas Avenue,,Ethelene,Darby,Alfred E.,Clerk,newportpast_html
@@ -5386,7 +5386,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Cardiff Road,,,Johns,W.,"eng. dvr., Arosfa",newportpast_html
 1938,Cardiff Road,,,George,Albert,Homestead,newportpast_html
 1938,Cardiff Road,,,St. Anthony,,Void,newportpast_html
-1938,Cardiff Road,,,Vaughan,John E.,Cranleigh,newportpast_html
+1938,Cardiff Road,,Cranleigh,Vaughan,John E.,,newportpast_html
 1938,Cardiff Road,,The Nook,Humphreys,Alb.,,newportpast_html
 1938,Cardiff Road,,Etheldene,Morgan,Charles,,newportpast_html
 1938,Cardiff Road,,,St. Thomas' Church,,,newportpast_html
@@ -5818,7 +5818,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Charles Street,,,Brind,W. J.,Butcher,newportpast_html
 1938,Charles Street,,,Murphy,G. W.,Labourer,newportpast_html
 1938,Charles Street,24,,"Mcllvaney J as.,watch repr",,,newportpast_html
-1938,Charles Street,25,,Scannell,W. J.,bootmkr,newportpast_html
+1938,Charles Street,25,,Scannell,W. J.,Bootmaker,newportpast_html
 1938,Charles Street,,,Hearts of Oak Benefit Soc.,,"agent, W. A. Scannell",newportpast_html
 1938,Charles Street,26,,Cowley,E.,ladies' outfitr,newportpast_html
 1938,Charles Street,27,,United Friendly Insurance Co. Ltd.,,,newportpast_html
@@ -6256,7 +6256,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Chepstow Road,544,Haytor,Pealin,Wm. H.,,newportpast_html
 1938,Chepstow Road,542,Tatchbury,Weston,Arthur,,newportpast_html
 1938,Chepstow Road,540,Tregarth,Evans,Mrs. L. F.,,newportpast_html
-1938,Chepstow Road,538,,Bartlett,T. G.,Cranleigh,newportpast_html
+1938,Chepstow Road,538,Cranleigh,Bartlett,T. G.,,newportpast_html
 1938,Chepstow Road,,,Bartlett,Miss D.,ladies' hairdresser,newportpast_html
 1938,Chepstow Road,536,,Channing,Harry,Conwill,newportpast_html
 1938,Chepstow Road,534,,Rogers,Wm. A.,Mowbray,newportpast_html
@@ -7039,7 +7039,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Church Road,,,here is Bishop street,,,newportpast_html
 1938,Church Road,18,,Herbert,Arms,Ernest Griffiths,newportpast_html
 1938,Church Road,19,,Christopher,S. J.,,newportpast_html
-1938,Church Road,20,,Sweetman,E.,bootmkr,newportpast_html
+1938,Church Road,20,,Sweetman,E.,Bootmaker,newportpast_html
 1938,Church Road,21,,Luckett,A.,Bootmaker,newportpast_html
 1938,Church Road,22,,Taylor,T. F.,Carpenter,newportpast_html
 1938,Church Road,23,,Soffe,C.,,newportpast_html
@@ -8087,7 +8087,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Commercial Road,,,Netherway,E. T.,,newportpast_html
 1938,Commercial Road,,,Harris,Arthur,coal trmr,newportpast_html
 1938,Commercial Road,193,,Shop void,,,newportpast_html
-1938,Commercial Road,193a,,Griffiths WT. D.,,bootmkr,newportpast_html
+1938,Commercial Road,193a,,Griffiths WT. D.,,Bootmaker,newportpast_html
 1938,Commercial Road,194,,Small,Wm.,poultry & general dealer,newportpast_html
 1938,Commercial Road,195-196,,Pell,A. G.,man'fct'g confectioner,newportpast_html
 1938,Commercial Road,,,Legg,Arthur,Baker,newportpast_html
@@ -8832,7 +8832,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Coomassie Street,23,,Austin,Mrs. Constance,,newportpast_html
 1938,Coomassie Street,24,,Wood,Mrs. Ruby,,newportpast_html
 1938,Coomassie Street,25,,Harris,John,Foreman,newportpast_html
-1938,Coomassie Street,,Newcastle engine works,Arthur & Son,R.,"engineers, &c.",newportpast_html
+1938,Coomassie Street,,Newcastle engine works,Arthur & Son,R.,Engineers,newportpast_html
 1938,Coomassie Street,27,,Perkin,Alf. R.,fuel wkr,newportpast_html
 1938,Coomassie Street,28,,Ponsford,Thomas H.,dckr,newportpast_html
 1938,Coomassie Street,29,,Williams,John,fuel worker,newportpast_html
@@ -9029,7 +9029,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Corporation Road,81,Thorncliffe,Dark,Alfred E.,Decorator,newportpast_html
 1938,Corporation Road,,,Burrell,Mrs. F.,Milliner,newportpast_html
 1938,Corporation Road,83,,Morris,Howell,Butcher,newportpast_html
-1938,Corporation Road,85,,Matthias,Wm. J.,Beechwood,newportpast_html
+1938,Corporation Road,85,Beechwood,Matthias,Wm. J.,,newportpast_html
 1938,Corporation Road,87,Norlands,Woods,Miss E.,,newportpast_html
 1938,Corporation Road,89,,Morris,Charles,"photogrphr., Ferndale",newportpast_html
 1938,Corporation Road,91,Belle Vue,Griffiths,C. E.,,newportpast_html
@@ -9327,7 +9327,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Corporation Road,178,,Morris & Co.,,tobacnsts,newportpast_html
 1938,Corporation Road,176,,Void,,,newportpast_html
 1938,Corporation Road,174,,Cook J. E. draper,,,newportpast_html
-1938,Corporation Road,172,,Birt,Mrs. Mary,bootmkr,newportpast_html
+1938,Corporation Road,172,,Birt,Mrs. Mary,Bootmaker,newportpast_html
 1938,Corporation Road,170,,Tremayne,J. H.,confect & stationer,newportpast_html
 1938,Corporation Road,,,Corporation,Road Post Office,"M.O., S.B., & A. & I. P.O. TEL. CALL OFFICE",newportpast_html
 1938,Corporation Road,,,here is Cyril street,,,newportpast_html
@@ -10019,7 +10019,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,David Street,27,,Durant,P. George,Grocer,newportpast_html
 1938,Dawley Street,,,Off Corporation road,,,newportpast_html
 1938,Dean Street,,,Garage,,,newportpast_html
-1938,Dean Street,,,Whittington,R.,"cycle, sewing machine makers, etc.",newportpast_html
+1938,Dean Street,,,Whittington,R.,"cycle, sewing machine makers",newportpast_html
 1938,Dean Street,1,,Shingler,Mrs. Annie,,newportpast_html
 1938,Dean Street,2,,Parry,Oliver,Stoker,newportpast_html
 1938,Dean Street,3,,Phillips,Wm.,G.w.R.,newportpast_html
@@ -10180,7 +10180,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Dewsland Park Road,14,Glyngarth,Littlejohns,A. C.,Shipbroker,newportpast_html
 1938,Dewsland Park Road,16,,Rawlinson,R.,Sunnybank,newportpast_html
 1938,Dewsland Park Road,18,Elmgrove,Rowlands,Dd.,,newportpast_html
-1938,Dewsland Park Road,20,,Jenkins,A. E.,Angorfa,newportpast_html
+1938,Dewsland Park Road,20,Angorfa,Jenkins,A. E.,,newportpast_html
 1938,Dewsland Park Road,22,,Phillips,Ron.,auctioneer,newportpast_html
 1938,Dewsland Park Road,24,,Jenkins,D.,"pilot, Brean down",newportpast_html
 1938,Dewsland Park Road,26,Arwell,Deacon,G.,Traveller,newportpast_html
@@ -10713,7 +10713,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Dock Street,,,here is Llanarth street,,,newportpast_html
 1938,Dock Street,167 to 172,,"Co-operative Industrial Society, Ltd.",,"boots, butcher's meat, hardware, furnishing, grocery, bakery, confectionery, drapery & outfitting",newportpast_html
 1938,Dock Street,,,Co-operative Insurance Society Ltd. (The joint Insurance dept,,"of the CottageW.S. & S.C.W.S.) Thos. Ball, dist. mngr.",newportpast_html
-1938,Dock Street,,Friars Chambers,Brown (Lucian J.),,"and Notley, accountants, insur. brokers, house agents, etc.",newportpast_html
+1938,Dock Street,,Friars Chambers,Brown (Lucian J.),,"and Notley, accountants, insur. brokers, house agents",newportpast_html
 1938,Dock Street,,Friars Chambers,Monmouthshire & South Wales Building Society,,,newportpast_html
 1938,Dock Street,,,here is Friars street,,,newportpast_html
 1938,Dock Street,,,Pan-Produce Ltd.,,grocery & provision merchants,newportpast_html
@@ -12044,7 +12044,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Fair Oak Terrace,10,,Howells,Mrs. A.,,newportpast_html
 1938,Fair Oak Terrace,11,,Young,Ronald,Ironworker,newportpast_html
 1938,Fair Oak Terrace,,,here is Duckpool road,,,newportpast_html
-1938,Fair Oak Terrace,12,,Parker,O. G. R.,"beer, wine, etc.",newportpast_html
+1938,Fair Oak Terrace,12,,Parker,O. G. R.,"beer, wine",newportpast_html
 1938,Fair Oak Terrace,13,,Coote,Ernest,Decorator,newportpast_html
 1938,Fair Oak Terrace,14,,Griffiths,Wm.,Storekeeper,newportpast_html
 1938,Fair Oak Terrace,15,,White,Stanley P.,,newportpast_html
@@ -13249,7 +13249,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Gibbs Road,,,here is Whitstone road,,,newportpast_html
 1938,Gibbs Road,,,here is Diana street,,,newportpast_html
 1938,Gibbs Road,68,,Golightly,John H.,Grocer,newportpast_html
-1938,Gibbs Road,66,,Mogridge,Mrs. H. M.,Beechwood,newportpast_html
+1938,Gibbs Road,66,Beechwood,Mogridge,Mrs. H. M.,,newportpast_html
 1938,Gibbs Road,64,The Garn,Thompson,Wm. A.,btchr.,newportpast_html
 1938,Gibbs Road,62,Laurel Villa,Jones,Alan H.,,newportpast_html
 1938,Gibbs Road,60,Fern Villa,Bell,Percy M.,,newportpast_html
@@ -13839,7 +13839,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Graig Park Circle,6,,Wooten,William,mech,newportpast_html
 1938,Graig Park Circle,8,,Powell,Jas. W.,printer,newportpast_html
 1938,Graig Park Circle,10,,Spencer,Arthur W.,Welder,newportpast_html
-1938,Graig Park Circle,12,,Attewell,Claude,bootmkr,newportpast_html
+1938,Graig Park Circle,12,,Attewell,Claude,Bootmaker,newportpast_html
 1938,Graig Park Circle,14,,Duddridge,M. H.,G.w.R.,newportpast_html
 1938,Graig Park Circle,16,,Bursey,Fred. W.,postman,newportpast_html
 1938,Graig Park Circle,18,,Hodgkiss,Arthur,plater,newportpast_html
@@ -14614,7 +14614,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Hawthorn Avenue,43,,Wheeler,,Ironworker,newportpast_html
 1938,Hawthorn Avenue,41,,Thomas,Leslie,Carpenter,newportpast_html
 1938,Hawthorn Avenue,39,,Howells,Geo.,Warehouseman,newportpast_html
-1938,Hawthorn Avenue,37,,Robinson,Saml.,bootmkr,newportpast_html
+1938,Hawthorn Avenue,37,,Robinson,Saml.,Bootmaker,newportpast_html
 1938,Hawthorn Avenue,35,,Fieldhouse,G. H.,Steelworker,newportpast_html
 1938,Hawthorn Avenue,,,here is Sycamore avenue,,,newportpast_html
 1938,Hawthorn Avenue,33,,Jenkins,Thos. Jno.,bar drawer,newportpast_html
@@ -15283,7 +15283,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,High Street,,King'S Chambers,(Basement),,,newportpast_html
 1938,High Street,,King'S Chambers,Kings,Billiard Hall,"A. W. D. Harris, prop",newportpast_html
 1938,High Street,68,,"National Fur Co., Ltd.",,,newportpast_html
-1938,High Street,69,,Redshaws Ltd.,,"specialists in millinery, blouses, gowns & corsets, etc.",newportpast_html
+1938,High Street,69,,Redshaws Ltd.,,"specialists in millinery, blouses, gowns & corsets",newportpast_html
 1938,High Street,70,,"Bowles & Sons, Ltd.",,tobacconists,newportpast_html
 1938,High Street,,Imperial Chambers,(First Floor),,,newportpast_html
 1938,High Street,,Imperial Chambers,"Star Brick & Tile Co., Ltd",,,newportpast_html
@@ -16401,7 +16401,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Lewis Street,94,,Cusk,Hy. cabinetmaker,,newportpast_html
 1938,Lewis Street,95,,Brickell,Fredk.,Ironworker,newportpast_html
 1938,Lewis Street,96,,Void,,,newportpast_html
-1938,Lewis Street,97,,Groves,Wm. H.,bootmkr,newportpast_html
+1938,Lewis Street,97,,Groves,Wm. H.,Bootmaker,newportpast_html
 1938,Lewis Street,98,,Ralph,Fred,Ironworker,newportpast_html
 1938,Lewis Street,99,,Iles,Ernest,Motor Driver,newportpast_html
 1938,Lewis Street,100,,Powell,Sydney,G.w.R.,newportpast_html
@@ -21175,7 +21175,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Penylan Road,5,,Anthony,Campbell G.,"manager, Maritzburg",newportpast_html
 1938,Penylan Road,7,,Morgan,W.,smith,newportpast_html
 1938,Penylan Road,9,Millmore,Codlin,W.,,newportpast_html
-1938,Penylan Road,11,,East,P.,Cranleigh,newportpast_html
+1938,Penylan Road,11,Cranleigh,East,P.,,newportpast_html
 1938,Penylan Road,13,Double View,Brown,Fredk,Traveller,newportpast_html
 1938,Penylan Road,15,,Grubb,L. J.,Traveller,newportpast_html
 1938,Penylan Road,17,The Beeches,Hawes,A.,P.O.,newportpast_html
@@ -22712,15 +22712,15 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,River Banks,,,Wiltshire & Son,E. P.,railway wagon repairers,newportpast_html
 1938,River Banks,,,Gloucester whf,,G.W.R. Co.,newportpast_html
 1938,River Banks,,,Elders & Fyffes Ltd.,,,newportpast_html
-1938,River Banks,,,Victoria wharf,,"Ebbw Vale Steel, Iron & Coal Co., Ltd., iron ore, pitwood, etc.",newportpast_html
+1938,River Banks,,,Victoria wharf,,"Ebbw Vale Steel, Iron & Coal Co., Ltd., iron ore, pitwood",newportpast_html
 1938,River Banks,,,Smith,Jesse,Foreman,newportpast_html
 1938,River Banks,,,here is Jack's Pill,,,newportpast_html
 1938,River Banks,,,Matthews & Wood,,iron mer,newportpast_html
 1938,River Banks,,,Llanarth wharf,,"Arthur J. T. Goss & Co., oil & grease merchants",newportpast_html
-1938,River Banks,,,Blaina wharf,,"Cashmore John Ltd., ship breaker, etc.",newportpast_html
+1938,River Banks,,,Blaina wharf,,"Cashmore John Ltd., ship breaker",newportpast_html
 1938,River Banks,,,Tillery wharf,,Void,newportpast_html
 1938,River Banks,,,"Clapp's wharf, Cashmore John Ltd.",,,newportpast_html
-1938,River Banks,,,Russell's wharf,,"Cashmore John Ltd., ship breaker, etc.",newportpast_html
+1938,River Banks,,,Russell's wharf,,"Cashmore John Ltd., ship breaker",newportpast_html
 1938,River Banks,,,Risca wharf,,"Baker W. A. & Co., recreation ground",newportpast_html
 1938,River Banks,,,Newport Enamelled Slate Co.,,,newportpast_html
 1938,River Banks,,,Carngethin wharf,,"Baker W. A. & Co., Ltd., ironfounders, &c. (Westgate foundry), H. H. Biss, managing director",newportpast_html
@@ -22758,7 +22758,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,River Banks,,,Mountstuart Dry Docks Ltd. (Tredegar Dry Docks),,,newportpast_html
 1938,River Banks,,,English Plaster Products Ltd.,,,newportpast_html
 1938,River Banks,,,Pillgwenlly Coal Co.,,,newportpast_html
-1938,River Banks,,,Mountstuart Dry Docks Ltd.,,"engineers, ship reprs, etc.",newportpast_html
+1938,River Banks,,,Mountstuart Dry Docks Ltd.,,"engineers, ship reprs",newportpast_html
 1938,River Banks,,,Rock wharf,,,newportpast_html
 1938,River Banks,,,Gibbs,Ben D.,painting contractor & steeplejack,newportpast_html
 1938,River Banks,,Rock Cottage,Jukes,John Hy.,,newportpast_html
@@ -23790,7 +23790,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Somerset Road,45,Hartpury,Charles,H. J,,newportpast_html
 1938,Somerset Road,47,,Berridge,Wm. A,Clerk,newportpast_html
 1938,Somerset Road,49,,Lewis,Arthur G.,,newportpast_html
-1938,Somerset Road,51,,Seymour,Mrs. E,Angorfa,newportpast_html
+1938,Somerset Road,51,Angorfa,Seymour,Mrs. E,,newportpast_html
 1938,Somerset Road,53,,Pritchard,Albert H,Furnaceman,newportpast_html
 1938,Somerset Road,55,Bryn-y-mor,Beese,John E,account'nt.,newportpast_html
 1938,Somerset Road,57,,Winslow,Horace G,electr engineer,newportpast_html
@@ -26690,7 +26690,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Wharf Road,23a,,"Pioneer Bakery Co., Ltd.",,,newportpast_html
 1938,Wharf Road,25,,Derrick,Mrs. Emma,,newportpast_html
 1938,Wharf Road,27,,Void,,,newportpast_html
-1938,Wharf Road,,,"Happerfield & Willans, Ltd.",,"coal merchants, G.W. Wharf depot for coal, bricks, stones, etc.",newportpast_html
+1938,Wharf Road,,,"Happerfield & Willans, Ltd.",,"coal merchants, G.W. Wharf depot for coal, bricks, stones",newportpast_html
 1938,Wharf Road,,,here is Phillip street,,,newportpast_html
 1938,Wharf Road,,,here is Gordon street,,,newportpast_html
 1938,Wharf Road,,,Wharf,Road Furniture Mart,"M. E. Hill, prop",newportpast_html
