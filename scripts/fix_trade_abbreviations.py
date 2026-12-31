@@ -1268,6 +1268,12 @@ def build_known_surnames(path: Path) -> set[str]:
 
 
 MANUAL_HOUSE_MAP = {
+    "breithorn": "Breithorn",
+    "cheltenham house": "Cheltenham House",
+    "hailes": "Hailes",
+    "laurel crest": "Laurel Crest",
+    "sunbury": "Sunbury",
+    "the woodlands": "The Woodlands",
     "bellevue": "Bellevue",
     "cambria cottages": "Cambria Cottages",
     "claremont villa": "Claremont Villa",
@@ -2888,6 +2894,25 @@ def process_csv(
         ):
             r["surname"], r["forename"] = fore_f2, sur_f2
             row_changed = True
+
+        # Split "<Trade>, <Forename/Initials>" when forename is empty (58 rows in 1894 + 33 elsewhere)
+        if not (r.get("forename") or "").strip() and (r.get("surname") or "").strip():
+            tr_tf = (r.get("trade") or "").strip()
+            m_tf = re.match(
+                r"^(.+?),\s+((?:[A-Z]\.?\s*){1,3}|(?:Mrs\.?|Mr\.?|Miss|Rev\.?|Dr\.?|Geo\.?|Chas\.?|Wm\.?|Hy\.?|Thos\.?|Jas\.?|Saml\.?|Edwd\.?|Richd\.?|Robt\.?|Jos\.?|Fredk\.?|Jno\.?|John|James|William|George|Henry|Thomas|Charles|Edward|Richard|Robert|Joseph|Samuel|Daniel|David|Andrew|Alfred|Arthur|Albert|Frederick|Walter|Ernest|Frank|Harry|Edwin|Herbert|Benjamin|Stephen|Evan|Morgan|Elizabeth|Mary|Ann|Sarah|Jane|Margaret|Ellen|Hannah|Harriet|Alice|Emma|Louisa|Eliza|Clara|Emily|Charlotte|Catherine)(?:\s+[A-Z]\.?)?)$",
+                tr_tf,
+            )
+            if m_tf:
+                tail_tf = m_tf.group(2).strip()
+                if not re.match(r"^(?:G\.?\s*W\.?\s*R|G\.?\s*P\.?\s*O|P\.?\s*O|P\.?\s*C|C\.?\s*E|J\.?\s*P|M\.?\s*D|B\.?\s*A|M\.?\s*A|R\.?\s*N|L\.?\s*M\.?\s*S|U\.?\s*S\.?\s*A|H\.?\s*M\.?\s*C|Ltd|Co)\.?$", tail_tf, re.I):
+                    left_tf = m_tf.group(1).strip()
+                    if left_tf == "T. Dyne" and (r.get("surname") or "").strip() == "Steel":
+                        pass
+                    else:
+                        toks_tf = [_expand_forename_token(tok) for tok in tail_tf.split()]
+                        r["forename"] = " ".join(toks_tf)
+                        r["trade"] = fix_trade(left_tf)
+                        row_changed = True
 
         # Fix 1914 3-column house-name shifts (Fields Road 15/39, Eveswell Park)
         if (r.get("year") or "").strip() == "1914":

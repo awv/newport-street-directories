@@ -204,7 +204,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Agincourt Street,36,,Robinson,Mrs. Elizabeth,,newportpast_html
 1938,Agincourt Street,34,,Williams,Victor,Labourer,newportpast_html
 1938,Agincourt Street,32,,Rodburn,William,locksm,newportpast_html
-1938,Agincourt Street,,,Bowden,Preston,brickl'r,newportpast_html
+1938,Agincourt Street,,,Bowden,Preston,Bricklayer,newportpast_html
 1938,Agincourt Street,30,,Paskin,Mrs. Elizabeth,,newportpast_html
 1938,Agincourt Street,28,,Fitzgerald Ed. labourer,,,newportpast_html
 1938,Agincourt Street,26,,Watkins,Matthew,labr,newportpast_html
@@ -686,7 +686,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Alexandra Road,106,,Bird,William,Docker,newportpast_html
 1938,Alexandra Road,108,,Leith,Albert William C.,Restaurant,newportpast_html
 1938,Alexandra Road,110,,James,Ivor,tobacconist & fancy goods,newportpast_html
-1938,Alexandra Road,112,,Williams,James,restrnt,newportpast_html
+1938,Alexandra Road,112,,Williams,James,Restaurant,newportpast_html
 1938,Alexandra Road,114,,"Beldam Packing & Rubber Co., Ltd.",,,newportpast_html
 1938,Alexandra Road,,,Robson,Roger S. P.,Engineer,newportpast_html
 1938,Alexandra Road,116,,Broad,Miss Agnes,Cafe,newportpast_html
@@ -2135,7 +2135,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Barrack Hill,49,,Dredge,George H.,Engineer,newportpast_html
 1938,Barrack Hill,51,,Widdcombe,Charles,G.w.R.,newportpast_html
 1938,Barrack Hill,9,,houses,,married quarters,newportpast_html
-1938,Barrack Hill,,,Bungalow for Warrant Officer at Barracks,,"Waldron S.F.G., R.S.M.",newportpast_html
+1938,Barrack Hill,,,Bungalow for Warrant Officer at Barracks,R.S.M.,Waldron S.F.G.,newportpast_html
 1938,Barrack Hill,9,,houses,,married quarters,newportpast_html
 1938,Barrack Hill,,,The,Barracks,See Local Information,newportpast_html
 1938,Barrack Hill,,,here is Allt-yr-yn view,,,newportpast_html
@@ -3293,7 +3293,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Bridge Street,34,,Santon Ltd.,,wholesale electrical engineers,newportpast_html
 1938,Bridge Street,35,,Cherrie,,ladies' hairdresser,newportpast_html
 1938,Bridge Street,,,Baldock,Miss K.,chiropdst,newportpast_html
-1938,Bridge Street,36,,"Bennett Joseph, Ltd.",,financiers,newportpast_html
+1938,Bridge Street,36,,"Bennett Joseph, Ltd.",,Financiers,newportpast_html
 1938,Bridge Street,,,Gould,H. G.,channel pilot,newportpast_html
 1938,Bridge Street,37,,Iggulden,Mrs. Catherine,furniture Dealer,newportpast_html
 1938,Bridge Street,38,,Void,,,newportpast_html
@@ -4862,7 +4862,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Caerleon Road,22,,Payne,William A.,Labourer,newportpast_html
 1938,Caerleon Road,20,,Oliver,C. J.,"stwd., Grosvenor Club & Institute",newportpast_html
 1938,Caerleon Road,,,here is Junction road,,,newportpast_html
-1938,Caerleon Road,18,,Preston,A. G.,electrical contractor,newportpast_html
+1938,Caerleon Road,18,,Preston,A. G.,Electrical Contractor,newportpast_html
 1938,Caerleon Road,16,,Clissett,L. M.,tob & nwsag,newportpast_html
 1938,Caerleon Road,,,here it Church road,,,newportpast_html
 1938,Caerleon Road,14,,Lewis E.& Son.helvemkrs,,,newportpast_html
@@ -7505,7 +7505,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Clytha Park Road,25,,Bryngwyn,Nursing Institution,,newportpast_html
 1938,Clytha Park Road,,,here is Faulkner road,,,newportpast_html
 1938,Clytha Park Road,26,,Newport,Education Com. School Clinic,"Dr. H. W. Catto, M.B., B.S., D.P.H.",newportpast_html
-1938,Clytha Park Road,27,,Newport Maternity and Child Welfare Clinic,,"Dr. Laird, M.D., CH.B., D.P.H.",newportpast_html
+1938,Clytha Park Road,27,,Newport Maternity and Child Welfare Clinic,D.P.H.,"Dr. Laird, M.D., CH.B.",newportpast_html
 1938,Clytha Park Road,,,Young,T. A. W.,Caretaker,newportpast_html
 1938,Clytha Park Road,28,,Rees,Caleb,Ferndale,newportpast_html
 1938,Clytha Park Road,,,"Rees, M.D.",Dr. Laura,B.S.,newportpast_html
@@ -7845,7 +7845,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Commercial Road,23,,Davies,Mrs. E. A. furn dlr,,newportpast_html
 1938,Commercial Road,,,Barry,Michael,,newportpast_html
 1938,Commercial Road,24,,Brimblecombe & Son,H.,basket makers & toy dealers,newportpast_html
-1938,Commercial Road,25,,Skeldon,Mrs. E.,rest'rnt,newportpast_html
+1938,Commercial Road,25,,Skeldon,Mrs. E.,Restaurant,newportpast_html
 1938,Commercial Road,26-26a,,Richards Bros.,,motor dealers,newportpast_html
 1938,Commercial Road,,,here is Tredegar street,,,newportpast_html
 1938,Commercial Road,28,,Castle Hotel,,H. Morris,newportpast_html
@@ -7916,7 +7916,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Commercial Road,71,,Void,,,newportpast_html
 1938,Commercial Road,72,,Void,,,newportpast_html
 1938,Commercial Road,73,,Eastman's Ltd. purveyors,,,newportpast_html
-1938,Commercial Road,74,,Aston E. & E. M.,,restrnt,newportpast_html
+1938,Commercial Road,74,,Aston E. & E. M.,,Restaurant,newportpast_html
 1938,Commercial Road,75,,Western Mail office,,,newportpast_html
 1938,Commercial Road,75a,,Void,,,newportpast_html
 1938,Commercial Road,76a,,Void,,,newportpast_html
@@ -13478,7 +13478,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Gold Tops,,,Lawrence,Mrs. E.,,newportpast_html
 1938,Gold Tops,,,Scott,Walter,Labourer,newportpast_html
 1938,Gold Tops,,,Nicholls,Frederick,,newportpast_html
-1938,Gold Tops,2,,Mon. County Council office Land agent,,"A. Every-Clayton, F.S.I.",newportpast_html
+1938,Gold Tops,2,,Mon. County Council office Land agent,F.S.I.,A. Every-Clayton,newportpast_html
 1938,Gold Tops,,,Barry,J.,Caretaker,newportpast_html
 1938,Gold Tops,3,Twyn Ila,Wynn,Samuel S.,Haulage Contractor,newportpast_html
 1938,Gold Tops,4,,Void,,,newportpast_html
@@ -21640,7 +21640,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Preston Avenue,10,,Holehouse,Miss F. B.,,newportpast_html
 1938,Preston Avenue,8,,Dunn,Lionel A.,,newportpast_html
 1938,Preston Avenue,6,,Poole & Thompson (Misses),,,newportpast_html
-1938,Preston Avenue,4,,Curtis,J. R.,bedding mfctr,newportpast_html
+1938,Preston Avenue,4,,Curtis,J. R.,Bedding Manufacturer,newportpast_html
 1938,Preston Avenue,2,,Berlyn,Miss C. J.,,newportpast_html
 1938,Price Street,1,,Ward,William Charles,Trimmer,newportpast_html
 1938,Price Street,2,,Evans,Arthur,tugboatmn,newportpast_html
