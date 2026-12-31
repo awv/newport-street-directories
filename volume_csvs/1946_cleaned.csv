@@ -126,7 +126,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Adeline Street,1,,Phillips,George,Boilermaker,newportpast_html
 1946,Adeline Street,2,,Shea,Edward,Steelworker,newportpast_html
 1946,Adeline Street,3,,Haden,Thomas,Docker,newportpast_html
-1946,Adeline Street,4,,Barnes,William R.,shipwght,newportpast_html
+1946,Adeline Street,4,,Barnes,William R.,Shipwright,newportpast_html
 1946,Adeline Street,5,,Pritchard,George,Docker,newportpast_html
 1946,Adeline Street,6,,Hathway,William,coal trmr,newportpast_html
 1946,Adeline Street,7,,Roderick,Thomas A.,Fitter,newportpast_html
@@ -2503,7 +2503,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Bassalleg Road,13,The Rylands,Walker,T. C.,,newportpast_html
 1946,Bassalleg Road,11,,Parfitt,Norman,est agent,newportpast_html
 1946,Bassalleg Road,9,Eskholme,Aitken,Miss E. E.,,newportpast_html
-1946,Bassalleg Road,7,,Banks,Mrs.,St. Heliers,newportpast_html
+1946,Bassalleg Road,7,St. Heliers,Banks,Mrs.,,newportpast_html
 1946,Bassalleg Road,5,Verulam,Lonnon,Raymond,L.D.S.,newportpast_html
 1946,Bassalleg Road,3,,Porter,Frederick W.,Royston,newportpast_html
 1946,Bassalleg Road,1,,Hughes,Robert,Bank Clerk,newportpast_html
@@ -3073,7 +3073,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Blaen-Y-Pant Place,,,Arnold,H.,"p.c., Casita",newportpast_html
 1946,Blaen-Y-Pant Place,,,Hindson,J.,The Braids,newportpast_html
 1946,Blaen-Y-Pant Place,,,Gold,William B.,"electrical fitter, Duporth",newportpast_html
-1946,Blaen-Y-Pant Place,,,Andrews,A. J.,Glasfryn,newportpast_html
+1946,Blaen-Y-Pant Place,,Glasfryn,Andrews,A. J.,,newportpast_html
 1946,Blaen-Y-Pant Place,,,Dalby,B.,"fitter, Glenderry",newportpast_html
 1946,Blaen-Y-Pant Place,,,Miles,L.,"traveller, Hillcrest",newportpast_html
 1946,Blaen-Y-Pant Place,,Kenmore,Clark,A. J.,,newportpast_html
@@ -4261,7 +4261,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Cae Perllan Road,114,,Taylor,Arthur,cycle dealer Cranford,newportpast_html
 1946,Cae Perllan Road,112,Brynderi,Parrington,Alf. W.,G.W.R.,newportpast_html
 1946,Cae Perllan Road,110,,Jenkins,Ernest C.,"steelwkr, Glion",newportpast_html
-1946,Cae Perllan Road,108,,Prosser,H.,St. Helier,newportpast_html
+1946,Cae Perllan Road,108,St. Helier,Prosser,H.,,newportpast_html
 1946,Cae Perllan Road,106,,Edwards,William,"steelwkr, Dene Holt",newportpast_html
 1946,Cae Perllan Road,104,Haulfryn,Thomas,John H.,roll tnr.,newportpast_html
 1946,Cae Perllan Road,102,Trevone,Bartlett,Frank,,newportpast_html
@@ -6869,7 +6869,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Chepstow Road,,,MAINDEE SUPER CINEMA,,,newportpast_html
 1946,Chepstow Road,158,,Bevan,T. B.,wireless dealer,newportpast_html
 1946,Chepstow Road,154,,Woodley H. & Co. btchrs,,,newportpast_html
-1946,Chepstow Road,150,,Jones Bros.,,drapers & furniture dealers,newportpast_html
+1946,Chepstow Road,150,,Jones Bros.,,Drapers & Furniture Dealers,newportpast_html
 1946,Chepstow Road,148a,,Jones Bros. - drapers and furnishers,,,newportpast_html
 1946,Chepstow Road,148,,"Simmonds C. P. & Sons, Ltd.",,Grocers,newportpast_html
 1946,Chepstow Road,146,,Carpenter's,Arms,C. Powell,newportpast_html
@@ -7376,7 +7376,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Christchurch Road,,,here is Brynderwen grove,,,newportpast_html
 1946,Christchurch Road,,,Merriman,S.,Brynteg,newportpast_html
 1946,Christchurch Road,,,Bramwell,Trevor J.,"salesman, Linden House",newportpast_html
-1946,Christchurch Road,,,Madden,Mrs. Lilly,Silverdene,newportpast_html
+1946,Christchurch Road,,Silverdene,Madden,Mrs. Lilly,,newportpast_html
 1946,Christchurch Road,24,,Void,,,newportpast_html
 1946,Christchurch Road,,,here is Summerhill Avenue,,,newportpast_html
 1946,Christchurch Road,22,,Booth,Miss,Hillside,newportpast_html
@@ -9308,7 +9308,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Cornwall Road,42,,Wooltorton,Reg. J.,G.W.R.,newportpast_html
 1946,Cornwall Road,44,,Lloyd,Mrs. D. M.,,newportpast_html
 1946,Cornwall Road,,,Williams,Miss L. M.,,newportpast_html
-1946,Cornwall Road,46,,Thomas,C. W.,Glasfryn,newportpast_html
+1946,Cornwall Road,46,Glasfryn,Thomas,C. W.,,newportpast_html
 1946,Cornwall Road,48,,Bagg,C. L.,Dalkieth,newportpast_html
 1946,Cornwall Road,50,Ogmore,Burrough,Mrs. Blanche,,newportpast_html
 1946,Cornwall Road,52,,Davies,Charles,St. Wenn,newportpast_html
@@ -12023,7 +12023,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Edward VII Avenue,35,Cherry Hinton,Davies,Mrs. Lloyd,,newportpast_html
 1946,Edward VII Avenue,,,here is Telephone Kiosk,,,newportpast_html
 1946,Edward VII Avenue,37,Aylwin,Langmead,Arthur,,newportpast_html
-1946,Edward VII Avenue,39,,Milne,Ken. U.,Silverdene,newportpast_html
+1946,Edward VII Avenue,39,Silverdene,Milne,Ken. U.,,newportpast_html
 1946,Edward VII Avenue,41,Kingscroft,Langford,George,,newportpast_html
 1946,Edward VII Avenue,43,Elmfield,Brown,A. O.,,newportpast_html
 1946,Edward VII Avenue,60,Margoval,Thomas,Mrs. A. M.,,newportpast_html
@@ -18392,7 +18392,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Maesglas Avenue,34,,Hardwick,Mrs. Alice Kate,,newportpast_html
 1946,Maesglas Avenue,32,,Harries,Mrs. W.,,newportpast_html
 1946,Maesglas Avenue,30,,Davies,Herbt.,Coal Shipper,newportpast_html
-1946,Maesglas Avenue,28,,Clarke,William H.,shipwght,newportpast_html
+1946,Maesglas Avenue,28,,Clarke,William H.,Shipwright,newportpast_html
 1946,Maesglas Avenue,26,,Sims,Mrs. Frances May,,newportpast_html
 1946,Maesglas Avenue,24,,Collins,Peter,Docker,newportpast_html
 1946,Maesglas Avenue,22,,Arr,W. J.,Fitter,newportpast_html
@@ -20550,7 +20550,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Milman Street,22,,Brown,Percy,Labourer,newportpast_html
 1946,Milman Street,24,,Duggan,James,boilerscalr,newportpast_html
 1946,Milman Street,26,,Scott,Mrs. Margaret,,newportpast_html
-1946,Milman Street,28,,Griffiths,Walter,shipwght,newportpast_html
+1946,Milman Street,28,,Griffiths,Walter,Shipwright,newportpast_html
 1946,Milman Street,30,,Long,Mrs. Rose,,newportpast_html
 1946,Milman Street,32,,Watkins,Bertie W.,rigger,newportpast_html
 1946,Milman Street,34,,Sears,Walter W.,shipwht,newportpast_html
@@ -21758,7 +21758,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Park Avenue,,,Bright,George,"labourer, Fleetwood",newportpast_html
 1946,Park Avenue,,,Gould,J.,"Insurance agent, St. Patrick",newportpast_html
 1946,Park Avenue,,,Stock,Albert,"electrician, Crossways",newportpast_html
-1946,Park Avenue,,,Bartlett,Edward,"clerk, Kewstoke",newportpast_html
+1946,Park Avenue,,Kewstoke,Bartlett,Edward,Clerk,newportpast_html
 1946,Park Avenue,,Ivelchester,Garrett,Ernest G.,,newportpast_html
 1946,Park Avenue,,,Young,Arth. J.,Park machine yard,newportpast_html
 1946,Park Avenue,,,Henderson,Wilford,G.W.R.,newportpast_html
@@ -23350,7 +23350,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Risca Road,79,Glanavon,"Lumbard W. ""J.",,Electrical Engineer,newportpast_html
 1946,Risca Road,81,,Hamer,John J.,Traveller,newportpast_html
 1946,Risca Road,83,,Davies,Arthur H.,estate Agent,newportpast_html
-1946,Risca Road,85,,Driscoll,Cornelius,"clerk, Arenzano",newportpast_html
+1946,Risca Road,85,Arenzano,Driscoll,Cornelius,Clerk,newportpast_html
 1946,Risca Road,87,,Hicks,Walter James,funeral director,newportpast_html
 1946,Risca Road,,,here is Upton Road,,,newportpast_html
 1946,Risca Road,89,,Williams,Phillip,,newportpast_html
@@ -23427,7 +23427,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Risca Road,,,Bridge,S. A.,"works P.C., St. Valerie",newportpast_html
 1946,Risca Road,,Broadclyst,White,Ernest W. P.,,newportpast_html
 1946,Risca Road,,Endelston,Walters,,,newportpast_html
-1946,Risca Road,,,Greenland,James,"garage prop., Silverdene",newportpast_html
+1946,Risca Road,,Silverdene,Greenland,James,garage prop,newportpast_html
 1946,Risca Road,,,Cullimore,Donald,"engineer, Tynewydd",newportpast_html
 1946,Risca Road,,,Barnard,J.,"Engineer, Cranleigh",newportpast_html
 1946,Risca Road,,Glen-Roy,Grundy W .,,,newportpast_html
@@ -24195,7 +24195,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Royston Crescent,,,Perry,Mrs. Alice M.,Lindcrest,newportpast_html
 1946,Royston Crescent,,,Ralph,William H.,"lorry driver, Bryneva",newportpast_html
 1946,Royston Crescent,,,Ellis,William A.,"furnaceman, Rosedale",newportpast_html
-1946,Royston Crescent,,,Thornhill,Mrs.,Silverdene,newportpast_html
+1946,Royston Crescent,,Silverdene,Thornhill,Mrs.,,newportpast_html
 1946,Royston Crescent,,,Woodman,W.,Mayfield,newportpast_html
 1946,Royston Crescent,,,Haviland,Gilbert,"fitter, Winton",newportpast_html
 1946,Royston Crescent,,The Firs,Watts,Albert E.,salesman,newportpast_html
@@ -24653,7 +24653,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Slade Street,2,,Swain,Mrs. Emma,,newportpast_html
 1946,Slipway Cottages,,,SLIPWAY COTTAGES. I 6,,,newportpast_html
 1946,Slipway Cottages,,,End of Corporatton-road,,,newportpast_html
-1946,Slipway Cottages,1,,Griffiths,Benjamin,shipwght,newportpast_html
+1946,Slipway Cottages,1,,Griffiths,Benjamin,Shipwright,newportpast_html
 1946,Slipway Cottages,3,,Adams,,,newportpast_html
 1946,Slipway Cottages,4,,Jackson,Mrs. E.,,newportpast_html
 1946,Slipway Cottages,5 - 6,,Keen,Mrs. Sophia,,newportpast_html
@@ -24788,7 +24788,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Somerton Road,10,,Jones,Miss J.,Ivydene,newportpast_html
 1946,Somerton Road,12,,Thomas,H. G.,Machinist,newportpast_html
 1946,Somerton Road,,,here is Mansel Street,,,newportpast_html
-1946,Somerton Road,14,,Bond,G. J.,St. Helier,newportpast_html
+1946,Somerton Road,14,St. Helier,Bond,G. J.,,newportpast_html
 1946,Somerton Road,16,,Thomas,Edgar J.,Ironworker,newportpast_html
 1946,Somerton Road,18,,Baines,T. E.,Labourer,newportpast_html
 1946,Somerton Road,20,,Snowdens Stores Ltd.,,,newportpast_html
@@ -26368,7 +26368,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Tennyson Road,24,Sea View,Fry,Alfred H.,,newportpast_html
 1946,Tennyson Road,26,,Newman,Herbert,"trade union official, Carn-Brea",newportpast_html
 1946,Tennyson Road,28,Blean Cefn,Sheppard,Alb.,,newportpast_html
-1946,Tennyson Road,30,,Headworth,F. D.,"clerk, Kewstoke",newportpast_html
+1946,Tennyson Road,30,Kewstoke,Headworth,F. D.,Clerk,newportpast_html
 1946,Tennyson Road,32,Westward Ho,Dyer,Clifford John,Wire Drawer,newportpast_html
 1946,Tennyson Road,34,Le Chalet,Stockwell,Leslie,,newportpast_html
 1946,Tennyson Road,36,,Lewis,Thomas W.,"pilot's assistant, Anchorage",newportpast_html

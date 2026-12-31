@@ -162018,7 +162018,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1910,Lime Street,55,,Manship,John,Labourer,
 1910,Lime Street,57,,Hooper,John,Labourer,
 1910,Lime Street,59,,Price,Mrs. Ann,Shop,
-1910,Lime Street,61,,T.,Patrick,"Mulcahy, Labourer",
+1910,Lime Street,61,,Patrick,T.,"Mulcahy, Labourer",
 1910,Lime Street,63,,Sanders,William,Rigger,
 1910,Lime Street,65,,,,Void,
 1910,Lime Street,67,,Hall,Robert,Rigger,
@@ -264523,7 +264523,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1927,Cornwall Road,40,Chulmleigh,Moore,Daniel,Traveller,
 1927,Cornwall Road,42,Brynhyfryd,Cousens,W.,,
 1927,Cornwall Road,44,,Frederick W.,Frederick W.,"Elliot, Engineer",
-1927,Cornwall Road,46,,Tucker,Joseph E. Joseph E.,"Salesman, Glasfryn",
+1927,Cornwall Road,46,Glasfryn,Tucker,Joseph E. Joseph E.,Salesman,
 1927,Cornwall Road,48,Gwynfa,Wilkins,Lindsay,Clerk,
 1927,Cornwall Road,50,Ogmore,Morgan,Ernest,Engineer,
 1927,Cornwall Road,52,Wt. Wenn,Davies,Charles,,
@@ -310015,7 +310015,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1971,Albert Avenue,96,,Thos,Postle,,
 1971,Albert Avenue,,,97,,,
 1971,Albert Avenue,98,,Trevor D,Maunder,,
-1971,Albert Avenue,99,,Frederick B,Mitchell,,
+1971,Albert Avenue,99,,Mitchell,Frederick B,,
 1971,Albert Avenue,100,,Roberts,Miss H,,
 1971,Albert Street,,,Ambulance,Station,,
 1971,Albert Street,4,,Allsop,Terrence,,
@@ -319075,7 +319075,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1971,Commercial Street,3,,Leah,Jones,,
 1971,Commercial Street,4,,Michael,Amen,,
 1971,Commercial Street,4a,,Sidney W,Lalies,,
-1971,Commercial Street,5,,Daniel A,Richards,,
+1971,Commercial Street,5,,Richards,Daniel A,,
 1971,Commercial Street,5a,,Llewellyn,Fletcher,,
 1971,Commercial Street,6,,Geo. E,Armstrong,,
 1971,Commercial Street,6a,,Ivor,Richards,,
@@ -414512,7 +414512,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Cardiff Road,,,Thomas,H,Boot Repairer,newportpast_html
 1933,Cardiff Road,,,Calalane,W,ladies hairdressing saloon,newportpast_html
 1933,Cardiff Road,,,Lidgett,GW,"MPS, chemist",newportpast_html
-1933,Cardiff Road,,,Thomas,K,milliner & draper,newportpast_html
+1933,Cardiff Road,,,Thomas,K,Milliner & Draper,newportpast_html
 1933,Cardiff Road,,,Williams,E,The Cake Shop,newportpast_html
 1933,Cardiff Road,,,Philpotts,E,fruiterer & dairy,newportpast_html
 1933,Cardiff Road,,,Jones,T,Newsagent & Tobacconist,newportpast_html
@@ -414557,7 +414557,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Cardiff Road,,Halmore,Waite,John,fire`,newportpast_html
 1933,Cardiff Road,,Cartref,Francis,T,Shunter,newportpast_html
 1933,Cardiff Road,,,Fair,"meade, Larcombe, Maurice",Shunter,newportpast_html
-1933,Cardiff Road,,Plas Isa,Emms,William,insurance inspecor,newportpast_html
+1933,Cardiff Road,,Plas Isa,Emms,William,Insurance Inspector,newportpast_html
 1933,Cardiff Road,,Kiswanee,Henry,Constantine,Motor Driver,newportpast_html
 1933,Cardiff Road,,Lynwood,Davies,William,Dairy Man,newportpast_html
 1933,Cardiff Road,32,Tre-Ap-Gwilym,Wadge,Frank,Shunter,newportpast_html
@@ -414661,14 +414661,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Cardiff Road,27,,Gibbs & Sons,WJ,Fishmongers & Fruiterers,newportpast_html
 1933,Cardiff Road,,,Gibbs,Stanley,,newportpast_html
 1933,Cardiff Road,28,,O'Neil,Thomas P,Confectioner,newportpast_html
-1933,Cardiff Road,29,,Cowmeadow,WH,"propietor, Gwent Motor & Cycle Co",newportpast_html
+1933,Cardiff Road,29,,Cowmeadow,WH,"Proprietor, Gwent Motor & Cycle Co.",newportpast_html
 1933,Cardiff Road,30,,Dunn,Cuthbert J,Chemist,newportpast_html
 1933,Cardiff Road,31,,Williams,JC,Confectioner,newportpast_html
 1933,Cardiff Road,32,,Boswell,Mrs E,Frame Maker,newportpast_html
 1933,Cardiff Road,33,,Gould,Brothers,Printer,newportpast_html
 1933,Cardiff Road,34,,Belli,J,Express Cafe,newportpast_html
 1933,Cardiff Road,35,,Sewell,GH,Boot Maker,newportpast_html
-1933,Cardiff Road,36,,Lloyd,Edwin G,Ideal fish saloon,newportpast_html
+1933,Cardiff Road,36,,Lloyd,Edwin G,Ideal Fish Saloon,newportpast_html
 1933,Cardiff Road,37,,Bartlett,Arthur,Fruiterer,newportpast_html
 1933,Cardiff Road,,,Leonard,Mrs May,,newportpast_html
 1933,Cardiff Road,,,Matthewson,Mrs,,newportpast_html
@@ -414921,18 +414921,18 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Charles Street,32,,Bown & Co,,electrical & sanitary engineers,newportpast_html
 1933,Charles Street,,,Lewis,DV,,newportpast_html
 1933,Charles Street,,,Williams,,,newportpast_html
-1933,Charles Street,33,,Reed,Ettie,mininer,newportpast_html
+1933,Charles Street,33,,Reed,Ettie,Milliner,newportpast_html
 1933,Charles Street,34,,Griffiths,CM,Milliner,newportpast_html
 1933,Charles Street,,,Price,Mrs,,newportpast_html
 1933,Charles Street,35,,Farmer,Mrs F,Confectioner,newportpast_html
-1933,Charles Street,,,Probert,WT,"caretaker, Municipal Secondary School & Cookery Centre",newportpast_html
+1933,Charles Street,,,Probert,WT,"Caretaker, Municipal Secondary School & Cookery Centre",newportpast_html
 1933,Charles Street,39 - 40,,Reynolds & Co Ltd,,House Furnishers & Drapers,newportpast_html
 1933,Charlotte Street,1,,Garland,Mrs T,,newportpast_html
 1933,Charlotte Street,2,,Haynes,G,Moulder,newportpast_html
 1933,Charlotte Street,3,,Bateman,George,Great Western Railway,newportpast_html
 1933,Charlotte Street,4,,Willis,Robert,Blacksmith,newportpast_html
 1933,Charlotte Street,,,Pope & Son,W,Builders,newportpast_html
-1933,Charlotte Street,,,Cusk & Co,H,cabinet makers & upholsterers,newportpast_html
+1933,Charlotte Street,,,Cusk & Co,H,Cabinet Makers & Upholsterers,newportpast_html
 1933,Charlotte Street,,,Albert E Ltd Hicks,,Undertakers,newportpast_html
 1933,Charlotte Street,,,James,Alfred J,Shoemaker,newportpast_html
 1933,Charlotte Street,,,Thomas & Co,D,Pattern Makers,newportpast_html
@@ -414944,11 +414944,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Charlotte Street,8,,Britton,James G,Boat Man,newportpast_html
 1933,Charlotte Street,,,Rees,FA,Great Western Railway,newportpast_html
 1933,Charlotte Street,9,,Jones,Thomas,Boiler Maker,newportpast_html
-1933,Charlotte Street,9a,,Turner & Co,PWJ,wholesale bed makers,newportpast_html
+1933,Charlotte Street,9a,,Turner & Co,PWJ,Wholesale Bed Makers,newportpast_html
 1933,Charlotte Street,10,,Turner,Frederick,,newportpast_html
 1933,Charlotte Street,11,,Lloyd,William,Driver,newportpast_html
 1933,Charlotte Street,,,Wall,CH,Garage,newportpast_html
-1933,Charlotte Street,12,,Butcher,Bert J,beer house,newportpast_html
+1933,Charlotte Street,12,,Butcher,Bert J,Beer House,newportpast_html
 1933,Charlotte Street,13,,Main,George Henry,Great Western Railway,newportpast_html
 1933,Charlotte Street,14,,Hammett,Thomas Richard,Joiner,newportpast_html
 1933,Charlotte Street,15,,Fisher,Charles,Miner,newportpast_html
@@ -415042,7 +415042,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,119,,Barrell,WC,Draper,newportpast_html
 1933,Chepstow Road,,,Thomas,Miss Kathleen Marie,Ladies Hairdresser,newportpast_html
 1933,Chepstow Road,121,Royal Oak,Bryant,CE,,newportpast_html
-1933,Chepstow Road,125,,Uppington & Sons,,fish & fruit salesman,newportpast_html
+1933,Chepstow Road,125,,Uppington & Sons,,Fish & Fruit Salesman,newportpast_html
 1933,Chepstow Road,127,,Stevens,H,Cycle Agent,newportpast_html
 1933,Chepstow Road,127a,,Bastin,AH,Corn Dealer,newportpast_html
 1933,Chepstow Road,129a,,Thomas,Jonathan,Ironmonger,newportpast_html
@@ -415293,7 +415293,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,,Twynglaas,Rosser,AJ,Clerk,newportpast_html
 1933,Chepstow Road,,Quantocks,Hill,Alfred N,Clerk,newportpast_html
 1933,Chepstow Road,,Valpre,Gent,W,Gardener,newportpast_html
-1933,Chepstow Road,,,Groome,W,first officer,newportpast_html
+1933,Chepstow Road,,,Groome,W,First Officer,newportpast_html
 1933,Chepstow Road,,,Robson,Arthur,Manager,newportpast_html
 1933,Chepstow Road,,Sealdah,Watkins,V,,newportpast_html
 1933,Chepstow Road,,Dreva,Morgan,Mrs AM,,newportpast_html
@@ -415324,7 +415324,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,,Cross Hands Cottages,Leyland,W,Shopkeeper,newportpast_html
 1933,Chepstow Road,,,Wright,Albert Henry,Cross Hands Hotel,newportpast_html
 1933,Chepstow Road,,,Spencer,TE,Grocer,newportpast_html
-1933,Chepstow Road,,,Spencer,TE,"sub postmaster, Cross Hands Post Office",newportpast_html
+1933,Chepstow Road,,,Spencer,TE,"Sub Postmaster, Cross Hands Post Office",newportpast_html
 1933,Chepstow Road,,,Porter,James A,Butcher,newportpast_html
 1933,Chepstow Road,440,,Uppington & Sons,,Fruiterers,newportpast_html
 1933,Chepstow Road,438,,Elson,Miss M,Costumier,newportpast_html
@@ -415344,13 +415344,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,416,,Kenney,Ralph C,Outfitter,newportpast_html
 1933,Chepstow Road,414,,Panting,SC,Hairdresser,newportpast_html
 1933,Chepstow Road,412,,Wells,James,Greengrocer,newportpast_html
-1933,Chepstow Road,408,,Alsop & Son,,garage owners,newportpast_html
-1933,Chepstow Road,406,,Alsop & Son,,Beechwood motor garage,newportpast_html
+1933,Chepstow Road,408,,Alsop & Son,,Garage Owners,newportpast_html
+1933,Chepstow Road,406,,Alsop & Son,,Beechwood Motor Garage,newportpast_html
 1933,Chepstow Road,370,,Davies,LJ,Draper,newportpast_html
 1933,Chepstow Road,368,Maindee Park dairy,Tucker,Cuthbert T,,newportpast_html
 1933,Chepstow Road,366,,Coughlin,Dennis J,Dentist,newportpast_html
 1933,Chepstow Road,,,Coles,Mrs Margaret A,Draper,newportpast_html
-1933,Chepstow Road,,,Ross,GA,seed merchant,newportpast_html
+1933,Chepstow Road,,,Ross,GA,Seed Merchant,newportpast_html
 1933,Chepstow Road,360,,Card,ET,chemist & optician,newportpast_html
 1933,Chepstow Road,358,,Brace,RJ,wireless dealer,newportpast_html
 1933,Chepstow Road,,,Watkins,GH,Fruiterer,newportpast_html
@@ -415432,24 +415432,24 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,178,Upton Place,Brinsdon,Arthur,Boot Maker,newportpast_html
 1933,Chepstow Road,176,Upton Place,Kitson,John,King William III,newportpast_html
 1933,Chepstow Road,174,,Wolfe & Sons Phillips,,"pawnbrokers, jewellers & outfitters",newportpast_html
-1933,Chepstow Road,174b,,Davies,Daniel H,confectioner & dairy man,newportpast_html
+1933,Chepstow Road,174b,,Davies,Daniel H,Confectioner & Dairy Man,newportpast_html
 1933,Chepstow Road,,,Burt,Harry,Blacksmith,newportpast_html
 1933,Chepstow Road,,,Barton,Tom,Gardener,newportpast_html
 1933,Chepstow Road,,,Cleverley,Reginald T,,newportpast_html
 1933,Chepstow Road,172,,Chas H & Son Evetts,,Decorators,newportpast_html
 1933,Chepstow Road,170 - 168,Fair Oak Inn,Vowles,Mrs J,,newportpast_html
 1933,Chepstow Road,166,,Portnell & Son,,Drapers,newportpast_html
-1933,Chepstow Road,,Maindee Post Office,Portnell,Fred S,sub postmaster,newportpast_html
+1933,Chepstow Road,,Maindee Post Office,Portnell,Fred S,Sub Postmaster,newportpast_html
 1933,Chepstow Road,164,,Thomas & Son Ltd,,Grocers,newportpast_html
 1933,Chepstow Road,164,,Ayre,RW,"manager, Thomas & Son Ltd, grocers",newportpast_html
 1933,Chepstow Road,1,Jones'S Cottages,Rees,William H,Iron Worker,newportpast_html
 1933,Chepstow Road,3,Jones'S Cottages,Day,Miss S,,newportpast_html
 1933,Chepstow Road,162,,Bevan,,Garage,newportpast_html
 1933,Chepstow Road,160,,Popham,TI,Confectioner,newportpast_html
-1933,Chepstow Road,158,,Bevan,TB,newsagent & book seller,newportpast_html
+1933,Chepstow Road,158,,Bevan,TB,Newsagent & Book Seller,newportpast_html
 1933,Chepstow Road,156,,Bevan,TB,Hairdresser,newportpast_html
 1933,Chepstow Road,154,,Woodley & Co,H,Butchers,newportpast_html
-1933,Chepstow Road,150,,Brothers Ltd Jones,,drapers & furniture dealers,newportpast_html
+1933,Chepstow Road,150,,Brothers Ltd Jones,,Drapers & Furniture Dealers,newportpast_html
 1933,Chepstow Road,148a,,CP & Sons Ltd Simmonds,,Cafe,newportpast_html
 1933,Chepstow Road,148,,CP & Sons Ltd Simmonds,,Grocer &c,newportpast_html
 1933,Chepstow Road,146,Carpenters Arms,Anderson,DJ,,newportpast_html
@@ -415458,7 +415458,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,138,,C & GS Thorne,,Grocers,newportpast_html
 1933,Chepstow Road,136,,Evans,D,Chemist,newportpast_html
 1933,Chepstow Road,132,Globe Inn,Cardwardine,John William,,newportpast_html
-1933,Chepstow Road,130 - 128,,Bastick,Brothers,toy & china dealers,newportpast_html
+1933,Chepstow Road,130 - 128,,Bastick,Brothers,Toy & China Dealers,newportpast_html
 1933,Chepstow Road,124,,Gower,TH,Draper,newportpast_html
 1933,Chepstow Road,122a,,Busby,,Photographers,newportpast_html
 1933,Chepstow Road,120,,Cayzer,WC,Hosier,newportpast_html
@@ -415474,7 +415474,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,102,,JW Ltd Hooper,,Drapers,newportpast_html
 1933,Chepstow Road,100,,WE & Co Ltd Evans,,Boot Dealers,newportpast_html
 1933,Chepstow Road,,,Wimple,,,newportpast_html
-1933,Chepstow Road,98,,Worthmore,,leather & grindery stores,newportpast_html
+1933,Chepstow Road,98,,Worthmore,,Leather & Grindery Stores,newportpast_html
 1933,Chepstow Road,,,Theobald,,,newportpast_html
 1933,Chepstow Road,,,Rogers,Mrs,,newportpast_html
 1933,Chepstow Road,96,,Budd,Charles E,Picture Framer,newportpast_html
@@ -415506,7 +415506,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,58,,William,Mrs R,"superintendent, Public Assistance Committee, Child's Home",newportpast_html
 1933,Chepstow Road,56,,Giles,Henry C,sports outfitter,newportpast_html
 1933,Chepstow Road,54,Treorchy,Cook,Ernest E,,newportpast_html
-1933,Chepstow Road,52,,Hunt,Alfred G,"caretaker, Independent Labour Party",newportpast_html
+1933,Chepstow Road,52,,Hunt,Alfred G,"Caretaker, Independent Labour Party",newportpast_html
 1933,Chepstow Road,50,Saxonhurst,Cole,Stephen G,Traveller,newportpast_html
 1933,Chepstow Road,48,Green Bushes,Berlyn,Miss CJ,,newportpast_html
 1933,Chepstow Road,46,Llanwalli,Jones,W Spencer,,newportpast_html
@@ -415517,7 +415517,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Chepstow Road,36,Cedar Villa,Hill,JL,Surgeon,newportpast_html
 1933,Chepstow Road,34,,Moore,Frederick,Stoker,newportpast_html
 1933,Chepstow Road,32,Belmont,James,Thomas J,,newportpast_html
-1933,Chepstow Road,30,,Jenkins,Ernest A,ladies & gents tailor,newportpast_html
+1933,Chepstow Road,30,,Jenkins,Ernest A,Ladies & Gents Tailor,newportpast_html
 1933,Chepstow Road,28,Linton Villa,Buckner,J,Physician & Surgeon,newportpast_html
 1933,Chepstow Road,26,Arundel Villa,Meredith,Mrs Rosa,,newportpast_html
 1933,Chepstow Road,24,Curson Villa,Sutherland,A,draper & outfitter,newportpast_html
@@ -416168,7 +416168,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Church Road,,,Morgan,Thomas,Manager,newportpast_html
 1933,Church Road,25,,Coles,Mrs EM,Furniture Dealer,newportpast_html
 1933,Church Road,,,Coles,Frank,Window Cleaner,newportpast_html
-1933,Church Road,26,,Francis,James,dyeing & cleaning works,newportpast_html
+1933,Church Road,26,,Francis,James,Dyeing & Cleaning Works,newportpast_html
 1933,Church Road,,,Hardman,Leslie,Great Western Railway,newportpast_html
 1933,Church Road,27,,Packer,FS,Grocer,newportpast_html
 1933,Church Road,28,,Brute,Peter,Iron Worker,newportpast_html
@@ -416314,7 +416314,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Clarence Place,63,,Gillingham & Sons,,Shoeing & General Smiths,newportpast_html
 1933,Clarence Place,61,,Searle,W,Fish Bar,newportpast_html
 1933,Clarence Place,59,,James,S,Milliner,newportpast_html
-1933,Clarence Place,53 - 57,,Ltd Boulds,,motor engineers & distributor,newportpast_html
+1933,Clarence Place,53 - 57,,Ltd Boulds,,Motor Engineers & Distributor,newportpast_html
 1933,Clarence Place,49,,P & A Cunningham,,tobacconists & newsagents,newportpast_html
 1933,Clarence Place,47,,Jones,Mrs A,Confectioner,newportpast_html
 1933,Clarence Place,45,,C & E Jefferys,,Hairdresser,newportpast_html
@@ -416408,7 +416408,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Clevedon Road,3,The Camp,Long,Thomas E,,newportpast_html
 1933,Clevedon Road,4,The Camp,Matthews,H Rowland,,newportpast_html
 1933,Clifton Place,1,,Summers,Mrs Ellen,,newportpast_html
-1933,Clifton Place,,,Summers,Thomas,magistrates clerk,newportpast_html
+1933,Clifton Place,,,Summers,Thomas,Magistrates Clerk,newportpast_html
 1933,Clifton Place,2,,Jones,Mrs Mary,,newportpast_html
 1933,Clifton Place,,,Jones,WaLLIS,,newportpast_html
 1933,Clifton Place,,,Kelly,Len,,newportpast_html
@@ -416495,7 +416495,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1933,Clytha Crescent,4,,Palmer,WH,Engraver,newportpast_html
 1933,Clytha Crescent,5,,Kenny,Mrs Ellen,,newportpast_html
 1933,Clytha Crescent,,,Jeavons,H,Fitter,newportpast_html
-1933,Clytha Crescent,6,,Sharem,Herbert G Henry,draulic attendant,newportpast_html
+1933,Clytha Crescent,6,,Sharem,Herbert G Henry,Hydraulic Attendant,newportpast_html
 1933,Clytha Crescent,7,,Walsh,W,Labourer,newportpast_html
 1933,Clytha Crescent,8,,Thomas,William,Fitter,newportpast_html
 1933,Clytha Crescent,,,Davies,EH,Labourer,newportpast_html
@@ -435623,7 +435623,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Bailey Street,22,,Meese,Joseph H.,Packer,newportpast_html
 1938,Bailey Street,23,,Ridd,Thomas,P.O.,newportpast_html
 1938,Bailey Street,24,,Oakey,Leonard J.,Carpenter,newportpast_html
-1938,Bailey Street,25,,England,E. Edward,concrete worker,newportpast_html
+1938,Bailey Street,25,,England,E. Edward,Concrete Worker,newportpast_html
 1938,Bailey Street,,,St. Woolos Cookery Centre,,,newportpast_html
 1938,Bailey Street,,,Brooks,Mrs. M.,Caretaker,newportpast_html
 1938,Bailey Street,,,Daniels,Montague,Caretaker,newportpast_html
@@ -436277,7 +436277,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Bassalleg Road,13,The Rylands,Walker,T. C.,,newportpast_html
 1938,Bassalleg Road,11,,Parfitt,Norman,est agent,newportpast_html
 1938,Bassalleg Road,9,Eskholme,Aitken,Miss E. E.,,newportpast_html
-1938,Bassalleg Road,7,,Banks,Mrs.,St. Heliers,newportpast_html
+1938,Bassalleg Road,7,St. Heliers,Banks,Mrs.,,newportpast_html
 1938,Bassalleg Road,5,Verulam,Lonnon,Raymond,L.D.S.,newportpast_html
 1938,Bassalleg Road,3,,Porter,Frederick W.,Royston,newportpast_html
 1938,Bassalleg Road,1,Culross,Carter,John,,newportpast_html
@@ -437871,7 +437871,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Cae Perllan Road,114,,Taylor,Arthur,"cycle dealer, Cranford",newportpast_html
 1938,Cae Perllan Road,112,Brynderi,Parrington,Alf. W.,G.W.R.,newportpast_html
 1938,Cae Perllan Road,110,,Jenkins,Ernest C.,"steel Worker, Glion",newportpast_html
-1938,Cae Perllan Road,108,,Styles,Roderick J.,"clerk, St. Helier",newportpast_html
+1938,Cae Perllan Road,108,St. Helier,Styles,Roderick J.,Clerk,newportpast_html
 1938,Cae Perllan Road,106,,Edwards,William,"steelwkr, Dene Holt",newportpast_html
 1938,Cae Perllan Road,104,,Thomas,John H.,roll tnr,newportpast_html
 1938,Cae Perllan Road,102,Trevone,Bartlett,Frank,,newportpast_html
@@ -438325,7 +438325,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Caerleon Road,,,Evans,Nurse,"cert, midwife",newportpast_html
 1938,Caerleon Road,467,,Newton,Thomas,"Insurance Agent, Richmond",newportpast_html
 1938,Caerleon Road,469,Westcot,Brown,William H.,newsgt,newportpast_html
-1938,Caerleon Road,471,,Grandin,F. C.,"G.W.R., St. Helier",newportpast_html
+1938,Caerleon Road,471,St. Helier,Grandin,F. C.,G.W.R.,newportpast_html
 1938,Caerleon Road,473,Riversdale,Colledge,Leslie G.,Tailor,newportpast_html
 1938,Caerleon Road,475,,Edmunds,Joseph H.,"clerk, St. Eloi",newportpast_html
 1938,Caerleon Road,477,Ingleboro,Evans,Mrs. H.,,newportpast_html
@@ -438354,7 +438354,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Caerleon Road,523,,Willavais,R. G.,"irnwkr., Gramerci",newportpast_html
 1938,Caerleon Road,525,,Void,,,newportpast_html
 1938,Caerleon Road,527,,Boucher,J.,Magnolia,newportpast_html
-1938,Caerleon Road,529,,Allen,W. J.,"clerk, Alcombe",newportpast_html
+1938,Caerleon Road,529,Alcombe,Allen,W. J.,Clerk,newportpast_html
 1938,Caerleon Road,531,Hillcroft,Shead,H. J.,Ironworker,newportpast_html
 1938,Caerleon Road,533,,Lee,Henry E.,"fitter, Kendal",newportpast_html
 1938,Caerleon Road,535,Wendwyne,Rowe,W. H.,Machinist,newportpast_html
@@ -440192,7 +440192,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Chepstow Road,,,Wells,James,,newportpast_html
 1938,Chepstow Road,410,,Atco,Motor Mower Serv. Depot,,newportpast_html
 1938,Chepstow Road,408,,Alsop & Sons,,garage prs,newportpast_html
-1938,Chepstow Road,406,,Alsop & Son,,Beechwood motor garage,newportpast_html
+1938,Chepstow Road,406,,Alsop & Son,,Beechwood Motor Garage,newportpast_html
 1938,Chepstow Road,,,here is Harwarden road,,,newportpast_html
 1938,Chepstow Road,370,,Davies,L. J.,Draper,newportpast_html
 1938,Chepstow Road,368,Maindee Park dairy,Jeffs,A. H.,,newportpast_html
@@ -440342,8 +440342,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Chepstow Road,156,,Bevan,T. B.,hairdresser & newsagent,newportpast_html
 1938,Chepstow Road,158,,Bevan,T. B.,wireless dler,newportpast_html
 1938,Chepstow Road,154,,Woodley H. & Co. btchrs,,,newportpast_html
-1938,Chepstow Road,150,,Jones Bros.,,drapers & furniture dealers,newportpast_html
-1938,Chepstow Road,148a,,Jones Bros,,drapers & furniture dealers,newportpast_html
+1938,Chepstow Road,150,,Jones Bros.,,Drapers & Furniture Dealers,newportpast_html
+1938,Chepstow Road,148a,,Jones Bros,,Drapers & Furniture Dealers,newportpast_html
 1938,Chepstow Road,148,,"Simmonds C. P. & Sons, Ltd.",,Grocers,newportpast_html
 1938,Chepstow Road,146,,Carpenters,Arms,W. E. Tilley,newportpast_html
 1938,Chepstow Road,144,,Hawkins,John,Pork Bthr,newportpast_html
@@ -440354,7 +440354,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Chepstow Road,134,,Star Supply Stores,,grcrs,newportpast_html
 1938,Chepstow Road,132,,Globe Inn,John,Wm Carwardine,newportpast_html
 1938,Chepstow Road,,,here is Probert place,,,newportpast_html
-1938,Chepstow Road,130-128,,Basticlc Bros,,toy & china dealers,newportpast_html
+1938,Chepstow Road,130-128,,Basticlc Bros,,Toy & China Dealers,newportpast_html
 1938,Chepstow Road,126,,British & Argentine Meat Co.,,district office & shop,newportpast_html
 1938,Chepstow Road,124,,Sowdons,The Misses,Drapers & Milliners,newportpast_html
 1938,Chepstow Road,,,Black,H.,"tailor, draper, & boot merchant",newportpast_html
@@ -440378,7 +440378,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Chepstow Road,100,,"Evans W. E. & Co., Ltd.",,Boot Dealers,newportpast_html
 1938,Chepstow Road,,,Gent,A.,Ship's Steward,newportpast_html
 1938,Chepstow Road,,,Huckle,Will,"tailor, costumier & furrier",newportpast_html
-1938,Chepstow Road,98,,Baldwin,James,leather & grindery stores,newportpast_html
+1938,Chepstow Road,98,,Baldwin,James,Leather & Grindery Stores,newportpast_html
 1938,Chepstow Road,,,Hall,Mrs.,,newportpast_html
 1938,Chepstow Road,,,Blackwell,,,newportpast_html
 1938,Chepstow Road,96,,Budd,Charles E.,Picture Framer,newportpast_html
@@ -442781,7 +442781,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Cornwall Road,40,Chulmleigh,Hackett,T. G.,Printer,newportpast_html
 1938,Cornwall Road,42,,Lewis,George H.,G.W.R.,newportpast_html
 1938,Cornwall Road,44,,Leonard,E. R.,G.W.R.,newportpast_html
-1938,Cornwall Road,46,,Tucker,Joseph E.,Glasfryn,newportpast_html
+1938,Cornwall Road,46,Glasfryn,Tucker,Joseph E.,,newportpast_html
 1938,Cornwall Road,48,,Bennett,Phillip,"Assistant Superintendent, Gwynfa",newportpast_html
 1938,Cornwall Road,50,Ogmore,Burrough,Frank,,newportpast_html
 1938,Cornwall Road,52,,Davies,Charles,St. Wenn,newportpast_html
@@ -445447,7 +445447,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Edward VII Avenue,35,Cherry Hinton,Davies,Mrs. Lloyd,,newportpast_html
 1938,Edward VII Avenue,,,here is Telephone Kiosk,,,newportpast_html
 1938,Edward VII Avenue,37,Aylwin,Langmead,Arthur,,newportpast_html
-1938,Edward VII Avenue,39,,Milne,Ken. U.,Silverdene,newportpast_html
+1938,Edward VII Avenue,39,Silverdene,Milne,Ken. U.,,newportpast_html
 1938,Edward VII Avenue,41,Kingscroft,Langford,George,,newportpast_html
 1938,Edward VII Avenue,43,Elmfield,Brown,A. O.,,newportpast_html
 1938,Edward VII Avenue,60,Margoval,Thomas,Mrs. A. M.,,newportpast_html
@@ -452140,7 +452140,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Maindee Parade,38,,Golledge,Arthur,Painter & decorator,newportpast_html
 1938,Maindee Parade,39,Belmont Cottage,Williams,Edgar W.,,newportpast_html
 1938,Maindee Parade,40,,Davies,Arthur D.,Builder and Contractor,newportpast_html
-1938,Maindee Parade,41,,McLean Samuel,,Alcombe,newportpast_html
+1938,Maindee Parade,41,Alcombe,McLean Samuel,,,newportpast_html
 1938,Maindee Parade,42,,Burston,Frank,Coal Mch,newportpast_html
 1938,Maindee Parade,43,,Bennett,Miss Elizabeth,,newportpast_html
 1938,Maindee Parade,,,Mars,Henry,Brattice Worker,newportpast_html
@@ -454748,7 +454748,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Park Avenue,,,Bright,George,"labourer, Fleetwood",newportpast_html
 1938,Park Avenue,,,Gould,J.,"Insurance agent, St.Patrick",newportpast_html
 1938,Park Avenue,,,Williams,C. H.,"G.W.R., Crossways",newportpast_html
-1938,Park Avenue,,,Bartlett,Edward,"clerk, Kewstoke",newportpast_html
+1938,Park Avenue,,Kewstoke,Bartlett,Edward,Clerk,newportpast_html
 1938,Park Avenue,,Ivelchester,Garrett,Ernest G.,,newportpast_html
 1938,Park Avenue,,,Young,Arth. J.,Park machine yard,newportpast_html
 1938,Park Avenue,,,Henderson,Wilford,G.W.R.,newportpast_html
@@ -456346,7 +456346,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Risca Road,,,Heke,Wyndham I.,St. Valerie,newportpast_html
 1938,Risca Road,,Broadclyst,White,Ernest W. P.,,newportpast_html
 1938,Risca Road,,Endelston,Griffiths,William N.,cert accntnt,newportpast_html
-1938,Risca Road,,,Storrey,Miss.,Silverdene,newportpast_html
+1938,Risca Road,,Silverdene,Storrey,Miss.,,newportpast_html
 1938,Risca Road,,,Lawrence,Miss,Tynewydd,newportpast_html
 1938,Risca Road,,,Holder,Arthur C.,"outftr, Cranleigh",newportpast_html
 1938,Risca Road,,Glen-Roy,Wood,Charles G.,Civ Serv,newportpast_html
@@ -459268,7 +459268,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1938,Tennyson Road,24,Sea View,Fry,Alfred H.,Insurance Agent,newportpast_html
 1938,Tennyson Road,26,,Newman,Herbert,"trade union official, Carn-Brea",newportpast_html
 1938,Tennyson Road,28,Blean Cefn,Sheppard,Alb.,,newportpast_html
-1938,Tennyson Road,30,,Headworth,F. D.,"clerk, Kewstoke",newportpast_html
+1938,Tennyson Road,30,Kewstoke,Headworth,F. D.,Clerk,newportpast_html
 1938,Tennyson Road,32,Westward Ho,Dyer,Clifford John,Wire Drawer,newportpast_html
 1938,Tennyson Road,34,Le Chalet,Stockwell,Leslie,,newportpast_html
 1938,Tennyson Road,36,,Lewis,Thomas W.,"pilot's assistant, Anchorage",newportpast_html
@@ -476277,7 +476277,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Alexandra Road,,,Edwards,Mrs EM,Grocer,newportpast_html
 1904,Alexandra Road,,,Dunsby,J.S.,Newport Sailors' Rest & Gospel Mission,newportpast_html
 1904,Alexandra Road,,,Evans,Miss E,Newsagent,newportpast_html
-1904,Alexandra Road,,,Stenton,W,chronometer maker,newportpast_html
+1904,Alexandra Road,,,Stenton,W,Chronometer Maker,newportpast_html
 1904,Alexandra Road,,,Jeffreys,G.S.,Hairdresser,newportpast_html
 1904,Alexandra Road,,,Gee,George,Restaurant,newportpast_html
 1904,Alexandra Road,53,,Gardner,Thomas,,newportpast_html
@@ -476354,7 +476354,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Alma Street,26,,Wall,George H,Cab Proprietor,newportpast_html
 1904,Alma Street,27,,Harding,John,Guard,newportpast_html
 1904,Alma Street,28,,Driscoll,Thomas,Labourer,newportpast_html
-1904,Alma Street,,,Francis,Robert,goods checker,newportpast_html
+1904,Alma Street,,,Francis,Robert,Goods Checker,newportpast_html
 1904,Alma Street,30,,Pugsley,Anthony,Clerk,newportpast_html
 1904,Alma Street,31,,Williams,"Mrs Thomas,",,newportpast_html
 1904,Alma Street,32,,Screen,John,Weighman,newportpast_html
@@ -476448,7 +476448,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Allt-yr-yn,,,"Davies RA,",,,newportpast_html
 1904,Allt-yr-yn,,Corporation Hospital,Greenlaw,Miss B,Matron,newportpast_html
 1904,Allt-yr-yn,,,Pope,Albert,Labourer,newportpast_html
-1904,Allt-yr-yn,,,Carroll,Thomas,shoe black,newportpast_html
+1904,Allt-yr-yn,,,Carroll,Thomas,Shoe Black,newportpast_html
 1904,Allt-yr-yn,,,Jones,William,Factory Hand,newportpast_html
 1904,Allt-yr-yn,,,Williams,Edward,Labourer,newportpast_html
 1904,Allt-yr-yn,,,Miller,John,Brick Burner,newportpast_html
@@ -476799,7 +476799,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Bailey Street,26,,Chivers,Edward,Shop,newportpast_html
 1904,Bailey Street,27,,Kelly,E.S.,Cashier,newportpast_html
 1904,Bailey Street,28,,Williams,William,Traveller,newportpast_html
-1904,Bailey Street,29,,Evans,H.G.,concrete layer,newportpast_html
+1904,Bailey Street,29,,Evans,H.G.,Concrete Layer,newportpast_html
 1904,Bailey Street,30,,Landers,William,Sawyer,newportpast_html
 1904,Bailey Street,31,,Coney,"Miss Mary Ann,",,newportpast_html
 1904,Bailey Street,32,,Hancock,Robert,Plasterer,newportpast_html
@@ -476907,7 +476907,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Baneswell Road,1,,"Dawson AW Ltd,",,,newportpast_html
 1904,Baneswell Road,2,,Wellsteed,Thomas,Purveyor,newportpast_html
 1904,Baneswell Road,3,,Grande,J.C.,Fish Bar,newportpast_html
-1904,Baneswell Road,4,,Lewis,H.P.,"baker, grocer & confectioner",newportpast_html
+1904,Baneswell Road,4,,Lewis,H.P.,"Baker, Grocer & Confectioner",newportpast_html
 1904,Baneswell Road,6,,Pinchin & Co0,,Upholsterers,newportpast_html
 1904,Baneswell Road,,,Mills,A.S.,Decorator,newportpast_html
 1904,Baneswell Road,7,,Parry,Thomas,Fish Bar,newportpast_html
@@ -477086,7 +477086,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Batchelor Road,7,,Horn,"John,",,newportpast_html
 1904,Batchelor Road,9,,Brewer,"Mrs L,",,newportpast_html
 1904,Batchelor Road,11,,Elliot,Albert T,Bookbinder,newportpast_html
-1904,Batchelor Road,13,,Richards,Henry S,"clerk, Post Office",newportpast_html
+1904,Batchelor Road,13,,Richards,Henry S,"Clerk, Post Office",newportpast_html
 1904,Batchelor Road,8,,Spear,Frederick,Clerk,newportpast_html
 1904,Batchelor Road,6,,Jones,Lewis Robert,Clerk,newportpast_html
 1904,Batchelor Road,4,,Griffiths,"William Henry,",,newportpast_html
@@ -477289,7 +477289,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Bishton Street,66,,Bryant,John,Iron Worker,newportpast_html
 1904,Bishton Street,64,,Penn,John,Foreman,newportpast_html
 1904,Bishton Street,62,,Goldsworthy,John,Engineer,newportpast_html
-1904,Bishton Street,60,,Evans,James T,mill furnace man,newportpast_html
+1904,Bishton Street,60,,Evans,James T,Mill Furnace Man,newportpast_html
 1904,Bishton Street,58,,Williams,Arthur,Clerk,newportpast_html
 1904,Bishton Street,56,,Palmer,James,Haulier,newportpast_html
 1904,Bishton Street,54,,Edwards,John,assistance,newportpast_html
@@ -477523,7 +477523,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Brickyard Road,9,,Holman,William,Labourer,newportpast_html
 1904,Bridge Street,,,Donovan,William,Caretaker,newportpast_html
 1904,Bridge Street,,,Robertson,W.E.,Tobacconist,newportpast_html
-1904,Bridge Street,4 & 5,,Davies & Sons,,"fruiterers, poulterers, florists & cycle agents",newportpast_html
+1904,Bridge Street,4 & 5,,Davies & Sons,,"Fruiterers, Poulterers, Florists & Cycle Agents",newportpast_html
 1904,Bridge Street,6,Lamb Inn,Phillips,Mrs,,newportpast_html
 1904,Bridge Street,8 to 10,,Smith's,H.A.,Stores,newportpast_html
 1904,Bridge Street,11,,Harris,L.L.,Baker & Confectioner,newportpast_html
@@ -477558,7 +477558,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Bridge Street,,,Durston,F,Bootmaker,newportpast_html
 1904,Bridge Street,46,,Williams,"Mrs Edward,",,newportpast_html
 1904,Bridge Street,,,Williams,Miss,School,newportpast_html
-1904,Bridge Street,47,,(1 to 4) Studley Miss,,"matron, Servants Home",newportpast_html
+1904,Bridge Street,47,,(1 to 4) Studley Miss,,"Matron, Servants Home",newportpast_html
 1904,Bridge Street,48,,Trace & Sons,,Decorators,newportpast_html
 1904,Bridge Street,49,,Rosser,"Mrs Sarah,",,newportpast_html
 1904,Bridge Street,50,,Dredge,George,dealer in Birmingham & Sheffield goods,newportpast_html
@@ -477582,7 +477582,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Bridge Street,77,,Tredegar,Place Williams E,China & Glass Dealer,newportpast_html
 1904,Bridge Street,,,Chivers,Tq,"caretaker, Tredegar Chambers",newportpast_html
 1904,Bridge Street,79 & 80,,Tredegar Chambers Morgan TC,,"Draper, Milliner",newportpast_html
-1904,Bridge Street,81,,Williams J Ltd,,"gilders, photographers & artists depot",newportpast_html
+1904,Bridge Street,81,,Williams J Ltd,,"Gilders, Photographers & Artists Depot",newportpast_html
 1904,Bridge Street,83,,Carter,Fred,Butcher,newportpast_html
 1904,Bridge Street,84,,Davis,Edward T,Messenger,newportpast_html
 1904,Bristol Street,1,,Barnsley,William,Dealer,newportpast_html
@@ -477625,7 +477625,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Bristol Street,38,,Kelynack,T.H.,Cabinet Maker,newportpast_html
 1904,Bristol Street,39,,Jenkins,James,Mason,newportpast_html
 1904,Bristol Street,40,,Pocock,William F,Painter,newportpast_html
-1904,Bristol Street,42,,Knapman,T,general hauler,newportpast_html
+1904,Bristol Street,42,,Knapman,T,General Hauler,newportpast_html
 1904,Bristol Street,,,Newport,George,Shop,newportpast_html
 1904,Bristol Street,43,,Hodges,Jonathan,Foreman,newportpast_html
 1904,Bristol Street,44,,Bevan,"Mrs Priscilla,",,newportpast_html
@@ -477705,7 +477705,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Brynglas Crescent,5,,Goodwin,William,Carpenter,newportpast_html
 1904,Brynglas Crescent,7,,Turner,"Mrs Elizabeth J,",,newportpast_html
 1904,Brynglas Crescent,9,,Griffiths,William,Gas Works,newportpast_html
-1904,Brynglas Crescent,11,,Brooks,George,hotel manager,newportpast_html
+1904,Brynglas Crescent,11,,Brooks,George,Hotel Manager,newportpast_html
 1904,Brynglas Crescent,13,,Young,Joseph W,Tailor,newportpast_html
 1904,Brynglas Crescent,15,,Uzzell,Alfred Henry,Fruiterer,newportpast_html
 1904,Brynglas Crescent,17,,Larson,Andrew,Rigger,newportpast_html
@@ -477837,7 +477837,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Caerau Road,46,,"Caerau Young John H,",,,newportpast_html
 1904,Caerau Road,47,,"Pentwyn Lewis Danl,",,,newportpast_html
 1904,Caerau Road,48,,"Ebor Ville Hazell TH,",,,newportpast_html
-1904,Caerau Road,49,,Holliday,Samuel,HM inspector,newportpast_html
+1904,Caerau Road,49,,Holliday,Samuel,HM Inspector,newportpast_html
 1904,Caerau Road,50,,"Leura Gwatkin Jas P,",,,newportpast_html
 1904,Caerau Road,51,,"Helston Villa Hunter Robt,",,,newportpast_html
 1904,Caerau Road,52,,"Railton TH,",,,newportpast_html
@@ -480331,7 +480331,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Courtybella Street,4,,O'Neil Wm,,Labourer,newportpast_html
 1904,Courtybella Street,5,,Edwards,T,Boiler Washer,newportpast_html
 1904,Courtybella Street,6,,Hyndman,A.G.,Fitter,newportpast_html
-1904,Courtybella Street,,,Dibble,J.O.,oil & grease maker,newportpast_html
+1904,Courtybella Street,,,Dibble,J.O.,Oil & Grease Maker,newportpast_html
 1904,Courtybella Street,7,,Coughlin,Timothy,Tailor,newportpast_html
 1904,Courtybella Street,8,,Watkins,William,Labourer,newportpast_html
 1904,Courtybella Street,9,,Lockyer,Edward,Haulier,newportpast_html
@@ -480822,7 +480822,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Dock Street,57,,Pickford & Co Ltd,,Timber & Slate Merchants,newportpast_html
 1904,Dock Street,,,Griffiths & Co,W,"Coal & Pitwood Merchants, Shipbrokers",newportpast_html
 1904,Dock Street,,,Banks,R.C.,Colliery Agent,newportpast_html
-1904,Dock Street,58,,Dean & Co,S,aerated water & ale & porter merchants,newportpast_html
+1904,Dock Street,58,,Dean & Co,S,Aerated Water & Ale & Porter Merchants,newportpast_html
 1904,Dock Street,,,Stevens,J,Caretaker,newportpast_html
 1904,Dock Street,62,,Monks & Co,J,Stone Merchants,newportpast_html
 1904,Dock Street,63,,Newcombe,Brothers,Corn Merchants,newportpast_html
@@ -481074,7 +481074,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Duckpool Road,3,,Thomas,Joseph,Builder,newportpast_html
 1904,Duckpool Road,4,,Chard,James,Plumber,newportpast_html
 1904,Duckpool Road,5,,Morgan,F,Shoeing Forge,newportpast_html
-1904,Duckpool Road,6,,Edwards,J,"caretaker, National Telephone Public Call Room",newportpast_html
+1904,Duckpool Road,6,,Edwards,J,"Caretaker, National Telephone Public Call Room",newportpast_html
 1904,Duckpool Road,7 & 8,,Augustina,M,Fish Bar,newportpast_html
 1904,Duckpool Road,9,,Lacey,"Mrs Amelia,",,newportpast_html
 1904,Duckpool Road,10,,Tanner,T.E.,Painter,newportpast_html
@@ -481239,7 +481239,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Dudley Street,8,,Allen,William,Rigger,newportpast_html
 1904,Dudley Street,6,,Bate,Thomas,Iron Worker,newportpast_html
 1904,Dudley Street,4,,Harris,Thomas,Engine Driver,newportpast_html
-1904,Dudley Street,2,,Austin,George,concrete worker,newportpast_html
+1904,Dudley Street,2,,Austin,George,Concrete Worker,newportpast_html
 1904,Duke Street,,,Wilson,,Hay Stores,newportpast_html
 1904,Duke Street,,,Hourihane,J,Labourer,newportpast_html
 1904,Dumfries Place,1,,Robinson,"Miss Charlotte,",,newportpast_html
@@ -481484,7 +481484,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,East Usk Road,1,,Brittle,Henry,Picture Framer,newportpast_html
 1904,East Usk Road,2,,Thomas,William,,newportpast_html
 1904,East Usk Road,4,,Boon,Henry,Wire Man,newportpast_html
-1904,East Usk Road,,,Gwilym,Thomas,egg importer,newportpast_html
+1904,East Usk Road,,,Gwilym,Thomas,Egg Importer,newportpast_html
 1904,East Usk Road,5,,James,Thomas,General Shop,newportpast_html
 1904,East Usk Road,6,,Simmonds,Tom,Smith,newportpast_html
 1904,East Usk Road,7,,Thomas,James,Plasterer,newportpast_html
@@ -481572,7 +481572,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Edwin Street,20,,Holmes,William,Driver,newportpast_html
 1904,Emlyn Street,2,,Batten,W.H.,Britannia Restaurant,newportpast_html
 1904,Emlyn Street,3,Emlyn Arms,McCarthy J,,,newportpast_html
-1904,Emlyn Street,,,Phillips,W.J.,carpenter & builder,newportpast_html
+1904,Emlyn Street,,,Phillips,W.J.,Carpenter & Builder,newportpast_html
 1904,Emlyn Street,4,,Littlejones,F,Grocer,newportpast_html
 1904,Emlyn Street,,,Thompson,M.E.,Wheelwright & General Smith,newportpast_html
 1904,Emlyn Street,5,,Jones,Evan,Grocer,newportpast_html
@@ -482138,7 +482138,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Francis Street,1,,Waite & Son,,Coal Merchants,newportpast_html
 1904,Francis Street,,,Bennett,"Albert,",,newportpast_html
 1904,Francis Street,2,,Davies,William,Pilot,newportpast_html
-1904,Francis Street,3,,Collins,Nicholas,w3eighman,newportpast_html
+1904,Francis Street,3,,Collins,Nicholas,Weighman,newportpast_html
 1904,Francis Street,4,,James,David,Boilermaker,newportpast_html
 1904,Francis Street,5,,Herschman,Rev. M.D.,,newportpast_html
 1904,Francis Street,6,,Bowen,Frank,Fitter,newportpast_html
@@ -483245,7 +483245,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,High Street,9,,Dobell John & Co Ltd,,Wine & Spirit Merchants,newportpast_html
 1904,High Street,10a,,Wauters,H,Contractor,newportpast_html
 1904,High Street,10,,Pinnell,W.J.,Butcher,newportpast_html
-1904,High Street,11,,Fennell & Sons,E,"fishmongers, poulterers &s",newportpast_html
+1904,High Street,11,,Fennell & Sons,E,"Fishmongers, Poulterers",newportpast_html
 1904,High Street,12 & 13,,Evans & Co Ltd,WE,Bootmakers,newportpast_html
 1904,High Street,15,,Keene,Mrs CE,Tobacconist,newportpast_html
 1904,High Street,,,Tucker Brothers Ltd,,"corn, seed & flour merchants",newportpast_html
@@ -483277,7 +483277,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,High Street,35 & 35a,,Cordey,Thomas,Mon & South Wales Supply Stores,newportpast_html
 1904,High Street,37,,Williams,Walter H,wine & spirit merchant,newportpast_html
 1904,High Street,38,,Barter & Co,J,Tailors,newportpast_html
-1904,High Street,,,Kibbler,H,family butchers,newportpast_html
+1904,High Street,,,Kibbler,H,Family Butchers,newportpast_html
 1904,High Street,,,Stephens,W.H.,Photographer,newportpast_html
 1904,High Street,,,Pegler,W,Provision Merchant,newportpast_html
 1904,High Street,,,Harrison,Charles,Dentist,newportpast_html
@@ -483288,8 +483288,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,High Street,48,,Watkins,William,The People's Provider,newportpast_html
 1904,High Street,49,Greyhound Hotel,Carter,George,,newportpast_html
 1904,High Street,50,,Noah's Ark Corridor Greenland & Co,,Stationers & Fancy Dealers,newportpast_html
-1904,High Street,,,Bibby,W,heweller,newportpast_html
-1904,High Street,52,,Joyce,Charles,"bookseller, stationer , printer",newportpast_html
+1904,High Street,,,Bibby,W,Jeweller,newportpast_html
+1904,High Street,52,,Joyce,Charles,"Bookseller, Stationer, Printer",newportpast_html
 1904,High Street,53,,Pennington,J.N.,confectioner & pastry cook,newportpast_html
 1904,High Street,54,Tredegar Arms Hotel,Phillips,Mrs B,,newportpast_html
 1904,High Street,56,,Jones,J Andrews,Draper,newportpast_html
@@ -484627,7 +484627,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Lucas Street,1,,Kilmister,"Miss Hannah M,",,newportpast_html
 1904,Lucas Street,2,,Lane,Leonard,Miller,newportpast_html
 1904,Lucas Street,3,,Sproule,"Rev DJ,",,newportpast_html
-1904,Lucas Street,4,,Collman,William,"stamper, Post Office",newportpast_html
+1904,Lucas Street,4,,Collman,William,"Stamper, Post Office",newportpast_html
 1904,Lucas Street,5,,Dowdall,William,,newportpast_html
 1904,Lucas Street,6,,Mills,Henry,Miller,newportpast_html
 1904,Lucas Street,7,,Stockwell,James,Gas Inspector,newportpast_html
@@ -484685,7 +484685,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Lyne Road,34,,Cooke,George F,Great Western Railway,newportpast_html
 1904,Lyne Road,35,,Cooke,James,,newportpast_html
 1904,Lyne Road,36,,Knee,Frank,Furniture Dealer,newportpast_html
-1904,Lyne Road,37,,Brimblecombe,G,"caretaker, All Saints Mission House",newportpast_html
+1904,Lyne Road,37,,Brimblecombe,G,"Caretaker, All Saints Mission House",newportpast_html
 1904,Lyne Road,38,,Stevens,Thomas,Watchman,newportpast_html
 1904,Lyne Road,39,,Clarke,George Henry,Labourer,newportpast_html
 1904,Lyne Road,40,,Workman,Charles,Labourer,newportpast_html
@@ -487321,7 +487321,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Rodney Parade,,,". Ponsford T & W,",,,newportpast_html
 1904,Rodney Parade,,,. Johns Wm,,Haulier,newportpast_html
 1904,Rodney Parade,,,. Day Levi,,Labourer,newportpast_html
-1904,Rodney Parade,,,. Railton & Son,,oil & grease makers & importers,newportpast_html
+1904,Rodney Parade,,,. Railton & Son,,Oil & Grease Makers & Importers,newportpast_html
 1904,Rodney Parade,,,"Uskside Villa Welsh Mrs Ann,",,,newportpast_html
 1904,Rodney Road,1,,Wauters,Henry,Baker & Confectioner,newportpast_html
 1904,Rodney Road,2,,Russell,Benjamin,,newportpast_html
@@ -487497,7 +487497,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Ruperra Street,27,,Soloman,F.C.,Clerk,newportpast_html
 1904,Ruperra Street,28,,Smith,"Alfred A,",,newportpast_html
 1904,Ruperra Street,30,,Hawkins,W.E.,Clerk,newportpast_html
-1904,Ruperra Street,31,,Jackson,George,secretary to National Seamen's Union,newportpast_html
+1904,Ruperra Street,31,,Jackson,George,Secretary to National Seamen's Union,newportpast_html
 1904,Ruperra Street,,,Bowen,"Mrs David,",,newportpast_html
 1904,Ruperra Street,,,Jeffree & Co,JC,Coal Exporters,newportpast_html
 1904,Ruperra Street,,,Smith,Alfred J,Coal Agent,newportpast_html
@@ -487701,7 +487701,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1904,Shaftesbury Street,38,,Houghton,L,Wardrobe Dealer,newportpast_html
 1904,Shaftesbury Street,36,,Newcombe,Brothers,Corn Dealers,newportpast_html
 1904,Shaftesbury Street,36,,Vincent,S,"manager, Newcombe Brothers, corn dealers",newportpast_html
-1904,Shaftesbury Street,34 & 35,,[sic] Sier WT,,monumental & architectural stone worker,newportpast_html
+1904,Shaftesbury Street,34 & 35,,[sic] Sier WT,,Monumental & Architectural Stone Worker,newportpast_html
 1904,Shaftesbury Street,,,Flook,,Herring Stores,newportpast_html
 1904,Shaftesbury Street,,,Rawlings,Charles,Curer,newportpast_html
 1904,Shaftesbury Street,12,,Walkley,W,Brewery Hand,newportpast_html
@@ -491310,8 +491310,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Barrack Hill,34,,Davies,David,Woodside,newportpast_html
 1905,Barrack Hill,36,,Whittaker,Alfred,Printer,newportpast_html
 1905,Barrack Hill,,Penylan farm,Attewell,T.,,newportpast_html
-1905,Barrack Hill,,,Pratt,Charles,Eshowe,newportpast_html
-1905,Barrack Hill,,,Crowhurst,Henry,Staff Sgt,newportpast_html
+1905,Barrack Hill,,Eshowe,Pratt,Charles,,newportpast_html
+1905,Barrack Hill,,,Crowhurst,Henry,Staff Sergeant,newportpast_html
 1905,Barrack Hill,,,,,Void,newportpast_html
 1905,Barrack Hill,,,Chapman,Thomas W.,,newportpast_html
 1905,Barrack Hill,,,Read,A. E.,Qr M Sergeant,newportpast_html
@@ -491373,7 +491373,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bassalleg Road,34,Homewood,Mitcalfe R.D.,,,newportpast_html
 1905,Bassalleg Road,36,,Dix,H. B.,Sunnyside,newportpast_html
 1905,Bassalleg Road,38,West Park House,Davis,H.,,newportpast_html
-1905,Bassalleg Road,40,,Nicholson,S. W.,Uskview,newportpast_html
+1905,Bassalleg Road,40,Uskview,Nicholson,S. W.,,newportpast_html
 1905,Bassalleg Road,42,Wanstead,Chick,A. E.,,newportpast_html
 1905,Bassalleg Road,44,Gatchel,Rogers,William,,newportpast_html
 1905,Bassalleg Road,46,Leigh House,Hunter,W. C.,,newportpast_html
@@ -491391,7 +491391,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bassalleg Road,13,Hill Crest,Collier,Charles,,newportpast_html
 1905,Bassalleg Road,11,Lustleigh,Eaves,T. Arthur,,newportpast_html
 1905,Bassalleg Road,9,The Rylands,Stone,Thomas,,newportpast_html
-1905,Bassalleg Road,7,,Banks,George E.,St. Heliers,newportpast_html
+1905,Bassalleg Road,7,St. Heliers,Banks,George E.,,newportpast_html
 1905,Bassalleg Road,5,Verulam,Lonnon,A. G.,,newportpast_html
 1905,Bassalleg Road,3,,Clark,Henry C.,Royston,newportpast_html
 1905,Bassalleg Road,1,,Culross void,,,newportpast_html
@@ -491429,7 +491429,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Beaufort Terrace,,,See West street.,,,newportpast_html
 1905,Bedford Road,,,Corporation rd. to Eton rd.,,,newportpast_html
 1905,Bedford Road,1,,Barnfield,Thomas Contractor,,newportpast_html
-1905,Bedford Road,3,,Thomas,George,Ermine,newportpast_html
+1905,Bedford Road,3,Ermine,Thomas,George,,newportpast_html
 1905,Bedford Road,5,,Austwick,Edward,,newportpast_html
 1905,Bedford Road,7,Glen Teifi,Morgan,David,,newportpast_html
 1905,Bedford Road,9,Carningli,Francis,D.,,newportpast_html
@@ -491460,7 +491460,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bedford Road,57,,Bown,Byron,Carpenter,newportpast_html
 1905,Bedford Road,59,,Pugsley,John,Blacksmith,newportpast_html
 1905,Bedford Road,,,Two houses building,,,newportpast_html
-1905,Bedford Road,,,Littlefield,James,Hellon,newportpast_html
+1905,Bedford Road,,Hellon,Littlefield,James,,newportpast_html
 1905,Bedford Road,,Clifford House,Budding,W. H.,,newportpast_html
 1905,Bedford Road,,Avon,Weare,George,,newportpast_html
 1905,Bedford Road,,,Powell,Tom,Marsden,newportpast_html
@@ -491478,7 +491478,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bedford Road,4,Seaton House,Cooper,Thomas,,newportpast_html
 1905,Bedford Road,2,,Jones,Mrs. Ann,Clovelly,newportpast_html
 1905,"Beechwood Road, Ch",,,Chepstow road to Christchurch road.,,,newportpast_html
-1905,"Beechwood Road, Ch",2,,Gratte,Mrs. H. J.,Tressi11ian,newportpast_html
+1905,"Beechwood Road, Ch",2,Tressillian,Gratte,Mrs. H. J.,,newportpast_html
 1905,"Beechwood Road, Ch",4,,McKay Houston,,Glengariff,newportpast_html
 1905,"Beechwood Road, Ch",6,Rookwood,Hurley,Robert,,newportpast_html
 1905,"Beechwood Road, Ch",,,BEECHWOOD PARK,,,newportpast_html
@@ -491507,7 +491507,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Belvedere Terrace,22,,Calder,Henry S.,,newportpast_html
 1905,Belvedere Terrace,,,Calder,Miss,Dressmaker,newportpast_html
 1905,Belvedere Terrace,23,,Colbourne,A. G.,Police Sergeant,newportpast_html
-1905,Belvedere Terrace,24,,Strange,A.,insptr. G.W.R.,newportpast_html
+1905,Belvedere Terrace,24,,Strange,A.,Inspector G.W.R.,newportpast_html
 1905,Belvedere Terrace,25,,Martin,William A. clerk,,newportpast_html
 1905,Belvedere Terrace,26,,Reardon Patk. engine dvr,,,newportpast_html
 1905,Belvedere Terrace,27,,Chambers,Mark,Smith,newportpast_html
@@ -491580,7 +491580,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bishton Street,23,,Jenkins,Henry,,newportpast_html
 1905,Bishton Street,25,,Smith,John,Furnaceman,newportpast_html
 1905,Bishton Street,27,,Kenny,George F. gasworker,,newportpast_html
-1905,Bishton Street,29,,Greenway,Alfred,motorist,newportpast_html
+1905,Bishton Street,29,,Greenway,Alfred,Motorist,newportpast_html
 1905,Bishton Street,31,,Bryant,William H. iron workr,,newportpast_html
 1905,Bishton Street,33,,Marsh,George ironworker,,newportpast_html
 1905,Bishton Street,35,,Butcher,Mrs. Elizabth A.,,newportpast_html
@@ -491685,7 +491685,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Blewitt Street,41,,Lewis,Lewis,Grocer,newportpast_html
 1905,Blewitt Street,42,,Davies,Mrs. W.,,newportpast_html
 1905,Blewitt Street,43,,Page,Mrs. Elizabeth,,newportpast_html
-1905,Blewitt Street,44,,Morris,W. J.,grocers asst,newportpast_html
+1905,Blewitt Street,44,,Morris,W. J.,Grocers Assistant,newportpast_html
 1905,Blewitt Street,45,,Oakley,Paul,,newportpast_html
 1905,Blewitt Street,46,,Joseph,Alfred,Factory Hand,newportpast_html
 1905,Blewitt Street,47,,Hoskins,Stanley,Clerk,newportpast_html
@@ -491704,7 +491704,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Blewitt Street,60,,Andrews,Mrs. Elizabeth,,newportpast_html
 1905,Blewitt Street,61,,Ferris,G. M.,Carriage Trimr,newportpast_html
 1905,Blewitt Street,62,,Bezant,Alfred Thomas,,newportpast_html
-1905,Blewitt Street,63,,Parsons,W. C.,warehosmn,newportpast_html
+1905,Blewitt Street,63,,Parsons,W. C.,Warehouseman,newportpast_html
 1905,Blewitt Street,64,,Parsons,William J. labourer,,newportpast_html
 1905,Blewitt Street,65,,Wright,Charles bricklayer,,newportpast_html
 1905,Blewitt Street,66,,Coakham,James,,newportpast_html
@@ -491770,7 +491770,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bolton Road,4,Thorn Cottage,Young,Mrs.,,newportpast_html
 1905,Bolton Road,5,Hillcote,Major,W. C.,,newportpast_html
 1905,Bolton Road,6,,Morgan,Harry,,newportpast_html
-1905,Bolton Road,7,,Freeguard,Joseph,Glyncaerau,newportpast_html
+1905,Bolton Road,7,Glyncaerau,Freeguard,Joseph,,newportpast_html
 1905,Bolton Road,8,Clarebrook Villa,Gill,E. J.,,newportpast_html
 1905,Bolton Road,9,Amberley,Wheeler,John,,newportpast_html
 1905,Bolton Road,10,,Thomas,Frederick,,newportpast_html
@@ -492049,8 +492049,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Brynderwen Road,3,,Portnell,F. S.,Pentwyn,newportpast_html
 1905,Brynderwen Road,4,Vaindre,Roberts,R. S.,,newportpast_html
 1905,Brynderwen Road,5,,Fry,Frank W.,Pen y dre,newportpast_html
-1905,Brynderwen Road,6,,Firbank,Joseph,Pen y lan.,newportpast_html
-1905,Brynderwen Road,7,,Francis,James,Pen y graig,newportpast_html
+1905,Brynderwen Road,6,Pen y Lan,Firbank,Joseph,,newportpast_html
+1905,Brynderwen Road,7,Pen y Graig,Francis,James,,newportpast_html
 1905,Brynderwen Road,8,Derwen House,Davies,Miss E. Y,,newportpast_html
 1905,Brynderwen Road,30,,Studley,Ralph,Stoker,newportpast_html
 1905,Brynderwen Road,31,,Morgan,Albert N. mason.,,newportpast_html
@@ -492106,16 +492106,16 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Brynglas Road,,,Entrance to Crindau rd.,,,newportpast_html
 1905,Brynglas Road,,,Bennett,Rev. C.,All Saints Vicarage,newportpast_html
 1905,Brynglas Road,,,All,Saints Church.,,newportpast_html
-1905,Brynglas Road,,,Capel,George Henry,Morthoe.,newportpast_html
+1905,Brynglas Road,,Morthoe,Capel,George Henry,,newportpast_html
 1905,Bryngwyn Road,,,From. 13 Clytha park road.,,,newportpast_html
 1905,Bryngwyn Road,2,The Leys,Tanner,William,,newportpast_html
 1905,Bryngwyn Road,4,Downfield,Pillinger,H. J.,,newportpast_html
 1905,Bryngwyn Road,6,Arbaland,Quarm,Mrs. M.,,newportpast_html
 1905,Bryngwyn Road,,,Harries,J.,,newportpast_html
 1905,Bryngwyn Road,8,,Taylor,George T.,Brookfield,newportpast_html
-1905,Bryngwyn Road,10,,Saunders,Fk.,St. Helier,newportpast_html
+1905,Bryngwyn Road,10,St. Helier,Saunders,Fk.,,newportpast_html
 1905,Bryngwyn Road,12,Gwyniryn,"Phillips, J.P.",T.,,newportpast_html
-1905,Bryngwyn Road,14,,Browne,W. Guy,Caerews,newportpast_html
+1905,Bryngwyn Road,14,Caerews,Browne,W. Guy,,newportpast_html
 1905,Bryngwyn Road,,,Whittaker,J. D.,,newportpast_html
 1905,Bryngwyn Road,16,Wembley,Prosser,T. M.,,newportpast_html
 1905,Bryngwyn Road,18,Glenorleigh,Blackborow,H. S.,,newportpast_html
@@ -492134,7 +492134,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bryngwyn Road,,,Morris,Miss,Masseuse,newportpast_html
 1905,Bryngwyn Road,40,,Crabbe,G. F.,,newportpast_html
 1905,Bryngwyn Road,42,,Jones,J. Howard,M.D.,newportpast_html
-1905,Bryngwyn Road,,,Greenland,Herbert,St Deniols,newportpast_html
+1905,Bryngwyn Road,,St. Deniols,Greenland,Herbert,,newportpast_html
 1905,Bryngwyn Road,,,House building,,,newportpast_html
 1905,Bryngwyn Road,25,,Jacobs,Mrs. S. D.,,newportpast_html
 1905,Bryngwyn Road,23,,Phillips,Henry,St. Albans,newportpast_html
@@ -496962,7 +496962,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Fields Road,,,Vacant sites,,,newportpast_html
 1905,Fields Road,3,,villas building,,,newportpast_html
 1905,Fields Road,,Winsford,Liscombe,A. J.,,newportpast_html
-1905,Fields Road,,,Guy,Daniel,Pen y lan,newportpast_html
+1905,Fields Road,,Pen y Lan,Guy,Daniel,,newportpast_html
 1905,Fields Road,,,Devonfield,,,newportpast_html
 1905,Fields Road,,,Lewis,J. P.,Redcliflte,newportpast_html
 1905,Fields Road,,,Jones,Jacob,Trevella,newportpast_html
@@ -499586,11 +499586,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Locke Street,23,,Soffe,G. W.,Postman,newportpast_html
 1905,Locke Street,24,,Needs,George,Plasterer,newportpast_html
 1905,Locke Street,25,,Thomas,John,Plasterer,newportpast_html
-1905,London Street,7,,Parsons,Fdk.,Islington,newportpast_html
+1905,London Street,7,Islington,Parsons,Fdk.,,newportpast_html
 1905,London Street,9,Tydfil House,Crompton,Ernest,Manager,newportpast_html
 1905,London Street,11,,Rennolds,George coal mer.,,newportpast_html
 1905,London Street,13,,James,David,Driver,newportpast_html
-1905,London Street,15,,Bevan,John,Silverdene,newportpast_html
+1905,London Street,15,Silverdene,Bevan,John,,newportpast_html
 1905,London Street,17,,Nichols,James B. manager,,newportpast_html
 1905,London Street,19,,Gardner,Mrs. A. E.,,newportpast_html
 1905,London Street,21,,Light,William,Saddler,newportpast_html
@@ -499855,7 +499855,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Maindee Parade,38,,Harper,E. A.,Shop,newportpast_html
 1905,Maindee Parade,39,Belmont Cottage,Williams,Edgar W.,,newportpast_html
 1905,Maindee Parade,40,,England,Tom,Gardener,newportpast_html
-1905,Maindee Parade,41,,Jenkins,S.,Alcombe,newportpast_html
+1905,Maindee Parade,41,Alcombe,Jenkins,S.,,newportpast_html
 1905,Maindee Parade,42,Roy Villa,Wynn,R.,Contractor,newportpast_html
 1905,Maindee Parade,43,Norton Cottage,Hallett,John,,newportpast_html
 1905,Maindee Parade,44,Marlow Cottage,Williams,Miss,,newportpast_html
@@ -500332,7 +500332,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Marlborough Road,18,,Matthews,J. Heatherwood,,newportpast_html
 1905,Marlborough Road,16,Brynderrin,Stride,C.,,newportpast_html
 1905,Marlborough Road,14,,Watkins,Charles Glendale,,newportpast_html
-1905,Marlborough Road,12,,Lewis,Mrs. Emma,St. Raphaels,newportpast_html
+1905,Marlborough Road,12,St. Raphaels,Lewis,Mrs. Emma,,newportpast_html
 1905,Marlborough Road,10,Corwen House,Thorburn,Mrs. Ann,,newportpast_html
 1905,Marlborough Road,8,Westward Ho,Sanders,Mrs. J. C.,,newportpast_html
 1905,Marlborough Road,9,,Wise,Reuben,G.W.R.,newportpast_html
@@ -500981,7 +500981,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Oak Street,9,,Mountford,James,H.M.C.,newportpast_html
 1905,Oak Street,11,,Wilson,S. A.,,newportpast_html
 1905,Oak Street,13,,Hicks,Alfred Henry postman,,newportpast_html
-1905,Oak Street,15,,Hutchings,T. P.,shipwght,newportpast_html
+1905,Oak Street,15,,Hutchings,T. P.,Shipwright,newportpast_html
 1905,Oak Street,,,St. Julians Steam Bakery C. J. Price,,,newportpast_html
 1905,Oak Street,16,,Jones,Charles,Plasterer,newportpast_html
 1905,Oak Street,14,,Williams,William labourer,,newportpast_html
@@ -501737,7 +501737,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Pugsley Street,10,,Harris,J. P.O.,Linesman,newportpast_html
 1905,Pugsley Street,11,,Perry,Thomas,Foreman,newportpast_html
 1905,Pugsley Street,12,,Clerk,Edward tobacconist,,newportpast_html
-1905,Pugsley Street,13,,Edwards,W.,wheel wright,newportpast_html
+1905,Pugsley Street,13,,Edwards,W.,Wheel Wright,newportpast_html
 1905,Pugsley Street,14,,Jones,Mrs. Annie,,newportpast_html
 1905,Pugsley Street,15,,Limbrick,George belt maker,,newportpast_html
 1905,Pugsley Street,16,,White,William fish dealer,,newportpast_html
@@ -502122,7 +502122,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Risca Road,19,Manston,Shute,Tom,,newportpast_html
 1905,Risca Road,21,Brookwood,Jones,A. E.,,newportpast_html
 1905,Risca Road,23,Cardynham,Tamplin,John,,newportpast_html
-1905,Risca Road,25,,Wall,Henry James,Kewstoke,newportpast_html
+1905,Risca Road,25,Kewstoke,Wall,Henry James,,newportpast_html
 1905,Risca Road,27,,Richards,E. G. R.,,newportpast_html
 1905,Risca Road,29,Haulwen,Jones,Charles W.,,newportpast_html
 1905,Risca Road,31,Penfro,Hellyer,Henry,,newportpast_html
@@ -502144,15 +502144,15 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Risca Road,63,Chaddesden,Biddle,F. D.,,newportpast_html
 1905,Risca Road,65,Clifton House,Watkins,William,,newportpast_html
 1905,Risca Road,67,Tyddewi,Richards,Benjamin,,newportpast_html
-1905,Risca Road,69,,Jones,William,Glasfryn,newportpast_html
+1905,Risca Road,69,Glasfryn,Jones,William,,newportpast_html
 1905,Risca Road,71,Cryngoed,Dudlyke,David,,newportpast_html
 1905,Risca Road,73,,Llyntrevor void,,,newportpast_html
 1905,Risca Road,75,,James,W. H.,Brynteg,newportpast_html
 1905,Risca Road,77,,Partridge,David,Yetholm,newportpast_html
-1905,Risca Road,79,,Dando,Tom,Alfryn,newportpast_html
+1905,Risca Road,79,Alfryn,Dando,Tom,,newportpast_html
 1905,Risca Road,81,,Ballard,Christopher,,newportpast_html
 1905,Risca Road,83,,Hall,Miss O. I.,,newportpast_html
-1905,Risca Road,85,,Cooper,E. E.,Arenzano,newportpast_html
+1905,Risca Road,85,Arenzano,Cooper,E. E.,,newportpast_html
 1905,Risca Road,87,,Yeomans,Mrs. Helen J.,,newportpast_html
 1905,Risca Road,89,,Coker,Harry,,newportpast_html
 1905,Risca Road,91,,Young,Edward,Clerk,newportpast_html
@@ -502167,7 +502167,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Risca Road,,Nantcoch,Phillips,Frederick,,newportpast_html
 1905,Risca Road,,,Vacant sites,,,newportpast_html
 1905,Risca Road,94,,Clanna void,,,newportpast_html
-1905,Risca Road,92,,Lewis,Robert,Llwyn on,newportpast_html
+1905,Risca Road,92,Llwyn On,Lewis,Robert,,newportpast_html
 1905,Risca Road,90,Leaholm,Williams,Howd.,,newportpast_html
 1905,Risca Road,88,Hillsdene,Rickards,H. B.,,newportpast_html
 1905,Risca Road,86,,Williams,Henry,St. Malo,newportpast_html
@@ -507750,7 +507750,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Bassalleg Road,13,The Rylands,Walker,T. C.,,newportpast_html
 1946,Bassalleg Road,11,,Parfitt,Norman,est agent,newportpast_html
 1946,Bassalleg Road,9,Eskholme,Aitken,Miss E. E.,,newportpast_html
-1946,Bassalleg Road,7,,Banks,Mrs.,St. Heliers,newportpast_html
+1946,Bassalleg Road,7,St. Heliers,Banks,Mrs.,,newportpast_html
 1946,Bassalleg Road,5,Verulam,Lonnon,Raymond,L.D.S.,newportpast_html
 1946,Bassalleg Road,3,,Porter,Frederick W.,Royston,newportpast_html
 1946,Bassalleg Road,1,,Hughes,Robert,Bank Clerk,newportpast_html
@@ -508320,7 +508320,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Blaen-Y-Pant Place,,,Arnold,H.,"P.C., Casita",newportpast_html
 1946,Blaen-Y-Pant Place,,,Hindson,J.,The Braids,newportpast_html
 1946,Blaen-Y-Pant Place,,,Gold,William B.,"electrical fitter, Duporth",newportpast_html
-1946,Blaen-Y-Pant Place,,,Andrews,A. J.,Glasfryn,newportpast_html
+1946,Blaen-Y-Pant Place,,Glasfryn,Andrews,A. J.,,newportpast_html
 1946,Blaen-Y-Pant Place,,,Dalby,B.,"fitter, Glenderry",newportpast_html
 1946,Blaen-Y-Pant Place,,,Miles,L.,"traveller, Hillcrest",newportpast_html
 1946,Blaen-Y-Pant Place,,Kenmore,Clark,A. J.,,newportpast_html
@@ -509508,7 +509508,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Cae Perllan Road,114,,Taylor,Arthur,cycle dealer Cranford,newportpast_html
 1946,Cae Perllan Road,112,Brynderi,Parrington,Alf. W.,G.W.R.,newportpast_html
 1946,Cae Perllan Road,110,,Jenkins,Ernest C.,"steelwkr, Glion",newportpast_html
-1946,Cae Perllan Road,108,,Prosser,H.,St. Helier,newportpast_html
+1946,Cae Perllan Road,108,St. Helier,Prosser,H.,,newportpast_html
 1946,Cae Perllan Road,106,,Edwards,William,"steelwkr, Dene Holt",newportpast_html
 1946,Cae Perllan Road,104,Haulfryn,Thomas,John H.,roll tnr.,newportpast_html
 1946,Cae Perllan Road,102,Trevone,Bartlett,Frank,,newportpast_html
@@ -512116,7 +512116,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Chepstow Road,,,MAINDEE SUPER CINEMA,,,newportpast_html
 1946,Chepstow Road,158,,Bevan,T. B.,wireless dealer,newportpast_html
 1946,Chepstow Road,154,,Woodley H. & Co. btchrs,,,newportpast_html
-1946,Chepstow Road,150,,Jones Bros.,,drapers & furniture dealers,newportpast_html
+1946,Chepstow Road,150,,Jones Bros.,,Drapers & Furniture Dealers,newportpast_html
 1946,Chepstow Road,148a,,Jones Bros. - drapers and furnishers,,,newportpast_html
 1946,Chepstow Road,148,,"Simmonds C. P. & Sons, Ltd.",,Grocers,newportpast_html
 1946,Chepstow Road,146,,Carpenter's,Arms,C. Powell,newportpast_html
@@ -512623,7 +512623,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Christchurch Road,,,here is Brynderwen grove,,,newportpast_html
 1946,Christchurch Road,,,Merriman,S.,Brynteg,newportpast_html
 1946,Christchurch Road,,,Bramwell,Trevor J.,"salesman, Linden House",newportpast_html
-1946,Christchurch Road,,,Madden,Mrs. Lilly,Silverdene,newportpast_html
+1946,Christchurch Road,,Silverdene,Madden,Mrs. Lilly,,newportpast_html
 1946,Christchurch Road,24,,Void,,,newportpast_html
 1946,Christchurch Road,,,here is Summerhill Avenue,,,newportpast_html
 1946,Christchurch Road,22,,Booth,Miss,Hillside,newportpast_html
@@ -514555,7 +514555,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Cornwall Road,42,,Wooltorton,Reg. J.,G.W.R.,newportpast_html
 1946,Cornwall Road,44,,Lloyd,Mrs. D. M.,,newportpast_html
 1946,Cornwall Road,,,Williams,Miss L. M.,,newportpast_html
-1946,Cornwall Road,46,,Thomas,C. W.,Glasfryn,newportpast_html
+1946,Cornwall Road,46,Glasfryn,Thomas,C. W.,,newportpast_html
 1946,Cornwall Road,48,,Bagg,C. L.,Dalkieth,newportpast_html
 1946,Cornwall Road,50,Ogmore,Burrough,Mrs. Blanche,,newportpast_html
 1946,Cornwall Road,52,,Davies,Charles,St. Wenn,newportpast_html
@@ -517270,7 +517270,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Edward VII Avenue,35,Cherry Hinton,Davies,Mrs. Lloyd,,newportpast_html
 1946,Edward VII Avenue,,,here is Telephone Kiosk,,,newportpast_html
 1946,Edward VII Avenue,37,Aylwin,Langmead,Arthur,,newportpast_html
-1946,Edward VII Avenue,39,,Milne,Ken. U.,Silverdene,newportpast_html
+1946,Edward VII Avenue,39,Silverdene,Milne,Ken. U.,,newportpast_html
 1946,Edward VII Avenue,41,Kingscroft,Langford,George,,newportpast_html
 1946,Edward VII Avenue,43,Elmfield,Brown,A. O.,,newportpast_html
 1946,Edward VII Avenue,60,Margoval,Thomas,Mrs. A. M.,,newportpast_html
@@ -527005,7 +527005,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Park Avenue,,,Bright,George,"labourer, Fleetwood",newportpast_html
 1946,Park Avenue,,,Gould,J.,"Insurance agent, St. Patrick",newportpast_html
 1946,Park Avenue,,,Stock,Albert,"electrician, Crossways",newportpast_html
-1946,Park Avenue,,,Bartlett,Edward,"clerk, Kewstoke",newportpast_html
+1946,Park Avenue,,Kewstoke,Bartlett,Edward,Clerk,newportpast_html
 1946,Park Avenue,,Ivelchester,Garrett,Ernest G.,,newportpast_html
 1946,Park Avenue,,,Young,Arth. J.,Park machine yard,newportpast_html
 1946,Park Avenue,,,Henderson,Wilford,G.W.R.,newportpast_html
@@ -528597,7 +528597,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Risca Road,79,Glanavon,"Lumbard W. ""J.",,Electrical Engineer,newportpast_html
 1946,Risca Road,81,,Hamer,John J.,Traveller,newportpast_html
 1946,Risca Road,83,,Davies,Arthur H.,Estate Agent,newportpast_html
-1946,Risca Road,85,,Driscoll,Cornelius,"clerk, Arenzano",newportpast_html
+1946,Risca Road,85,Arenzano,Driscoll,Cornelius,Clerk,newportpast_html
 1946,Risca Road,87,,Hicks,Walter James,funeral director,newportpast_html
 1946,Risca Road,,,here is Upton Road,,,newportpast_html
 1946,Risca Road,89,,Williams,Phillip,,newportpast_html
@@ -528674,7 +528674,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Risca Road,,,Bridge,S. A.,"works P.C., St. Valerie",newportpast_html
 1946,Risca Road,,Broadclyst,White,Ernest W. P.,,newportpast_html
 1946,Risca Road,,Endelston,Walters,,,newportpast_html
-1946,Risca Road,,,Greenland,James,"garage prop., Silverdene",newportpast_html
+1946,Risca Road,,Silverdene,Greenland,James,garage prop,newportpast_html
 1946,Risca Road,,,Cullimore,Donald,"engineer, Tynewydd",newportpast_html
 1946,Risca Road,,,Barnard,J.,"Engineer, Cranleigh",newportpast_html
 1946,Risca Road,,Glen-Roy,Grundy W .,,,newportpast_html
@@ -529442,7 +529442,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Royston Crescent,,,Perry,Mrs. Alice M.,Lindcrest,newportpast_html
 1946,Royston Crescent,,,Ralph,William H.,"lorry driver, Bryneva",newportpast_html
 1946,Royston Crescent,,,Ellis,William A.,"furnaceman, Rosedale",newportpast_html
-1946,Royston Crescent,,,Thornhill,Mrs.,Silverdene,newportpast_html
+1946,Royston Crescent,,Silverdene,Thornhill,Mrs.,,newportpast_html
 1946,Royston Crescent,,,Woodman,W.,Mayfield,newportpast_html
 1946,Royston Crescent,,,Haviland,Gilbert,"fitter, Winton",newportpast_html
 1946,Royston Crescent,,The Firs,Watts,Albert E.,Salesman,newportpast_html
@@ -530035,7 +530035,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Somerton Road,10,,Jones,Miss J.,Ivydene,newportpast_html
 1946,Somerton Road,12,,Thomas,H. G.,Machinist,newportpast_html
 1946,Somerton Road,,,here is Mansel Street,,,newportpast_html
-1946,Somerton Road,14,,Bond,G. J.,St. Helier,newportpast_html
+1946,Somerton Road,14,St. Helier,Bond,G. J.,,newportpast_html
 1946,Somerton Road,16,,Thomas,Edgar J.,Ironworker,newportpast_html
 1946,Somerton Road,18,,Baines,T. E.,Labourer,newportpast_html
 1946,Somerton Road,20,,Snowdens Stores Ltd.,,,newportpast_html
@@ -531615,7 +531615,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Tennyson Road,24,Sea View,Fry,Alfred H.,,newportpast_html
 1946,Tennyson Road,26,,Newman,Herbert,"trade union official, Carn-Brea",newportpast_html
 1946,Tennyson Road,28,Blean Cefn,Sheppard,Alb.,,newportpast_html
-1946,Tennyson Road,30,,Headworth,F. D.,"clerk, Kewstoke",newportpast_html
+1946,Tennyson Road,30,Kewstoke,Headworth,F. D.,Clerk,newportpast_html
 1946,Tennyson Road,32,Westward Ho,Dyer,Clifford John,Wire Drawer,newportpast_html
 1946,Tennyson Road,34,Le Chalet,Stockwell,Leslie,,newportpast_html
 1946,Tennyson Road,36,,Lewis,Thomas W.,"pilot's assistant, Anchorage",newportpast_html
