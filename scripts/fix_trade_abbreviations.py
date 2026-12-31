@@ -868,6 +868,32 @@ EXACT_TRADE_OVERRIDES = {
     "boilermakr": "Boilermaker",
     "dk. police": "Dock Police",
     "pattern makrs": "Pattern Makers",
+    "coachsmth": "Coachsmith",
+    "ins. broker": "Insurance Broker",
+    "draughtsmn": "Draughtsman",
+    "bottle blwr": "Bottle Blower",
+    "bot. blwr": "Bottle Blower",
+    "rwly. clerk": "Railway Clerk",
+    "harness mkr": "Harness Maker",
+    "sheetworkr": "Sheetworker",
+    "gds grd": "Goods Guard",
+    "brwyhnd": "Brewery Hand",
+    "brewry hand": "Brewery Hand",
+    "warehsemn": "Warehouseman",
+    "bottlemkr": "Bottlemaker",
+    "wardrobe dlr": "Wardrobe Dealer",
+    "fancy dir": "Fancy Dealer",
+    "auctionr": "Auctioneer",
+    "twine mercht": "Twine Merchant",
+    "house furnishr": "House Furnisher",
+    "sculptor & bldr": "Sculptor & Builder",
+    "insp. g.w.r.": "Inspector G.W.R.",
+    "bridge carpentr": "Bridge Carpenter",
+    "butchr": "Butcher",
+    "cycle repr": "Cycle Repairer",
+    "costermonger": "Costermonger",
+    "manager.": "Manager",
+    "painters, &c.": "Painters",
 }
 
 COMMON_FORE = {
@@ -2783,14 +2809,14 @@ def process_csv(
                 if m_05_init:
                     r["surname"] = m_05_init.group(1).strip()
                     r["forename"] = m_05_init.group(2).strip()
-                    r["trade"] = m_05_init.group(3).strip()
+                    r["trade"] = fix_trade(m_05_init.group(3).strip())
                     row_changed = True
                 elif m_05_abbr:
                     r["surname"] = m_05_abbr.group(1).strip()
                     f_tok = m_05_abbr.group(2).strip()
                     f_map = {"Rbt.": "Robert", "Alfd.": "Alfred", "Danl.": "Daniel", "Fred.": "Frederick", "Arth.": "Arthur", "Herb.": "Herbert", "Walt.": "Walter"}
                     r["forename"] = f_map.get(f_tok, FORENAME_ABBREV_MAP.get(f_tok.rstrip(".").lower(), f_tok))
-                    r["trade"] = m_05_abbr.group(3).strip()
+                    r["trade"] = fix_trade(m_05_abbr.group(3).strip())
                     row_changed = True
                 elif sur_05 == "House void":
                     r["surname"], r["trade"] = "", "Void"
@@ -2848,10 +2874,83 @@ def process_csv(
             elif tr_05 == "master (See Local Information)":
                 r["trade"] = "Master"
                 row_changed = True
-            elif tr_05 in {"Redcliffe", "Holly hill", "Wilton"}:
+            elif tr_05 in {"Redcliffe", "Holly hill", "Wilton", "Craiglea", "Cardynhm", "St, Issells", "St. Cleara", "St. Athans", "Mt. View", "Dalehurst", "Kelmscott", "Ivy dale", "1 St. Marks View", "2 St. Marks View", "1 St. Ia vil"}:
+                h_map = {"Cardynhm": "Cardynham", "St, Issells": "St. Issells", "St. Cleara": "St. Clears", "Mt. View": "Mount View", "Ivy dale": "Ivydale", "1 St. Ia vil": "1 St. Ia Villa", "Holly hill": "Holly Hill"}
                 if not (r.get("building_name") or "").strip():
-                    r["building_name"] = tr_05.title()
+                    r["building_name"] = h_map.get(tr_05, tr_05)
                 r["trade"] = ""
+                row_changed = True
+            elif tr_05 == "B.A. Shireland":
+                sur_cur = (r.get("surname") or "").strip()
+                if sur_cur and "b.a." not in sur_cur.lower():
+                    r["surname"] = f"{sur_cur}, B.A."
+                if not (r.get("building_name") or "").strip():
+                    r["building_name"] = "Shireland"
+                r["trade"] = ""
+                row_changed = True
+            elif tr_05 == "G.p.o. Ingleside":
+                if not (r.get("building_name") or "").strip():
+                    r["building_name"] = "Ingleside"
+                r["trade"] = "G.P.O."
+                row_changed = True
+            elif tr_05 == "H. Davies, Ltd., proptrs.":
+                r["surname"] = f"{r.get('surname', '').strip()} H. Davies, Ltd.".strip()
+                r["trade"] = "Proprietors"
+                row_changed = True
+            elif tr_05 == "Brewer & Co. auctnrs":
+                r["surname"] = f"{r.get('surname', '').strip()} Brewer & Co.".strip()
+                r["trade"] = "Auctioneers"
+                row_changed = True
+            elif tr_05 == "Hancock & Co., Ltd.":
+                r["surname"] = f"{r.get('surname', '').strip()} Hancock & Co., Ltd.".strip()
+                r["trade"] = ""
+                row_changed = True
+            elif tr_05 == "Stanton& Parnall, solicitors":
+                r["surname"] = f"{r.get('surname', '').strip()} Stanton & Parnall".strip()
+                r["trade"] = "Solicitors"
+                row_changed = True
+            elif tr_05 == "Newport, Ltd., corn merchants & condiment Manufacturers":
+                r["trade"] = "Corn Merchants & Condiment Manufacturers"
+                row_changed = True
+            elif tr_05 == "builder & McMullen, Miss House grcr":
+                r["surname"] = "McMullen Alex & Miss McMullen"
+                r["trade"] = "Builder & Grocer"
+                row_changed = True
+            elif tr_05 == "corn Dealers. S. Vincent, manager":
+                r["surname"] = "Newcombe Bros. (S. Vincent, manager)"
+                r["trade"] = "Corn Dealers"
+                row_changed = True
+            elif tr_05 == "Manchester" and "mantle manufactrs" in (r.get("surname") or "").lower():
+                r["surname"] = "Burgess T. R. & Co."
+                r["trade"] = "Mantle Manufacturers & Manchester Warehousemen"
+                row_changed = True
+            elif tr_05 == "Son, & Brown, civil engineers, architects surveyors, etc.":
+                r["surname"] = "Kirby, Son & Brown"
+                r["trade"] = "Civil Engineers, Architects & Surveyors"
+                row_changed = True
+            elif tr_05 == "J. Georgia" and (r.get("surname") or "").strip() == "Broadhouse":
+                r["forename"] = "Thos. J."
+                if not (r.get("building_name") or "").strip():
+                    r["building_name"] = "Georgia"
+                r["trade"] = ""
+                row_changed = True
+            elif tr_05 == "registrar births and deaths":
+                r["trade"] = "Registrar of Births and Deaths"
+                row_changed = True
+            elif tr_05 == "M.O., S.P., A. & I.":
+                r["trade"] = "Post Office"
+                row_changed = True
+            elif tr_05 == "malthouse Wilkinson Cottage R. maltster":
+                r["surname"] = "Phillips & Sons (R. Wilkinson, maltster)"
+                if not (r.get("building_name") or "").strip():
+                    r["building_name"] = "Malthouse"
+                r["trade"] = "Maltsters"
+                row_changed = True
+            elif tr_05 == "colliery proprietor Payne Thomas, foreman":
+                r["surname"] = "T. G. Cartwright (Thomas Payne, foreman)"
+                if not (r.get("building_name") or "").strip():
+                    r["building_name"] = "Waterloo Wharf"
+                r["trade"] = "Colliery Proprietor"
                 row_changed = True
             elif tr_05 in {"Carpenter, Wenvoe", "clerk, Belmont", "solicitor, Dilston", "surgeon, Parkfield", "fitter, Heathfield", "clerk, Ermwood"}:
                 t_part, h_part = [x.strip() for x in tr_05.split(",", 1)]

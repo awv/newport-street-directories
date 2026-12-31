@@ -111,7 +111,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Adelaide Street,9,,Francis,William,Fitter,newportpast_html
 1946,Adelaide Street,11,,Bayliss,Miss Clara,,newportpast_html
 1946,Adelaide Street,13,,Mills,Bernard R.,G.W.R.,newportpast_html
-1946,Adelaide Street,15,,Purnell,Frank,bottlemkr,newportpast_html
+1946,Adelaide Street,15,,Purnell,Frank,Bottlemaker,newportpast_html
 1946,Adelaide Street,17,,Sullivan,M. J.,dealer,newportpast_html
 1946,Adelaide Street,19,,Ridout,Mrs. Louisa,,newportpast_html
 1946,Adelaide Street,21,,Graham,Wm.,evaporator,newportpast_html
@@ -3627,7 +3627,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Brynderwen Grove,7,,Mellors,F.,"master mariner, Huntresa",newportpast_html
 1946,Brynderwen Grove,9,,Probert,T. H.,"butcher, Newlands",newportpast_html
 1946,Brynderwen Grove,,Wyndcliffe,Brooks,W. C. H.,decorator,newportpast_html
-1946,Brynderwen Grove,,,Reed,Mrs. Lydia,St. Athans,newportpast_html
+1946,Brynderwen Grove,,St. Athans,Reed,Mrs. Lydia,,newportpast_html
 1946,Brynderwen Grove,12,,Brooks,G. E.,"decorator, The Ruby",newportpast_html
 1946,Brynderwen Grove,10,,Void,,,newportpast_html
 1946,Brynderwen Grove,8,,Baptie,Jno.,Docker,newportpast_html
@@ -4017,7 +4017,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Bryngwyn Road,,,Evans,Miss A. M. L.,,newportpast_html
 1946,Bryngwyn Road,16,,Strong Herb. J.. Wembly,,,newportpast_html
 1946,Bryngwyn Road,14,,Williams,Mrs. P.,,newportpast_html
-1946,Bryngwyn Road,12,,Cobley,Leslie,draughtsmn,newportpast_html
+1946,Bryngwyn Road,12,,Cobley,Leslie,Draughtsman,newportpast_html
 1946,Bryngwyn Road,,,Withers,Mrs. Alice Kate,,newportpast_html
 1946,Bryngwyn Road,10,,Halvorsen,Jno,,newportpast_html
 1946,Bryngwyn Road,8,,Williams,J. H.,Brookfield,newportpast_html
@@ -4334,7 +4334,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Caerau Crescent,12,,MacDonald Gordon,,,newportpast_html
 1946,Caerau Crescent,,,Cleaver,Miss E.,,newportpast_html
 1946,Caerau Crescent,,,Lawrence,Miss Edith E.,,newportpast_html
-1946,Caerau Crescent,13,,Baddeley,Harry W.,Mt. View,newportpast_html
+1946,Caerau Crescent,13,Mount View,Baddeley,Harry W.,,newportpast_html
 1946,Caerau Crescent,14,Dolgelly,Glover,E. P.,high school master,newportpast_html
 1946,Caerau Park,,,Stow-hill (right hand) opposite Stow-park,,,newportpast_html
 1946,Caerau Road,,,Clytha-park-road to Stow-hill,,,newportpast_html
@@ -6726,7 +6726,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Chepstow Road,362,,Allen,,,newportpast_html
 1946,Chepstow Road,360,,Mills,W. G.,outfitter,newportpast_html
 1946,Chepstow Road,356 - 358,,Brace,R. J.,"wireless, cycles and prams",newportpast_html
-1946,Chepstow Road,,,Tolley,F. A.,warehsemn,newportpast_html
+1946,Chepstow Road,,,Tolley,F. A.,Warehouseman,newportpast_html
 1946,Chepstow Road,,,here is Blenheim Road,,,newportpast_html
 1946,Chepstow Road,354,,Homfray,Fredk,Bus Driver,newportpast_html
 1946,Chepstow Road,352,,Woods,Chas.,Boot Maker,newportpast_html
@@ -6773,7 +6773,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Chepstow Road,278,,Brook,Mrs. M.,,newportpast_html
 1946,Chepstow Road,,,Thomas,Mrs.,,newportpast_html
 1946,Chepstow Road,276,,Collins,Mrs. A. L.,Grocer,newportpast_html
-1946,Chepstow Road,274,,Attewell,Clinton,butchr,newportpast_html
+1946,Chepstow Road,274,,Attewell,Clinton,Butcher,newportpast_html
 1946,Chepstow Road,272,,Elite Hairdressing saloon,,,newportpast_html
 1946,Chepstow Road,,,Ryan,E.,,newportpast_html
 1946,Chepstow Road,,,Martin,Frank,Baker,newportpast_html
@@ -9682,7 +9682,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Corporation Road,240,,Bartlett,Harry,Greengrocer,newportpast_html
 1946,Corporation Road,,,Screen,John,Ironworker,newportpast_html
 1946,Corporation Road,238,,Garrett,Mrs. Hilda May,tobacconist and conf,newportpast_html
-1946,Corporation Road,236,,Round,Abraham,butchr,newportpast_html
+1946,Corporation Road,236,,Round,Abraham,Butcher,newportpast_html
 1946,Corporation Road,,,Savigar,F.,,newportpast_html
 1946,Corporation Road,234,,Thompson,,,newportpast_html
 1946,Corporation Road,232,,Shelley Geo. Ltd.,,Chemists,newportpast_html
@@ -13766,12 +13766,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Gibbs Road,19,,Johns,Mrs. E. G.,,newportpast_html
 1946,Gibbs Road,21,,Shaw,G.,St. Neots,newportpast_html
 1946,Gibbs Road,23,The Merlins,Llewellyn,Thomas,,newportpast_html
-1946,Gibbs Road,25,,Walker,Harry,St. Athans,newportpast_html
+1946,Gibbs Road,25,St. Athans,Walker,Harry,,newportpast_html
 1946,Gibbs Road,27,Jesmond Dene,Robb,Hay G.,electrician,newportpast_html
 1946,Gibbs Road,29,,Jury,Francis G.,Iv y Dene,newportpast_html
 1946,Gibbs Road,31,Mount View,Walters,R. R.,,newportpast_html
 1946,Gibbs Road,33,,Hall,A. Bernard,publicity agent,newportpast_html
-1946,Gibbs Road,35,,Steer,Mrs. Laura L.,Dalehurst,newportpast_html
+1946,Gibbs Road,35,Dalehurst,Steer,Mrs. Laura L.,,newportpast_html
 1946,Gibbs Road,37,,McGwyer Patrick,,Hillcrest,newportpast_html
 1946,Gibbs Road,39,South View,Leslie,Wm. Jas.,,newportpast_html
 1946,Gibbs Road,41,,Dodd,Mrs. C.,Rothesay,newportpast_html
@@ -17334,7 +17334,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Lime Street,4,,Yeubrey,Alfred,Ironworker,newportpast_html
 1946,Lime Street,2,,Whitfield,Jas. Peter,labr,newportpast_html
 1946,Linden Road,,,Somerton Garden Estate off Somerton-road,,,newportpast_html
-1946,Linden Road,1,,Jenkins,Ferdk. A.,butchr,newportpast_html
+1946,Linden Road,1,,Jenkins,Ferdk. A.,Butcher,newportpast_html
 1946,Linden Road,3,,Wangler,Mrs. Lilian,,newportpast_html
 1946,Linden Road,5,Brelade,Stewart,Mrs. K. L.,,newportpast_html
 1946,Linden Road,7,Plemont,Hill,Cyril Norman,Clerk,newportpast_html
@@ -19184,7 +19184,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Malpas (main) Road,7,,Jones,E. W.,,newportpast_html
 1946,Malpas (main) Road,6,,Campbell,Mrs. F.,,newportpast_html
 1946,Malpas (main) Road,5,,Larsen,T. E.,General Shop,newportpast_html
-1946,Malpas (main) Road,4,,Blackwell,Reg. W.,butchr,newportpast_html
+1946,Malpas (main) Road,4,,Blackwell,Reg. W.,Butcher,newportpast_html
 1946,Malpas (main) Road,3,,Tuplin,Mrs. R. W.,,newportpast_html
 1946,Malpas (main) Road,2,,Lewis,Mrs. H. J.,,newportpast_html
 1946,Malpas (main) Road,1,,Hallett,F. E.,works messenger,newportpast_html
@@ -22003,7 +22003,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Pentonville,9,,Station house,,,newportpast_html
 1946,Pentonville,,,here is Queen's Hill,,,newportpast_html
 1946,Pentonville,10,,Smith,T. J.,hairdresser and newsagent,newportpast_html
-1946,Pentonville,,,Gilbert,Mrs.,wardrobe dlr,newportpast_html
+1946,Pentonville,,,Gilbert,Mrs.,Wardrobe Dealer,newportpast_html
 1946,Pentonville,11,,Gray,E.,Greengrocer,newportpast_html
 1946,Pentonville,12,,Thomas,Geo. P.,,newportpast_html
 1946,Pentonville,,,Lewis,Mrs. Sarah,,newportpast_html
@@ -27298,7 +27298,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Walmer Road,,,Ford,John Henry,draulic repr,newportpast_html
 1946,Walmer Road,17,,Craddick,H.,Ironworker,newportpast_html
 1946,Walmer Road,19,,Wilkinson,A.,Carpenter,newportpast_html
-1946,Walmer Road,21,,Duckham W . H. B.,,butchr,newportpast_html
+1946,Walmer Road,21,,Duckham W . H. B.,,Butcher,newportpast_html
 1946,Walmer Road,23,,Evans,Rhys,,newportpast_html
 1946,Walmer Road,25,,Passmore,Mrs. G. J.,,newportpast_html
 1946,Walmer Road,27,,Burling,A. J.,lorry dvr,newportpast_html
@@ -27339,7 +27339,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Walmer Road,4,,Broome,C. H.,seaman,newportpast_html
 1946,Walmer Road,2,,Baldwin,Victor,crane dvr,newportpast_html
 1946,Walmer Road,,,Bush,Mrs. V.,"L.L.C.M., A.L.C.M.",newportpast_html
-1946,Walsall Street,2,,Owen,Geo. Albert,butchr,newportpast_html
+1946,Walsall Street,2,,Owen,Geo. Albert,Butcher,newportpast_html
 1946,Walsall Street,4,,Mincher J. Chas. ironwker,,,newportpast_html
 1946,Walsall Street,6,,Russell,Wm.,Ironworker,newportpast_html
 1946,Walsall Street,8,,Skoll,Leslie,G.W.R.,newportpast_html
@@ -28382,7 +28382,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1946,Woodland Park Road,5,,Sparkes,R. C.,,newportpast_html
 1946,Woodland Road,1,,"Armstead G.W.,leathr mer.",,Wilbury,newportpast_html
 1946,Woodland Road,2,,R.A.F.,,,newportpast_html
-1946,Woodland Road,3,,Jackson,Arthur E.,butchr,newportpast_html
+1946,Woodland Road,3,,Jackson,Arthur E.,Butcher,newportpast_html
 1946,Woodland Road,4,Coedpant,Keene,Miss,,newportpast_html
 1946,Woodland Road,5,Alltwen,Oakey,Arthur E.,Draper,newportpast_html
 1946,Woodland Road,6,,Page,Miss A. K. M.,Summerhill,newportpast_html
