@@ -233,7 +233,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Albert Avenue,3,,Pearcey,R.,Carpenter & Joiner,newportpast_html
 1905,Albert Avenue,4,,Wiggett,Thomas carptr,,newportpast_html
 1905,Albert Avenue,5,,Swift,Tom,cabman,newportpast_html
-1905,Albert Avenue,6,,Gatehouse,W. V.,conductr,newportpast_html
+1905,Albert Avenue,6,,Gatehouse,W. V.,Conductor,newportpast_html
 1905,Albert Avenue,7,,Carter,Thomas,guard,newportpast_html
 1905,Albert Avenue,8,,Griffiths,Mrs. Florence,,newportpast_html
 1905,Albert Avenue,9,,Pitt,William Rd. bricklayer,,newportpast_html
@@ -1096,7 +1096,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Baneswell,17,,Coulson,Mrs. J. watchmkr,,newportpast_html
 1905,Baneswell,18,,Perry,Henry umbrella makr,,newportpast_html
 1905,Baneswell,19,,Dight,H.,bookbinder,newportpast_html
-1905,Baneswell,20,,Watson & Son,,bootmkrs,newportpast_html
+1905,Baneswell,20,,Watson & Son,,Bootmakers,newportpast_html
 1905,Baneswell,,,See Victoria square.,,,newportpast_html
 1905,Baneswell Road,1,,Dawson A. W. Ltd. printers,,,newportpast_html
 1905,Baneswell Road,2,,Wellsteed,Thomas purveyor,,newportpast_html
@@ -1120,7 +1120,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Baneswell Road,17,,Coulson,Mrs. J. watchmkr,,newportpast_html
 1905,Baneswell Road,18,,Perry,Henry umbrella makr,,newportpast_html
 1905,Baneswell Road,19,,Dight,H.,bookbinder,newportpast_html
-1905,Baneswell Road,20,,Watson & Son,,bootmkrs,newportpast_html
+1905,Baneswell Road,20,,Watson & Son,,Bootmakers,newportpast_html
 1905,Baneswell Square,,,See Victoria square.,,,newportpast_html
 1905,Bank Chambers,,,See 85 Bridge street.,,,newportpast_html
 1905,Bank Chambers,,,See 24 Commercial street.,,,newportpast_html
@@ -1171,7 +1171,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Barrack Hill,15,,Farmer A.W. 2 Glen view,,,newportpast_html
 1905,Barrack Hill,17,,Collier,Frank J. builder,,newportpast_html
 1905,Barrack Hill,19,,Collier,W. C. The Waldens,,newportpast_html
-1905,Barrack Hill,21,,Oliver,W. H.,Highfield,newportpast_html
+1905,Barrack Hill,21,Highfield,Oliver,W. H.,,newportpast_html
 1905,Barrack Hill,23,,Cullimore,Henry decorator,,newportpast_html
 1905,Barrack Hill,25,,Saunders,Thomas,Mason,newportpast_html
 1905,Barrack Hill,27,,Garland,Edwin,bottler,newportpast_html
@@ -1257,7 +1257,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bassalleg Road,10,,Johnson,Vernon N.,,newportpast_html
 1905,Bassalleg Road,12,,Warren,A. A.,,newportpast_html
 1905,Bassalleg Road,14,Wentwood,Pullin,Thomas,,newportpast_html
-1905,Bassalleg Road,16,,Skinner,George D.,St. Kilda,newportpast_html
+1905,Bassalleg Road,16,St. Kilda,Skinner,George D.,,newportpast_html
 1905,Bassalleg Road,18,,Dix,Percy C.,,newportpast_html
 1905,Bassalleg Road,20,,OSullivan J.,,St. Albans,newportpast_html
 1905,Bassalleg Road,22,Ribbesford,Greenhouse,W.,,newportpast_html
@@ -1359,9 +1359,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bedford Road,,Hellon,Littlefield,James,,newportpast_html
 1905,Bedford Road,,Clifford House,Budding,W. H.,,newportpast_html
 1905,Bedford Road,,Avon,Weare,George,,newportpast_html
-1905,Bedford Road,,,Powell,Tom,Marsden,newportpast_html
+1905,Bedford Road,,Marsden,Powell,Tom,,newportpast_html
 1905,Bedford Road,,Cinderford,Price,Thomas,,newportpast_html
-1905,Bedford Road,,,Macnab,Robert,Sydenham,newportpast_html
+1905,Bedford Road,,Sydenham,Macnab,Robert,,newportpast_html
 1905,Bedford Road,,,John,W. M.,Kimberley,newportpast_html
 1905,Bedford Road,,,Anderson,E. A.,Durban,newportpast_html
 1905,Bedford Road,,,Langmaid,W. J.,Appleby,newportpast_html
@@ -1468,7 +1468,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bishton Street,7,,Codling,Walter,Police,newportpast_html
 1905,Bishton Street,9,,Mogford,William furnaceman,,newportpast_html
 1905,Bishton Street,11,,Hill,Joseph,Ironworker,newportpast_html
-1905,Bishton Street,13,,Martin,Sydney,ironwrkr,newportpast_html
+1905,Bishton Street,13,,Martin,Sydney,Ironworker,newportpast_html
 1905,Bishton Street,15,,Hawksley,James,Painter,newportpast_html
 1905,Bishton Street,17,,Popplewell,T. W.,Ironworker,newportpast_html
 1905,Bishton Street,19,,Whittle,George H. ironwrkr,,newportpast_html
@@ -1505,7 +1505,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bishton Street,68,,Davies,John,joiner,newportpast_html
 1905,Bishton Street,66,,Bryant,John,Ironworker,newportpast_html
 1905,Bishton Street,64,,Ballack,Joseph H. sampler,,newportpast_html
-1905,Bishton Street,62,,Venables,Enoh,ironwrkr,newportpast_html
+1905,Bishton Street,62,,Venables,Enoh,Ironworker,newportpast_html
 1905,Bishton Street,60,,Westwood,Mrs. Elizabeth,,newportpast_html
 1905,Bishton Street,58,,Williams,Arthur,Clerk,newportpast_html
 1905,Bishton Street,56,,Williams Fdk. H. postmn,,,newportpast_html
@@ -1678,7 +1678,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bolton Road,16,Fern Cottage,Stoker,Fdk.,,newportpast_html
 1905,Bolton Road,17,Vine Cottage,Nicol,Adam,,newportpast_html
 1905,Bolton Road,18,Alltwen,Rawlings,Frederick,,newportpast_html
-1905,Bolton Road,19,,Rees,Daniel,Penrhyn,newportpast_html
+1905,Bolton Road,19,Penrhyn,Rees,Daniel,,newportpast_html
 1905,Bolton Road,20,Forth House,Lewis,William H.,,newportpast_html
 1905,Bolton Road,21,Elmsdale,Evans,Robert,,newportpast_html
 1905,Bolton Street,3,,James,John F. carpenter,,newportpast_html
@@ -1891,7 +1891,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bristol Street,38,,Kelynack,T. H.,Cabinet Maker,newportpast_html
 1905,Bristol Street,39,,Jenkins,James,Mason,newportpast_html
 1905,Bristol Street,40,,Pocock,William,F. painter,newportpast_html
-1905,Bristol Street,42,,Knapman,T.,gen. haulier,newportpast_html
+1905,Bristol Street,42,,Knapman,T.,General Haulier,newportpast_html
 1905,Bristol Street,,,Newport,George,shop,newportpast_html
 1905,Bristol Street,43,,Hodges,Jonathan,foremn,newportpast_html
 1905,Bristol Street,44,,Bennett,Miss Elizabeth,,newportpast_html
@@ -1942,7 +1942,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Broseley Terrace,,,See Fair Oak avenue.,,,newportpast_html
 1905,Brynderwen Road,1,,Oates,Alfred,,newportpast_html
 1905,Brynderwen Road,2,,Tweedy,Arthur Britton,,newportpast_html
-1905,Brynderwen Road,3,,Portnell,F. S.,Pentwyn,newportpast_html
+1905,Brynderwen Road,3,Pentwyn,Portnell,F. S.,,newportpast_html
 1905,Brynderwen Road,4,Vaindre,Roberts,R. S.,,newportpast_html
 1905,Brynderwen Road,5,,Fry,Frank W.,Pen y dre,newportpast_html
 1905,Brynderwen Road,6,Pen y Lan,Firbank,Joseph,,newportpast_html
@@ -2008,7 +2008,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Bryngwyn Road,4,Downfield,Pillinger,H. J.,,newportpast_html
 1905,Bryngwyn Road,6,Arbaland,Quarm,Mrs. M.,,newportpast_html
 1905,Bryngwyn Road,,,Harries,J.,,newportpast_html
-1905,Bryngwyn Road,8,,Taylor,George T.,Brookfield,newportpast_html
+1905,Bryngwyn Road,8,Brookfield,Taylor,George T.,,newportpast_html
 1905,Bryngwyn Road,10,St. Helier,Saunders,Fk.,,newportpast_html
 1905,Bryngwyn Road,12,Gwyniryn,"Phillips, J.P.",T.,,newportpast_html
 1905,Bryngwyn Road,14,Caerews,Browne,W. Guy,,newportpast_html
@@ -2090,7 +2090,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerau Road,17,,Stringa,Peter,h.m.C.,newportpast_html
 1905,Caerau Road,18,,Cullimore,Mrs.,,newportpast_html
 1905,Caerau Road,19,,Fontaine,Miss,,newportpast_html
-1905,Caerau Road,20,,Harry & Wood,,the Misses,newportpast_html
+1905,Caerau Road,20,,Harry & Wood,The Misses,,newportpast_html
 1905,Caerau Road,21,,Davies,John,Cabinet Maker,newportpast_html
 1905,Caerau Road,22,,Coombs,T.,Baker,newportpast_html
 1905,Caerau Road,23,,Evans,William,Gardener,newportpast_html
@@ -2118,7 +2118,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerau Road,44,Carlton House,Cambridge,Henry,,newportpast_html
 1905,Caerau Road,45,Linda vista,White,G. W.,,newportpast_html
 1905,Caerau Road,46,Caerau,Young,John H.,,newportpast_html
-1905,Caerau Road,47,,Lewis,Daniel,Pentwyn,newportpast_html
+1905,Caerau Road,47,Pentwyn,Lewis,Daniel,,newportpast_html
 1905,Caerau Road,48,,Hazell,T. H.,Ebor ville,newportpast_html
 1905,Caerau Road,49,,Holliday,Samuel,H.M. inspt,newportpast_html
 1905,Caerau Road,50,Leura,Gwatkin,James P.,,newportpast_html
@@ -2151,7 +2151,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerau Road,76,Ashley Villa,Jones,William,,newportpast_html
 1905,Caerau Road,77,Highbury Villa,Marshall,T.,,newportpast_html
 1905,Caerau Road,78,Brinley House,Jones,T. J.,,newportpast_html
-1905,Caerau Road,79,,Phillips,Edgar,Hillside,newportpast_html
+1905,Caerau Road,79,Hillside,Phillips,Edgar,,newportpast_html
 1905,Caerau Road,80,Park House,Williams,Robert J.,,newportpast_html
 1905,Caerau Road,,,Williams,Miss L. M.,,newportpast_html
 1905,Caerleon Road,1,,White,Henry James,Grocer,newportpast_html
@@ -2191,7 +2191,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerleon Road,,,Poynton,Mrs. S. G. music teacher,,newportpast_html
 1905,Caerleon Road,,,Fry,Miss F. E. art teacher,,newportpast_html
 1905,Caerleon Road,75,,Linton,W. A.,Ambleside,newportpast_html
-1905,Caerleon Road,77,,Trevorrow,W. L.,Ellerslie,newportpast_html
+1905,Caerleon Road,77,Ellerslie,Trevorrow,W. L.,,newportpast_html
 1905,Caerleon Road,79,,Davis,Eleazer,,newportpast_html
 1905,Caerleon Road,81,Troy Villa,Nicholl,G. B. T.,,newportpast_html
 1905,Caerleon Road,,,Checkley,E.,motor expert,newportpast_html
@@ -2208,7 +2208,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerleon Road,103,,Whitehead,William,,newportpast_html
 1905,Caerleon Road,105,,Brynteify void,,,newportpast_html
 1905,Caerleon Road,,,lo7 Tarrant Fred.,,Lynwood,newportpast_html
-1905,Caerleon Road,109,,Bragg,Fred. G.,Sherwood,newportpast_html
+1905,Caerleon Road,109,Sherwood,Bragg,Fred. G.,,newportpast_html
 1905,Caerleon Road,111,,Angell,Thomas grocer,,newportpast_html
 1905,Caerleon Road,113,,Caddick,John,,newportpast_html
 1905,Caerleon Road,115,,Carter,Arthur,,newportpast_html
@@ -2287,7 +2287,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerleon Road,251,,White,Frank,Grocer,newportpast_html
 1905,Caerleon Road,253,,Cumming Dd. engineer,,,newportpast_html
 1905,Caerleon Road,,,Cope,C.,Grocer,newportpast_html
-1905,Caerleon Road,255,,Haines,T. A.,Ellesmere,newportpast_html
+1905,Caerleon Road,255,Ellesmere,Haines,T. A.,,newportpast_html
 1905,Caerleon Road,257,Lavender House,Pedlar,Arth.,,newportpast_html
 1905,Caerleon Road,259,Jesmond House,Wescombe,T.,,newportpast_html
 1905,Caerleon Road,261,,Bratt,Ernest E.,Woodvil,newportpast_html
@@ -2425,7 +2425,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Caerleon Road,176,Rangemore,Berridge,W. A.,,newportpast_html
 1905,Caerleon Road,174,,Durham,Mrs. Susan Ann,,newportpast_html
 1905,Caerleon Road,,,Wesley,Church,,newportpast_html
-1905,Caerleon Road,172,,Phillips,A. J.,Preswylfa,newportpast_html
+1905,Caerleon Road,172,Preswylfa,Phillips,A. J.,,newportpast_html
 1905,Caerleon Road,170,Lauriston,Christopher,David,,newportpast_html
 1905,Caerleon Road,168,Rosa Villa,Moore,J. B.,,newportpast_html
 1905,Caerleon Road,166,,Cheyne,John,,newportpast_html
@@ -2861,7 +2861,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Cardiff Road,18,,Laurie,L. G.,Engineer,newportpast_html
 1905,Cardiff Road,19,,"Paton, M.D.",R. J.,physician,newportpast_html
 1905,Cardiff Road,20,Ener glen,Naish,William,,newportpast_html
-1905,Cardiff Road,21,,Rees,J. De.,Glentworth,newportpast_html
+1905,Cardiff Road,21,Glentworth,Rees,J. De.,,newportpast_html
 1905,Cardiff Road,,,entrance to Clytha square.,,,newportpast_html
 1905,Cardiff Road,22,Bromley House,Oliver,George,,newportpast_html
 1905,Cardiff Road,23,The Grange,Parfitt,R.,,newportpast_html
@@ -2911,7 +2911,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Carlisle Street,10,,Tyas,Thomas H.,Hazeldene,newportpast_html
 1905,Carlisle Street,11,,Rees,Lodwick M.,,newportpast_html
 1905,Carlisle Street,12,Wyndecliffe,Garrett J.E.,,,newportpast_html
-1905,Carlisle Street,13,,Pring,H. W.,Claremont,newportpast_html
+1905,Carlisle Street,13,Claremont,Pring,H. W.,,newportpast_html
 1905,Carlton Chambers,,,See No. 43 High street.,,,newportpast_html
 1905,Caroline Street,1,,Keighley,Mrs. C.,,newportpast_html
 1905,Caroline Street,2,,Hughes,Thomas Boatman,,newportpast_html
@@ -3152,7 +3152,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Chepstow Road,171,,Sayer,John,Commercial Agent,newportpast_html
 1905,Chepstow Road,173,Glynmeddwg,Kenvyn,G. J.,,newportpast_html
 1905,Chepstow Road,175,,Patterson,Miss,Drayton House Collegiate Schl.,newportpast_html
-1905,Chepstow Road,177,Maindee Lawn School,Pearce & James,,Misses,newportpast_html
+1905,Chepstow Road,177,Maindee Lawn School,Pearce & James,Misses,,newportpast_html
 1905,Chepstow Road,,Kensington House,Saunders,S. R.,Tailor,newportpast_html
 1905,Chepstow Road,,,Parfitt,Mrs. E.,Hazeldene,newportpast_html
 1905,Chepstow Road,,,Brooke,George,,newportpast_html
@@ -3190,7 +3190,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Chepstow Road,,Edenville,Pride,Miss J.,,newportpast_html
 1905,Chepstow Road,,Lawrenceville,Edelin,Emile,,newportpast_html
 1905,Chepstow Road,,Instow Villa,Pugsley,James,,newportpast_html
-1905,Chepstow Road,,,James,Mrs. N.,Westfield,newportpast_html
+1905,Chepstow Road,,Westfield,James,Mrs. N.,,newportpast_html
 1905,Chepstow Road,,Medway Villa,Evans,David,,newportpast_html
 1905,Chepstow Road,,The Firs,Collett,James,,newportpast_html
 1905,Chepstow Road,,,Tasker,Mrs. L.,Ravenswood,newportpast_html
@@ -3198,7 +3198,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Chepstow Road,,,Clarke,Henry,"mas. mar., Heathfield",newportpast_html
 1905,Chepstow Road,,Pursefield,Smith,Sydney,,newportpast_html
 1905,Chepstow Road,,Eastbrook,Magness,William,,newportpast_html
-1905,Chepstow Road,,,Beech,Henry A.,Wenvoe,newportpast_html
+1905,Chepstow Road,,Wenvoe,Beech,Henry A.,,newportpast_html
 1905,Chepstow Road,,Daylesford,Parfitt,Dyson,,newportpast_html
 1905,Chepstow Road,,Glyndwr,Griffiths,Mrs. L.,,newportpast_html
 1905,Chepstow Road,,Oakleigh,Dimmack,Richard,,newportpast_html
@@ -3253,7 +3253,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Chepstow Road,,Clyro,Case,W. T.,Builder,newportpast_html
 1905,Chepstow Road,,,,,Void,newportpast_html
 1905,Chepstow Road,,,Vacant sites,,,newportpast_html
-1905,Chepstow Road,,,Strang,William auditor,Pentwyn,newportpast_html
+1905,Chepstow Road,,Pentwyn,Strang,William auditor,,newportpast_html
 1905,Chepstow Road,,Trosnant,Benallack,A. B.,Superintendent Refuge Insurance Co.,newportpast_html
 1905,Chepstow Road,,,Evans,Mrs. Clara,Trevethin,newportpast_html
 1905,Chepstow Road,,,Houses building,,,newportpast_html
@@ -3266,7 +3266,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Chepstow Road,234,Dieudonne,Gibbs,Mrs. J.,,newportpast_html
 1905,Chepstow Road,232,,Graves,F.,Ashby,newportpast_html
 1905,Chepstow Road,230,Grove House,James,Thomas,,newportpast_html
-1905,Chepstow Road,228,,Roach,Mrs. M.E.,Melrose,newportpast_html
+1905,Chepstow Road,228,Melrose,Roach,Mrs. M.E.,,newportpast_html
 1905,Chepstow Road,226,,Parsons,Miss E.,,newportpast_html
 1905,Chepstow Road,224,Piermont House,Phillips,W. W.,,newportpast_html
 1905,Chepstow Road,222,,Jones,Thomas Adolph,,newportpast_html
@@ -3384,7 +3384,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Chepstow Road,36,Cedar Villa,Gregory,Miss,,newportpast_html
 1905,Chepstow Road,34,East Lynne,Richards,F. J.,,newportpast_html
 1905,Chepstow Road,32,,Ivins,Henry,Belmont,newportpast_html
-1905,Chepstow Road,30,,Williams,John,Claremont,newportpast_html
+1905,Chepstow Road,30,Claremont,Williams,John,,newportpast_html
 1905,Chepstow Road,28,,Linton villa,,Void,newportpast_html
 1905,Chepstow Road,26,Arundel Villa,Cossham,J. G.,,newportpast_html
 1905,Chepstow Road,24,Curson Villa,Sutherland,A.,,newportpast_html
@@ -3632,7 +3632,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Clarence Place,28,,Hallett,F. E.,Hairdresser,newportpast_html
 1905,Clarence Place,29,,Mogford,J. E.,Pork Butcher,newportpast_html
 1905,Clarence Place,30,Ivy Bush,Hill,Edward,,newportpast_html
-1905,Clarence Place,31,,John,J.,shoeing & gen smith,newportpast_html
+1905,Clarence Place,31,,John,J.,shoeing & General smith,newportpast_html
 1905,Clarence Place,32,,Spiers,Oyster Bar,,newportpast_html
 1905,Clarence Place,33,,Gwatkin & Son,,coach builders & wheelwrights,newportpast_html
 1905,Clarence Place,34,,Williams & Son,J.,monumental masons,newportpast_html
@@ -3804,7 +3804,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Clytha Park Road,21,St. Mary's Lodge,"Watson, J.P.",Thomas E.,,newportpast_html
 1905,Clytha Park Road,22,The Retreat,Minifie,Rev. William Charles,D.D.,newportpast_html
 1905,Clytha Park Road,23,Fernside,Fisher,Frederick,,newportpast_html
-1905,Clytha Park Road,24,,Ellis,Miss E.,Ivybank,newportpast_html
+1905,Clytha Park Road,24,Ivybank,Ellis,Miss E.,,newportpast_html
 1905,Clytha Park Road,25,Cardigan House,Thomas,A,"G., M.D., J.P.",newportpast_html
 1905,Clytha Park Road,26,Avishays,Baker,W. A.,,newportpast_html
 1905,Clytha Park Road,27,Glynderwen,Coumbe,J. Batten,Surgeon,newportpast_html
@@ -3821,8 +3821,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Clytha Park Road,4,Ty gwyn,Acomb,Leonard,,newportpast_html
 1905,Clytha Park Road,5,,Hitchcox,W.,Broughton,newportpast_html
 1905,Clytha Park Road,6,Oakfield,Graham,W.,J.P.,newportpast_html
-1905,Clytha Park Road,7,,Davies,E. F.,Rosemont,newportpast_html
-1905,Clytha Park Road,8,,Davies,E. H.,Westfield,newportpast_html
+1905,Clytha Park Road,7,Rosemont,Davies,E. F.,,newportpast_html
+1905,Clytha Park Road,8,Westfield,Davies,E. H.,,newportpast_html
 1905,Clytha Park Road,9,Llanarthney,Burpitt F.E.,,,newportpast_html
 1905,Clytha Park Road,10,Parkfield,Wilson,J. Grant,Surgeon,newportpast_html
 1905,Clytha Park Road,11,The Laurels,Perry,Rev C.L,,newportpast_html
@@ -3914,7 +3914,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Coldra Road,56,,Green,Frank,Clerk,newportpast_html
 1905,Coldra Road,67,,Hodge,R. J. Pottinger,,newportpast_html
 1905,Coldra Road,65,,Davies,Edmund,Assistant,newportpast_html
-1905,Coldra Road,63,,Poole,Percival,schoolmstr,newportpast_html
+1905,Coldra Road,63,,Poole,Percival,Schoolmaster,newportpast_html
 1905,Coldra Road,61,,Ellis,Miss M.,Tynemouth,newportpast_html
 1905,Coldra Road,59,Lynmouth,McKenzie J. B.,,,newportpast_html
 1905,Coldra Road,57,,Taylor,W. R.,Engine Fitter,newportpast_html
@@ -4247,7 +4247,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Commercial Street,,,Newport,Umbrella Hospital,,newportpast_html
 1905,Commercial Street,39,,"Prudential Assurance Co., District Office, W. Naish, superintendent, Ltd.",,,newportpast_html
 1905,Commercial Street,,,Williams Jas. & Son,,"Auctioneers, Accountants",newportpast_html
-1905,Commercial Street,40,,"Evans W. E. & Co., Ltd.",,bootmakers,newportpast_html
+1905,Commercial Street,40,,"Evans W. E. & Co., Ltd.",,Bootmakers,newportpast_html
 1905,Commercial Street,41,,Beehive Clothing Stores,,,newportpast_html
 1905,Commercial Street,,,Horlor,Arthur,Police,newportpast_html
 1905,Commercial Street,,,"Lloyds Bank, Limited",,,newportpast_html
@@ -4275,7 +4275,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Commercial Street,59,,Williams M. A. Isca Inn,,,newportpast_html
 1905,Commercial Street,60,,Wellstead,H.,Butcher,newportpast_html
 1905,Commercial Street,61,,Allen,D. P.,Fruiterer,newportpast_html
-1905,Commercial Street,62,,Price,John,Victoria dining rooms,newportpast_html
+1905,Commercial Street,62,,Price,John,Victoria Dining Rooms,newportpast_html
 1905,Commercial Street,63,,Void,,,newportpast_html
 1905,Commercial Street,64,,Edwards,H.,sports & games depot,newportpast_html
 1905,Commercial Street,64A,,Ayliffe & Son,T.,cycle mkrs,newportpast_html
@@ -4340,7 +4340,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Commercial Street,125,,Lovell G. F.& Co. manufacturing confectioners,,,newportpast_html
 1905,Commercial Street,126,,Smith,Mrs. E.,Exchange,newportpast_html
 1905,Commercial Street,127,,Jones,D. Lloyd,chemist,newportpast_html
-1905,Commercial Street,128,,Frost,Edward,wholesale & retail grocer provision merchant & Italian warehouseman,newportpast_html
+1905,Commercial Street,128,,Frost,Edward,Wholesale & Retail Grocer Provision Merchant & Italian Warehouseman,newportpast_html
 1905,Commercial Street,129,,Vaughan & Co.,W. E.,Dyers and Cleaners,newportpast_html
 1905,Commercial Street,,,B. Workmans Assurance Co.,,W. J. Haynes Superintendent,newportpast_html
 1905,Commercial Street,130,,Collins,A.M.,Tobacconist,newportpast_html
@@ -4370,7 +4370,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Commercial Street,147,,"Reynolds & Co., Ltd.",,cabinetmakers,newportpast_html
 1905,Commercial Street,148,Talbot Hotel,Humphreys,David E.,,newportpast_html
 1905,Commercial Street,149 to 151,,"Reynolds & Co., Ltd.",,"Drapers, Milliners, Fancy Warehousemen, and House Furnishers",newportpast_html
-1905,Commercial Street,152,Leicester House,"Evans W. E. & Co., Ltd.",,bootmakers,newportpast_html
+1905,Commercial Street,152,Leicester House,"Evans W. E. & Co., Ltd.",,Bootmakers,newportpast_html
 1905,Commercial Street,153,,Bland & Sons,,pastry cooks & confectioners,newportpast_html
 1905,Commercial Street,154,,Handford,J. P.,shipping & general ironmongr,newportpast_html
 1905,Commercial Street,155,,Davies & Co.,J.E.,"Linens, Carpets, Linoleums & Soft Furnishing Goods",newportpast_html
@@ -4597,7 +4597,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Corporation Road,19,Hazlehurst,Blakemore,Fred.,,newportpast_html
 1905,Corporation Road,21,Troy House,Sutherland,J. J.,,newportpast_html
 1905,Corporation Road,23,Cedar House,Duckham,Frederick,,newportpast_html
-1905,Corporation Road,25,,Richards,John,Marsden,newportpast_html
+1905,Corporation Road,25,Marsden,Richards,John,,newportpast_html
 1905,Corporation Road,27,Mozart House,Nott,Mrs. A.,,newportpast_html
 1905,Corporation Road,29,Melita,Cryer,Edward,,newportpast_html
 1905,Corporation Road,31,,Keith,Andrew,Ashley,newportpast_html
@@ -4607,7 +4607,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Corporation Road,39,Fernielee,Tonks Arthur E. physician and surgeon,,,newportpast_html
 1905,Corporation Road,41,Mafeking,Price,Miss E.,,newportpast_html
 1905,Corporation Road,43,,Finch,William James,Trevethin,newportpast_html
-1905,Corporation Road,45,,Cobb,John F.,Montrose,newportpast_html
+1905,Corporation Road,45,Montrose,Cobb,John F.,,newportpast_html
 1905,Corporation Road,47,Bailey Rheddin,Huxtable,J. C.,,newportpast_html
 1905,Corporation Road,49,Brookdale,Williams,Miss Elizabeth,,newportpast_html
 1905,Corporation Road,51,,Williams,Mrs. J.,St. Olives,newportpast_html
@@ -4804,7 +4804,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Corporation Road,114,Chelmsford,Morgan,Charles,,newportpast_html
 1905,Corporation Road,112,,Cock,Robert,Tredegar,newportpast_html
 1905,Corporation Road,110,,Void,,,newportpast_html
-1905,Corporation Road,108,,Barton,T. G.,Kinross,newportpast_html
+1905,Corporation Road,108,Kinross,Barton,T. G.,,newportpast_html
 1905,Corporation Road,,,Vacant sites,,,newportpast_html
 1905,Corporation Road,,,Athletic Ground entrance,,,newportpast_html
 1905,Corporation Road,80,,Jenkins,Rev. A. J. The Manse,,newportpast_html
@@ -4827,7 +4827,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Corporation Road,48,Moorlands,Duckham,R.,,newportpast_html
 1905,Corporation Road,46,Eddystone,Howell,David,,newportpast_html
 1905,Corporation Road,44,Craignair,Duckham,Alfd.,,newportpast_html
-1905,Corporation Road,42,,Parfitt,Alf. George,Melville,newportpast_html
+1905,Corporation Road,42,Melville,Parfitt,Alf. George,,newportpast_html
 1905,Corporation Road,40,The Laurels,Richards,W.,,newportpast_html
 1905,Corporation Road,38,The Ferns,Plummer R.M.,,,newportpast_html
 1905,Corporation Road,36,,Parry,Robert,,newportpast_html
@@ -5151,7 +5151,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,David Street,12,,Challicom,George Charles,,newportpast_html
 1905,David Street,13,,Atwell,William trimmer,,newportpast_html
 1905,David Street,14,,Williams,G.,Railway Guard,newportpast_html
-1905,David Street,15,,Lewis,John,loco foreman,newportpast_html
+1905,David Street,15,,Lewis,John,Locomotive foreman,newportpast_html
 1905,David Street,16,,Allen,Charles,Labourer,newportpast_html
 1905,David Street,17,,Bowler,William coal trimmer,,newportpast_html
 1905,David Street,18,,Morris,James T. trimmer,,newportpast_html
@@ -5258,7 +5258,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Devon Place,40,,Sellarville cottage void,,,newportpast_html
 1905,Devon Place,41,,Stephens,Thomas manager,,newportpast_html
 1905,Devon Place,42,,Gould,Mrs. Elizabeth,,newportpast_html
-1905,Devon Place,43,,Bibby,William,Shirley,newportpast_html
+1905,Devon Place,43,Shirley,Bibby,William,,newportpast_html
 1905,Devon Place,44,,Evans,Jesse W.,,newportpast_html
 1905,Devon Place,45,Grove House,Jones,A. Ernest,,newportpast_html
 1905,Devon Place,46,Darwen House,Price,William,,newportpast_html
@@ -5280,7 +5280,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Dewstow Street,1,,Void,,,newportpast_html
 1905,Dewstow Street,2,,Void,,,newportpast_html
 1905,Dewstow Street,3,,Cockbill,Mrs. Mary,,newportpast_html
-1905,Dewstow Street,4,,Whitcutt,Albert,ironwrkr,newportpast_html
+1905,Dewstow Street,4,,Whitcutt,Albert,Ironworker,newportpast_html
 1905,Diana Street,,,Top of Gibbs road.,,,newportpast_html
 1905,Diana Street,1,,Roberts,George Fk. sawyer,,newportpast_html
 1905,Diana Street,2,,Harris,Joseph,Stocktaker,newportpast_html
@@ -5497,7 +5497,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Dock Street,,,Smith,Alfred J. coal shipper,and at Bristol,newportpast_html
 1905,Dock Street,,,Moses J. & Co. shipbrokers,,,newportpast_html
 1905,Dock Street,110,,Sutton S. Masonic Hotel,,,newportpast_html
-1905,Dock Street,111,,"Huss C. H., Ltd.",,ship chandlers & paint Manufacturers,newportpast_html
+1905,Dock Street,111,,"Huss C. H., Ltd.",,Ship Chandlers & Paint Manufacturers,newportpast_html
 1905,Dock Street,112,,Jones & Co.,R. W.,merchants & shipowners,newportpast_html
 1905,Dock Street,,,Italian,,Brazilian & German Consulate agencies etc (See Consuls),newportpast_html
 1905,Dock Street,113,,Vipond John & Co. Ltd. colliery proprietors,,,newportpast_html
@@ -5758,7 +5758,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Downing Street,6,,Davies,Evan,Ironworker,newportpast_html
 1905,Downing Street,8,,Price,John,Fitter,newportpast_html
 1905,Downing Street,10,,Turner,John,Ironworker,newportpast_html
-1905,Downing Street,12,,Goodread,John,ironwrkr,newportpast_html
+1905,Downing Street,12,,Goodread,John,Ironworker,newportpast_html
 1905,Downing Street,14,,Williams,W. J.,Plasterer,newportpast_html
 1905,Downing Street,16,,Phillips,John,Ironworker,newportpast_html
 1905,Downing Street,18,,Blackmore,James ironworker,,newportpast_html
@@ -5786,7 +5786,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Downing Street,,,Bumford,John,Ironworker,newportpast_html
 1905,Downing Street,,,Stokes Reuben ironworker,,,newportpast_html
 1905,Downing Street,,,Wilkinson,John T. weighr,,newportpast_html
-1905,Downing Street,,,Sims,Frederick,ironwrkr,newportpast_html
+1905,Downing Street,,,Sims,Frederick,Ironworker,newportpast_html
 1905,Downing Street,,,Fellow,Samuel ironworker.,,newportpast_html
 1905,Downing Street,,,Hughes,John T. labourer,,newportpast_html
 1905,Downing Street,,,Vacant sites,,,newportpast_html
@@ -6499,11 +6499,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Eton Road,33,Beachcroft,Wring,Miss K.,,newportpast_html
 1905,Eton Road,35,Hirwain House,Williams,Mrs. Esther,,newportpast_html
 1905,Eton Road,37,Windsor House,Bottomley,Mrs. J. W.,,newportpast_html
-1905,Eton Road,39,,Portnell,C. H.,Grosvenor,newportpast_html
+1905,Eton Road,39,Grosvenor,Portnell,C. H.,,newportpast_html
 1905,Eton Road,41,,Void,,,newportpast_html
 1905,Eton Road,43,,Linton,Albert E.,Carpenter,newportpast_html
 1905,Eton Road,,,Jones,Rees,,newportpast_html
-1905,Eton Road,45,,Mounce,T. M.,Ellesmere,newportpast_html
+1905,Eton Road,45,Ellesmere,Mounce,T. M.,,newportpast_html
 1905,Eton Road,47,,Davis,Alfred,Cambridge,newportpast_html
 1905,Eton Road,48,Penbryn,Edwards,A.,,newportpast_html
 1905,Eton Road,46,Beta,McKeer George,,,newportpast_html
@@ -6770,7 +6770,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Feering Street,33,,Butler,Israel,Ironworker,newportpast_html
 1905,Feering Street,35,,Churm,George Henry,,newportpast_html
 1905,Feering Street,37,,Griffiths,John,Iron Worker,newportpast_html
-1905,Feering Street,39,,Carwardine,J. W.,ironwrkr,newportpast_html
+1905,Feering Street,39,,Carwardine,J. W.,Ironworker,newportpast_html
 1905,Feering Street,41,,Thomas,John,Labourer,newportpast_html
 1905,Feering Street,43,,Mould,Francis,Ironworker,newportpast_html
 1905,Feering Street,45,,White,William labourer,,newportpast_html
@@ -6807,7 +6807,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Feering Street,14,,Bradford,Edmund,Labourer,newportpast_html
 1905,Feering Street,12,,Void,,,newportpast_html
 1905,Feering Street,10,,Macdonald,Charles,,newportpast_html
-1905,Feering Street,8,,Morgan,John W.,ironwrkr,newportpast_html
+1905,Feering Street,8,,Morgan,John W.,Ironworker,newportpast_html
 1905,Feering Street,6,,Lawlor,Arthur,bar cutter,newportpast_html
 1905,Feering Street,4,,Burton,M. G.,Seaman,newportpast_html
 1905,Feering Street,2,,Foster,Alfred,wire worker,newportpast_html
@@ -6840,7 +6840,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Fields Park Road,,Coed Rath,Pearson,Mrs. E.,,newportpast_html
 1905,Fields Park Road,,Deepdene,Everett,William J.,,newportpast_html
 1905,Fields Park Road,,Brondeg,Hodges,James Edward,,newportpast_html
-1905,Fields Park Road,,,Shrubsole,George,Ellesmere,newportpast_html
+1905,Fields Park Road,,Ellesmere,Shrubsole,George,,newportpast_html
 1905,Fields Park Road,,Bellwood,Boucher,A. W.,,newportpast_html
 1905,Fields Park Road,,Brent Knoll,Fennell,Mrs. E.,,newportpast_html
 1905,Fields Park Road,,Borrodaile,Jenkins,W. T.,,newportpast_html
@@ -6874,7 +6874,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Fields Road,,,Fuller,W. M.,Cheddleton,newportpast_html
 1905,Fields Road,,,Philbrick,Mrs. R. F.,Greylands,newportpast_html
 1905,Fields Road,,Briarglen,Hammond,Mrs. G.,,newportpast_html
-1905,Fields Road,,,Willis,C. A.,Mossbank,newportpast_html
+1905,Fields Road,,Mossbank,Willis,C. A.,,newportpast_html
 1905,Fields Road,,Elmhurst,Joyce,Charles,,newportpast_html
 1905,Fields Road,,,Villa void,,,newportpast_html
 1905,Fields Road,,,Burge,Ralph,Kendal,newportpast_html
@@ -6999,7 +6999,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Gaskell Street,25,,Screen,John,Ironworker,newportpast_html
 1905,Gaskell Street,27,,Jones,John,Shearer,newportpast_html
 1905,Gaskell Street,29,,Berry,James,hobbler,newportpast_html
-1905,Gaskell Street,26,,Clifford,Charles,ironwrkr,newportpast_html
+1905,Gaskell Street,26,,Clifford,Charles,Ironworker,newportpast_html
 1905,Gaskell Street,24,,Slattery,Mrs. Margaret,,newportpast_html
 1905,Gaskell Street,22,,Wilkinson,John,weigher,newportpast_html
 1905,Gaskell Street,20,,Groves,Henry sheetworker,,newportpast_html
@@ -7093,12 +7093,12 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,George Street,80,,Howells,George,Trimmer,newportpast_html
 1905,George Street,81,,Clissett,John,furntr Dealer,newportpast_html
 1905,George Street,82,,Void,,,newportpast_html
-1905,"Gibbs Road, Ch",1,,Wixcey,W. J.,Hillside,newportpast_html
+1905,"Gibbs Road, Ch",1,Hillside,Wixcey,W. J.,,newportpast_html
 1905,"Gibbs Road, Ch",3,Bryntirion Villa,Adams,J. H.,,newportpast_html
-1905,"Gibbs Road, Ch",5,,Morris,William,Ellesmere,newportpast_html
+1905,"Gibbs Road, Ch",5,Ellesmere,Morris,William,,newportpast_html
 1905,"Gibbs Road, Ch",7,,Frederick,Theo.,senr.,newportpast_html
 1905,"Gibbs Road, Ch",9,Chatfield,Cooper,George H.,,newportpast_html
-1905,"Gibbs Road, Ch",11,,Ward,Edward J.,Fairfield,newportpast_html
+1905,"Gibbs Road, Ch",11,Fairfield,Ward,Edward J.,,newportpast_html
 1905,"Gibbs Road, Ch",13,,Clarke,Lewis A.,Woodbine,newportpast_html
 1905,"Gibbs Road, Ch",15,Bellevue,Monkley,Charles,,newportpast_html
 1905,"Gibbs Road, Ch",17,St. Arvans,Welsh,Mrs L.A.,,newportpast_html
@@ -7111,9 +7111,9 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,"Gibbs Road, Ch",31,,Culverwell,E. J.,Mt. view,newportpast_html
 1905,"Gibbs Road, Ch",33,Oakhurst,Motlow,Bert.,,newportpast_html
 1905,"Gibbs Road, Ch",35,Dalehurst,Morgan,William,,newportpast_html
-1905,"Gibbs Road, Ch",37,,Wright,Peter,Hillcrest,newportpast_html
+1905,"Gibbs Road, Ch",37,Hillcrest,Wright,Peter,,newportpast_html
 1905,"Gibbs Road, Ch",39,South View,Spear,A. J.,,newportpast_html
-1905,"Gibbs Road, Ch",41,,Matthew,Mrs M.,Rothesay,newportpast_html
+1905,"Gibbs Road, Ch",41,Rothesay,Matthew,Mrs M.,,newportpast_html
 1905,"Gibbs Road, Ch",43,Ash Villa,Bell,John C.,,newportpast_html
 1905,"Gibbs Road, Ch",45,Oak View,Lewis,Mrs. Titus,,newportpast_html
 1905,"Gibbs Road, Ch",47,Huscote,Page,James B.,,newportpast_html
@@ -7131,7 +7131,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,"Gibbs Road, Ch",4,,houses building,,,newportpast_html
 1905,"Gibbs Road, Ch",,,Vacant sites,,,newportpast_html
 1905,"Gibbs Road, Ch",22,Kelmscott,Keene,H. G.,,newportpast_html
-1905,"Gibbs Road, Ch",20,,Evans,E. C.,St. Kilda,newportpast_html
+1905,"Gibbs Road, Ch",20,St. Kilda,Evans,E. C.,,newportpast_html
 1905,"Gibbs Road, Ch",18,,Morgan,Arthur,,newportpast_html
 1905,"Gibbs Road, Ch",16,Cwmdu,Hunter,Charles,,newportpast_html
 1905,"Gibbs Road, Ch",14,The Dingle,Searles,Owen,,newportpast_html
@@ -7250,7 +7250,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Godfrey Road,17,Glendorgal,Osborne,James,,newportpast_html
 1905,Godfrey Road,18,Courtway,Davies,Mrs. Ann,,newportpast_html
 1905,Godfrey Road,19,,Waite,Fdk.,Brynhyfryd,newportpast_html
-1905,Godfrey Road,20,,Maddocks,Thomas,Glendower,newportpast_html
+1905,Godfrey Road,20,Glendower,Maddocks,Thomas,,newportpast_html
 1905,Godfrey Road,21,Laurels,Lawlor,E. P.,,newportpast_html
 1905,Godfrey Road,22,Pensylva,Rowe,Lewis,,newportpast_html
 1905,Godfrey Road,23,1 St. Marks View,Llewellyn,Isaac,,newportpast_html
@@ -7276,7 +7276,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Gold Tops,,,St. Marks Church.,,,newportpast_html
 1905,Gold Tops,7,St. Mark's Vicarage,"Lister, M.A.",Rev. T. L.,,newportpast_html
 1905,Gold Tops,8,Scudamore Villa,Bond,Mrs. R.,,newportpast_html
-1905,Gold Tops,9,,Geen,Mrs. W. R.,Claremont,newportpast_html
+1905,Gold Tops,9,Claremont,Geen,Mrs. W. R.,,newportpast_html
 1905,Gold Tops,10,The Bryn,Williams W.H.,,,newportpast_html
 1905,Gold Tops,11,Ivor House,Coulman,E.,,newportpast_html
 1905,Gold Tops,12,Lismore,Geen,George,,newportpast_html
@@ -7291,7 +7291,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Gold Tops,21,Greencourt Villa,Mawson,A.,,newportpast_html
 1905,Gold Tops,22,Rhoswen Villa,Phillips,C.,,newportpast_html
 1905,Gold Tops,23,Brynaur Villa,Taylor,E. G.,,newportpast_html
-1905,Gold Tops,24,,Herring,A. H.,Rosehill,newportpast_html
+1905,Gold Tops,24,Rosehill,Herring,A. H.,,newportpast_html
 1905,Gold Tops,,,Tredegar Estate offices,,,newportpast_html
 1905,Goodrich Crescent,,,(FORMERLY ROSS AND GOODRICH STREETS.),,,newportpast_html
 1905,Goodrich Crescent,,,Jewell & Sons,,builders,newportpast_html
@@ -7376,7 +7376,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Goodrich Crescent,10,,Fowler,George,Fitter,newportpast_html
 1905,Goodrich Crescent,8,,Brunt,Alfred Charles carptr,,newportpast_html
 1905,Goodrich Crescent,6,,Telling,Sidney,stonemsn,newportpast_html
-1905,Goodrich Crescent,4,,Hayward,W. H.,ironwrkr,newportpast_html
+1905,Goodrich Crescent,4,,Hayward,W. H.,Ironworker,newportpast_html
 1905,Goodrich Crescent,2,,Meredith,George E. carpentr,,newportpast_html
 1905,Gordon Street,1,,Popham,Henry baker,,newportpast_html
 1905,Gordon Street,2,,Morgan,Thomas,Plasterer,newportpast_html
@@ -8049,7 +8049,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,High Street,,,BEAUFORT CHAMBERS.,,,newportpast_html
 1905,High Street,,,ARCADE CHAMBERS.,,,newportpast_html
 1905,High Street,,,[See Arcades.],,,newportpast_html
-1905,High Street,12 & 13,,"Evans W. E. & Co., Ltd.",,bootmakers,newportpast_html
+1905,High Street,12 & 13,,"Evans W. E. & Co., Ltd.",,Bootmakers,newportpast_html
 1905,High Street,14A,,Lovell & Co. confectioners,,,newportpast_html
 1905,High Street,14,,S. W. Argus and Weekly Argus office,,,newportpast_html
 1905,High Street,15,,Keene,Mrs C. E. tobacnist,,newportpast_html
@@ -8329,7 +8329,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Ifton Street,7,,Jordan,Walter ironworker,,newportpast_html
 1905,Ifton Street,9,,Pope,Mark,Plasterer,newportpast_html
 1905,Ifton Street,11,,Davies,Thomas,Labourer,newportpast_html
-1905,Ifton Street,13,,Aldersea,Edwin,ironwrkr,newportpast_html
+1905,Ifton Street,13,,Aldersea,Edwin,Ironworker,newportpast_html
 1905,Ifton Street,15,,Blud,John T. ironwrkr,,newportpast_html
 1905,Ifton Street,17,,Sumner,Samuel ironwrkr,,newportpast_html
 1905,Ifton Street,19,,Void,,,newportpast_html
@@ -8791,7 +8791,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Lambert Street,67,,Davies Wynd. warehman,,,newportpast_html
 1905,Lambert Street,69,,Attewell,Tom,milk seller,newportpast_html
 1905,Lawn Terrace,,,Nos. 216 to 230 Chepstow road.,,,newportpast_html
-1905,"Lawrence Hill, Ch",,,Kerslake,J. S.,Walden,newportpast_html
+1905,"Lawrence Hill, Ch",,Walden,Kerslake,J. S.,,newportpast_html
 1905,"Lawrence Hill, Ch",,,Parnall,Mrs.,Glanmor,newportpast_html
 1905,"Lawrence Hill, Ch",,,Parnall,R. H. B.,Solicitor,newportpast_html
 1905,"Lawrence Hill, Ch",,,Anning,William,Hatherleigh,newportpast_html
@@ -8843,7 +8843,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Lennard Street,36,,Higgs,Albert,fireman,newportpast_html
 1905,Lennard Street,34,,Hill,George,Mason,newportpast_html
 1905,Lennard Street,32,,Burgwin,James ironworker,,newportpast_html
-1905,Lennard Street,30,,Cross,Jonathan,ironwrkr,newportpast_html
+1905,Lennard Street,30,,Cross,Jonathan,Ironworker,newportpast_html
 1905,Lennard Street,28,,Price,John,Labourer,newportpast_html
 1905,Lennard Street,26,,Burt,Ernest,Traveller,newportpast_html
 1905,Lennard Street,24,,Wilcox,William cycle repairer,,newportpast_html
@@ -9121,7 +9121,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Liscombe Street,2,,Davies,Mrs. Martha,,newportpast_html
 1905,Liscombe Street,3,,Jones,Aaron,Shearer,newportpast_html
 1905,Liscombe Street,4,,Lemm,Joseph,Shearer,newportpast_html
-1905,Liscombe Street,5,,Yoxall,William,ironwrkr,newportpast_html
+1905,Liscombe Street,5,,Yoxall,William,Ironworker,newportpast_html
 1905,Liscombe Street,6,,King,Samuel,roller,newportpast_html
 1905,Liscombe Street,7,,Whitton Ed. ironworker,,,newportpast_html
 1905,Liscombe Street,8,,Jones,Samuel,Ironworker,newportpast_html
@@ -9192,7 +9192,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Llanarth Street,5 & 6,,Co-operative Drapery strs,,,newportpast_html
 1905,Llanarth Street,7,,Wreford,Mrs. Eliza,,newportpast_html
 1905,Llanarth Street,8,Brewery Inn,Jones,Hosea,,newportpast_html
-1905,Llanarth Street,,,Clissitt & Son,E.,chair makers,newportpast_html
+1905,Llanarth Street,,,Clissitt & Son,E.,Chair Makers,newportpast_html
 1905,Llanarth Street,9,,Clissitt,Mrs. Elizabeth,,newportpast_html
 1905,Llanarth Street,10,,May,George factory hand,,newportpast_html
 1905,Llanarth Street,11,,Jones,Mrs. Emma,,newportpast_html
@@ -9239,7 +9239,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Llanthewy Road,24,Dunkerry,Thonley,E. T.,,newportpast_html
 1905,Llanthewy Road,26,Lifford,Weller,Julian,,newportpast_html
 1905,Llanthewy Road,28,Millbrook House,Grey,J.,,newportpast_html
-1905,Llanthewy Road,30,,Gunning,T. H.,Hillside,newportpast_html
+1905,Llanthewy Road,30,Hillside,Gunning,T. H.,,newportpast_html
 1905,Llanthewy Road,32,Homevale,Bezant,Anthony,,newportpast_html
 1905,Llanthewy Road,34,Neuweid,Smith,Mrs. S.,,newportpast_html
 1905,Llanthewy Road,,Wyvenhoe,Traylor,W. J.,,newportpast_html
@@ -9258,14 +9258,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Llanthewy Road,,Glen Rosa,Young,Andrew,,newportpast_html
 1905,Llanthewy Road,,,Richards,Mrs. Lavinia,Northernhay,newportpast_html
 1905,Llanthewy Road,,Eslaforde,Young,Arthur,,newportpast_html
-1905,Llanthewy Road,,,Ross,W.,Rothesay,newportpast_html
-1905,Llanthewy Road,,,Wellington,T. A.,Rosemont,newportpast_html
+1905,Llanthewy Road,,Rothesay,Ross,W.,,newportpast_html
+1905,Llanthewy Road,,Rosemont,Wellington,T. A.,,newportpast_html
 1905,Llanthewy Road,,Inglewood,Read,Sydney,,newportpast_html
 1905,Llanthewy Road,,,Morgan,Edwin E.,Penyvan,newportpast_html
 1905,Llanthewy Road,,,Parry,Charles,Coal Merchant,newportpast_html
 1905,Llanthewy Road,,Sylhet,Jones,Thomas,,newportpast_html
 1905,Llanthewy Road,,Kingston House,Grant,W. J.,,newportpast_html
-1905,Llanthewy Road,79,,Diamond,Mrs.,Hillcrest,newportpast_html
+1905,Llanthewy Road,79,Hillcrest,Diamond,Mrs.,,newportpast_html
 1905,Llanthewy Road,77,,Kelly,Henry,Brynhyfryd,newportpast_html
 1905,Llanthewy Road,75,,Davies,Rev. Luther,,newportpast_html
 1905,Llanthewy Road,73,,Pen y bryn void,,,newportpast_html
@@ -9290,7 +9290,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Llanthewy Road,31,Arvon,Davies,Rev. J. G.,,newportpast_html
 1905,Llanthewy Road,29,,St. Basils void,,,newportpast_html
 1905,Llanthewy Road,27,Brynawel,Davies,Mrs. L.,,newportpast_html
-1905,Llanthewy Road,25,,Hammer,Henry,Trelawney,newportpast_html
+1905,Llanthewy Road,25,Trelawney,Hammer,Henry,,newportpast_html
 1905,Llanthewy Road,23,,Wood,Harold,Hazeldene,newportpast_html
 1905,Llanthewy Road,21,Holly mount,Green way G.,,,newportpast_html
 1905,Llanthewy Road,19,Tregenna,Jeffs,Mrs.,,newportpast_html
@@ -9385,7 +9385,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Llewellin Terrace,4,,Edwards,John,,newportpast_html
 1905,Llewellin Terrace,2,,Paul,Theo. Tailor,,newportpast_html
 1905,Lliswerry,,,Davies & Co.,J.,Aberthaw Lias Lime & Portland Cement manufacturers,newportpast_html
-1905,Lliswerry,,,Waters,William,Brookfield,newportpast_html
+1905,Lliswerry,,Brookfield,Waters,William,,newportpast_html
 1905,Lliswerry,,,Pearce,James E. mas. mar.,,newportpast_html
 1905,Lliswerry,,,,,Void,newportpast_html
 1905,Lliswerry,,Eschol Villa,Bate,William,,newportpast_html
@@ -9435,7 +9435,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Lliswerry,,Olway farm,Dent,John G.,,newportpast_html
 1905,Lliswerry,,Lliswerry farm,Thompson,T.,,newportpast_html
 1905,Lliswerry,,,See also Libeneth road,,Aberthaw road & Somerton road.,newportpast_html
-1905,Lloyd Street,1,,Goodread,John,ironwrkr,newportpast_html
+1905,Lloyd Street,1,,Goodread,John,Ironworker,newportpast_html
 1905,Lloyd Street,3,,Fay,Payton,Ironworker,newportpast_html
 1905,Lloyd Street,5,,Howse,David,Ironworker,newportpast_html
 1905,Lloyd Street,7,,Madge,Henry,Labourer,newportpast_html
@@ -9492,11 +9492,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,London Street,21,,Light,William,saddler,newportpast_html
 1905,London Street,23,,Moxham,Robert,Traveller,newportpast_html
 1905,London Street,25,,Rosser,John,Grocer,newportpast_html
-1905,London Street,27,,Christophers,C.,Criccieth,newportpast_html
+1905,London Street,27,Criccieth,Christophers,C.,,newportpast_html
 1905,London Street,29,,Fisher,Herbt. Clement,,newportpast_html
 1905,London Street,31,Blackthorne,Fowler,William,,newportpast_html
 1905,London Street,33,,Williams,Hugh,Rosedale,newportpast_html
-1905,London Street,35,,Jenkins,Mrs. Ann,Brynderwen,newportpast_html
+1905,London Street,35,Brynderwen,Jenkins,Mrs. Ann,,newportpast_html
 1905,London Street,37,,Williams E. 0.,,Butcher,newportpast_html
 1905,London Street,39,,Earley,Henry,Fitter,newportpast_html
 1905,London Street,41,,Richards,Mrs. Mary A.,,newportpast_html
@@ -9672,11 +9672,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Magor Street,80,,Void,,,newportpast_html
 1905,Magor Street,78,,Ellis,James sheetweigher,,newportpast_html
 1905,Magor Street,76,,Whild,Thomas ironworker,,newportpast_html
-1905,Magor Street,74,,Taylor,Fred. G.,ironwrkr,newportpast_html
+1905,Magor Street,74,,Taylor,Fred. G.,Ironworker,newportpast_html
 1905,Magor Street,72,,Pugh,Frederick J. ironwrkr,,newportpast_html
 1905,Magor Street,70,,Williams,William ironwrkr,,newportpast_html
 1905,Magor Street,68,,Cooper,Joseph,,newportpast_html
-1905,Magor Street,66,,Davies,Stephen,ironwrkr,newportpast_html
+1905,Magor Street,66,,Davies,Stephen,Ironworker,newportpast_html
 1905,Magor Street,64,,Hill,John Thomas ironwrkr,,newportpast_html
 1905,Magor Street,62,,Hough,Enoch,,newportpast_html
 1905,Magor Street,60,,Haywood,R.,Ironworker,newportpast_html
@@ -9691,14 +9691,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Magor Street,42,,Arthur,George,Fitter,newportpast_html
 1905,Magor Street,40,,Jarvis,James,Ironworker,newportpast_html
 1905,Magor Street,38,,Lightwood,William,,newportpast_html
-1905,Magor Street,36,,Edward,Alfred,ironwrkr,newportpast_html
-1905,Magor Street,34,,Beddington,William,ironwrkr,newportpast_html
+1905,Magor Street,36,,Edward,Alfred,Ironworker,newportpast_html
+1905,Magor Street,34,,Beddington,William,Ironworker,newportpast_html
 1905,Magor Street,32,,Wilkinson,George,Ironworker,newportpast_html
 1905,Magor Street,30,,Williams,Charles,Gardener,newportpast_html
 1905,Magor Street,28,,Griffiths,Henry D.,Ironworker,newportpast_html
-1905,Magor Street,26,,Walters,William Henry,ironwrkr,newportpast_html
-1905,Magor Street,24,,Noseley,William,ironwrkr,newportpast_html
-1905,Magor Street,22,,Wilkinson,W.,ironwrkr,newportpast_html
+1905,Magor Street,26,,Walters,William Henry,Ironworker,newportpast_html
+1905,Magor Street,24,,Noseley,William,Ironworker,newportpast_html
+1905,Magor Street,22,,Wilkinson,W.,Ironworker,newportpast_html
 1905,Magor Street,20,,Baker,Cleaton,Police,newportpast_html
 1905,Magor Street,18,,Hayward,Mrs. Mary,,newportpast_html
 1905,Magor Street,16,,Davies,Richard ironworker,,newportpast_html
@@ -10011,7 +10011,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Mansel Street,6,,Ennis,John,Ironworker,newportpast_html
 1905,Mansel Street,8,,Shortland,George ironworkr,,newportpast_html
 1905,Mansel Street,10,,Cleverly,Nath. Henry,Mason,newportpast_html
-1905,Mansel Street,12,,Maddin,James,ironwrkr,newportpast_html
+1905,Mansel Street,12,,Maddin,James,Ironworker,newportpast_html
 1905,Mansel Street,14,,Drury,Thomas labourer,,newportpast_html
 1905,Mansel Street,16,,Adams,Albert,hay cutter,newportpast_html
 1905,Mansel Street,18,,Cousins,Alfred,Plasterer,newportpast_html
@@ -10221,7 +10221,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Marlborough Road,30,,Flower,Arthur S.,,newportpast_html
 1905,Marlborough Road,28,Cliveden,Gronow,Sylvanus,,newportpast_html
 1905,Marlborough Road,,,Gronow,Miss M. (a.l.c.m.),,newportpast_html
-1905,Marlborough Road,26,,Leigh,Tom,Parkfield,newportpast_html
+1905,Marlborough Road,26,Parkfield,Leigh,Tom,,newportpast_html
 1905,Marlborough Road,24,Clarence House,Reider,J. J.,,newportpast_html
 1905,Marlborough Road,22,Beccles,Yallop,Mrs,G. E.,newportpast_html
 1905,Marlborough Road,20,Prospect House,Ericksen,C.,,newportpast_html
@@ -10363,7 +10363,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Mill Street,10,,Bowen,Robert hairdresser,,newportpast_html
 1905,Mill Street,11,,Farrow & Hart,,Painters,newportpast_html
 1905,Mill Street,12,,Gwither,Henry,,newportpast_html
-1905,Mill Street,13,,Watson & Son,,bootmakers,newportpast_html
+1905,Mill Street,13,,Watson & Son,,Bootmakers,newportpast_html
 1905,Mill Street,14,,Gwyther,George E.,,newportpast_html
 1905,Mill Street,15,,Morgan,Mrs. Sarah,,newportpast_html
 1905,Mill Street,16,,James,James,puddler,newportpast_html
@@ -10899,13 +10899,13 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Oakfield Road,,,See Clytha park.,,,newportpast_html
 1905,Oaklands Road,,,See Kensington place.,,,newportpast_html
 1905,Oakley Street,2,,Turner,Jonathan,Ironworker,newportpast_html
-1905,Oakley Street,4,,Hutchins,R. I.,ironwrkr,newportpast_html
+1905,Oakley Street,4,,Hutchins,R. I.,Ironworker,newportpast_html
 1905,Oakley Street,6,,Meeson,William R. fireman,,newportpast_html
 1905,Oakley Street,8,,Phillips,Benjamin engineer,,newportpast_html
 1905,Oakley Street,10,,Green,J. W.,Sheetweigher,newportpast_html
 1905,Oakley Street,12,,Aubrey,James,Steelworker,newportpast_html
 1905,Oakley Street,14,,Griffiths,Mrs. Mary,shop,newportpast_html
-1905,Oakley Street,16,,Westwood,Alfred,ironwrkr,newportpast_html
+1905,Oakley Street,16,,Westwood,Alfred,Ironworker,newportpast_html
 1905,Oakley Street,18,,White,Joseph,Labourer,newportpast_html
 1905,Oakley Street,20,,Williams Ed. J. ironwrkr,,,newportpast_html
 1905,Oakley Street,22,,Foy,Edward,Ironworker,newportpast_html
@@ -10914,7 +10914,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Oakley Street,28,,Attewell,Oliver,Labourer,newportpast_html
 1905,Oakley Street,30,,"McGeever Patrk. ironwkr,",,,newportpast_html
 1905,Oakley Street,32,,Hulett,George,Labourer,newportpast_html
-1905,Oakley Street,34,,Weaver,Joseph,ironwrkr,newportpast_html
+1905,Oakley Street,34,,Weaver,Joseph,Ironworker,newportpast_html
 1905,Oakley Street,36,,Taylor,William ironworker,,newportpast_html
 1905,Oakley Street,38,,Buckley,Fred,Ironworker,newportpast_html
 1905,Oakley Street,40,,Rew,James,Ironworker,newportpast_html
@@ -10950,7 +10950,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Ombersley Road,2,Llogell House,Williams,David,,newportpast_html
 1905,Ombersley Road,4,,Dunn,William Holman,,newportpast_html
 1905,Ombersley Road,6,Carn Villa,Stone,A. H S.,,newportpast_html
-1905,Ombersley Road,8,,Thomas,Miss L.,Highfield,newportpast_html
+1905,Ombersley Road,8,Highfield,Thomas,Miss L.,,newportpast_html
 1905,Ombersley Road,10,,Cullum,The Misses,,newportpast_html
 1905,Ombersley Road,12,,Miles,Charles Albert,,newportpast_html
 1905,Ombersley Road,14,,Smithson,Percy,Rosedale,newportpast_html
@@ -10969,7 +10969,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Ombersley Road,40,Wynyard,Stewart,Alex.,,newportpast_html
 1905,Ombersley Road,42,Haulfryn,Smith,Mrs. F. A.,,newportpast_html
 1905,Ombersley Road,44,Brockhurst,Robinson,F.,,newportpast_html
-1905,Ombersley Road,46,,Cropper,Rev. F. W.,Melrose,newportpast_html
+1905,Ombersley Road,46,Melrose,Cropper,Rev. F. W.,,newportpast_html
 1905,Ombersley Road,48,Hurstleigh,Rowland,Mrs. C.,,newportpast_html
 1905,Ombersley Road,50,Lancaster House,Fothergill,J. C.,,newportpast_html
 1905,Ombersley Road,,,Needham,J. M.,Coal Merchant,newportpast_html
@@ -11261,7 +11261,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Portskewett Street,33,,Jones,Thomas,,newportpast_html
 1905,Portskewett Street,35,,Phillips,J. W.,Ironworker,newportpast_html
 1905,Portskewett Street,37,,Lewis,Edward,Ironworker,newportpast_html
-1905,Portskewett Street,39,,Clarke,William,ironwrkr,newportpast_html
+1905,Portskewett Street,39,,Clarke,William,Ironworker,newportpast_html
 1905,Portskewett Street,22,,Clarke,Arthur,Ironworker,newportpast_html
 1905,Portskewett Street,20,,Windsor,Mark,annealer,newportpast_html
 1905,Portskewett Street,18,,Hayward,Joseph,Ironworker,newportpast_html
@@ -12043,7 +12043,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Risca Road,69,Glasfryn,Jones,William,,newportpast_html
 1905,Risca Road,71,Cryngoed,Dudlyke,David,,newportpast_html
 1905,Risca Road,73,,Llyntrevor void,,,newportpast_html
-1905,Risca Road,75,,James,W. H.,Brynteg,newportpast_html
+1905,Risca Road,75,Brynteg,James,W. H.,,newportpast_html
 1905,Risca Road,77,,Partridge,David,Yetholm,newportpast_html
 1905,Risca Road,79,Alfryn,Dando,Tom,,newportpast_html
 1905,Risca Road,81,,Ballard,Christopher,,newportpast_html
@@ -12077,7 +12077,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Risca Road,,,West,Park Steam Laundry,,newportpast_html
 1905,Risca Road,70,,McKay James,,,newportpast_html
 1905,Risca Road,68,,Steer,William Grey,,newportpast_html
-1905,Risca Road,66,,Leadbeter,John,Ellerslie,newportpast_html
+1905,Risca Road,66,Ellerslie,Leadbeter,John,,newportpast_html
 1905,Risca Road,64,,Jones,William Spencer,,newportpast_html
 1905,Risca Road,62,Apsley House,Evans,Mrs. Eliz.,,newportpast_html
 1905,Risca Road,60,The Firs,Entwistle,Robert,,newportpast_html
@@ -12091,8 +12091,8 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Risca Road,44,,Huntley,A. H.,Ferndale,newportpast_html
 1905,Risca Road,42,,Morris,John,Parkdale,newportpast_html
 1905,Risca Road,40,,Freeguard,James,,newportpast_html
-1905,Risca Road,38,,Cox,George,St. Kilda,newportpast_html
-1905,Risca Road,36,,McDonald W.,,Glendower,newportpast_html
+1905,Risca Road,38,St. Kilda,Cox,George,,newportpast_html
+1905,Risca Road,36,Glendower,McDonald W.,,,newportpast_html
 1905,Risca Road,34,,Newcombe,Philip H.,,newportpast_html
 1905,Risca Road,32,Vilette,Noote,Stephen,,newportpast_html
 1905,Risca Road,30,,Tull,Frank,,newportpast_html
@@ -12431,7 +12431,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Serpentine Road,,,Godfrey road to Gold Tops.,,,newportpast_html
 1905,Serpentine Road,,,Moore,W. L.,Elmscott,newportpast_html
 1905,Serpentine Road,1,Tregleath,Jones,B. H.,,newportpast_html
-1905,Serpentine Road,2,,Emanuel,Mrs. M. R.,Fairfield,newportpast_html
+1905,Serpentine Road,2,Fairfield,Emanuel,Mrs. M. R.,,newportpast_html
 1905,Serpentine Road,3,,Void,,,newportpast_html
 1905,Serpentine Road,4,,Griffiths,Henry,Elmwood,newportpast_html
 1905,Serpentine Road,5,Sharnbrook,Bellingham,A.,,newportpast_html
@@ -12513,7 +12513,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Shaftesbury Street,141,,Evans,George haulier,,newportpast_html
 1905,Shaftesbury Street,143,,Taylor,Joseph hairdresser,,newportpast_html
 1905,Shaftesbury Street,145,,Rudall,Thomas labourer,,newportpast_html
-1905,Shaftesbury Street,147,,Waters,Henry,locksmth,newportpast_html
+1905,Shaftesbury Street,147,,Waters,Henry,Locksmith,newportpast_html
 1905,Shaftesbury Street,149,,Williams Fdk. J. labrer,,,newportpast_html
 1905,Shaftesbury Street,151,,Rudall,Edward Thomas,,newportpast_html
 1905,Shaftesbury Street,153,,Mulrooney,Edward,,newportpast_html
@@ -12566,7 +12566,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Shaftesbury Street,152,,Smith,Robert boot dealer,,newportpast_html
 1905,Shaftesbury Street,150,,Wanklyn,A. C.,hairdresr,newportpast_html
 1905,Shaftesbury Street,148,,"Eastmans,Ltd. butchers",,,newportpast_html
-1905,Shaftesbury Street,146,,Fletcher & Michael,,bootmakers,newportpast_html
+1905,Shaftesbury Street,146,,Fletcher & Michael,,Bootmakers,newportpast_html
 1905,Shaftesbury Street,144,,Palmer,E.,Greengrocer,newportpast_html
 1905,Shaftesbury Street,142,,Kirby,J.,Tailor,newportpast_html
 1905,Shaftesbury Street,140,,English & Colonl Meat Co,,,newportpast_html
@@ -12661,7 +12661,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Slade Street,,,Cromwell road to Oakley st.,,,newportpast_html
 1905,Slade Street,1,,Harrison,William,,newportpast_html
 1905,Slade Street,3,,Pitt,Samuel,Bricklayer,newportpast_html
-1905,Slade Street,5,,Middleton,John,ironwrkr,newportpast_html
+1905,Slade Street,5,,Middleton,John,Ironworker,newportpast_html
 1905,Slade Street,7,,Fasey,John E. stocktaker,,newportpast_html
 1905,Slade Street,9,,Turner,Joseph,Ironworker,newportpast_html
 1905,Slade Street,10,,Lee,John,Labourer,newportpast_html
@@ -12757,7 +12757,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Somerton Road,,Glenrose,Burt,Henry E.,,newportpast_html
 1905,Somerton Road,,Georgia,Broadhouse,Thomas J.,,newportpast_html
 1905,Somerton Road,,Louisville,Chalklin,Joseph E.,,newportpast_html
-1905,Somerton Road,,,McCarthy Mrs. E.,,Claremont,newportpast_html
+1905,Somerton Road,,Claremont,McCarthy Mrs. E.,,,newportpast_html
 1905,Somerton Road,,St. Hilliers,Bond,C. J.,,newportpast_html
 1905,Somerton Road,5,,houses void,,,newportpast_html
 1905,Somerton Road,,Ackergill,Groves,Fred,waterworks inspector,newportpast_html
@@ -12898,7 +12898,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Spring Gardens,7,,Strickland,Charles labourer,,newportpast_html
 1905,Spring Gardens,,,Spring,Gardens Schools,,newportpast_html
 1905,Spring Street,1,,Weaver,F. J.,Carpenter,newportpast_html
-1905,Spring Street,3,,Jones F. W. clerk,,Fairfield,newportpast_html
+1905,Spring Street,3,Fairfield,Jones,F. W.,Clerk,newportpast_html
 1905,Spring Street,5,,Williams,J.,mail driver,newportpast_html
 1905,Spring Street,7,,Turier,William C. cellarman,,newportpast_html
 1905,Spring Street,9,,Gray,James Henry ins. agent,,newportpast_html
@@ -12978,7 +12978,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,St. Johns Road,8,Irsha,Kelly,A. H.,,newportpast_html
 1905,St. Johns Road,10,,Ware,Walter,Lynwood,newportpast_html
 1905,St. Johns Road,12,,Gwatkin,Richard W.,,newportpast_html
-1905,St. Johns Road,14,,Tanner,S. G.,Sydenham,newportpast_html
+1905,St. Johns Road,14,Sydenham,Tanner,S. G.,,newportpast_html
 1905,St. Johns Road,16,Redcliffe,Davies,John N.,,newportpast_html
 1905,St. Johns Road,18,Springfield House,Harry,T. J.,,newportpast_html
 1905,St. Johns Road,20,Beaufort House,Morris,William,,newportpast_html
@@ -12991,7 +12991,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,St. Johns Road,32,Waverley House,Duffield,A. H.,,newportpast_html
 1905,St. Johns Road,34,Elsinore,Rees,John,,newportpast_html
 1905,St. Johns Road,,Holly Hill,Newland,Alfred,,newportpast_html
-1905,St. Johns Road,36,,Greenland,J.,Trelawney,newportpast_html
+1905,St. Johns Road,36,Trelawney,Greenland,J.,,newportpast_html
 1905,St. Johns Road,38,Courtfield,Sier,W. T.,,newportpast_html
 1905,St. Johns Road,40,Spring bank,Blandford,T.,,newportpast_html
 1905,St. Johns Road,42,,Alger,Frank,Ingleside,newportpast_html
@@ -13349,7 +13349,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Stow Hill,112,,Lloyd,Mrs. Elizabeth,,newportpast_html
 1905,Stow Hill,114,,Reid,Arthur,Plumber,newportpast_html
 1905,Stow Hill,116,,Richardson,William E. conftr,,newportpast_html
-1905,Stow Hill,116A,,Hunt & Co.,J.,bootmkrs,newportpast_html
+1905,Stow Hill,116A,,Hunt & Co.,J.,Bootmakers,newportpast_html
 1905,Stow Hill,118,Stowgate Villa,Matthews,Miss H. E.,,newportpast_html
 1905,Stow Hill,,,CAMBRIA PLACE to No. 140,,,newportpast_html
 1905,Stow Hill,120,,Howell,Thomas H. junior,,newportpast_html
@@ -13511,14 +13511,14 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Stow Park Avenue,26,,Void,,,newportpast_html
 1905,Stow Park Avenue,27,Trevena,Dibble,Mrs. J. O.,,newportpast_html
 1905,Stow Park Avenue,28,Brightholm,Thompson,Mrs.,,newportpast_html
-1905,Stow Park Avenue,29,,Handford,T. L.,Norwood,newportpast_html
+1905,Stow Park Avenue,29,Norwood,Handford,T. L.,,newportpast_html
 1905,Stow Park Avenue,30,,Powell,Col. W. H.,J.P.,newportpast_html
 1905,Stow Park Avenue,31,,Heard,Mrs. G. 0.,,newportpast_html
 1905,Stow Park Avenue,32,,Winn,James H.,,newportpast_html
 1905,Stow Park Avenue,33,Ivington,Ingram,S. D.,,newportpast_html
 1905,Stow Park Avenue,34,Newcot,Mullett,Arthur R.,,newportpast_html
 1905,Stow Park Avenue,35,,Stewart,John J.,,newportpast_html
-1905,Stow Park Avenue,36,,Gratte,Alfred,Preswylfa,newportpast_html
+1905,Stow Park Avenue,36,Preswylfa,Gratte,Alfred,,newportpast_html
 1905,Stow Park Avenue,37,Seaview,Thomas,E. R.,,newportpast_html
 1905,Stow Park Avenue,38,Glengariffe,Carney,J. H.,,newportpast_html
 1905,Stow Park Circus,,,Stow,Park.,,newportpast_html
@@ -13547,7 +13547,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Stow Park Circus,8,Redlands,Raikes,F. W.,,newportpast_html
 1905,Stow Park Circus,10,Rothbury,Dawson,Thomas,,newportpast_html
 1905,Stow Park Circus,12,St. Gwynlliw,Vachell,T. J.,,newportpast_html
-1905,Stow Park Circus,14,,Phillips,W. C.,Rothesay,newportpast_html
+1905,Stow Park Circus,14,Rothesay,Phillips,W. C.,,newportpast_html
 1905,Stow Park Crescent,,,Stow park.,,,newportpast_html
 1905,Stow Park Crescent,1,,Hunt,J. W.,Fairlight,newportpast_html
 1905,Stow Park Crescent,2,Brongain House,Jayne,Henry,,newportpast_html
@@ -13586,7 +13586,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Summerhill Avenue,8,,Forward,William C. carpntr,,newportpast_html
 1905,Summerhill Avenue,9,,Beynon,Mrs. Elizabeth,,newportpast_html
 1905,Summerhill Avenue,10,,Evans,Charles,,newportpast_html
-1905,Summerhill Avenue,11,,Poole,James,Hillside,newportpast_html
+1905,Summerhill Avenue,11,Hillside,Poole,James,,newportpast_html
 1905,Summerhill Avenue,12,Brynview,Morgan,George,,newportpast_html
 1905,Summerhill Avenue,13,,Morris,James T. builder,,newportpast_html
 1905,Summerhill Avenue,14,Craigside,Batten,Fred.,,newportpast_html
@@ -14005,7 +14005,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Victoria Avenue,65,,Tweedy,Herbert,,newportpast_html
 1905,Victoria Avenue,66,,Bendall,Samuel,saddler,newportpast_html
 1905,Victoria Avenue,67,,Wilks Horace E. clerk,,,newportpast_html
-1905,Victoria Avenue,68,,Lewis,E. Clyde,Brynderwen,newportpast_html
+1905,Victoria Avenue,68,Brynderwen,Lewis,E. Clyde,,newportpast_html
 1905,Victoria Avenue,72,,Morgan,"Mrs. S. ,Sunnyside",,newportpast_html
 1905,Victoria Avenue,74,Churchill Villa,Felton,T. J.,,newportpast_html
 1905,Victoria Avenue,75,Mendip Villa,Manhire,Mrs.,,newportpast_html
@@ -14015,7 +14015,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Victoria Avenue,78,,Davies,William,smith,newportpast_html
 1905,Victoria Avenue,79,,Thomas,Frank,Engineer,newportpast_html
 1905,Victoria Avenue,80,,Scaresbrook,J. P.,Ironworker,newportpast_html
-1905,Victoria Avenue,81,,Evans,Thomas,ironwrkr,newportpast_html
+1905,Victoria Avenue,81,,Evans,Thomas,Ironworker,newportpast_html
 1905,Victoria Avenue,82,,Francis,W. S.,Draughtsman,newportpast_html
 1905,Victoria Avenue,83,,Venn,James,rigger,newportpast_html
 1905,Victoria Avenue,84,,Watkins,Frederick,,newportpast_html
@@ -14137,7 +14137,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Vivian Road,17,,Poyner,John,Ironworker,newportpast_html
 1905,Vivian Road,19,,Wootten,George furnacemn,,newportpast_html
 1905,Vivian Road,21,,Pendlebury,Joseph labourer,,newportpast_html
-1905,Vivian Road,23,,Davies,Thomas,ironwrkr,newportpast_html
+1905,Vivian Road,23,,Davies,Thomas,Ironworker,newportpast_html
 1905,Vivian Road,25,,Edwards,John,Ironworker,newportpast_html
 1905,Vivian Road,27,,Tully,Frank,Ironworker,newportpast_html
 1905,Vivian Road,29,,Dawes,Mrs. Amelia,,newportpast_html
@@ -14173,7 +14173,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Vivian Road,28,,Royal,Mrs. Frances,,newportpast_html
 1905,Vivian Road,26,,Reardon Jeremiah gas wks,,,newportpast_html
 1905,Vivian Road,24,,Brunt,Samuel,Clerk,newportpast_html
-1905,Vivian Road,22,,Barklam,W. T.,ironwrkr,newportpast_html
+1905,Vivian Road,22,,Barklam,W. T.,Ironworker,newportpast_html
 1905,Vivian Road,20,,Painter,C. W.,Ironworker,newportpast_html
 1905,Vivian Road,18,,Thomas,John,sawyer,newportpast_html
 1905,Vivian Road,16,,Warry,Benjamin,Butcher,newportpast_html
@@ -14286,7 +14286,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Walsall Street,26,,Davies,Mrs. Ann,,newportpast_html
 1905,Walsall Street,28,,Johnson,Samuel,Ironworker,newportpast_html
 1905,Walsall Street,30,,Humphries,Benjamin ironwkr,,newportpast_html
-1905,Walsall Street,32,,Neachell,Samuel,ironwrkr,newportpast_html
+1905,Walsall Street,32,,Neachell,Samuel,Ironworker,newportpast_html
 1905,Walsall Street,34,,Waters,Frederick W. carptr,,newportpast_html
 1905,Walsall Street,,,,,Void,newportpast_html
 1905,Walsall Street,43,,Knight,Daniel,doubler,newportpast_html
@@ -14345,11 +14345,11 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Waterloo Road,1,Gaer Cottage,Pritchard,John,,newportpast_html
 1905,Waterloo Road,2,,Davies,John,,newportpast_html
 1905,Waterloo Road,3,,Llanfear,Henry John,,newportpast_html
-1905,Waterloo Road,4,,Fry,Henry,Hillside,newportpast_html
+1905,Waterloo Road,4,Hillside,Fry,Henry,,newportpast_html
 1905,Waterloo Road,5,Raymond House,Bowen,Win.,,newportpast_html
 1905,Waterloo Road,6,Bodnant,Griffiths,M. H.,,newportpast_html
 1905,Waterloo Road,7,Belmont,Davies,John,Pilot,newportpast_html
-1905,Waterloo Road,8,,Pearce,William J.,Parkfield,newportpast_html
+1905,Waterloo Road,8,Parkfield,Pearce,William J.,,newportpast_html
 1905,Waterloo Road,9,Rylstone,Dunn,Joseph H.,,newportpast_html
 1905,Waterloo Road,10,Waterloo House,Thompson,J.,,newportpast_html
 1905,Waterloo Road,11,Clevedon View,Jenkins,Asa,,newportpast_html
@@ -14398,7 +14398,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,West Park Road,8,,Chambers,E.,Accountant,newportpast_html
 1905,West Park Road,10,Weycliffe,Alger,C. E.,,newportpast_html
 1905,West Park Road,12,Bath House,Jones,Henry W.,,newportpast_html
-1905,West Park Road,14,,Davies,Thomas,Pemberton,newportpast_html
+1905,West Park Road,14,Pemberton,Davies,Thomas,,newportpast_html
 1905,West Park Road,16,Highclere,Powell,Edward J.,,newportpast_html
 1905,West Park Road,18,,Williams,Mrs.,,newportpast_html
 1905,West Park Road,20,,Morris,Henry,,newportpast_html
@@ -14415,7 +14415,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,West Park Road,23,Suakin,Sparks,George,N.S.P.C.C.,newportpast_html
 1905,West Park Road,21,Silver Craig,Deer,John,,newportpast_html
 1905,West Park Road,19,,Pearce,Godfrey Charles,"P.O., Lyncombe vale",newportpast_html
-1905,West Park Road,17,,Pearse,George G. telegraphist,Sherwood,newportpast_html
+1905,West Park Road,17,Sherwood,Pearse,George G. telegraphist,,newportpast_html
 1905,West Park Road,15,,Foxwell,Charles Herbert,Springfield,newportpast_html
 1905,West Park Road,13,,Brown,Mrs. Eliza Ann Lisbert,,newportpast_html
 1905,West Park Road,,,Vacant sites,,,newportpast_html
@@ -14518,7 +14518,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Wharf Road,86,,Porter,Henry George traveller,,newportpast_html
 1905,Wharf Road,84,,Pullin,R. J.,Painter,newportpast_html
 1905,Wharf Road,82,,Urban,Charles,,newportpast_html
-1905,Wharf Road,80,,Callaway,John,ironwrkr,newportpast_html
+1905,Wharf Road,80,,Callaway,John,Ironworker,newportpast_html
 1905,Wharf Road,78,,Davies,John,Crane Driver,newportpast_html
 1905,Wharf Road,76,,Davies,David,Mason,newportpast_html
 1905,Wharf Road,74,,Void,,,newportpast_html
@@ -14730,7 +14730,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Whitstone Road,,The Firs,Collett,H.,Butcher,newportpast_html
 1905,Whitstone Road,,The Firs,Ball,T.,eng. Driver,newportpast_html
 1905,Whitstone Road,,Fair View,Wood,Joseph coachmn,,newportpast_html
-1905,Whitstone Road,,,Davies J. carpntr,,Claremont,newportpast_html
+1905,Whitstone Road,,Claremont,Davies,J.,Carpenter,newportpast_html
 1905,Williams Street,1,,Stokes,John,printer,newportpast_html
 1905,Williams Street,2,,Cooper,William,Fitter,newportpast_html
 1905,Williams Street,3,,Buck,George,boatman,newportpast_html
@@ -14944,7 +14944,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1905,Witham Street,52,,Clarke,R. H. A.,Labourer,newportpast_html
 1905,Witham Street,,,50,,,newportpast_html
 1905,Witham Street,48,,Jones,William doubler,,newportpast_html
-1905,Witham Street,46,,Barton,Henry,wire drwr,newportpast_html
+1905,Witham Street,46,,Barton,Henry,Wire Drawer,newportpast_html
 1905,Witham Street,44,,Hyde,John,,newportpast_html
 1905,Witham Street,42,,Staines,Thomas,shop,newportpast_html
 1905,Witham Street,40,,Keates,George E.,Orb Works,newportpast_html

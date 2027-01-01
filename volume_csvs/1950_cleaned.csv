@@ -6109,7 +6109,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,,,Raeburn,Gibson,Lance Herbert,newportpast_html
 1950,Chepstow Road,,,The Bungalow,Bown Mrs. L,,newportpast_html
 1950,Chepstow Road,,,Chullora,Harris L.,,newportpast_html
-1950,Chepstow Road,,,Brynteg,Bevan,Morgan,newportpast_html
+1950,Chepstow Road,,Brynteg,Morgan,Bevan,,newportpast_html
 1950,Chepstow Road,,,St Johns,Howells,Douglas J,newportpast_html
 1950,Chepstow Road,,,Elmwood,Payne George,,newportpast_html
 1950,Chepstow Road,,,Redroof,Richards W.,,newportpast_html
@@ -6183,7 +6183,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,516,,Laburnum House,Duddridge Charles,,newportpast_html
 1950,Chepstow Road,514,,Dalkeith,Lovell,Theophilus,newportpast_html
 1950,Chepstow Road,512,,Brooklands,Bayliss,Sydney Allan,newportpast_html
-1950,Chepstow Road,510,,Lynwood,Evans Thomas,Lewis,newportpast_html
+1950,Chepstow Road,510,Lynwood,Lewis,Evans Thomas,,newportpast_html
 1950,Chepstow Road,508,,Twynglas,Rosser,Arthur John,newportpast_html
 1950,Chepstow Road,506,,Valpre,Gent William,,newportpast_html
 1950,Chepstow Road,504,,Lealholm,Thomas William James,,newportpast_html
@@ -6287,7 +6287,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Chepstow Road,284,,Comley,Mrs CE,,newportpast_html
 1950,Chepstow Road,282,,Hurley,Miss FM,,newportpast_html
 1950,Chepstow Road,280,,Thomas,Herbert,Boot Repairer,newportpast_html
-1950,Chepstow Road,278a,,Henton,George S,radio engineer,newportpast_html
+1950,Chepstow Road,278a,,Henton,George S,Radio Engineer,newportpast_html
 1950,Chepstow Road,278a,,Thomas,Mrs,,newportpast_html
 1950,Chepstow Road,278a,,Brook,Mrs M,wools,newportpast_html
 1950,Chepstow Road,276,,AJ Ltd Kendall,,Grocers,newportpast_html
@@ -7222,7 +7222,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Church Road,70,,Seccombe,WE,,newportpast_html
 1950,Church Road,71,,Lewis,Mrs,,newportpast_html
 1950,Church Road,72,,McFarlane,Alex J,credit draper,newportpast_html
-1950,Church Road,73 & 74,,Berry,Charles,wholesale confectioner,newportpast_html
+1950,Church Road,73 & 74,,Berry,Charles,Wholesale Confectioner,newportpast_html
 1950,Church Road,73,,Dean,Fred,,newportpast_html
 1950,Church Road,75,,Percival,George,,newportpast_html
 1950,Church Road,76,,Goverd,Arthur Henry,,newportpast_html
@@ -7232,7 +7232,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Church Road,80,,Davis,William,monumental mason,newportpast_html
 1950,Church Road,80,,Silcox,Benjamin,,newportpast_html
 1950,Church Road,81,,Morgan Ltd Harris,,provision merchants,newportpast_html
-1950,Church Road,82,,Embling,David G,wholesale confectioner,newportpast_html
+1950,Church Road,82,,Embling,David G,Wholesale Confectioner,newportpast_html
 1950,Church Road,83,,De la Mare,Frederick W,,newportpast_html
 1950,Church Road,84,,Phillips,Tom,,newportpast_html
 1950,Church Road,85,,Barrett,Thomas,,newportpast_html
@@ -7928,7 +7928,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Road,53,,Jennings,Arthur,,newportpast_html
 1950,Commercial Road,53 & 71,,J & GH Lawrence,,"Zelda's, ladies outfitters",newportpast_html
 1950,Commercial Road,55,,Gurney,Mrs A,"Jean, ladies hairdresser",newportpast_html
-1950,Commercial Road,56,,Wilkins,TW,Windsor Castle Hotel,newportpast_html
+1950,Commercial Road,56,Windsor Castle Hotel,Wilkins,TW,,newportpast_html
 1950,Commercial Road,57,,Dinham,James S,,newportpast_html
 1950,Commercial Road,57,,Brewer,T,Butcher,newportpast_html
 1950,Commercial Road,58,,Larson,Mrs Margaret,Cafe,newportpast_html
@@ -7990,7 +7990,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Commercial Road,99a,,Cooper,William Richard,secondhand furniture dealer,newportpast_html
 1950,Commercial Road,104,,Jeffries,Mrs Emily,,newportpast_html
 1950,Commercial Road,105,,James,Mrs SE,boarding house,newportpast_html
-1950,Commercial Road,106,,Christopher,Richard Henry,wholesale confectioner,newportpast_html
+1950,Commercial Road,106,,Christopher,Richard Henry,Wholesale Confectioner,newportpast_html
 1950,Commercial Road,108,,O'Connell,William,,newportpast_html
 1950,Commercial Road,108,,Burdett,William,,newportpast_html
 1950,Commercial Road,109,,Arnold Ltd Sharrocks,,painting contractors,newportpast_html
@@ -10964,7 +10964,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Durham Road,150,,Hobbs,William,,newportpast_html
 1950,Durham Road,148,,Shinmell,Mrs E,,newportpast_html
 1950,Durham Road,146,,Laux,AJ,,newportpast_html
-1950,Durham Road,146a,,Lowe,Brothers,garages,newportpast_html
+1950,Durham Road,146a,,Lowe,Brothers,Garages,newportpast_html
 1950,Durham Road,144,,Shorney,Percival,,newportpast_html
 1950,Durham Road,142,,Meredith,George,,newportpast_html
 1950,Durham Road,140,,Gomer,Percy,,newportpast_html
@@ -11475,7 +11475,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Emlyn Street,58 & 59,,Telling,Mrs MA,Telling Shoe Repair Service,newportpast_html
 1950,Enville Road,,,St Fagans,Perkins,Gershom,newportpast_html
 1950,Enville Road,,,Toad Hall,Joseph,Harry,newportpast_html
-1950,Enville Road,,,Nanville,Burge,Melville,newportpast_html
+1950,Enville Road,,Melville,Nanville,Burge,,newportpast_html
 1950,Enville Road,35,,Garnier,P,,newportpast_html
 1950,Enville Road,37,,McInnes,John Wallace,,newportpast_html
 1950,Enville Road,39,,Bennett,Mrs,,newportpast_html
@@ -18254,7 +18254,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Malpas (main) Rd,,,Sherwood,Trigg George,,newportpast_html
 1950,Malpas (main) Rd,,,Pendeen,Holyoake,Fredk Wm,newportpast_html
 1950,Malpas (main) Rd,,,Cremona,Richards,Clifford Stanley,newportpast_html
-1950,Malpas (main) Rd,,,Egremont,Curly,Oliver,newportpast_html
+1950,Malpas (main) Rd,,Egremont,Oliver,Curly,,newportpast_html
 1950,Malpas (main) Rd,,,Roana,Jones William,,newportpast_html
 1950,Malpas (main) Rd,,,New Cliff,Watkins Mrs. M,,newportpast_html
 1950,Malpas (main) Rd,,,Penton,Dickinson,Fredk Jas,newportpast_html
@@ -18918,7 +18918,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Provision Market,110 & 111 & 112,,Martin,AM,Grocer,newportpast_html
 1950,Provision Market,113 & 114,,Heard,Mrs,"B Barton, fruiterer",newportpast_html
 1950,Provision Market,115 & 116 & 104 & 105,,Barton,C,Fruiterer,newportpast_html
-1950,Provision Market,117 & 118,,Berry,Charles,wholesale confectioner,newportpast_html
+1950,Provision Market,117 & 118,,Berry,Charles,Wholesale Confectioner,newportpast_html
 1950,Provision Market,119,,Embling,DG,Confectioner,newportpast_html
 1950,Provision Market,122 & 123,,Wangler,Mrs LM,refreshments,newportpast_html
 1950,Provision Market,124,,Crimp & Sons,J,Greengrocer,newportpast_html
@@ -24625,7 +24625,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,St. Bride's Crescent,3,,Ardington,Davies,Bertram G,newportpast_html
 1950,St. Bride's Crescent,4,,Ashperton,Stacey,Garrard,newportpast_html
 1950,St. Bride's Crescent,5,,Tryweryn,Granger,Robt O,newportpast_html
-1950,St. Bride's Crescent,6,,Inglewood,Harris,Sydney,newportpast_html
+1950,St. Bride's Crescent,6,Inglewood,Sydney,Harris,,newportpast_html
 1950,St. Bride's Crescent,7,,Griffiths,Thomas B,,newportpast_html
 1950,St. Bride's Crescent,8,,Boddy,Henry,,newportpast_html
 1950,St. Bride's Crescent,9,,Pendeen,Naish,Dennis,newportpast_html
@@ -28950,7 +28950,7 @@ year,street,house_number,building_name,surname,forename,trade,source_type
 1950,Woodland Park Road,34,,Wade,Mrs M,,newportpast_html
 1950,Woodland Park Road,32,,Carter,William J,,newportpast_html
 1950,Woodland Park Road,30,,Rowe,Godfrey L,,newportpast_html
-1950,Woodland Park Road,28,,Pickett,Percy,wholesale confectioner,newportpast_html
+1950,Woodland Park Road,28,,Pickett,Percy,Wholesale Confectioner,newportpast_html
 1950,Woodland Park Road,26,,Evans,Robert L,,newportpast_html
 1950,Woodland Park Road,24,,Huntley,Reginald J,,newportpast_html
 1950,Woodland Park Road,22,,Nancekievill,William A,,newportpast_html

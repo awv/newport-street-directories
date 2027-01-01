@@ -1208,8 +1208,43 @@ def fix_trade(trade: str) -> str:
     t = trade.strip()
     if t.lower() in EXACT_TRADE_OVERRIDES:
         return EXACT_TRADE_OVERRIDES[t.lower()]
+    # Strip "(j) " (journeyman) prefix
+    m_j = re.match(r"^\(j\)\s+(.+)$", t, re.I)
+    if m_j:
+        t = m_j.group(1).strip()
+        if t and t[0].islower():
+            t = t[0].upper() + t[1:]
     for pat, rep in REPLACEMENTS:
         t = pat.sub(rep, t)
+    # Generalized abbreviation & stem expansions
+    t = re.sub(r"\b(?:inspctr|insprtr)\b", "Inspector", t, flags=re.I)
+    t = re.sub(r"\b(?:condctr|conductr)\b", "Conductor", t, flags=re.I)
+    t = re.sub(r"\bstlwrkr\b", "Steelworker", t, flags=re.I)
+    t = re.sub(r"\birwkr\b", "Ironworker", t, flags=re.I)
+    t = re.sub(r"\bgswkr\b", "Gasworker", t, flags=re.I)
+    t = re.sub(r"\bblcksmth\b", "Blacksmith", t, flags=re.I)
+    t = re.sub(r"\b([A-Za-z]{3,})wrkr\b", lambda m: m.group(1) + "worker", t)
+    t = re.sub(r"\b([A-Za-z]{3,})smth\b", lambda m: m.group(1) + "smith", t)
+    t = re.sub(r"\bgen\.?\s+(?=[A-Za-z])", "General ", t, flags=re.I)
+    t = re.sub(r"\bloco\.?\s+(?=(?:driver|foreman|fireman|sheds)\b)", "Locomotive ", t, flags=re.I)
+    t = re.sub(r"\bsan\.?\s+(?=(?:inspector|engineer)\b)", "Sanitary ", t, flags=re.I)
+    t = re.sub(r"\bcom\.?\s+(?=(?:traveller|agent|agents|tr'vl)\b)", "Commercial ", t, flags=re.I)
+    t = re.sub(r"\bmar\.?\s+(?=(?:engineer|superintendent)\b)", "Marine ", t, flags=re.I)
+    t = re.sub(r"\btele\.?\s+(?=(?:wireman|inspector|foreman|linesman|lineman)\b)", "Telegraph ", t, flags=re.I)
+    t = re.sub(r"\bassistant\s+super\.?\b", "Assistant Superintendent", t, flags=re.I)
+    t = re.sub(r"\bpolice-sgt\.?", "Police Sergeant", t, flags=re.I)
+    _UNPUNCTUATED_MULTI = {
+        "drapers milliners": "Drapers & Milliners",
+        "fishmongers poulterers": "Fishmongers & Poulterers",
+        "merchants shipbrokers": "Merchants & Shipbrokers",
+        "fruiterers fishmongers": "Fruiterers & Fishmongers",
+        "booksellers stationers printers": "Booksellers, Stationers & Printers",
+        "ironmongers cutlers": "Ironmongers & Cutlers",
+        "tailors clothiers": "Tailors & Clothiers",
+        "drapers milliners mercers": "Drapers, Milliners & Mercers",
+    }
+    if t.lower() in _UNPUNCTUATED_MULTI:
+        t = _UNPUNCTUATED_MULTI[t.lower()]
     # Strip trailing backslash, ", &c.", " &c", ", etc.", " etc" on multi-char trades
     t = t.rstrip("\\").strip()
     t = re.sub(r"(?<=[A-Za-z]{3})[,\s]+(?:&c|etc)\.?$", "", t, flags=re.I).strip()
@@ -1267,6 +1302,50 @@ def build_known_surnames(path: Path) -> set[str]:
     return {k for k, v in counts.items() if v >= 3} - NON_SURNAME_WORDS - EXTRA_NON_SURNAME
 
 
+_SAFE_SHIFTED_SURNAMES = {
+    "williams", "davies", "evans", "morgan", "lewis", "phillips", "richards", "price", "jones",
+    "jenkins", "morris", "roberts", "powell", "rees", "ellis", "matthews", "moore", "stevens",
+    "oliver", "harris", "webb", "pearce", "stephens", "pritchard", "holman", "lovell", "edwards",
+    "hazell", "owen", "willis", "newman", "bevan", "watson", "rosser", "walters", "frost",
+    "poole", "dunn", "webber", "simmonds", "richardson", "grindle", "coombe", "parfitt",
+    "parry", "allen", "groves", "stewart", "waters", "marsden", "joyce", "bennett", "bailey",
+    "bond", "boshier", "brooks", "plummer", "mann", "gibbs", "vaughan", "gaskell", "creswell",
+    "hale", "kerslake", "hughes", "thornton", "heard", "hayes", "pugsley", "christophers", "hancock",
+}
+
+_SHIFT_HOUSE_END_RE = re.compile(
+    r"(?:\b(?:villa|vil|v|cottage|cot|cottages|house|hou-e|lodge|bank|mount|castle|hotel|tavern)\b\.?$|"
+    r"^(?:the\s+(?:laurels|friars)|oak\s+view|st\.?\s+ia\s+vil|rosemont|bridgend\s+v|woodside\s+vil|"
+    r"silverton\s+v|ivybank|fairfield|lynwood|acomb\s+hou-e|stanway\s+cot|redcliffe|sefton\s+villa|longfield))",
+    re.I,
+)
+
+_SHIFT_FORE_TOKENS = {
+    "mr", "mrs", "miss", "misses", "rev", "dr", "wm", "fanny", "david", "herbert",
+    "titus", "togarmah", "john", "james", "william", "henry", "george", "thomas",
+    "charles", "edward", "richard", "robert", "joseph", "samuel", "daniel", "alfred",
+    "arthur", "albert", "ernest", "frank", "harry", "edwin", "elizabeth", "mary",
+    "ann", "sarah", "jane", "margaret", "ellen", "julia", "jp",
+}
+
+
+def _is_shift_forename(s: str) -> bool:
+    s = s.strip()
+    if not s:
+        return False
+    if re.match(r"^(?:[A-Z]\.?\s*){1,4}$", s):
+        return True
+    toks = [t.strip(".,").lower() for t in s.split()]
+    return bool(toks) and all(t in _SHIFT_FORE_TOKENS or re.match(r"^[a-z]$", t) for t in toks)
+
+
+def _expand_house_abbrev(val: str) -> str:
+    val = re.sub(r"\bhou-e$", "House", val.strip(), flags=re.I)
+    val = re.sub(r"\b(?:vil|v)\.?$", "Villa", val, flags=re.I)
+    val = re.sub(r"\bcot\.?$", "Cottage", val, flags=re.I)
+    return val
+
+
 MANUAL_HOUSE_MAP = {
     "breithorn": "Breithorn",
     "cheltenham house": "Cheltenham House",
@@ -1288,6 +1367,45 @@ MANUAL_HOUSE_MAP = {
     "brynbyfrid": "Brynhyfryd",
     "brynhyfrid": "Brynhyfryd",
     "harvey": "Harvey",
+    "walden": "Walden",
+    "glentworth": "Glentworth",
+    "rosehill": "Rosehill",
+    "trelawney": "Trelawney",
+    "ellesmere": "Ellesmere",
+    "highfield": "Highfield",
+    "pentwyn": "Pentwyn",
+    "penrhyn": "Penrhyn",
+    "rothesay": "Rothesay",
+    "parkfield": "Parkfield",
+    "shirley": "Shirley",
+    "kinross": "Kinross",
+    "melrose": "Melrose",
+    "brynderwen": "Brynderwen",
+    "preswylfa": "Preswylfa",
+    "montrose": "Montrose",
+    "brookfield": "Brookfield",
+    "criccieth": "Criccieth",
+    "arfryn": "Arfryn",
+    "augustus": "Augustus",
+    "brynteg": "Brynteg",
+    "claremont": "Claremont",
+    "donnington": "Donnington",
+    "ellerslie": "Ellerslie",
+    "glendower": "Glendower",
+    "grosvenor": "Grosvenor",
+    "hillcrest": "Hillcrest",
+    "hillside": "Hillside",
+    "marsden": "Marsden",
+    "melville": "Melville",
+    "mossbank": "Mossbank",
+    "norwood": "Norwood",
+    "pemberton": "Pemberton",
+    "rosemont": "Rosemont",
+    "sherwood": "Sherwood",
+    "st. kilda": "St. Kilda",
+    "sydenham": "Sydenham",
+    "wenvoe": "Wenvoe",
+    "westfield": "Westfield",
     "liddington": "Liddington",
     "rosendale": "Rosendale",
     "st. arvans": "St. Arvans",
@@ -2913,6 +3031,127 @@ def process_csv(
                         r["forename"] = " ".join(toks_tf)
                         r["trade"] = fix_trade(left_tf)
                         row_changed = True
+
+        # Move "the Misses" / clean "Misses" from trade into forename
+        tr_ms = (r.get("trade") or "").strip()
+        if tr_ms == "the Misses":
+            if (r.get("surname") or "").strip() == "Harry" and (r.get("forename") or "").strip() == "& Wood":
+                r["surname"] = "Harry & Wood"
+            r["forename"] = "The Misses"
+            r["trade"] = ""
+            row_changed = True
+        elif tr_ms == "Misses":
+            sur_ms = (r.get("surname") or "").strip()
+            fore_ms = (r.get("forename") or "").strip()
+            if sur_ms == "Beak and Poole" and fore_ms in ("", "&"):
+                r["forename"] = "Misses"
+                r["trade"] = ""
+                row_changed = True
+            elif fore_ms == "Pearce & James" and not sur_ms:
+                r["surname"] = "Pearce & James"
+                r["forename"] = "Misses"
+                r["trade"] = ""
+                row_changed = True
+            elif sur_ms == "Pearce & James" and not fore_ms:
+                r["forename"] = "Misses"
+                r["trade"] = ""
+                row_changed = True
+            elif sur_ms == "Illes" and fore_ms == "L. & M.":
+                r["forename"] = "Misses L. & M."
+                r["trade"] = ""
+                row_changed = True
+
+        # Restore surname "Adams" pushed into trade (7 shifted rows)
+        if (r.get("trade") or "").strip() == "Adams":
+            bldg_ad = (r.get("building_name") or "").strip()
+            sur_ad = (r.get("surname") or "").strip()
+            fore_ad = (r.get("forename") or "").strip()
+            if fore_ad == "Bryntirion v" and sur_ad == "John Hy.":
+                r["building_name"] = "Bryntirion Villa"
+                r["forename"] = "John Henry"
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+            elif bldg_ad == "Fern" and sur_ad == "cottage" and fore_ad == "G. W.":
+                r["building_name"] = "Fern Cottage"
+                r["forename"] = "G. W."
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+            elif bldg_ad == "Netherton Villa" and sur_ad == "Netherton villa" and fore_ad == "J.":
+                r["forename"] = "J."
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+            elif sur_ad == "Mayfield" and fore_ad == "Harry":
+                r["building_name"] = "Mayfield"
+                r["forename"] = "Harry"
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+            elif sur_ad == "John" and fore_ad == "Henry":
+                r["forename"] = "John Henry"
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+            elif sur_ad == "H." and fore_ad == "Lwr St. Julians":
+                r["building_name"] = "Lower St. Julians"
+                r["forename"] = "H."
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+            elif sur_ad == "J. H." and fore_ad == "Wyecroft":
+                r["building_name"] = "Wyecroft"
+                r["forename"] = "J. H."
+                r["surname"] = "Adams"
+                r["trade"] = ""
+                row_changed = True
+
+        # Restore unambiguous surnames pushed into trade by column shifts
+        tr_st = (r.get("trade") or "").strip()
+        if tr_st.lower() in _SAFE_SHIFTED_SURNAMES:
+            bldg_st = (r.get("building_name") or "").strip()
+            sur_st = (r.get("surname") or "").strip()
+            fore_st = (r.get("forename") or "").strip()
+            if _SHIFT_HOUSE_END_RE.search(sur_st) or sur_st.lower() in MANUAL_HOUSE_MAP:
+                if not bldg_st:
+                    r["building_name"] = _expand_house_abbrev(sur_st)
+                elif bldg_st.lower() in ("hotel", "inn") and sur_st.lower() not in bldg_st.lower():
+                    r["building_name"] = f"{sur_st} {bldg_st}"
+                r["surname"] = tr_st
+                r["trade"] = ""
+                row_changed = True
+            elif (_SHIFT_HOUSE_END_RE.search(fore_st) or fore_st.lower() in MANUAL_HOUSE_MAP) and _is_shift_forename(sur_st):
+                if not bldg_st:
+                    r["building_name"] = _expand_house_abbrev(fore_st)
+                r["forename"] = sur_st
+                r["surname"] = tr_st
+                r["trade"] = ""
+                row_changed = True
+            elif _is_shift_forename(sur_st) and (fore_st in ("Mrs", "Mrs.", "Miss", ".") or not fore_st or _is_shift_forename(fore_st)):
+                if sur_st.upper().replace(".", "") == "JP":
+                    r["surname"] = tr_st
+                    r["trade"] = "J.P."
+                elif sur_st.rstrip(".") in ("Mrs", "Miss") and fore_st and fore_st != ".":
+                    r["forename"] = f"{sur_st.rstrip('.')}. {fore_st}" if sur_st.rstrip(".") == "Mrs" else f"Miss {fore_st}"
+                    r["surname"] = tr_st
+                    r["trade"] = ""
+                elif fore_st.rstrip(".") in ("Mrs", "Miss"):
+                    r["forename"] = f"{fore_st.rstrip('.')}. {sur_st}" if fore_st.rstrip(".") == "Mrs" else f"Miss {sur_st}"
+                    r["surname"] = tr_st
+                    r["trade"] = ""
+                elif fore_st in ("", "."):
+                    r["forename"] = sur_st
+                    r["surname"] = tr_st
+                    r["trade"] = ""
+                else:
+                    if fore_st.lower().startswith(sur_st.rstrip(".").lower()) or sur_st.rstrip(".").lower() == "wm" and fore_st.lower() == "william":
+                        pass
+                    elif re.match(r"^[A-Z]\.?$", fore_st) and re.match(r"^[A-Z]\.?$", sur_st):
+                        r["forename"] = f"{fore_st.rstrip('.')}. {sur_st.rstrip('.')}."
+                    r["surname"] = tr_st
+                    r["trade"] = ""
+                row_changed = True
 
         # Fix 1914 3-column house-name shifts (Fields Road 15/39, Eveswell Park)
         if (r.get("year") or "").strip() == "1914":
