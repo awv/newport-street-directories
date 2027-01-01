@@ -1406,6 +1406,7 @@ MANUAL_HOUSE_MAP = {
     "sydenham": "Sydenham",
     "wenvoe": "Wenvoe",
     "westfield": "Westfield",
+    "silverthorne": "Silverthorne",
     "liddington": "Liddington",
     "rosendale": "Rosendale",
     "st. arvans": "St. Arvans",
